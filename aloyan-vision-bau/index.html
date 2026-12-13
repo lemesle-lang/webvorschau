@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aloyan Vision Bau | Malerarbeiten & Handwerk in Berlin-Spandau</title>
+  <meta name="description" content="Aloyan Vision Bau – Ihr erstklassiges Malerunternehmen in Berlin-Spandau. Höchste Qualität, Präzision und erstklassige Google-Bewertungen.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-main: #FAF6F5;
+      --bg-card: #FFFFFF;
+      --text-main: #2B1E1E;
+      --text-muted: #665858;
+      --accent-rose: #A85B68;
+      --accent-hover: #8F4A55;
+      --accent-soft: #F3ECE9;
+      --accent-border: rgba(168, 91, 104, 0.2);
+      --bg-dark: #2B1E1E;
+      --text-light: #FAF6F5;
+      --shadow-sm: 0 4px 12px rgba(43, 30, 30, 0.04);
+      --shadow-md: 0 12px 32px rgba(43, 30, 30, 0.08);
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --font-heading: 'Playfair Display', Georgia, serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Container */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Header / Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 246, 245, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(43, 30, 30, 0.06);
+    }
+
+    .nav-wrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 76px;
+    }
+
+    .logo {
+      font-family: var(--font-heading);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--text-main);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .logo-badge {
+      width: 10px;
+      height: 10px;
+      background-color: var(--accent-rose);
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      padding: 0.8rem 1.4rem;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: all 0.25s ease;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-rose);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--text-main);
+      border-color: rgba(43, 30, 30, 0.2);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--accent-soft);
+      border-color: var(--accent-rose);
+    }
+
+    .btn-dark {
+      background-color: #FFFFFF;
+      color: var(--bg-dark);
+    }
+
+    .btn-dark:hover {
+      background-color: var(--accent-soft);
+      transform: translateY(-2px);
+    }
+
+    /* SVG Icon styles */
+    .icon {
+      width: 18px;
+      height: 18px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 3rem 0 4rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    @media (min-width: 992px) {
+      .hero-grid {
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 4rem;
+      }
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.4rem 0.9rem;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent-rose);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-title {
+      font-family: var(--font-heading);
+      font-size: clamp(2.3rem, 5vw, 3.8rem);
+      line-height: 1.15;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 1.25rem;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--accent-rose);
+      font-weight: 400;
+    }
+
+    .hero-text {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+      max-width: 540px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* Hero Card Right */
+    .hero-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(43, 30, 30, 0.06);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 6px;
+      background: linear-gradient(90deg, var(--accent-rose), #D89B9E);
+    }
+
+    .rating-badge {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid rgba(43, 30, 30, 0.08);
+      margin-bottom: 1.5rem;
+    }
+
+    .rating-score {
+      font-size: 2.8rem;
+      font-weight: 700;
+      font-family: var(--font-heading);
+      color: var(--text-main);
+      line-height: 1;
+    }
+
+    .rating-stars {
+      color: #E5A65E;
+      display: flex;
+      gap: 2px;
+      margin-bottom: 0.25rem;
+    }
+
+    .rating-count {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .card-info-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .card-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .card-info-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent-rose);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .card-info-content h4 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 0.15rem;
+    }
+
+    .card-info-content p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* Bento Grid Section */
+    .section {
+      padding: 5rem 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 3.5rem;
+    }
+
+    .section-subtitle {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent-rose);
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .section-title {
+      font-family: var(--font-heading);
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      color: var(--text-main);
+      line-height: 1.2;
+    }
+
+    .bento-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .bento-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .bento-card-large {
+        grid-column: span 2;
+      }
+
+      .bento-card-tall {
+        grid-row: span 2;
+      }
+    }
+
+    .bento-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      border: 1px solid rgba(43, 30, 30, 0.06);
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .bento-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .bento-card-accent {
+      background: var(--bg-dark);
+      color: var(--text-light);
+    }
+
+    .bento-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      color: var(--accent-rose);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .bento-card-accent .bento-icon {
+      background: rgba(255, 255, 255, 0.1);
+      color: #FFFFFF;
+    }
+
+    .bento-card h3 {
+      font-family: var(--font-heading);
+      font-size: 1.4rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .bento-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .bento-card-accent p {
+      color: rgba(250, 246, 245, 0.8);
+    }
+
+    .bento-tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .bento-tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.3rem 0.7rem;
+      background: var(--bg-main);
+      border-radius: 4px;
+      color: var(--text-main);
+    }
+
+    .bento-card-accent .bento-tag {
+      background: rgba(255, 255, 255, 0.15);
+      color: var(--text-light);
+    }
+
+    /* Google Maps & Notice Section */
+    .info-box {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: var(--radius-md);
+      padding: 2.5rem 2rem;
+      text-align: center;
+      margin-top: 3rem;
+    }
+
+    .info-box h3 {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .info-box p {
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    /* Contact Section (Dark Contrast) */
+    .contact-section {
+      background: var(--bg-dark);
+      color: var(--text-light);
+      padding: 5rem 0;
+      border-radius: var(--radius-lg);
+      margin: 2rem 0;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+
+    @media (min-width: 992px) {
+      .contact-grid {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+      }
+    }
+
+    .contact-header h2 {
+      font-family: var(--font-heading);
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      margin-bottom: 1rem;
+      color: var(--text-light);
+    }
+
+    .contact-header p {
+      color: rgba(250, 246, 245, 0.75);
+      font-size: 1.05rem;
+      margin-bottom: 2rem;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    @media (min-width: 576px) {
+      .contact-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+    }
+
+    .contact-card-box {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+    }
+
+    .contact-detail {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .contact-detail:last-child {
+      margin-bottom: 0;
+    }
+
+    .contact-detail-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--accent-rose);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-detail-text span {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: rgba(250, 246, 245, 0.6);
+    }
+
+    .contact-detail-text a, .contact-detail-text p {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-light);
+      text-decoration: none;
+    }
+
+    .contact-detail-text a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      padding: 3rem 0 2rem;
+      border-top: 1px solid rgba(43, 30, 30, 0.08);
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .footer-content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      align-items: center;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+      }
+    }
+
+    .preview-note {
+      margin-top: 1.5rem;
+      padding: 0.75rem 1rem;
+      background: var(--accent-soft);
+      border-radius: var(--radius-sm);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container">
+      <div class="nav-wrapper">
+        <a href="#" class="logo">
+          <span class="logo-badge"></span>
+          Aloyan Vision Bau
+        </a>
+        <div class="nav-actions">
+          <a href="tel:+4917672119522" class="btn btn-secondary" style="padding: 0.6rem 1rem;">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span style="display: none; @media(min-width: 576px){display:inline;}">Anrufen</span>
+          </a>
+          <a href="https://wa.me/4917672119522" target="_blank" rel="noopener" class="btn btn-primary">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          
+          <!-- Left Content -->
+          <div>
+            <div class="hero-tag">
+              <svg class="icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              Malerhandwerk in Berlin-Spandau
+            </div>
+            <h1 class="hero-title">
+              Erstklassige Malerarbeiten mit <em>Präzision & Stil</em>
+            </h1>
+            <p class="hero-text">
+              Aloyan Vision Bau ist Ihr zuverlässiger Fachbetrieb für qualitative Raumgestaltung, Malerarbeiten und professionellen Bauservice. Wir setzen Ihre Vorstellungen sauber und termingerecht um.
+            </p>
+            <div class="hero-buttons">
+              <a href="https://wa.me/4917672119522" target="_blank" rel="noopener" class="btn btn-primary">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                Per WhatsApp anfragen
+              </a>
+              <a href="tel:+4917672119522" class="btn btn-secondary">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                Jetzt anrufen
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Card -->
+          <div class="hero-card">
+            <div class="rating-badge">
+              <div class="rating-score">5.0</div>
+              <div>
+                <div class="rating-stars">
+                  ★★★★★
+                </div>
+                <div class="rating-count">10 perfekte Google-Bewertungen</div>
+              </div>
+            </div>
+
+            <ul class="card-info-list">
+              <li class="card-info-item">
+                <div class="card-info-icon">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div class="card-info-content">
+                  <h4>Standort</h4>
+                  <p>Böhmerwaldweg 11, 13589 Bezirk Spandau</p>
+                </div>
+              </li>
+              <li class="card-info-item">
+                <div class="card-info-icon">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                </div>
+                <div class="card-info-content">
+                  <h4>Qualitätssicherung</h4>
+                  <p>Höchste Sorgfalt & saubere Ausführung</p>
+                </div>
+              </li>
+              <li class="card-info-item">
+                <div class="card-info-icon">
+                  <svg class="icon" viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+                </div>
+                <div class="card-info-content">
+                  <h4>Direkter Kontakt</h4>
+                  <p>Schnelle Rückmeldung via Telefon & WhatsApp</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Grid Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Leistungen & Atouts</span>
+          <h2 class="section-title">Handwerkliche Perfektion für Ihr Zuhause</h2>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Card 1 -->
+          <div class="bento-card bento-card-large">
+            <div>
+              <div class="bento-icon">
+                <svg class="icon" style="width:24px;height:24px;" viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+              </div>
+              <h3>Maler- & Lackierarbeiten</h3>
+              <p>Wir verleihen Ihren Räumen neuen Glanz. Von präzisen Wandanstrichen über hochwertige Lackierarbeiten bis hin zu individuellen Farbkonzepten für Wohn- und Gewerbebereiche.</p>
+            </div>
+            <div class="bento-tag-list">
+              <span class="bento-tag">Innenanstrich</span>
+              <span class="bento-tag">Fassaden</span>
+              <span class="bento-tag">Lackierung</span>
+            </div>
+          </div>
+
+          <!-- Card 2 (Accent / Highlight) -->
+          <div class="bento-card bento-card-accent bento-card-tall">
+            <div>
+              <div class="bento-icon">
+                <svg class="icon" style="width:24px;height:24px;" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </div>
+              <h3>Top-Bewertet in Spandau</h3>
+              <p>Vertrauen Sie auf bewährte Qualität. Mit 5 von 5 Sternen zeichnet sich Aloyan Vision Bau durch außergewöhnliche Kundenzufriedenheit, Pünktlichkeit und sauberes Arbeiten aus.</p>
+            </div>
+            <div class="bento-tag-list">
+              <span class="bento-tag">5.0 / 5 Sternen</span>
+              <span class="bento-tag">100% Zuverlässig</span>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bento-card">
+            <div>
+              <div class="bento-icon">
+                <svg class="icon" style="width:24px;height:24px;" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+              </div>
+              <h3>Renovierung & Bauservice</h3>
+              <p>Ganzheitliche Lösungen für Ihre Renovierungsprojekte. Fachgerechte Vorbereitung der Untergründe und saubere Umsetzung.</p>
+            </div>
+            <div class="bento-tag-list">
+              <span class="bento-tag">Renovierung</span>
+              <span class="bento-tag">Raumgestaltung</span>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="bento-card">
+            <div>
+              <div class="bento-icon">
+                <svg class="icon" style="width:24px;height:24px;" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              </div>
+              <h3>Spachtel- & Oberflächentechnik</h3>
+              <p>Makellos glatte Wände durch professionelle Spachtelarbeiten. Die perfekte Grundlage für edle Oberflächen.</p>
+            </div>
+            <div class="bento-tag-list">
+              <span class="bento-tag">Q1-Q4 Spachtelung</span>
+              <span class="bento-tag">Glätteinheit</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Opening Hours & Route Notice -->
+        <div class="info-box">
+          <h3>Öffnungszeiten & Anfahrt</h3>
+          <p>Möchten Sie sich über die aktuellen Öffnungszeiten informieren oder die schnellste Route zu uns planen? Alle tagesaktuellen Informationen finden Sie direkt auf Google Maps.</p>
+          <a href="https://www.google.com/maps/search/?api=1&query=Aloyan%20Vision%20Bau&query_place_id=ChIJqRVVt5J8VYoRQHEXr0D7VaI" target="_blank" rel="noopener" class="btn btn-primary">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            Aktuelle Öffnungszeiten & Route auf Google Maps
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <div class="container">
+      <section class="contact-section">
+        <div class="container">
+          <div class="contact-grid">
+            
+            <div class="contact-header">
+              <h2>Lassen Sie uns Ihr Projekt besprechen</h2>
+              <p>Sie planen Malerarbeiten oder eine Renovierung in Berlin-Spandau und Umgebung? Treten Sie jetzt unverbindlich mit uns in Kontakt. Wir beraten Sie gerne persönlich!</p>
+              
+              <div class="contact-actions">
+                <a href="tel:+4917672119522" class="btn btn-dark">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                  Jetzt anrufen
+                </a>
+                <a href="https://wa.me/4917672119522" target="_blank" rel="noopener" class="btn btn-primary">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                  Per WhatsApp anfragen
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-card-box">
+              <div class="contact-detail">
+                <div class="contact-detail-icon">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div class="contact-detail-text">
+                  <span>Telefon & Mobil</span>
+                  <a href="tel:+4917672119522">+49 176 72119522</a>
+                </div>
+              </div>
+
+              <div class="contact-detail">
+                <div class="contact-detail-icon">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div class="contact-detail-text">
+                  <span>Adresse</span>
+                  <p>Böhmerwaldweg 11<br>13589 Bezirk Spandau, Germany</p>
+                </div>
+              </div>
+
+              <div class="contact-detail">
+                <div class="contact-detail-icon">
+                  <svg class="icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+                <div class="contact-detail-text">
+                  <span>Google Bewertung</span>
+                  <p>5.0 / 5.0 (10 Bewertungen)</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <strong>Aloyan Vision Bau</strong><br>
+          Malerbetrieb in Berlin-Spandau
+        </div>
+        <div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Aloyan%20Vision%20Bau&query_place_id=ChIJqRVVt5J8VYoRQHEXr0D7VaI" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">
+            Auf Google Maps anzeigen
+          </a>
+        </div>
+      </div>
+      
+      <div class="preview-note">
+        Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

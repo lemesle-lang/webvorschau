@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drozd Bauunternehmung – Malerarbeiten & Sanierung in Stuttgart</title>
+  <meta name="description" content="Drozd Bauunternehmung in Stuttgart: Ihr Fachbetrieb für professionelle Malerarbeiten, Fassadengestaltung und Renovierung. Erstklassige Qualität mit 5-Sterne-Bewertung.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #FDFBF7;
+      --card-bg: #FFFFFF;
+      --text: #26161A;
+      --text-muted: #5E5255;
+      --accent: #7A2334;
+      --accent-hover: #5E1A27;
+      --accent-light: #F7EFEF;
+      --border: #EAE1DC;
+      --gold: #D97706;
+      --font-heading: 'Fraunces', Georgia, serif;
+      --font-body: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-sm: 0 2px 8px rgba(38, 22, 26, 0.04);
+      --shadow-md: 0 10px 30px rgba(122, 35, 52, 0.08);
+      --max-width: 1140px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Container */
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Typography */
+    h1, h2, h3 {
+      font-family: var(--font-heading);
+      color: var(--text);
+      line-height: 1.2;
+    }
+
+    p {
+      color: var(--text-muted);
+    }
+
+    /* Header */
+    .site-header {
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      background: rgba(253, 251, 247, 0.92);
+      backdrop-filter: blur(10px);
+      z-index: 100;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand-name {
+      font-family: var(--font-heading);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: all 0.25s ease;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(122, 35, 52, 0.25);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background-color: #FFFFFF;
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp {
+      background-color: #25D366;
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(37, 211, 102, 0.2);
+    }
+
+    .btn-whatsapp:hover {
+      background-color: #20bd5a;
+      transform: translateY(-2px);
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.85rem;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      padding: 48px 0 64px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1.25fr 0.85fr;
+        gap: 56px;
+      }
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      background-color: var(--accent-light);
+      color: var(--accent);
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .hero-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      letter-spacing: -0.02em;
+    }
+
+    @media (min-width: 768px) {
+      .hero-title {
+        font-size: 3.4rem;
+      }
+    }
+
+    .hero-text {
+      font-size: 1.1rem;
+      margin-bottom: 32px;
+      max-width: 580px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    /* Hero Card */
+    .summary-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+    }
+
+    .rating-badge {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .rating-score {
+      font-family: var(--font-heading);
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1;
+    }
+
+    .stars-group {
+      display: flex;
+      gap: 3px;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+
+    .rating-count {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .card-highlights {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .card-highlights li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .icon-check {
+      width: 20px;
+      height: 20px;
+      background: var(--accent-light);
+      color: var(--accent);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* Services Section */
+    .services-section {
+      padding: 64px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-header {
+      margin-bottom: 48px;
+    }
+
+    .section-subtitle {
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-size: 2.1rem;
+      font-weight: 700;
+    }
+
+    /* Editorial List (01, 02, 03) */
+    .editorial-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .editorial-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px;
+      }
+    }
+
+    .editorial-item {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .editorial-item:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(122, 35, 52, 0.2);
+    }
+
+    .item-num {
+      font-family: var(--font-heading);
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 12px;
+      opacity: 0.85;
+    }
+
+    .item-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .item-desc {
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* Info Card Section (2 Columns) */
+    .info-section {
+      padding: 64px 0 80px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .info-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .info-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .info-card-title {
+      font-size: 1.4rem;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .info-detail {
+      margin-bottom: 24px;
+    }
+
+    .info-label {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .info-value {
+      font-size: 1.05rem;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .hours-note {
+      background: var(--bg);
+      border-left: 3px solid var(--accent);
+      padding: 16px;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: #1F1215;
+      color: #E2D7D9;
+      padding: 48px 0 32px;
+      font-size: 0.9rem;
+    }
+
+    .footer-content {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      align-items: center;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+      }
+    }
+
+    .footer-brand {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      color: #FFFFFF;
+    }
+
+    .preview-notice {
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      text-align: center;
+      font-size: 0.8rem;
+      color: #A39699;
+    }
+
+    /* Utility SVG Icons */
+    .icon {
+      width: 18px;
+      height: 18px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-nav">
+      <a href="#" class="brand-name">Drozd Bauunternehmung</a>
+      <div class="header-actions">
+        <a href="tel:+4917670729625" class="btn btn-primary btn-sm">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span class="desktop-only">Anrufen</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="badge">
+            <svg class="icon" viewBox="0 0 24 24" style="width: 14px; height: 14px;"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            Malerhandwerk & Bauarbeiten in Stuttgart
+          </div>
+          <h1 class="hero-title">Ausgezeichnete Malerarbeiten & werterhaltende Sanierung.</h1>
+          <p class="hero-text">
+            Willkommen bei der Drozd Bauunternehmung. Wir stehen für präzise Handwerkskunst, erstklassige Wand- und Fassadengestaltung sowie verlässliche Renovierungsleistungen in Stuttgart und Umgebung.
+          </p>
+          <div class="hero-cta-group">
+            <a href="tel:+4917670729625" class="btn btn-primary">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Jetzt anrufen
+            </a>
+            <a href="https://wa.me/4917670729625" target="_blank" rel="noopener" class="btn btn-whatsapp">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.572-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+              Per WhatsApp anfragen
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-card-wrapper">
+          <div class="summary-card">
+            <div class="rating-badge">
+              <div class="rating-score">5.0</div>
+              <div>
+                <div class="stars-group">
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                </div>
+                <div class="rating-count">10 hervorragende Google-Bewertungen</div>
+              </div>
+            </div>
+            
+            <ul class="card-highlights">
+              <li>
+                <span class="icon-check">✓</span>
+                <span><strong>Höchste Zufriedenheit:</strong> Perfekte Bewertung von unseren Kundinnen & Kunden.</span>
+              </li>
+              <li>
+                <span class="icon-check">✓</span>
+                <span><strong>Regionale Kompetenz:</strong> Ihr zuverlässiger Ansprechpartner direkt in Stuttgart.</span>
+              </li>
+              <li>
+                <span class="icon-check">✓</span>
+                <span><strong>Saubere Ausführung:</strong> Pünktlich, professionell und gewissenhaft.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prestage / Services Section -->
+  <section class="services-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle">Leistungsspektrum</div>
+        <h2 class="section-title">Unsere Kernkompetenzen für Ihr Projekt</h2>
+      </div>
+
+      <div class="editorial-list">
+        <div class="editorial-item">
+          <div class="item-num">01</div>
+          <h3 class="item-title">Maler- & Lackierarbeiten</h3>
+          <p class="item-desc">Präzise Innenanstriche, hochwertige Wandgestaltungen sowie professionelle Lackierungen von Türen, Fenstern und Elementsystemen für moderne Wohn- und Arbeitswelten.</p>
+        </div>
+
+        <div class="editorial-item">
+          <div class="item-num">02</div>
+          <h3 class="item-title">Fassadengestaltung & -schutz</h3>
+          <p class="item-desc">Werterhaltende Fassadenanstriche und professioneller Oberflächenschutz. Wir sichern die Ästhetik und Substanz Ihres Gebäudes nachhaltig gegen Witterungseinflüsse.</p>
+        </div>
+
+        <div class="editorial-item">
+          <div class="item-num">03</div>
+          <h3 class="item-title">Renovierung & Innenausbau</h3>
+          <p class="item-desc">Fachgerechte Vorarbeiten, Verspachtelungen und Raumveränderungen aus Meisterhand. Wir bringen Frische, Struktur und Harmonie in Ihre Innenräume.</p>
+        </div>
+
+        <div class="editorial-item">
+          <div class="item-num">04</div>
+          <h3 class="item-title">Bauunternehmung & Sanierung</h3>
+          <p class="item-desc">Umfassende Bau- und Sanierungsleistungen mit hohem Qualitätsanspruch. Verlässliche Abläufe und saubere Umsetzung für Ihr Bauvorhaben in Stuttgart.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Info & Contact Section -->
+  <section class="info-section">
+    <div class="container">
+      <div class="info-grid">
+        <!-- Direct Contact -->
+        <div class="info-card">
+          <h3 class="info-card-title">
+            <svg class="icon" viewBox="0 0 24 24" style="color: var(--accent);"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Direktkontakt & Adresse
+          </h3>
+          
+          <div class="info-detail">
+            <div class="info-label">Unternehmen</div>
+            <div class="info-value">Drozd Bauunternehmung</div>
+          </div>
+
+          <div class="info-detail">
+            <div class="info-label">Standort</div>
+            <div class="info-value">Auricher Str. 8<br>70437 Stuttgart, Deutschland</div>
+          </div>
+
+          <div class="info-detail">
+            <div class="info-label">Telefon</div>
+            <div class="info-value">+49 176 70729625</div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 28px;">
+            <a href="tel:+4917670729625" class="btn btn-primary">
+              Jetzt anrufen
+            </a>
+            <a href="https://wa.me/4917670729625" target="_blank" rel="noopener" class="btn btn-whatsapp">
+              Per WhatsApp schreiben
+            </a>
+          </div>
+        </div>
+
+        <!-- Hours & Maps Info -->
+        <div class="info-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <h3 class="info-card-title">
+              <svg class="icon" viewBox="0 0 24 24" style="color: var(--accent);"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Öffnungszeiten & Anfahrt
+            </h3>
+            
+            <p style="margin-bottom: 20px;">
+              Sie möchten uns vor Ort besuchen, ein Projekt besprechen oder die aktuellen Servicezeiten einsehen?
+            </p>
+
+            <div class="hours-note">
+              Aktuelle Öffnungszeiten, Routenplanung und Detailinformationen finden Sie stets tagesaktuell auf unserem offiziellen Google Maps Profil.
+            </div>
+          </div>
+
+          <div style="margin-top: 24px;">
+            <a href="https://www.google.com/maps/search/?api=1&query=Drozd%20Bauunternehmung&query_place_id=ChIJsfeCAb_bmUcRsJ0grlPMdsU" target="_blank" rel="noopener" class="btn btn-secondary" style="width: 100%;">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Aktuelle Öffnungszeiten & Route auf Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <div class="footer-brand">Drozd Bauunternehmung</div>
+          <p style="color: #A39699; margin-top: 4px; font-size: 0.85rem;">Ihr Partner für Maler- & Bauleistungen in Stuttgart</p>
+        </div>
+        <div>
+          <p style="color: #A39699; font-size: 0.85rem;">
+            &copy; Drozd Bauunternehmung. Alle Rechte vorbehalten.
+          </p>
+        </div>
+      </div>
+
+      <div class="preview-notice">
+        Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Lightweight smooth interaction handling
+    document.addEventListener('DOMContentLoaded', function() {
+      // Smooth scroll for internal links if needed
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({
+              behavior: 'smooth'
+            });
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>

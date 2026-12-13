@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bia Barbosa Wellness – Exklusive Massage Spa in Stuttgart</title>
+    <meta name="description" content="Bia Barbosa Wellness in Stuttgart – Ihr Ort für professionelle Massage & pure Entspannung. Eingang durch Cryopoint, Olgastraße 43.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-dark: #0C0C0F;
+            --card-bg: #16161C;
+            --card-glass: rgba(22, 22, 28, 0.75);
+            --card-border: rgba(222, 194, 146, 0.18);
+            --text-light: #F4F2ED;
+            --text-muted: #A5A39C;
+            --accent-champagne: #DEC292;
+            --accent-glow: rgba(222, 194, 146, 0.12);
+            --accent-hover: #cbb080;
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --font-title: 'Fraunces', Georgia, serif;
+            --font-body: 'Outfit', sans-serif;
+            --max-width: 1140px;
+        }
+
+        /* Reset & Core Styles */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            font-family: var(--font-body);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(circle at 15% 15%, rgba(222, 194, 146, 0.05) 0%, transparent 45%),
+                radial-gradient(circle at 85% 65%, rgba(222, 194, 146, 0.03) 0%, transparent 40%);
+            background-attachment: fixed;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* Container */
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 1.25rem;
+        }
+
+        /* Header / Navigation */
+        .site-header {
+            padding: 1.25rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(12, 12, 15, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(222, 194, 146, 0.1);
+        }
+
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand-logo {
+            font-family: var(--font-title);
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: var(--text-light);
+            letter-spacing: -0.02em;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .brand-logo span {
+            color: var(--accent-champagne);
+            font-style: italic;
+        }
+
+        .header-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.55rem 1.1rem;
+            background: transparent;
+            border: 1px solid var(--accent-champagne);
+            color: var(--accent-champagne);
+            border-radius: 50px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .header-cta:hover {
+            background: var(--accent-champagne);
+            color: var(--bg-dark);
+            box-shadow: 0 0 15px rgba(222, 194, 146, 0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 3rem 0 4rem 0;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        @media (min-width: 900px) {
+            .hero {
+                padding: 4.5rem 0 5rem 0;
+            }
+            .hero-grid {
+                grid-template-columns: 1.1fr 0.9fr;
+                gap: 3.5rem;
+            }
+        }
+
+        .badge-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.35rem 0.85rem;
+            background: var(--accent-glow);
+            border: 1px solid rgba(222, 194, 146, 0.3);
+            border-radius: 50px;
+            color: var(--accent-champagne);
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 1.25rem;
+        }
+
+        .hero-title {
+            font-family: var(--font-title);
+            font-size: clamp(2.2rem, 5vw, 3.5rem);
+            font-weight: 400;
+            line-height: 1.15;
+            color: var(--text-light);
+            margin-bottom: 1.25rem;
+        }
+
+        .hero-title em {
+            font-style: italic;
+            color: var(--accent-champagne);
+            font-weight: 300;
+        }
+
+        .hero-description {
+            font-size: 1.05rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            max-width: 540px;
+            font-weight: 300;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.6rem;
+            padding: 0.85rem 1.6rem;
+            border-radius: 50px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            text-align: center;
+            border: 1px solid transparent;
+        }
+
+        .btn-primary {
+            background: var(--accent-champagne);
+            color: #0C0C0F;
+            box-shadow: 0 4px 20px rgba(222, 194, 146, 0.25);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(222, 194, 146, 0.35);
+        }
+
+        .btn-secondary {
+            background: rgba(22, 22, 28, 0.8);
+            color: var(--text-light);
+            border-color: var(--card-border);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--accent-champagne);
+            background: rgba(30, 30, 38, 0.9);
+            transform: translateY(-2px);
+        }
+
+        .btn-full {
+            width: 100%;
+        }
+
+        /* Glass Card (Hero Right) */
+        .summary-card {
+            background: var(--card-glass);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            position: relative;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        .summary-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--accent-champagne), transparent);
+            border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+        }
+
+        .rating-box {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            margin-bottom: 1.5rem;
+        }
+
+        .rating-score {
+            font-family: var(--font-title);
+            font-size: 3rem;
+            font-weight: 600;
+            line-height: 1;
+            color: var(--accent-champagne);
+        }
+
+        .rating-details {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+
+        .stars {
+            display: flex;
+            gap: 0.2rem;
+            color: var(--accent-champagne);
+        }
+
+        .rating-count {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .card-info-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .card-info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.85rem;
+        }
+
+        .card-info-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: var(--accent-glow);
+            border: 1px solid rgba(222, 194, 146, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-champagne);
+            flex-shrink: 0;
+            margin-top: 0.1rem;
+        }
+
+        .card-info-text strong {
+            display: block;
+            color: var(--text-light);
+            font-weight: 500;
+            font-size: 0.95rem;
+            margin-bottom: 0.15rem;
+        }
+
+        .card-info-text span {
+            color: var(--text-muted);
+            font-size: 0.875rem;
+            line-height: 1.4;
+            display: block;
+        }
+
+        /* Interactive Tabs Section */
+        .tabs-section {
+            padding: 4rem 0;
+            background: linear-gradient(180deg, rgba(12,12,15,0) 0%, rgba(22,22,28,0.4) 50%, rgba(12,12,15,0) 100%);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 650px;
+            margin: 0 auto 2.5rem auto;
+        }
+
+        .section-title {
+            font-family: var(--font-title);
+            font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+            font-weight: 400;
+            margin-bottom: 0.75rem;
+            color: var(--text-light);
+        }
+
+        .section-subtitle {
+            color: var(--text-muted);
+            font-weight: 300;
+            font-size: 1rem;
+        }
+
+        .tabs-nav {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            background: rgba(22, 22, 28, 0.6);
+            border: 1px solid var(--card-border);
+            color: var(--text-muted);
+            padding: 0.75rem 1.4rem;
+            border-radius: 50px;
+            font-family: var(--font-body);
+            font-size: 0.9rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .tab-btn:hover {
+            color: var(--text-light);
+            border-color: rgba(222, 194, 146, 0.4);
+        }
+
+        .tab-btn.active {
+            background: var(--accent-champagne);
+            color: #0C0C0F;
+            border-color: var(--accent-champagne);
+            box-shadow: 0 4px 15px rgba(222, 194, 146, 0.2);
+        }
+
+        .tab-content {
+            display: none;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-lg);
+            padding: 2.25rem;
+            animation: fadeIn 0.4s ease forwards;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .tab-inner-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .tab-inner-grid {
+                grid-template-columns: 1fr 1fr;
+                align-items: center;
+            }
+        }
+
+        .tab-text h3 {
+            font-family: var(--font-title);
+            font-size: 1.6rem;
+            color: var(--accent-champagne);
+            margin-bottom: 1rem;
+            font-weight: 400;
+        }
+
+        .tab-text p {
+            color: var(--text-muted);
+            margin-bottom: 1.25rem;
+            font-weight: 300;
+            font-size: 0.98rem;
+        }
+
+        .feature-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .feature-item svg {
+            color: var(--accent-champagne);
+            flex-shrink: 0;
+        }
+
+        .tab-card-accent {
+            background: rgba(12, 12, 15, 0.6);
+            border: 1px solid rgba(222, 194, 146, 0.15);
+            border-radius: var(--radius-md);
+            padding: 1.75rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        /* Quick Contact & Map Banner */
+        .contact-section {
+            padding: 4rem 0 5rem 0;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, rgba(22,22,28,0.9) 0%, rgba(18,18,24,0.95) 100%);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+        }
+
+        @media (min-width: 768px) {
+            .contact-box {
+                padding: 3.5rem 3rem;
+            }
+        }
+
+        .contact-box-title {
+            font-family: var(--font-title);
+            font-size: clamp(1.8rem, 3vw, 2.4rem);
+            margin-bottom: 1rem;
+            font-weight: 400;
+        }
+
+        .contact-box-desc {
+            color: var(--text-muted);
+            max-width: 580px;
+            margin: 0 auto 2.25rem auto;
+            font-weight: 300;
+        }
+
+        .contact-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        /* Footer */
+        .site-footer {
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 2.5rem 0 2rem 0;
+            background: #08080A;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .footer-content {
+                flex-direction: row;
+                justify-content: space-between;
+                text-align: left;
+            }
+        }
+
+        .footer-brand {
+            font-family: var(--font-title);
+            color: var(--text-light);
+            font-size: 1.15rem;
+        }
+
+        .footer-notice {
+            max-width: 500px;
+            font-size: 0.8rem;
+            color: #7A7872;
+            line-height: 1.5;
+            background: rgba(255, 255, 255, 0.02);
+            padding: 0.6rem 1rem;
+            border-radius: var(--radius-sm);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a href="#" class="brand-logo">
+                Bia Barbosa <span>Wellness</span>
+            </a>
+            <a href="https://wa.me/4917621963826" target="_blank" rel="noopener" class="header-cta">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                <span>Termin anfragen</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                
+                <!-- Left Column: Content -->
+                <div class="hero-content">
+                    <div class="badge-tag">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        Massage Spa in Stuttgart
+                    </div>
+                    <h1 class="hero-title">
+                        Ihr Ort für <em>tiefe Entspannung</em> &amp; exklusives Wohlbefinden
+                    </h1>
+                    <p class="hero-description">
+                        Willkommen bei Bia Barbosa Wellness. Genießen Sie erstklassige Massage-Anwendungen und regenerative Auszeiten im Herzen von Stuttgart – individuell abgestimmt auf Ihre Bedürfnisse.
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <a href="https://wa.me/4917621963826" target="_blank" rel="noopener" class="btn btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            Per WhatsApp anfragen
+                        </a>
+                        <a href="tel:+4917621963826" class="btn btn-secondary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            Anrufen
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Glass Card Summary -->
+                <div class="hero-card-wrap">
+                    <div class="summary-card">
+                        <!-- Rating -->
+                        <div class="rating-box">
+                            <div class="rating-score">5.0</div>
+                            <div class="rating-details">
+                                <div class="stars">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                </div>
+                                <div class="rating-count">Ausgezeichnet auf Google (10 Bewertungen)</div>
+                            </div>
+                        </div>
+
+                        <!-- Location & Access Details -->
+                        <div class="card-info-list">
+                            <div class="card-info-item">
+                                <div class="card-info-icon">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                </div>
+                                <div class="card-info-text">
+                                    <strong>Adresse &amp; Zugang</strong>
+                                    <span>Eingang durch Cryopoint<br>Olgastraße 43, 70182 Stuttgart</span>
+                                </div>
+                            </div>
+
+                            <div class="card-info-item">
+                                <div class="card-info-icon">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                </div>
+                                <div class="card-info-text">
+                                    <strong>Direktkontakt</strong>
+                                    <span>+49 176 21963826</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Direct Maps Button in Card -->
+                        <div style="margin-top: 1.5rem;">
+                            <a href="https://www.google.com/maps/search/?api=1&query=Bia%20Barbosa%20Wellness&query_place_id=ChIJOYDJafLFmUcRRC6v_BSndic" target="_blank" rel="noopener" class="btn btn-secondary btn-full">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 15 22 22 18 22 2 15 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="15" y1="6" x2="15" y2="22"/></svg>
+                                In Google Maps öffnen
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Content Tabs Section -->
+    <section class="tabs-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Erholung auf höchstem Niveau</h2>
+                <p class="section-subtitle">Entdecken Sie unser Studio, unsere Philosophie und den direkten Weg zu Ihrer persönlichen Wohlfühlzeit.</p>
+            </div>
+
+            <!-- Tab Buttons -->
+            <div class="tabs-nav">
+                <button class="tab-btn active" onclick="switchTab('tab-wellness')">Wellness &amp; Erlebnis</button>
+                <button class="tab-btn" onclick="switchTab('tab-hinweise')">Anfahrt &amp; Eingang</button>
+                <button class="tab-btn" onclick="switchTab('tab-zeiten')">Öffnungszeiten</button>
+            </div>
+
+            <!-- Tab 1: Wellness & Erlebnis -->
+            <div id="tab-wellness" class="tab-content active">
+                <div class="tab-inner-grid">
+                    <div class="tab-text">
+                        <h3>Auszeit für Körper und Geist</h3>
+                        <p>
+                            Bei Bia Barbosa Wellness steht Ihr persönliches Wohlbefinden im Mittelpunkt. Tauchen Sie ein in eine ruhige Atmosphäre, in der Stress und Hektik vor der Tür bleiben.
+                        </p>
+                        <ul class="feature-list">
+                            <li class="feature-item">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                Individuell abgestimmte Massage-Anwendungen
+                            </li>
+                            <li class="feature-item">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                Harmonisches &amp; stilvolles Dark Luxury Ambiente
+                            </li>
+                            <li class="feature-item">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                Höchste Kundenzufriedenheit mit 5-Sterne-Bewertungen
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="tab-card-accent">
+                        <h4 style="font-family: var(--font-title); font-size: 1.2rem; color: var(--accent-champagne);">Ihr Wellness-Termin</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">
+                            Möchten Sie einen Termin vereinbaren oder haben Sie Fragen zu verfügbaren Angeboten? Schreiben Sie direkt eine Nachricht via WhatsApp.
+                        </p>
+                        <a href="https://wa.me/4917621963826" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%;">
+                            Termin via WhatsApp vereinbaren
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 2: Anfahrt & Eingang -->
+            <div id="tab-hinweise" class="tab-content">
+                <div class="tab-inner-grid">
+                    <div class="tab-text">
+                        <h3>So finden Sie uns</h3>
+                        <p>
+                            Das Studio befindet sich zentral in der <strong>Olgastraße 43, 70182 Stuttgart</strong>.
+                        </p>
+                        <p>
+                            <strong>Wichtiger Hinweis zum Zugang:</strong> Der Eingang zu den Räumlichkeiten erfolgt bequem durch das Geschäft <em>Cryopoint</em>.
+                        </p>
+                        <ul class="feature-list">
+                            <li class="feature-item">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                Olgastraße 43, 70182 Stuttgart
+                            </li>
+                            <li class="feature-item">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                Zugang über den Haupteingang von Cryopoint
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="tab-card-accent" style="justify-content: center; text-align: center;">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-champagne)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin: 0 auto;"><polygon points="1 6 1 22 8 18 15 22 22 18 22 2 15 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="15" y1="6" x2="15" y2="22"/></svg>
+                        <h4 style="font-family: var(--font-title); font-size: 1.2rem; color: var(--text-light);">Route planen</h4>
+                        <p style="color: var(--text-muted); font-size: 0.88rem;">Navigieren Sie direkt zu Bia Barbosa Wellness über Google Maps.</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Bia%20Barbosa%20Wellness&query_place_id=ChIJOYDJafLFmUcRRC6v_BSndic" target="_blank" rel="noopener" class="btn btn-secondary">
+                            Route auf Google Maps öffnen
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 3: Öffnungszeiten -->
+            <div id="tab-zeiten" class="tab-content">
+                <div class="tab-inner-grid">
+                    <div class="tab-text">
+                        <h3>Aktuelle Öffnungszeiten</h3>
+                        <p>
+                            Um Ihnen stets die aktuellsten Informationen zu bieten, verweisen wir auf unser offizielles Google-Unternehmensprofil.
+                        </p>
+                        <p>
+                            Bitte prüfen Sie die tagesaktuellen Öffnungszeiten sowie feiertagsbedingte Anpassungen direkt online auf Google Maps.
+                        </p>
+                    </div>
+                    <div class="tab-card-accent" style="text-align: center;">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-champagne)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin: 0 auto;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        <h4 style="font-family: var(--font-title); font-size: 1.2rem; color: var(--text-light);">Live-Zeiten einsehen</h4>
+                        <p style="color: var(--text-muted); font-size: 0.88rem;">Klicken Sie auf den Button, um alle Zeiten tagesaktuell bei Google abzurufen.</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Bia%20Barbosa%20Wellness&query_place_id=ChIJOYDJafLFmUcRRC6v_BSndic" target="_blank" rel="noopener" class="btn btn-primary">
+                            Aktuelle Öffnungszeiten auf Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Quick Contact / Location Banner -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-box">
+                <h2 class="contact-box-title">Kontakt &amp; Terminvereinbarung</h2>
+                <p class="contact-box-desc">
+                    Haben Sie Fragen zu Verfügbarkeiten oder möchten Sie direkt eine Behandlung anfragen? Treten Sie unkompliziert mit uns in Verbindung.
+                </p>
+                <div class="contact-actions">
+                    <a href="tel:+4917621963826" class="btn btn-secondary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Anrufen (+49 176 21963826)
+                    </a>
+                    <a href="https://wa.me/4917621963826" target="_blank" rel="noopener" class="btn btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                        Per WhatsApp anfragen
+                    </a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Bia%20Barbosa%20Wellness&query_place_id=ChIJOYDJafLFmUcRRC6v_BSndic" target="_blank" rel="noopener" class="btn btn-secondary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 15 22 22 18 22 2 15 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="15" y1="6" x2="15" y2="22"/></svg>
+                        Google Maps Route
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <div class="footer-brand">Bia Barbosa Wellness</div>
+                <p style="font-size: 0.85rem; margin-top: 0.2rem;">Eingang durch Cryopoint, Olgastraße 43, 70182 Stuttgart</p>
+            </div>
+            
+            <div class="footer-notice">
+                Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Script -->
+    <script>
+        function switchTab(tabId) {
+            // Remove active class from all buttons
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+
+            // Remove active class from all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Add active class to clicked button
+            event.currentTarget.classList.add('active');
+
+            // Add active class to target content
+            const target = document.getElementById(tabId);
+            if (target) {
+                target.classList.add('active');
+            }
+        }
+    </script>
+</body>
+</html>
