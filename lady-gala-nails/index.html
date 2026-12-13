@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>_lady_gala_nails – Exklusives Nagelstudio in Stuttgart</title>
+  <meta name="description" content="Willkommen bei _lady_gala_nails in Stuttgart. Erstklassiges Nageldesign, professionelle Pflege & Perfektion. 5.0 Sterne auf Google.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-color: #FAFAFC;
+      --card-bg: #FFFFFF;
+      --text-color: #121826;
+      --text-muted: #5A6578;
+      --accent-color: #2452B3;
+      --accent-hover: #1A3E8B;
+      --accent-light: #F0F4FF;
+      --border-color: rgba(18, 24, 38, 0.08);
+      --card-shadow: 0 12px 32px -8px rgba(36, 82, 179, 0.06), 0 4px 12px -2px rgba(18, 24, 38, 0.03);
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --font-heading: 'Fraunces', serif;
+      --font-body: 'Outfit', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Typography */
+    h1, h2, h3 {
+      font-family: var(--font-heading);
+      color: var(--text-color);
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.25s ease;
+    }
+
+    /* Container */
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Header Nav */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 250, 252, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+      padding: 1rem 0;
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: var(--font-heading);
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-color);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .logo-badge {
+      width: 10px;
+      height: 10px;
+      background-color: var(--accent-color);
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .nav-actions {
+      display: flex;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.35rem;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 500;
+      border-radius: var(--radius-sm);
+      transition: all 0.25s ease;
+      cursor: pointer;
+      border: 1px solid transparent;
+      text-align: center;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-color);
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(36, 82, 179, 0.25);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(36, 82, 179, 0.35);
+    }
+
+    .btn-outline {
+      background-color: var(--card-bg);
+      border-color: var(--border-color);
+      color: var(--text-color);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent-color);
+      color: var(--accent-color);
+      background-color: var(--accent-light);
+    }
+
+    .btn-sm {
+      padding: 0.5rem 0.9rem;
+      font-size: 0.875rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 3.5rem 0 3rem 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    @media (min-width: 880px) {
+      .hero {
+        padding: 4.5rem 0 4rem 0;
+      }
+      .hero-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 3.5rem;
+      }
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: var(--accent-light);
+      color: var(--accent-color);
+      padding: 0.35rem 0.85rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    .hero-title {
+      font-size: clamp(2.3rem, 5vw, 3.6rem);
+      margin-bottom: 1.25rem;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-subtitle {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+      max-width: 520px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    /* Hero Summary Card */
+    .summary-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--card-shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .summary-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-color), #4B7BEC);
+    }
+
+    .rating-badge {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border-color);
+      margin-bottom: 1.5rem;
+    }
+
+    .rating-score {
+      font-family: var(--font-heading);
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: var(--text-color);
+      line-height: 1;
+    }
+
+    .stars {
+      color: #FFB800;
+      display: flex;
+      gap: 2px;
+      margin-bottom: 0.25rem;
+    }
+
+    .rating-count {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    .card-info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+
+    .card-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+    }
+
+    .icon-box {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: var(--accent-light);
+      color: var(--accent-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .card-info-text {
+      font-size: 0.95rem;
+    }
+
+    .card-info-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      font-weight: 600;
+      display: block;
+      margin-bottom: 0.15rem;
+    }
+
+    /* Section Styling */
+    .section {
+      padding: 4rem 0;
+    }
+
+    .section-header {
+      margin-bottom: 3rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      max-width: 600px;
+    }
+
+    /* Editorial List (01, 02, 03) */
+    .editorial-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .editorial-item {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.8rem 2rem;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+    }
+
+    @media (min-width: 640px) {
+      .editorial-item {
+        grid-template-columns: 80px 1fr;
+        align-items: center;
+      }
+    }
+
+    .editorial-item:hover {
+      border-color: rgba(36, 82, 179, 0.3);
+      transform: translateX(4px);
+      box-shadow: var(--card-shadow);
+    }
+
+    .editorial-num {
+      font-family: var(--font-heading);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--accent-color);
+      opacity: 0.85;
+    }
+
+    .editorial-content h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .editorial-content p {
+      font-size: 0.95rem;
+    }
+
+    /* Practical Info 2 Columns */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .info-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .info-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+    }
+
+    .info-card-header {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .info-card-title {
+      font-size: 1.3rem;
+    }
+
+    .info-detail {
+      margin-bottom: 1.5rem;
+    }
+
+    .info-detail p {
+      margin-bottom: 0.5rem;
+    }
+
+    .notice-box {
+      background-color: var(--accent-light);
+      border-left: 3px solid var(--accent-color);
+      padding: 0.85rem 1rem;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      font-size: 0.875rem;
+      color: var(--text-color);
+      margin-top: 1rem;
+    }
+
+    /* Direct Contact Section */
+    .contact-banner {
+      background: linear-gradient(135deg, #121826 0%, #1A2338 100%);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 3rem 2rem;
+      text-align: center;
+      margin: 2rem 0 4rem 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contact-banner h2 {
+      color: #FFFFFF;
+      font-size: clamp(1.8rem, 3.5vw, 2.4rem);
+      margin-bottom: 1rem;
+    }
+
+    .contact-banner p {
+      color: rgba(255, 255, 255, 0.75);
+      max-width: 550px;
+      margin: 0 auto 2rem auto;
+    }
+
+    .contact-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    .btn-whatsapp {
+      background-color: #25D366;
+      color: #FFFFFF;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: #20BD5A;
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid var(--border-color);
+      padding: 2.5rem 0 2rem 0;
+      background-color: #FFFFFF;
+    }
+
+    .footer-content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      align-items: center;
+      text-align: center;
+    }
+
+    @media (min-width: 640px) {
+      .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+      }
+    }
+
+    .footer-preview-note {
+      font-size: 0.825rem;
+      color: var(--text-muted);
+      background-color: var(--bg-color);
+      padding: 0.6rem 1rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-color);
+      display: inline-block;
+    }
+
+    .footer-copy {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    /* SVGs */
+    .svg-icon {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+      display: inline-block;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-badge"></span>
+        _lady_gala_nails
+      </a>
+      <div class="nav-actions">
+        <a href="https://wa.me/4917684288079" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+          <svg class="svg-icon" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        
+        <!-- Left Column: Content -->
+        <div class="hero-main">
+          <div class="hero-tag">
+            <svg class="svg-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            Erstklassiges Nagelstudio
+          </div>
+          <h1 class="hero-title">Perfektion & Eleganz für Ihre Hände.</h1>
+          <p class="hero-subtitle">
+            Willkommen bei _lady_gala_nails in Stuttgart. Genießen Sie professionelle Nagelpflege, ästhetisches Design und erstklassige Präzision in entspannter Atmosphäre.
+          </p>
+          <div class="hero-cta-group">
+            <a href="https://wa.me/4917684288079" target="_blank" rel="noopener" class="btn btn-primary">
+              Termin via WhatsApp
+            </a>
+            <a href="tel:+4917684288079" class="btn btn-outline">
+              <svg class="svg-icon" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              Anrufen
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Card Summary -->
+        <div class="hero-card-wrap">
+          <div class="summary-card">
+            <div class="rating-badge">
+              <div class="rating-score">5.0</div>
+              <div>
+                <div class="stars">
+                  ★★★★★
+                </div>
+                <div class="rating-count">12 exzellente Google-Bewertungen</div>
+              </div>
+            </div>
+
+            <div class="card-info-list">
+              <div class="card-info-item">
+                <div class="icon-box">
+                  <svg class="svg-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                </div>
+                <div class="card-info-text">
+                  <span class="card-info-label">Standort</span>
+                  Alexanderstraße 63A, 70182 Stuttgart
+                </div>
+              </div>
+
+              <div class="card-info-item">
+                <div class="icon-box">
+                  <svg class="svg-icon" viewBox="0 0 24 24"><path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57-.35-.11-.74-.03-1.02.24l-2.2 2.2c-2.83-1.44-5.15-3.75-6.59-6.59l2.2-2.21c.28-.26.36-.65.25-1C8.7 6.45 8.5 5.25 8.5 4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1z"/></svg>
+                </div>
+                <div class="card-info-text">
+                  <span class="card-info-label">Direkter Kontakt</span>
+                  +49 176 84288079
+                </div>
+              </div>
+
+              <div class="card-info-item">
+                <div class="icon-box">
+                  <svg class="svg-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                </div>
+                <div class="card-info-text">
+                  <span class="card-info-label">Qualität & Service</span>
+                  Individuelle Beratung & höchste Hygiene
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Preistungen / Angebot -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Preistungen & Spezialitäten</h2>
+        <p class="section-subtitle">Exklusive Behandlungskonzepte für gepflegte, stilvolle und langanhaltend schöne Nägel.</p>
+      </div>
+
+      <div class="editorial-list">
+        
+        <div class="editorial-item">
+          <div class="editorial-num">01</div>
+          <div class="editorial-content">
+            <h3>Professionelle Maniküre & Nagelpflege</h3>
+            <p>Sorgfältige Formgebung, schonende Nagelhautpflege und intensiv pflegende Finish-Behandlungen für gesunde und gepflegte Hände.</p>
+          </div>
+        </div>
+
+        <div class="editorial-item">
+          <div class="editorial-num">02</div>
+          <div class="editorial-content">
+            <h3>Individuelles Nageldesign & Modellage</h3>
+            <p>Kreative Designs, meisterhafte Details und individuelle Wünsche – präzise auf Ihren persönlichen Stil abgestimmt.</p>
+          </div>
+        </div>
+
+        <div class="editorial-item">
+          <div class="editorial-num">03</div>
+          <div class="editorial-content">
+            <h3>Gel- & Neuanlagen</h3>
+            <p>Langanhaltende Festigkeit, makellose Oberflächen und ästhetische Formvollendung unter Verwendung hochwertiger Produkte.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Praktische Informationen / Öffnungszeiten & Anfahrt -->
+  <section class="section" style="background-color: #F4F6FB; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Besuch & Standort</h2>
+        <p class="section-subtitle">Finden Sie uns direkt im Herzen von Stuttgart. Wir freuen uns auf Ihren Besuch.</p>
+      </div>
+
+      <div class="info-grid">
+        
+        <!-- Info Card 1: Adresse & Kontakt -->
+        <div class="info-card">
+          <div>
+            <div class="info-card-header">
+              <div class="icon-box">
+                <svg class="svg-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              </div>
+              <h3 class="info-card-title">Adresse</h3>
+            </div>
+            <div class="info-detail">
+              <p><strong>_lady_gala_nails</strong></p>
+              <p>Alexanderstraße 63A</p>
+              <p>70182 Stuttgart, Deutschland</p>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=_lady_gala_nails&query_place_id=ChIJZUxM0tjFmUcR5DwzU3-2dR0" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%;">
+            Route auf Google Maps öffnen
+          </a>
+        </div>
+
+        <!-- Info Card 2: Öffnungszeiten Hinweis -->
+        <div class="info-card">
+          <div>
+            <div class="info-card-header">
+              <div class="icon-box">
+                <svg class="svg-icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+              </div>
+              <h3 class="info-card-title">Öffnungszeiten</h3>
+            </div>
+            <div class="info-detail">
+              <p>Termine vergeben wir flexibel nach Vereinbarung, um Ihnen die volle Aufmerksamheit und Ruhe zu garantieren.</p>
+              <div class="notice-box">
+                Prüfen Sie tagesaktuelle Zeiten und Verfügbarkeiten direkt auf Google Maps oder per WhatsApp.
+              </div>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=_lady_gala_nails&query_place_id=ChIJZUxM0tjFmUcR5DwzU3-2dR0" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%;">
+            Aktuelle Öffnungszeiten & Route auf Google Maps
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Banner Call to Action -->
+  <section class="container">
+    <div class="contact-banner">
+      <h2>Vereinbaren Sie Ihren Wunschtermin</h2>
+      <p>Kontaktieren Sie uns direkt per WhatsApp oder Anruf für schnelle Terminabsprachen und Fragen zu unseren Behandlungen.</p>
+      
+      <div class="contact-buttons">
+        <a href="https://wa.me/4917684288079" target="_blank" rel="noopener" class="btn btn-whatsapp">
+          <svg class="svg-icon" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+          Per WhatsApp anfragen
+        </a>
+        <a href="tel:+4917684288079" class="btn btn-primary">
+          <svg class="svg-icon" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          Anrufen: +49 176 84288079
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <div class="logo" style="margin-bottom: 0.25rem;">_lady_gala_nails</div>
+        <p class="footer-copy">© <span id="year"></span> _lady_gala_nails. Alle Rechte vorbehalten.</p>
+      </div>
+      <div>
+        <span class="footer-preview-note">
+          Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen.
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Light JS -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
