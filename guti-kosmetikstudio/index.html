@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUTI Kosmetikstudio – Exklusives Facial Spa in Berlin</title>
+    <meta name="description" content="Willkommen im GUTI Kosmetikstudio in Berlin. Erstklassige Gesichtsbehandlungen, professionelle Hautpflege und Entspannung. Jetzt Termin vereinbaren.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-main: #FDFBF7;
+            --bg-card: #FFFFFF;
+            --bg-soft: #F6F0E8;
+            --bg-dark: #26161A;
+            --text-main: #26161A;
+            --text-muted: #605055;
+            --accent-burgundy: #7A2334;
+            --accent-burgundy-hover: #5E1A27;
+            --accent-burgundy-light: #F4E8EA;
+            --border-color: #EADFD5;
+            --shadow-sm: 0 4px 20px rgba(38, 22, 26, 0.04);
+            --shadow-md: 0 12px 35px rgba(38, 22, 26, 0.08);
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Fraunces', serif;
+            font-weight: 600;
+            line-height: 1.25;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* Container */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Header / Navigation */
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background-color: rgba(253, 251, 247, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-color);
+            padding: 1rem 0;
+        }
+
+        .header-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Fraunces', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: var(--accent-burgundy);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo-subtitle {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--text-muted);
+            display: block;
+            font-weight: 500;
+        }
+
+        .nav-links {
+            display: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-link {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text-main);
+            transition: color 0.2s;
+        }
+
+        .nav-link:hover {
+            color: var(--accent-burgundy);
+        }
+
+        .header-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: var(--accent-burgundy);
+            color: #FFFFFF;
+            padding: 0.6rem 1.2rem;
+            border-radius: var(--radius-sm);
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: background-color 0.2s, transform 0.2s;
+        }
+
+        .header-cta:hover {
+            background-color: var(--accent-burgundy-hover);
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.6rem;
+            padding: 0.9rem 1.8rem;
+            border-radius: var(--radius-sm);
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.25s ease;
+            cursor: pointer;
+            text-align: center;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-burgundy);
+            color: #FFFFFF;
+            box-shadow: 0 4px 14px rgba(122, 35, 52, 0.25);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-burgundy-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(122, 35, 52, 0.35);
+        }
+
+        .btn-secondary {
+            background-color: var(--bg-card);
+            color: var(--text-main);
+            border: 1px solid var(--border-color);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--bg-soft);
+            border-color: var(--text-muted);
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero-section {
+            padding: 3rem 0 4rem;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: var(--accent-burgundy-light);
+            color: var(--accent-burgundy);
+            padding: 0.4rem 0.9rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.25rem;
+            letter-spacing: 0.02em;
+        }
+
+        .hero-title {
+            font-size: 2.5rem;
+            color: var(--text-main);
+            margin-bottom: 1.25rem;
+            letter-spacing: -0.02em;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            max-width: 540px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        /* Hero Summary Card */
+        .hero-card {
+            background: linear-gradient(145deg, #FFFFFF 0%, #FAF5EF 100%);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            box-shadow: var(--shadow-md);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 120px;
+            height: 120px;
+            background: radial-gradient(circle, rgba(122, 35, 52, 0.08) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .google-rating-box {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .rating-score {
+            font-family: 'Fraunces', serif;
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--accent-burgundy);
+            line-height: 1;
+        }
+
+        .rating-details {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+        }
+
+        .stars {
+            color: #E6A100;
+            display: flex;
+            gap: 2px;
+            font-size: 1.1rem;
+        }
+
+        .rating-text {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        .rating-subtext {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .card-features {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            font-size: 0.95rem;
+            color: var(--text-main);
+        }
+
+        .feature-icon {
+            width: 20px;
+            height: 20px;
+            color: var(--accent-burgundy);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        /* Trust Bar Section */
+        .trust-bar {
+            background-color: var(--bg-soft);
+            padding: 1.5rem 0;
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .trust-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            text-align: center;
+        }
+
+        .trust-item-val {
+            font-family: 'Fraunces', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent-burgundy);
+        }
+
+        .trust-item-lbl {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* Services Section (Editorial Numbered List) */
+        .services-section {
+            padding: 5rem 0;
+        }
+
+        .section-header {
+            margin-bottom: 3.5rem;
+            max-width: 600px;
+        }
+
+        .section-subtitle {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--accent-burgundy);
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            color: var(--text-main);
+        }
+
+        .editorial-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .editorial-item {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            transition: transform 0.25s, box-shadow 0.25s;
+        }
+
+        .editorial-item:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+            border-color: rgba(122, 35, 52, 0.3);
+        }
+
+        .item-num {
+            font-family: 'Fraunces', serif;
+            font-size: 2.2rem;
+            font-weight: 400;
+            color: var(--accent-burgundy);
+            opacity: 0.75;
+            line-height: 1;
+        }
+
+        .item-content h3 {
+            font-size: 1.35rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-main);
+        }
+
+        .item-content p {
+            color: var(--text-muted);
+            font-size: 0.98rem;
+        }
+
+        /* Info Section (2-Column Card) */
+        .info-section {
+            padding: 2rem 0 5rem;
+        }
+
+        .info-card-wrapper {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1fr;
+        }
+
+        .info-col {
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .info-col-left {
+            border-bottom: 1px solid var(--border-color);
+            background: linear-gradient(180deg, #FFFFFF 0%, #FDFBF7 100%);
+        }
+
+        .info-col-right {
+            background-color: #FFFFFF;
+        }
+
+        .info-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .info-icon-wrapper {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background-color: var(--accent-burgundy-light);
+            color: var(--accent-burgundy);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .info-header h3 {
+            font-size: 1.3rem;
+            color: var(--text-main);
+        }
+
+        .address-box, .contact-box {
+            margin-bottom: 1.5rem;
+        }
+
+        .address-text, .contact-text {
+            font-size: 1.05rem;
+            color: var(--text-main);
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .info-note {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        /* Banner CTA */
+        .cta-banner {
+            background-color: var(--accent-burgundy);
+            color: #FFFFFF;
+            padding: 4rem 0;
+            border-radius: var(--radius-lg);
+            margin: 2rem auto 5rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-banner::after {
+            content: '';
+            position: absolute;
+            bottom: -50px;
+            right: -50px;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.05);
+            pointer-events: none;
+        }
+
+        .cta-banner h2 {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            color: #FFFFFF;
+        }
+
+        .cta-banner p {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.85);
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+
+        .cta-banner .btn-light {
+            background-color: #FFFFFF;
+            color: var(--accent-burgundy);
+        }
+
+        .cta-banner .btn-light:hover {
+            background-color: var(--bg-soft);
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        .site-footer {
+            background-color: var(--bg-dark);
+            color: rgba(255, 255, 255, 0.7);
+            padding: 4rem 0 2rem;
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-brand .logo {
+            color: #FFFFFF;
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-brand p {
+            color: rgba(255, 255, 255, 0.6);
+            max-width: 320px;
+        }
+
+        .footer-links-title {
+            color: #FFFFFF;
+            font-family: 'Fraunces', serif;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        .footer-list a:hover {
+            color: #FFFFFF;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            text-align: center;
+        }
+
+        .preview-notice {
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 0.75rem 1rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.5);
+            text-align: center;
+            margin-top: 1rem;
+        }
+
+        /* Responsive Breakpoints */
+        @media (min-width: 640px) {
+            .hero-actions {
+                flex-direction: row;
+            }
+            .trust-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1.1fr 0.9fr;
+                gap: 3.5rem;
+            }
+
+            .hero-title {
+                font-size: 3.2rem;
+            }
+
+            .editorial-item {
+                grid-template-columns: 80px 1fr;
+                align-items: center;
+                padding: 2.5rem;
+            }
+
+            .info-card-wrapper {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .info-col-left {
+                border-bottom: none;
+                border-right: 1px solid var(--border-color);
+            }
+
+            .footer-grid {
+                grid-template-columns: 2fr 1fr 1fr;
+            }
+
+            .footer-bottom {
+                flex-direction: row;
+                justify-content: space-between;
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container header-wrapper">
+            <a href="#" class="logo">
+                GUTI
+                <span class="logo-subtitle">Kosmetikstudio</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#leistungen" class="nav-link">Leistungen</a>
+                <a href="#anfahrt" class="nav-link">Anfahrt & Kontakt</a>
+            </nav>
+
+            <a href="tel:+493043091107" class="header-cta">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <span>Jetzt anrufen</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-grid">
+                    <!-- Left Column: Headline & Action -->
+                    <div class="hero-content">
+                        <span class="hero-badge">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+                            Exklusives Facial Spa in Berlin
+                        </span>
+                        <h1 class="hero-title">Ihre Haut in den besten Händen.</h1>
+                        <p class="hero-description">
+                            Willkommen im GUTI Kosmetikstudio. Erleben Sie wirkungsvolle Gesichtsbehandlungen, individuelle Hautpflege und wohltuende Entspannung in ruhiger Atmosphäre.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="tel:+493043091107" class="btn btn-primary">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                Termin telefonisch vereinbaren
+                            </a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=GUTI%20Kosmetikstudio&query_place_id=ChIJvV2z61pVqEcRw-F7oeA_RVA" target="_blank" rel="noopener" class="btn btn-secondary">
+                                Route planen
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Summary Card -->
+                    <div class="hero-card">
+                        <div class="google-rating-box">
+                            <div class="rating-score">5.0</div>
+                            <div class="rating-details">
+                                <div class="stars">★★★★★</div>
+                                <div class="rating-text">Ausgezeichnete Qualität</div>
+                                <div class="rating-subtext">23 Google-Bewertungen</div>
+                            </div>
+                        </div>
+
+                        <div class="card-features">
+                            <div class="feature-item">
+                                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"></path></svg>
+                                <span><strong>Exklusive Gesichtsbehandlungen:</strong> Abgestimmt auf Ihren individuellen Hauttyp.</span>
+                            </div>
+                            <div class="feature-item">
+                                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"></path></svg>
+                                <span><strong>Zentrale Lage:</strong> Ernststraße 64, 13509 Berlin (Reinickendorf).</span>
+                            </div>
+                            <div class="feature-item">
+                                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"></path></svg>
+                                <span><strong>Persönliche Beratung:</strong> Erstklassiger Service &amp; entspannende Atmosphäre.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Bar -->
+        <section class="trust-bar">
+            <div class="container">
+                <div class="trust-grid">
+                    <div class="trust-item">
+                        <div class="trust-item-val">5,0 / 5</div>
+                        <div class="trust-item-lbl">Google Sterne</div>
+                    </div>
+                    <div class="trust-item">
+                        <div class="trust-item-val">23+</div>
+                        <div class="trust-item-lbl">Bewertungen</div>
+                    </div>
+                    <div class="trust-item">
+                        <div class="trust-item-val">100%</div>
+                        <div class="trust-item-lbl">Fokus auf Hautpflege</div>
+                    </div>
+                    <div class="trust-item">
+                        <div class="trust-item-val">Berlin</div>
+                        <div class="trust-item-lbl">Ernststraße 64</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section (Editorial Numbered List) -->
+        <section class="services-section" id="leistungen">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Unser Angebot</span>
+                    <h2 class="section-title">Erstklassige Pflege für Ihre Haut</h2>
+                </div>
+
+                <div class="editorial-list">
+                    <!-- 01 -->
+                    <div class="editorial-item">
+                        <div class="item-num">01</div>
+                        <div class="item-content">
+                            <h3>Professionelle Gesichtsbehandlungen</h3>
+                            <p>Maßgeschneiderte Facials für intensive Reinigung, Feuchtigkeit und Frische. Wir stimmen jede Behandlung präzise auf die aktuellen Bedürfnisse Ihrer Haut ab, um ein gesunden und strahlenden Teint zu fördern.</p>
+                        </div>
+                    </div>
+
+                    <!-- 02 -->
+                    <div class="editorial-item">
+                        <div class="item-num">02</div>
+                        <div class="item-content">
+                            <h3>Individuelle Hautanalyse &amp; Beratung</h3>
+                            <p>Eine nachhaltige Hautpflege beginnt mit dem Verstehen. Wir analysieren Ihren Hautzustand und beraten Sie kompetent zu wirkungsvollen Pflegeschritten für zu Hause und im Studio.</p>
+                        </div>
+                    </div>
+
+                    <!-- 03 -->
+                    <div class="editorial-item">
+                        <div class="item-num">03</div>
+                        <div class="item-content">
+                            <h3>Verwöhn- &amp; Entspannungserlebnisse</h3>
+                            <p>Gönnen Sie sich eine Auszeit vom Alltag. Genießen Sie ruhige Momente und regenerierende Behandlungen, die Wohlbefinden und sichtbare Ergebnisse perfekt miteinander verbinden.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Info & Location Section (2-Column Card) -->
+        <section class="info-section" id="anfahrt">
+            <div class="container">
+                <div class="info-card-wrapper">
+                    <!-- Column 1: Address & Hours Note -->
+                    <div class="info-col info-col-left">
+                        <div>
+                            <div class="info-header">
+                                <div class="info-icon-wrapper">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <h3>Adresse &amp; Anfahrt</h3>
+                            </div>
+                            
+                            <div class="address-box">
+                                <div class="address-text">GUTI Kosmetikstudio</div>
+                                <p style="color: var(--text-muted);">Ernststraße 64<br>13509 Berlin, Deutschland</p>
+                            </div>
+
+                            <p class="info-note">
+                                Für tagesaktuelle Öffnungszeiten, Feiertagsregelungen und die schnellste Anfahrtsroute nutzen Sie bitte unser offizielles Google-Maps-Profil.
+                            </p>
+                        </div>
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=GUTI%20Kosmetikstudio&query_place_id=ChIJvV2z61pVqEcRw-F7oeA_RVA" target="_blank" rel="noopener" class="btn btn-secondary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="12 8 8 12 12 16 12 8"></polygon></svg>
+                            Aktuelle Öffnungszeiten &amp; Route auf Google Maps
+                        </a>
+                    </div>
+
+                    <!-- Column 2: Contact & Booking -->
+                    <div class="info-col info-col-right">
+                        <div>
+                            <div class="info-header">
+                                <div class="info-icon-wrapper">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </div>
+                                <h3>Termin vereinbaren</h3>
+                            </div>
+
+                            <div class="contact-box">
+                                <div class="contact-text">Telefonische Reservierung</div>
+                                <p style="color: var(--text-muted); margin-bottom: 1rem;">
+                                    Wir bitten Sie, Ihren Wunschtermin vorab telefonisch abzustimmen. So gewährleisten wir Ihnen eine ungestörte Behandlungszeit.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <a href="tel:+493043091107" class="btn btn-primary" style="width: 100%;">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                Jetzt anrufen: 030 43091107
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Banner -->
+        <div class="container">
+            <section class="cta-banner">
+                <h2>Bereit für Ihre persönliche Haut-Auszeit?</h2>
+                <p>Nehmen Sie direkt Kontakt mit uns auf und sichern Sie sich Ihren Termin im GUTI Kosmetikstudio Berlin.</p>
+                <a href="tel:+493043091107" class="btn btn-light">
+                    Telefonisch Termin buchen
+                </a>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">GUTI Kosmetikstudio</div>
+                    <p>Ihr Kosmetikstudio für hochwertige Gesichtsbehandlungen &amp; Hautpflege in Berlin-Reinickendorf.</p>
+                </div>
+
+                <div>
+                    <h4 class="footer-links-title">Kontakt</h4>
+                    <ul class="footer-list">
+                        <li>Ernststraße 64</li>
+                        <li>13509 Berlin</li>
+                        <li><a href="tel:+493043091107">Tel: +49 30 43091107</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-links-title">Links</h4>
+                    <ul class="footer-list">
+                        <li><a href="#leistungen">Leistungen</a></li>
+                        <li><a href="#anfahrt">Anfahrt &amp; Adresse</a></li>
+                        <li><a href="https://www.google.com/maps/search/?api=1&query=GUTI%20Kosmetikstudio&query_place_id=ChIJvV2z61pVqEcRw-F7oeA_RVA" target="_blank" rel="noopener">Google Maps Profile</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>&copy; GUTI Kosmetikstudio. Alle Rechte vorbehalten.</div>
+                <div>Exklusive Kosmetikanwendungen in Berlin</div>
+            </div>
+
+            <div class="preview-notice">
+                Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
