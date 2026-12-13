@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wimpernzimmer – Ihr Beauty Studio in Berlin Spandau</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #11161D;
+            --card: #1A222D;
+            --card-hover: #222C3A;
+            --text: #EDF1F5;
+            --muted: #8E9BAE;
+            --accent: #E09F3E;
+            --accent-hover: #C88A2E;
+            --accent-glow: rgba(224, 159, 62, 0.15);
+            --border: rgba(224, 159, 62, 0.2);
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --font-heading: 'Fraunces', serif;
+            --font-body: 'Outfit', sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: var(--font-body);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+        }
+
+        /* Top Bar / Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(17, 22, 29, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 1rem 0;
+        }
+
+        .nav-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 0.75rem;
+            align-items: center;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.35rem;
+            border-radius: var(--radius-sm);
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #11161D;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(224, 159, 62, 0.3);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--text);
+            border: 1px solid var(--border);
+        }
+
+        .btn-outline:hover {
+            background: var(--card);
+            border-color: var(--accent);
+            color: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: #051B0D;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #20bd5a;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.25);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 3rem 0 4rem 0;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 10%;
+            width: 350px;
+            height: 350px;
+            background: radial-gradient(circle, var(--accent-glow) 0%, rgba(17, 22, 29, 0) 70%);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .hero-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.35rem 0.85rem;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 50px;
+            font-size: 0.85rem;
+            color: var(--accent);
+            margin-bottom: 1.25rem;
+        }
+
+        .hero-title {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            line-height: 1.15;
+            margin-bottom: 1.25rem;
+            font-weight: 700;
+        }
+
+        .hero-title em {
+            font-style: normal;
+            color: var(--accent);
+        }
+
+        .hero-description {
+            color: var(--muted);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            max-width: 540px;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        /* Hero Card */
+        .hero-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            position: relative;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            background-image: linear-gradient(145deg, rgba(26, 34, 45, 0.9) 0%, rgba(17, 22, 29, 0.95) 100%);
+        }
+
+        .rating-badge {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            margin-bottom: 1.5rem;
+        }
+
+        .rating-score {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--text);
+            line-height: 1;
+        }
+
+        .rating-stars {
+            color: var(--accent);
+            display: flex;
+            gap: 0.25rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .rating-count {
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+
+        .info-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .info-icon {
+            background: rgba(224, 159, 62, 0.1);
+            color: var(--accent);
+            padding: 0.6rem;
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .info-text label {
+            display: block;
+            font-size: 0.8rem;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.15rem;
+        }
+
+        .info-text p {
+            font-weight: 500;
+            color: var(--text);
+            font-size: 0.95rem;
+        }
+
+        /* Section Styling */
+        .section {
+            padding: 4rem 0;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 650px;
+            margin: 0 auto 3rem auto;
+        }
+
+        .section-subtitle {
+            color: var(--accent);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Interactive Tabs */
+        .tabs-container {
+            background: var(--card);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+
+        .tab-nav {
+            display: flex;
+            gap: 0.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            padding-bottom: 1rem;
+            overflow-x: auto;
+            scrollbar-width: none; /* Firefox */
+        }
+        
+        .tab-nav::-webkit-scrollbar {
+            display: none; /* Chrome/Safari */
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: none;
+            color: var(--muted);
+            padding: 0.75rem 1.25rem;
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            font-weight: 500;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.2s ease;
+        }
+
+        .tab-btn:hover {
+            color: var(--text);
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .tab-btn.active {
+            background: var(--accent-glow);
+            color: var(--accent);
+            border: 1px solid var(--border);
+        }
+
+        .tab-content {
+            padding-top: 1.75rem;
+        }
+
+        .tab-pane {
+            display: none;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .tab-pane.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .pane-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .feature-box {
+            background: rgba(17, 22, 29, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: var(--radius-md);
+            padding: 1.5rem;
+        }
+
+        .feature-box h4 {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: var(--text);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .feature-box p {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        /* Banner Map & Fast Contact */
+        .contact-banner {
+            background: linear-gradient(135deg, #1A222D 0%, #161D27 100%);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem 1.5rem;
+            margin-top: 3rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-banner h3 {
+            font-family: var(--font-heading);
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-banner p {
+            color: var(--muted);
+            max-width: 600px;
+            margin: 0 auto 2rem auto;
+        }
+
+        .action-buttons-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 2.5rem 0;
+            background: #0C1016;
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+
+        .footer-flex {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            align-items: center;
+            text-align: center;
+        }
+
+        .footer-note {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            padding: 0.75rem 1.25rem;
+            border-radius: var(--radius-sm);
+            color: var(--muted);
+            font-size: 0.8rem;
+            max-width: 650px;
+        }
+
+        /* SVG Utility Icons */
+        .icon {
+            width: 18px;
+            height: 18px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        /* Responsive Breakpoints */
+        @media (min-width: 768px) {
+            .hero-grid {
+                grid-template-columns: 1.1fr 0.9fr;
+            }
+
+            .hero-title {
+                font-size: 3.25rem;
+            }
+
+            .pane-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-flex {
+                flex-direction: row;
+                justify-content: space-between;
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-wrapper">
+            <a href="#" class="logo">
+                Wimpern<span>zimmer</span>
+            </a>
+            <div class="header-actions">
+                <a href="tel:+491733614143" class="btn btn-outline" style="padding: 0.5rem 0.9rem; font-size: 0.85rem;">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    Anrufen
+                </a>
+                <a href="https://wa.me/491733614143" target="_blank" rel="noopener" class="btn btn-whatsapp" style="padding: 0.5rem 0.9rem; font-size: 0.85rem;">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                    WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div>
+                    <div class="hero-tag">
+                        <svg class="icon" viewBox="0 0 24 24" style="width: 14px; height: 14px;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        Exklusives Beauty-Studio in Berlin-Spandau
+                    </div>
+                    <h1 class="hero-title">Ausdrucksstarker Blick & <em>perfekte</em> Wimpern</h1>
+                    <p class="hero-description"> Willkommen im Wimpernzimmer. Wir bieten Ihnen erstklassige Behandlung und Präzision für ein langanhaltendes, strahlendes Ergebnis in entspannter Atmosphäre.</p>
+                    <div class="hero-cta-group">
+                        <a href="https://wa.me/491733614143" target="_blank" rel="noopener" class="btn btn-whatsapp">
+                            <svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            Termin via WhatsApp
+                        </a>
+                        <a href="tel:+491733614143" class="btn btn-outline">
+                            <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            Jetzt anrufen
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Card Summary -->
+                <div class="hero-card">
+                    <div class="rating-badge">
+                        <div class="rating-score">5.0</div>
+                        <div>
+                            <div class="rating-stars">
+                                ★★★★★
+                            </div>
+                            <div class="rating-count">Höchste Kundenzufriedenheit (28 Google-Bewertungen)</div>
+                        </div>
+                    </div>
+                    <ul class="info-list">
+                        <li class="info-item">
+                            <div class="info-icon">
+                                <svg class="icon" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div class="info-text">
+                                <label>Standort</label>
+                                <p>Pichelsdorfer Str. 125, 13595 Berlin Spandau</p>
+                            </div>
+                        </li>
+                        <li class="info-item">
+                            <div class="info-icon">
+                                <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div class="info-text">
+                                <label>Telefon & WhatsApp</label>
+                                <p>+49 173 3614143</p>
+                            </div>
+                        </li>
+                        <li class="info-item">
+                            <div class="info-icon">
+                                <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </div>
+                            <div class="info-text">
+                                <label>Öffnungszeiten</label>
+                                <p>Tagesaktuelle Zeiten auf Google Maps einsehbar</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Tabs Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Ihr Kosmetikstudio</span>
+                <h2 class="section-title">Perfektion & Wohlbefinden</h2>
+                <p style="color: var(--muted);">Entdecken Sie unseren Qualitätsanspruch und lassen Sie sich in privater Wohlfühlatmosphäre individuell beraten.</p>
+            </div>
+
+            <div class="tabs-container">
+                <!-- Tab Navigation -->
+                <div class="tab-nav">
+                    <button class="tab-btn active" onclick="openTab(event, 'tab-studio')">Über das Studio</button>
+                    <button class="tab-btn" onclick="openTab(event, 'tab-services')">Behandlungsspektrum</button>
+                    <button class="tab-btn" onclick="openTab(event, 'tab-standards')">Qualität & Hygiene</button>
+                    <button class="tab-btn" onclick="openTab(event, 'tab-hours')">Öffnungszeiten & Anfahrt</button>
+                </div>
+
+                <!-- Tab 1: Studio -->
+                <div id="tab-studio" class="tab-content tab-pane active">
+                    <div class="pane-grid">
+                        <div class="feature-box">
+                            <h4>
+                                <svg class="icon" style="color: var(--accent);" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                Individuelle Beratung
+                            </h4>
+                            <p>Jeder Blick ist einzigartig. Wir stimmen Wimpernlänge, Schwung und Dichte perfekt auf Ihre Augenform und Ihre persönlichen Wünsche ab.</p>
+                        </div>
+                        <div class="feature-box">
+                            <h4>
+                                <svg class="icon" style="color: var(--accent);" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l8.72-8.72 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                                Wohlfühlatmosphäre
+                            </h4>
+                            <p>Genießen Sie eine entspannte Auszeit vom Alltag. Unser Studio im Bezirk Spandau bietet Ihnen Ruhe und professionelle Pflege.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 2: Services -->
+                <div id="tab-services" class="tab-content tab-pane">
+                    <div class="pane-grid">
+                        <div class="feature-box">
+                            <h4>Wimpernverlängerung</h4>
+                            <p>Vom natürlichen 1:1 Look bis hin zu ausdrucksstarken Volumenwimpern – präzise Applizierung für langanhaltende Ergebnisse.</p>
+                        </div>
+                        <div class="feature-box">
+                            <h4>Wimpernlifting (Lash Lifting)</h4>
+                            <p>Der perfekte Schwung für Ihre Naturwimpern. Inklusive intensiver Pflege für einen wachen, frischen Blick ohne tägliche Wimpernzange.</p>
+                        </div>
+                        <div class="feature-box">
+                            <h4>Augenbrauen-Styling</h4>
+                            <p>Formgebung und Abstimmung auf Ihre Gesichtsform für ein harmonisches Gesamtbild.</p>
+                        </div>
+                        <div class="feature-box">
+                            <h4>Individuelle Fachberatung</h4>
+                            <p>Gerne beraten wir Sie persönlich am Telefon oder vor Ort zu den passenden Behandlungsmethoden für Ihren Typ.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 3: Standards -->
+                <div id="tab-standards" class="tab-content tab-pane">
+                    <div class="pane-grid">
+                        <div class="feature-box">
+                            <h4>Höchste Hygienestandards</h4>
+                            <p>Sauberkeit und Sterilität haben für uns oberste Priorität. Alle Instrumente werden gründlich gereinigt und desinfiziert.</p>
+                        </div>
+                        <div class="feature-box">
+                            <h4>Hochwertige Materialien</h4>
+                            <p>Wir verwenden ausschließlich geprüfte, gut verträgliche Produkte und Kleber für maximale Haltbarkeit und Augenfreundlichkeit.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 4: Hours & Directions -->
+                <div id="tab-hours" class="tab-content tab-pane">
+                    <div style="text-align: center; padding: 1rem 0;">
+                        <h4 style="font-family: var(--font-heading); font-size: 1.4rem; margin-bottom: 0.75rem;">Aktuelle Öffnungszeiten & Anfahrt</h4>
+                        <p style="color: var(--muted); max-width: 550px; margin: 0 auto 1.5rem auto;">
+                            Um Ihnen stets die aktuellsten Informationen zu bieten, verwalten wir unsere Öffnungszeiten und Anfahrtsbeschreibungen direkt über Google Maps.
+                        </p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Wimpernzimmer&query_place_id=ChIJJSnPDWdXqEcRMv5k1zyPETY" target="_blank" rel="noopener" class="btn btn-primary">
+                            <svg class="icon" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            Aktuelle Öffnungszeiten & Route auf Google Maps
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Fast Contact Banner -->
+            <div class="contact-banner">
+                <h3>Möchten Sie einen Termin vereinbaren?</h3>
+                <p>Kontaktieren Sie uns direkt per WhatsApp oder Anruf. Wir freuen uns darauf, Sie im Wimpernzimmer in Berlin-Spandau zu begrüßen.</p>
+                <div class="action-buttons-flex">
+                    <a href="https://wa.me/491733614143" target="_blank" rel="noopener" class="btn btn-whatsapp">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                        Per WhatsApp anfragen
+                    </a>
+                    <a href="tel:+491733614143" class="btn btn-outline">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Anrufen (+49 173 3614143)
+                    </a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Wimpernzimmer&query_place_id=ChIJJSnPDWdXqEcRMv5k1zyPETY" target="_blank" rel="noopener" class="btn btn-outline">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        Auf Karte anzeigen
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-flex">
+            <div>
+                <p style="font-family: var(--font-heading); font-weight: 700; color: var(--text); font-size: 1.1rem; margin-bottom: 0.25rem;">Wimpernzimmer</p>
+                <p>Pichelsdorfer Str. 125, 13595 Bezirk Spandau, Germany</p>
+            </div>
+            <div class="footer-note">
+                Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Tab Script -->
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabpane, tablinks;
+            tabpane = document.getElementsByClassName("tab-pane");
+            for (i = 0; i < tabpane.length; i++) {
+                tabpane[i].classList.remove("active");
+            }
+            tablinks = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+</body>
+</html>
