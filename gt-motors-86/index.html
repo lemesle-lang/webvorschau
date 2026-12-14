@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="GT Motors in Bezirk Spandau. Bewertet mit 5★ (11 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="GT Motors — Auto repair shop in Bezirk Spandau">
+  <meta property="og:description" content="GT Motors in Bezirk Spandau. Bewertet mit 5★ (11 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EG%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GT Motors | KFZ-Werkstatt in Bezirk Spandau</title>
+    <style>
+        :root {
+            --canvas: #0E1014;
+            --surface: #171B22;
+            --surface-hover: #1E242E;
+            --ink: #F2F4F8;
+            --muted: #9AA4B4;
+            --hairline: rgba(242, 244, 248, 0.11);
+            --accent: #E86A24;
+            --accent-glow: rgba(232, 106, 36, 0.26);
+            --font-sans: "SF Pro Display", "Segoe UI", system-ui, -apple-system, sans-serif;
+            --font-mono: ui-monospace, "SFMono-Regular", SF Mono, Menlo, monospace;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--canvas);
+            color: var(--ink);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            background-color: var(--canvas);
+            color: var(--ink);
+            overflow-x: hidden;
+            padding-bottom: 90px;
+        }
+
+        @media (min-width: 769px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        /* Architectural Grid Background */
+        .blueprint-bg {
+            background-image: 
+                linear-gradient(to right, var(--hairline) 1px, transparent 1px),
+                linear-gradient(to bottom, var(--hairline) 1px, transparent 1px);
+            background-size: 64px 64px;
+        }
+
+        /* Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 72px;
+            z-index: 1000;
+            background: rgba(14, 16, 20, 0.85);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--hairline);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 max(5vw, 24px);
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--ink);
+        }
+
+        .nav-logo-box {
+            width: 40px;
+            height: 40px;
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-mono);
+            font-weight: 800;
+            color: var(--accent);
+            font-size: 1.1rem;
+        }
+
+        .nav-title {
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            font-size: 1.15rem;
+        }
+
+        .nav-title span {
+            display: block;
+            font-size: 0.75rem;
+            font-weight: 400;
+            color: var(--muted);
+            letter-spacing: 0;
+        }
+
+        .nav-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--accent);
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), background 160ms ease;
+            box-shadow: 0 4px 20px var(--accent-glow);
+        }
+
+        .nav-cta:hover {
+            background: #d55d1d;
+            transform: translateY(-1px);
+        }
+
+        .nav-cta:active {
+            transform: scale(0.98);
+        }
+
+        /* Verified Status Pill */
+        .status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            padding: 6px 14px;
+            border-radius: 100px;
+            font-size: 0.85rem;
+            font-family: var(--font-mono);
+            color: var(--muted);
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background: #22c55e;
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba(34, 197, 94, 0.5);
+            animation: pulse-dot 2s infinite;
+        }
+
+        @keyframes pulse-dot {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.6); }
+            70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: calc(72px + 60px) max(5vw, 24px) 80px max(5vw, 24px);
+            overflow: hidden;
+        }
+
+        .hero-container {
+            max-width: 1320px;
+            margin: 0 auto;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-container {
+                grid-template-columns: 1.1fr 0.9fr;
+                gap: 80px;
+            }
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.6rem, 5.5vw, 4.8rem);
+            font-weight: 800;
+            line-height: 1.05;
+            letter-spacing: -0.03em;
+            color: var(--ink);
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero-desc {
+            font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+            line-height: 1.5;
+            color: var(--muted);
+            max-width: 60ch;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            align-items: center;
+            margin-top: 8px;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: var(--accent);
+            color: #fff;
+            padding: 16px 28px;
+            border-radius: 12px;
+            font-weight: 800;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), background 160ms ease;
+            box-shadow: 0 8px 30px var(--accent-glow);
+        }
+
+        .btn-primary:hover {
+            background: #d55d1d;
+            transform: translateY(-2px);
+        }
+
+        .btn-primary:active {
+            transform: scale(0.98);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: var(--surface);
+            color: var(--ink);
+            border: 1px solid var(--hairline);
+            padding: 16px 28px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), background 160ms ease;
+        }
+
+        .btn-secondary:hover {
+            background: var(--surface-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary:active {
+            transform: scale(0.98);
+        }
+
+        /* 3D Depth Stage */
+        .stage-3d-wrapper {
+            perspective: 1200px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            padding: 20px 0;
+        }
+
+        .stage-3d {
+            position: relative;
+            width: 100%;
+            max-width: 480px;
+            height: 420px;
+            transform-style: preserve-3d;
+            transition: transform 0.1s ease-out;
+        }
+
+        @media (max-width: 768px) {
+            .stage-3d {
+                height: 380px;
+                animation: mobile-float 6s ease-in-out infinite alternate;
+            }
+        }
+
+        @keyframes mobile-float {
+            0% { transform: rotateX(4deg) rotateY(-4deg) translateY(0); }
+            100% { transform: rotateX(-4deg) rotateY(4deg) translateY(-10px); }
+        }
+
+        .layer-base {
+            position: absolute;
+            inset: 0;
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: 24px;
+            transform: translateZ(0px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            overflow: hidden;
+        }
+
+        .layer-base::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: 
+                linear-gradient(to right, rgba(242,244,248,0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(242,244,248,0.03) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+
+        .layer-mid {
+            position: absolute;
+            top: 30px;
+            left: 30px;
+            right: 30px;
+            bottom: 30px;
+            background: linear-gradient(135deg, rgba(23, 27, 34, 0.95), rgba(14, 16, 20, 0.98));
+            border: 1px solid var(--hairline);
+            border-radius: 16px;
+            transform: translateZ(28px);
+            padding: 32px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5), inset 0 1px 0 rgba(242,244,248,0.1);
+        }
+
+        .layer-top {
+            position: absolute;
+            top: -20px;
+            right: -10px;
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            padding: 14px 20px;
+            border-radius: 14px;
+            transform: translateZ(52px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .specular-sheen {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(800px circle at var(--mx, 50%) var(--my, 50%), var(--accent-glow), transparent 40%);
+            pointer-events: none;
+            border-radius: 24px;
+            mix-blend-mode: screen;
+        }
+
+        /* Kinetic Trust Strip */
+        .trust-strip {
+            background: var(--surface);
+            border-top: 1px solid var(--hairline);
+            border-bottom: 1px solid var(--hairline);
+            padding: 24px 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+        }
+
+        .trust-track {
+            display: inline-flex;
+            gap: 48px;
+            animation: marquee 25s linear infinite;
+            will-change: transform;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .trust-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 16px;
+            font-family: var(--font-mono);
+            font-size: 0.9rem;
+            color: var(--muted);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .trust-item span {
+            color: var(--accent);
+        }
+
+        /* Showcase Section */
+        .showcase {
+            padding: 120px max(5vw, 24px);
+            max-width: 1320px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            margin-bottom: 64px;
+        }
+
+        .section-tag {
+            font-family: var(--font-mono);
+            font-size: 0.85rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .section-title {
+            font-size: clamp(2.2rem, 4vw, 3.5rem);
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            line-height: 1.1;
+        }
+
+        .showcase-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            border-top: 1px solid var(--hairline);
+        }
+
+        @media (min-width: 768px) {
+            .showcase-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .showcase-card {
+            padding: 48px 32px;
+            border-bottom: 1px solid var(--hairline);
+            border-right: 1px solid var(--hairline);
+            position: relative;
+            background: var(--canvas);
+            transition: background 200ms ease;
+        }
+
+        .showcase-card:hover {
+            background: var(--surface);
+        }
+
+        .showcase-card-num {
+            font-family: var(--font-mono);
+            font-size: 0.85rem;
+            color: var(--muted);
+            margin-bottom: 24px;
+            display: block;
+        }
+
+        .showcase-card h3 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 16px;
+            letter-spacing: -0.02em;
+        }
+
+        .showcase-card p {
+            color: var(--muted);
+            line-height: 1.6;
+            font-size: 1rem;
+        }
+
+        /* Dramatic Dark Architectural Band */
+        .obsidian-band {
+            background: #090B0E;
+            border-top: 1px solid var(--hairline);
+            border-bottom: 1px solid var(--hairline);
+            padding: 120px max(5vw, 24px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .obsidian-container {
+            max-width: 1320px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        @media (min-width: 1024px) {
+            .obsidian-container {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .obsidian-card-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        @media (min-width: 640px) {
+            .obsidian-card-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .obsidian-tile {
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: 20px;
+            padding: 32px;
+            position: relative;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            transition: transform 200ms ease, border-color 200ms ease;
+        }
+
+        .obsidian-tile:hover {
+            transform: translateY(-4px);
+            border-color: rgba(242,244,248,0.25);
+        }
+
+        .obsidian-tile.highlight {
+            background: linear-gradient(135deg, #171B22, #1f1612);
+            border-color: rgba(232, 106, 36, 0.4);
+        }
+
+        .obsidian-tile-icon {
+            width: 44px;
+            height: 44px;
+            background: rgba(242,244,248,0.05);
+            border: 1px solid var(--hairline);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            margin-bottom: 20px;
+        }
+
+        .obsidian-tile h4 {
+            font-size: 1.15rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            letter-spacing: -0.02em;
+        }
+
+        .obsidian-tile p {
+            font-size: 0.9rem;
+            color: var(--muted);
+            line-height: 1.5;
+        }
+
+        /* Contact & Map Section */
+        .contact-section {
+            padding: 120px max(5vw, 24px);
+            max-width: 1320px;
+            margin: 0 auto;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+        }
+
+        @media (min-width: 1024px) {
+            .contact-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .contact-card {
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: 24px;
+            padding: 48px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .contact-info-group {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .contact-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+        }
+
+        .contact-icon-box {
+            width: 44px;
+            height: 44px;
+            background: rgba(242,244,248,0.03);
+            border: 1px solid var(--hairline);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            flex-shrink: 0;
+        }
+
+        .contact-label {
+            font-size: 0.8rem;
+            font-family: var(--font-mono);
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 4px;
+        }
+
+        .contact-value {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--ink);
+            text-decoration: none;
+        }
+
+        .contact-value:hover {
+            color: var(--accent);
+        }
+
+        .map-card {
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: 24px;
+            padding: 48px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 32px;
+        }
+
+        /* Footer Notice */
+        footer {
+            border-top: 1px solid var(--hairline);
+            padding: 40px max(5vw, 24px);
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.85rem;
+            line-height: 1.6;
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 76px;
+            background: rgba(14, 16, 20, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--hairline);
+            z-index: 1000;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            padding: 12px 16px;
+            align-items: center;
+        }
+
+        @media (min-width: 769px) {
+            .mobile-bottom-bar {
+                display: none;
+            }
+        }
+
+        .m-action-btn {
+            height: 48px;
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: 10px;
+            color: var(--ink);
+            font-weight: 700;
+            font-size: 0.85rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            text-decoration: none;
+            transition: background 160ms ease;
+        }
+
+        .m-action-btn.primary {
+            background: var(--accent);
+            color: #fff;
+            border-color: transparent;
+        }
+
+        .m-action-btn:active {
+            transform: scale(0.96);
+        }
+    </style>
+</head>
+<body class="blueprint-bg">
+
+    <!-- Sticky Navigation -->
+    <header>
+        <a href="#" class="nav-brand">
+            <div class="nav-logo-box">GT</div>
+            <div class="nav-title">
+                GT Motors
+                <span>Bezirk Spandau</span>
+            </div>
+        </a>
+        <a href="tel:+4917648992919" class="nav-cta">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Jetzt anrufen
+        </a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="status-pill">
+                    <div class="status-dot"></div>
+                    Bezirk Spandau · Altonaer Str. 95A
+                </div>
+                <h1>Präzise KFZ-Reparatur & Service in <span>Bezirk Spandau</span></h1>
+                <p class="hero-desc">Meisterhafte Kfz-Werkstatt für professionelle Instandsetzung, präzise Diagnose und zuverlässigen Autoservice direkt in Berlin Spandau.</p>
+                <div class="hero-actions">
+                    <a href="tel:+4917648992919" class="btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Jetzt anrufen
+                    </a>
+                    <a href="https://wa.me/4917648992919" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                        Per WhatsApp schreiben
+                    </a>
+                </div>
+            </div>
+
+            <!-- 3D Depth Deck -->
+            <div class="stage-3d-wrapper">
+                <div class="stage-3d" id="stage3d">
+                    <div class="layer-base"></div>
+                    <div class="layer-mid">
+                        <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em;">Google Verified Rating</div>
+                        <div>
+                            <div style="display: flex; align-items: baseline; gap: 8px; margin-bottom: 8px;">
+                                <span style="font-size: 3rem; font-weight: 800; font-family: var(--font-mono); color: var(--ink);" id="ratingTicker">5.0</span>
+                                <span style="color: #fbbf24; font-size: 1.5rem;">★★★★★</span>
+                            </div>
+                            <p style="color: var(--muted); font-size: 0.95rem;">Basierend auf <span id="reviewTicker" style="color: var(--ink); font-weight: 700;">11</span> echten Kundenbewertungen auf Google Maps.</p>
+                        </div>
+                        <div style="padding-top: 16px; border-top: 1px solid var(--hairline); display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; font-family: var(--font-mono); color: var(--muted);">
+                            <span>STANDORT SPANDAU</span>
+                            <span style="color: var(--accent);">AKTIV</span>
+                        </div>
+                    </div>
+                    <div class="layer-top">
+                        <div style="width: 10px; height: 10px; background: var(--accent); border-radius: 50%;"></div>
+                        <span style="font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700;">GT MOTORS</span>
+                    </div>
+                    <div class="specular-sheen" id="sheen"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll-Linked Kinetic Trust Strip -->
+    <div class="trust-strip">
+        <div class="trust-track" id="trustTrack">
+            <div class="trust-item"><span>//</span> Meisterhafte KFZ-Reparatur</div>
+            <div class="trust-item"><span>//</span> Altonaer Str. 95A, 13581 Spandau</div>
+            <div class="trust-item"><span>//</span> 5.0 Google Bewertung</div>
+            <div class="trust-item"><span>//</span> Transparente Diagnose</div>
+            <div class="trust-item"><span>//</span> Schnelle Terminvergabe</div>
+            <div class="trust-item"><span>//</span> Meisterhafte KFZ-Reparatur</div>
+            <div class="trust-item"><span>//</span> Altonaer Str. 95A, 13581 Spandau</div>
+            <div class="trust-item"><span>//</span> 5.0 Google Bewertung</div>
+            <div class="trust-item"><span>//</span> Transparente Diagnose</div>
+            <div class="trust-item"><span>//</span> Schnelle Terminvergabe</div>
+        </div>
+    </div>
+
+    <!-- Asymmetric Editorial Numbered Showcase -->
+    <section class="showcase">
+        <div class="section-header">
+            <span class="section-tag">Kernkompetenzen</span>
+            <h2 class="section-title">Fachgerechter Service für Ihr Fahrzeug.</h2>
+        </div>
+        <div class="showcase-grid">
+            <div class="showcase-card">
+                <span class="showcase-card-num">01 / DIAGNOSE & REPARATUR</span>
+                <h3>Präzise Fehlerdiagnose</h3>
+                <p>Modernste Prüftechnik und fundiertes Handwerkerwissen zur schnellen und exakten Identifikation von Defekten an Motor und Elektronik.</p>
+            </div>
+            <div class="showcase-card">
+                <span class="showcase-card-num">02 / MOTOR & MECHANIK</span>
+                <h3>Motoreninstandsetzung</h3>
+                <p>Fachmännische Reparaturen und Wartungsarbeiten an mechanischen Komponenten mit kompromisslosem Anspruch an Qualität.</p>
+            </div>
+            <div class="showcase-card">
+                <span class="showcase-card-num">03 / WARTUNG & SERVICE</span>
+                <h3>Inspektion & Pflege</h3>
+                <p>Regelmäßige Wartungsarbeiten nach Herstellervorgaben zur Erhaltung von Werterhalt, Betriebssicherheit und Langlebigkeit.</p>
+            </div>
+            <div class="showcase-card">
+                <span class="showcase-card-num">04 / FAHRWERK & BREMSEN</span>
+                <h3>Sicherheitsprüfung</h3>
+                <p>Fachgerechter Service rund um Bremsanlagen, Fahrwerk und Reifen für Ihre maximale Sicherheit im Straßenverkehr.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dramatic Full-Contrast Dark Showcase Band -->
+    <section class="obsidian-band">
+        <div class="obsidian-container">
+            <div>
+                <span class="section-tag">Warum GT Motors</span>
+                <h2 class="section-title" style="margin-bottom: 24px;">Kompromisslose Zuverlässigkeit in Spandau.</h2>
+                <p style="color: var(--muted); line-height: 1.6; font-size: 1.05rem; margin-bottom: 32px;">Als etablierte KFZ-Werkstatt in Bezirk Spandau stehen wir für ehrliche Beratung, transparente Abläufe und handwerkliche Präzision bei jedem Auftrag.</p>
+                <a href="tel:+4917648992919" class="btn-primary">
+                    Direkt anrufen
+                </a>
+            </div>
+            <div class="obsidian-card-grid">
+                <div class="obsidian-tile highlight">
+                    <div class="obsidian-tile-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <h4>100% Transparenz</h4>
+                    <p>Klare Absprachen vor jeder Reparatur. Keine versteckten Kosten, volle Kostenkontrolle.</p>
+                </div>
+                <div class="obsidian-tile">
+                    <div class="obsidian-tile-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    </div>
+                    <h4>5.0 Google Rating</h4>
+                    <p>Von unseren Kunden in Spandau mit Bestnoten für Qualität und Service bewertet.</p>
+                </div>
+                <div class="obsidian-tile">
+                    <div class="obsidian-tile-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <h4>Schnelle Abwicklung</h4>
+                    <p>Effiziente Arbeitsweise und zügige Terminvergabe für minimale Standzeiten.</p>
+                </div>
+                <div class="obsidian-tile">
+                    <div class="obsidian-tile-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <h4>Zentral in Spandau</h4>
+                    <p>Bequem erreichbar in der Altonaer Str. 95A, 13581 Berlin Spandau.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section class="contact-section">
+        <div class="section-header">
+            <span class="section-tag">Standort & Kontakt</span>
+            <h2 class="section-title">Besuchen Sie uns in Spandau.</h2>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-card">
+                <div class="contact-info-group">
+                    <div class="contact-row">
+                        <div class="contact-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <div class="contact-label">Anschrift</div>
+                            <div class="contact-value">Altonaer Str. 95A<br>13581 Bezirk Spandau, Germany</div>
+                        </div>
+                    </div>
+                    <div class="contact-row">
+                        <div class="contact-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <div class="contact-label">Telefon</div>
+                            <a href="tel:+4917648992919" class="contact-value">+49 176 48992919</a>
+                        </div>
+                    </div>
+                    <div class="contact-row">
+                        <div class="contact-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                        </div>
+                        <div>
+                            <div class="contact-label">WhatsApp / Mobil</div>
+                            <a href="https://wa.me/4917648992919" target="_blank" rel="noopener noreferrer" class="contact-value">Direkt per WhatsApp schreiben</a>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                    <a href="tel:+4917648992919" class="btn-primary" style="flex: 1;">Jetzt anrufen</a>
+                    <a href="https://wa.me/4917648992919" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="flex: 1;">WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="map-card">
+                <div>
+                    <span class="section-tag">Navigation & Routenplanung</span>
+                    <h3 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 12px; letter-spacing: -0.02em;">Google Maps Route</h3>
+                    <p style="color: var(--muted); font-size: 0.95rem; line-height: 1.5; margin-bottom: 24px;">Planen Sie Ihre direkte Anfahrt zu GT Motors in der Altonaer Str. 95A in Bezirk Spandau mit wenigen Klicks.</p>
+                </div>
+                <div style="background: var(--canvas); border: 1px solid var(--hairline); border-radius: 16px; padding: 24px; display: flex; align-items: center; justify-content: space-between;">
+                    <div>
+                        <div style="font-weight: 700; margin-bottom: 4px;">GT Motors Spandau</div>
+                        <div style="font-size: 0.85rem; color: var(--muted); font-family: var(--font-mono);">5.0 ★ (11 Rezensionen)</div>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=GT%20Motors&query_place_id=ChIJ0QhWKgBXqEcRMXh7NBAv0f0" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding: 12px 20px; font-size: 0.9rem;">
+                        Route starten
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Notice -->
+    <footer>
+        <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.<br>&copy; GT Motors, Bezirk Spandau. Alle Rechte vorbehalten.</p>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+4917648992919" class="m-action-btn primary">Anrufen</a>
+        <a href="https://wa.me/4917648992919" target="_blank" rel="noopener noreferrer" class="m-action-btn">WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=GT%20Motors&query_place_id=ChIJ0QhWKgBXqEcRMXh7NBAv0f0" target="_blank" rel="noopener noreferrer" class="m-action-btn">Route</a>
+    </div>
+
+    <!-- Inline Interaction Script -->
+    <script>
+        // 3D Tilt & Specular Sheen Effect
+        const stage = document.getElementById('stage3d');
+        const sheen = document.getElementById('sheen');
+
+        if (stage && sheen) {
+            window.addEventListener('mousemove', (e) => {
+                const rect = stage.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                if (x >= -100 && x <= rect.width + 100 && y >= -100 && y <= rect.height + 100) {
+                    const centerX = rect.width / 2;
+                    const centerY = rect.height / 2;
+                    const rotateX = ((y - centerY) / centerY) * -6;
+                    const rotateY = ((x - centerX) / centerX) * 6;
+
+                    stage.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+                    sheen.style.setProperty('--mx', `${x}px`);
+                    sheen.style.setProperty('--my', `${y}px`);
+                }
+            });
+
+            window.addEventListener('mouseleave', () => {
+                stage.style.transform = `rotateX(0deg) rotateY(0deg)`;
+            });
+        }
+
+        // Animated Number Ticker for Rating & Reviews
+        function animateValue(id, start, end, duration, decimals = 0) {
+            const obj = document.getElementById(id);
+            if (!obj) return;
+            let startTimestamp = null;
+            const step = (timestamp) => {
+                if (!startTimestamp) startTimestamp = timestamp;
+                const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                let current = progress * (end - start) + start;
+                obj.innerHTML = decimals > 0 ? current.toFixed(decimals) : Math.floor(current);
+                if (progress < 1) {
+                    window.requestAnimationFrame(step);
+                } else {
+                    obj.innerHTML = decimals > 0 ? end.toFixed(decimals) : end;
+                }
+            };
+            window.requestAnimationFrame(step);
+        }
+
+        // Trigger Tickers on Load
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                animateValue('ratingTicker', 4.0, 5.0, 1200, 1);
+                animateValue('reviewTicker', 0, 11, 1200, 0);
+            }, 300);
+        });
+    </script>
+</body>
+</html>
