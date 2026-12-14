@@ -1,1007 +1,1378 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="description" content="GT Motors in Bezirk Spandau. Bewertet mit 5★ (11 Google-Bewertungen). Direkt anrufen oder Route starten.">
-  <meta property="og:title" content="GT Motors — Auto repair shop in Bezirk Spandau">
-  <meta property="og:description" content="GT Motors in Bezirk Spandau. Bewertet mit 5★ (11 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="GT Motors — Auto repair shop in Berlin-Spandau">
+  <meta property="og:description" content="GT Motors in Berlin-Spandau. Bewertet mit 5★ (11 Google-Bewertungen). Direkt anrufen oder Route starten.">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EG%3C%2Ftext%3E%3C%2Fsvg%3E">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GT Motors | KFZ-Werkstatt in Bezirk Spandau</title>
-    <style>
-        :root {
-            --canvas: #0E1014;
-            --surface: #171B22;
-            --surface-hover: #1E242E;
-            --ink: #F2F4F8;
-            --muted: #9AA4B4;
-            --hairline: rgba(242, 244, 248, 0.11);
-            --accent: #E86A24;
-            --accent-glow: rgba(232, 106, 36, 0.26);
-            --font-sans: "SF Pro Display", "Segoe UI", system-ui, -apple-system, sans-serif;
-            --font-mono: ui-monospace, "SFMono-Regular", SF Mono, Menlo, monospace;
-        }
-
-        *, *::before, *::after {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        html {
-            scroll-behavior: smooth;
-            background-color: var(--canvas);
-            color: var(--ink);
-            font-family: var(--font-sans);
-            font-size: 16px;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-        }
-
-        body {
-            background-color: var(--canvas);
-            color: var(--ink);
-            overflow-x: hidden;
-            padding-bottom: 90px;
-        }
-
-        @media (min-width: 769px) {
-            body {
-                padding-bottom: 0;
-            }
-        }
-
-        /* Architectural Grid Background */
-        .blueprint-bg {
-            background-image: 
-                linear-gradient(to right, var(--hairline) 1px, transparent 1px),
-                linear-gradient(to bottom, var(--hairline) 1px, transparent 1px);
-            background-size: 64px 64px;
-        }
-
-        /* Navigation */
-        header {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 72px;
-            z-index: 1000;
-            background: rgba(14, 16, 20, 0.85);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--hairline);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 0 max(5vw, 24px);
-        }
-
-        .nav-brand {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-            color: var(--ink);
-        }
-
-        .nav-logo-box {
-            width: 40px;
-            height: 40px;
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-family: var(--font-mono);
-            font-weight: 800;
-            color: var(--accent);
-            font-size: 1.1rem;
-        }
-
-        .nav-title {
-            font-weight: 800;
-            letter-spacing: -0.03em;
-            font-size: 1.15rem;
-        }
-
-        .nav-title span {
-            display: block;
-            font-size: 0.75rem;
-            font-weight: 400;
-            color: var(--muted);
-            letter-spacing: 0;
-        }
-
-        .nav-cta {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: var(--accent);
-            color: #fff;
-            padding: 10px 20px;
-            border-radius: 8px;
-            font-weight: 700;
-            font-size: 0.9rem;
-            text-decoration: none;
-            transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), background 160ms ease;
-            box-shadow: 0 4px 20px var(--accent-glow);
-        }
-
-        .nav-cta:hover {
-            background: #d55d1d;
-            transform: translateY(-1px);
-        }
-
-        .nav-cta:active {
-            transform: scale(0.98);
-        }
-
-        /* Verified Status Pill */
-        .status-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            padding: 6px 14px;
-            border-radius: 100px;
-            font-size: 0.85rem;
-            font-family: var(--font-mono);
-            color: var(--muted);
-        }
-
-        .status-dot {
-            width: 8px;
-            height: 8px;
-            background: #22c55e;
-            border-radius: 50%;
-            box-shadow: 0 0 10px rgba(34, 197, 94, 0.5);
-            animation: pulse-dot 2s infinite;
-        }
-
-        @keyframes pulse-dot {
-            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.6); }
-            70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
-            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
-        }
-
-        /* Hero Section */
-        .hero {
-            position: relative;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            padding: calc(72px + 60px) max(5vw, 24px) 80px max(5vw, 24px);
-            overflow: hidden;
-        }
-
-        .hero-container {
-            max-width: 1320px;
-            margin: 0 auto;
-            width: 100%;
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 60px;
-            align-items: center;
-        }
-
-        @media (min-width: 1024px) {
-            .hero-container {
-                grid-template-columns: 1.1fr 0.9fr;
-                gap: 80px;
-            }
-        }
-
-        .hero-content {
-            display: flex;
-            flex-direction: column;
-            gap: 28px;
-        }
-
-        .hero h1 {
-            font-size: clamp(2.6rem, 5.5vw, 4.8rem);
-            font-weight: 800;
-            line-height: 1.05;
-            letter-spacing: -0.03em;
-            color: var(--ink);
-        }
-
-        .hero h1 span {
-            color: var(--accent);
-        }
-
-        .hero-desc {
-            font-size: clamp(1.05rem, 1.5vw, 1.2rem);
-            line-height: 1.5;
-            color: var(--muted);
-            max-width: 60ch;
-        }
-
-        .hero-actions {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px;
-            align-items: center;
-            margin-top: 8px;
-        }
-
-        .btn-primary {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            background: var(--accent);
-            color: #fff;
-            padding: 16px 28px;
-            border-radius: 12px;
-            font-weight: 800;
-            font-size: 1rem;
-            text-decoration: none;
-            transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), background 160ms ease;
-            box-shadow: 0 8px 30px var(--accent-glow);
-        }
-
-        .btn-primary:hover {
-            background: #d55d1d;
-            transform: translateY(-2px);
-        }
-
-        .btn-primary:active {
-            transform: scale(0.98);
-        }
-
-        .btn-secondary {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            background: var(--surface);
-            color: var(--ink);
-            border: 1px solid var(--hairline);
-            padding: 16px 28px;
-            border-radius: 12px;
-            font-weight: 700;
-            font-size: 1rem;
-            text-decoration: none;
-            transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), background 160ms ease;
-        }
-
-        .btn-secondary:hover {
-            background: var(--surface-hover);
-            transform: translateY(-2px);
-        }
-
-        .btn-secondary:active {
-            transform: scale(0.98);
-        }
-
-        /* 3D Depth Stage */
-        .stage-3d-wrapper {
-            perspective: 1200px;
-            width: 100%;
-            display: flex;
-            justify-content: center;
-            padding: 20px 0;
-        }
-
-        .stage-3d {
-            position: relative;
-            width: 100%;
-            max-width: 480px;
-            height: 420px;
-            transform-style: preserve-3d;
-            transition: transform 0.1s ease-out;
-        }
-
-        @media (max-width: 768px) {
-            .stage-3d {
-                height: 380px;
-                animation: mobile-float 6s ease-in-out infinite alternate;
-            }
-        }
-
-        @keyframes mobile-float {
-            0% { transform: rotateX(4deg) rotateY(-4deg) translateY(0); }
-            100% { transform: rotateX(-4deg) rotateY(4deg) translateY(-10px); }
-        }
-
-        .layer-base {
-            position: absolute;
-            inset: 0;
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            border-radius: 24px;
-            transform: translateZ(0px);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
-            overflow: hidden;
-        }
-
-        .layer-base::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background-image: 
-                linear-gradient(to right, rgba(242,244,248,0.03) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(242,244,248,0.03) 1px, transparent 1px);
-            background-size: 32px 32px;
-        }
-
-        .layer-mid {
-            position: absolute;
-            top: 30px;
-            left: 30px;
-            right: 30px;
-            bottom: 30px;
-            background: linear-gradient(135deg, rgba(23, 27, 34, 0.95), rgba(14, 16, 20, 0.98));
-            border: 1px solid var(--hairline);
-            border-radius: 16px;
-            transform: translateZ(28px);
-            padding: 32px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            box-shadow: 0 30px 60px rgba(0,0,0,0.5), inset 0 1px 0 rgba(242,244,248,0.1);
-        }
-
-        .layer-top {
-            position: absolute;
-            top: -20px;
-            right: -10px;
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            padding: 14px 20px;
-            border-radius: 14px;
-            transform: translateZ(52px);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .specular-sheen {
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(800px circle at var(--mx, 50%) var(--my, 50%), var(--accent-glow), transparent 40%);
-            pointer-events: none;
-            border-radius: 24px;
-            mix-blend-mode: screen;
-        }
-
-        /* Kinetic Trust Strip */
-        .trust-strip {
-            background: var(--surface);
-            border-top: 1px solid var(--hairline);
-            border-bottom: 1px solid var(--hairline);
-            padding: 24px 0;
-            overflow: hidden;
-            white-space: nowrap;
-            position: relative;
-        }
-
-        .trust-track {
-            display: inline-flex;
-            gap: 48px;
-            animation: marquee 25s linear infinite;
-            will-change: transform;
-        }
-
-        @keyframes marquee {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
-        }
-
-        .trust-item {
-            display: inline-flex;
-            align-items: center;
-            gap: 16px;
-            font-family: var(--font-mono);
-            font-size: 0.9rem;
-            color: var(--muted);
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-        }
-
-        .trust-item span {
-            color: var(--accent);
-        }
-
-        /* Showcase Section */
-        .showcase {
-            padding: 120px max(5vw, 24px);
-            max-width: 1320px;
-            margin: 0 auto;
-        }
-
-        .section-header {
-            margin-bottom: 64px;
-        }
-
-        .section-tag {
-            font-family: var(--font-mono);
-            font-size: 0.85rem;
-            color: var(--accent);
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            margin-bottom: 12px;
-            display: block;
-        }
-
-        .section-title {
-            font-size: clamp(2.2rem, 4vw, 3.5rem);
-            font-weight: 800;
-            letter-spacing: -0.03em;
-            line-height: 1.1;
-        }
-
-        .showcase-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            border-top: 1px solid var(--hairline);
-        }
-
-        @media (min-width: 768px) {
-            .showcase-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        .showcase-card {
-            padding: 48px 32px;
-            border-bottom: 1px solid var(--hairline);
-            border-right: 1px solid var(--hairline);
-            position: relative;
-            background: var(--canvas);
-            transition: background 200ms ease;
-        }
-
-        .showcase-card:hover {
-            background: var(--surface);
-        }
-
-        .showcase-card-num {
-            font-family: var(--font-mono);
-            font-size: 0.85rem;
-            color: var(--muted);
-            margin-bottom: 24px;
-            display: block;
-        }
-
-        .showcase-card h3 {
-            font-size: 1.5rem;
-            font-weight: 800;
-            margin-bottom: 16px;
-            letter-spacing: -0.02em;
-        }
-
-        .showcase-card p {
-            color: var(--muted);
-            line-height: 1.6;
-            font-size: 1rem;
-        }
-
-        /* Dramatic Dark Architectural Band */
-        .obsidian-band {
-            background: #090B0E;
-            border-top: 1px solid var(--hairline);
-            border-bottom: 1px solid var(--hairline);
-            padding: 120px max(5vw, 24px);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .obsidian-container {
-            max-width: 1320px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 60px;
-            align-items: center;
-        }
-
-        @media (min-width: 1024px) {
-            .obsidian-container {
-                grid-template-columns: 1fr 1fr;
-            }
-        }
-
-        .obsidian-card-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 20px;
-        }
-
-        @media (min-width: 640px) {
-            .obsidian-card-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        .obsidian-tile {
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            border-radius: 20px;
-            padding: 32px;
-            position: relative;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
-            transition: transform 200ms ease, border-color 200ms ease;
-        }
-
-        .obsidian-tile:hover {
-            transform: translateY(-4px);
-            border-color: rgba(242,244,248,0.25);
-        }
-
-        .obsidian-tile.highlight {
-            background: linear-gradient(135deg, #171B22, #1f1612);
-            border-color: rgba(232, 106, 36, 0.4);
-        }
-
-        .obsidian-tile-icon {
-            width: 44px;
-            height: 44px;
-            background: rgba(242,244,248,0.05);
-            border: 1px solid var(--hairline);
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--accent);
-            margin-bottom: 20px;
-        }
-
-        .obsidian-tile h4 {
-            font-size: 1.15rem;
-            font-weight: 800;
-            margin-bottom: 10px;
-            letter-spacing: -0.02em;
-        }
-
-        .obsidian-tile p {
-            font-size: 0.9rem;
-            color: var(--muted);
-            line-height: 1.5;
-        }
-
-        /* Contact & Map Section */
-        .contact-section {
-            padding: 120px max(5vw, 24px);
-            max-width: 1320px;
-            margin: 0 auto;
-        }
-
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 40px;
-        }
-
-        @media (min-width: 1024px) {
-            .contact-grid {
-                grid-template-columns: 1fr 1fr;
-            }
-        }
-
-        .contact-card {
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            border-radius: 24px;
-            padding: 48px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            gap: 40px;
-        }
-
-        .contact-info-group {
-            display: flex;
-            flex-direction: column;
-            gap: 24px;
-        }
-
-        .contact-row {
-            display: flex;
-            align-items: flex-start;
-            gap: 16px;
-        }
-
-        .contact-icon-box {
-            width: 44px;
-            height: 44px;
-            background: rgba(242,244,248,0.03);
-            border: 1px solid var(--hairline);
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--accent);
-            flex-shrink: 0;
-        }
-
-        .contact-label {
-            font-size: 0.8rem;
-            font-family: var(--font-mono);
-            color: var(--muted);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            margin-bottom: 4px;
-        }
-
-        .contact-value {
-            font-size: 1.1rem;
-            font-weight: 700;
-            color: var(--ink);
-            text-decoration: none;
-        }
-
-        .contact-value:hover {
-            color: var(--accent);
-        }
-
-        .map-card {
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            border-radius: 24px;
-            padding: 48px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            gap: 32px;
-        }
-
-        /* Footer Notice */
-        footer {
-            border-top: 1px solid var(--hairline);
-            padding: 40px max(5vw, 24px);
-            text-align: center;
-            color: var(--muted);
-            font-size: 0.85rem;
-            line-height: 1.6;
-        }
-
-        /* Mobile Bottom Action Bar */
-        .mobile-bottom-bar {
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            height: 76px;
-            background: rgba(14, 16, 20, 0.95);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border-top: 1px solid var(--hairline);
-            z-index: 1000;
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 10px;
-            padding: 12px 16px;
-            align-items: center;
-        }
-
-        @media (min-width: 769px) {
-            .mobile-bottom-bar {
-                display: none;
-            }
-        }
-
-        .m-action-btn {
-            height: 48px;
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            border-radius: 10px;
-            color: var(--ink);
-            font-weight: 700;
-            font-size: 0.85rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 6px;
-            text-decoration: none;
-            transition: background 160ms ease;
-        }
-
-        .m-action-btn.primary {
-            background: var(--accent);
-            color: #fff;
-            border-color: transparent;
-        }
-
-        .m-action-btn:active {
-            transform: scale(0.96);
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GT Motors | KFZ-Werkstatt Berlin-Spandau</title>
+  <meta name="description" content="GT Motors in Berlin-Spandau (Altonaer Str. 95A). Verlässliche KFZ-Reparaturen, Wartung und Diagnostik. 5.0 Google-Bewertung. Direkter Kontakt & Terminanfrage.">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <style>
+    :root {
+      --canvas: #0E1014;
+      --surface: #171B22;
+      --surface-elevated: #1F242E;
+      --blueprint-bg: #F4F5F7;
+      --blueprint-ink: #11141B;
+      --blueprint-muted: #535C6E;
+      --blueprint-hairline: rgba(17, 20, 27, 0.12);
+      --ink: #F2F4F8;
+      --muted: #9AA4B4;
+      --hairline: rgba(242, 244, 248, 0.11);
+      --hairline-strong: rgba(242, 244, 248, 0.22);
+      --accent: #E86A24;
+      --accent-hover: #D45816;
+      --specular-glow: rgba(232, 106, 36, 0.26);
+      --font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
+      --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      --ease-tactile: cubic-bezier(0.16, 1, 0.3, 1);
+      --scroll-x: 0px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      color-scheme: dark;
+      scroll-behavior: smooth;
+      background-color: var(--canvas);
+    }
+
+    body {
+      background-color: var(--canvas);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+      padding-bottom: 80px;
+    }
+
+    @media (min-width: 769px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    /* TYPOGRAPHY */
+    h1, h2, h3, h4, .font-display {
+      font-family: var(--font-display);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      text-wrap: balance;
+    }
+
+    p {
+      text-wrap: pretty;
+      max-width: 68ch;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* CONTAINERS & UTILS */
+    .container {
+      width: 100%;
+      max-width: 1220px;
+      margin-inline: auto;
+      padding-inline: clamp(1.25rem, 3.5vw, 2.5rem);
+    }
+
+    /* STICKY NAVIGATION */
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(14, 16, 20, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--hairline);
+      height: 68px;
+    }
+
+    .nav-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #1F242E 0%, #171B22 100%);
+      border: 1px solid var(--hairline-strong);
+      display: grid;
+      place-items: center;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.03em;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-name small {
+      font-family: var(--font-body);
+      font-size: 0.68rem;
+      font-weight: 500;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .nav-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--surface-elevated);
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 0.55rem 1.1rem;
+      border-radius: 9999px;
+      border: 1px solid var(--hairline);
+      transition: border-color 180ms ease, background 180ms ease, transform 180ms var(--ease-tactile);
+      min-height: 44px;
+    }
+
+    .nav-pill-btn:hover {
+      border-color: var(--accent);
+      background: #252B37;
+    }
+
+    .nav-pill-btn:active {
+      transform: scale(0.98);
+    }
+
+    .nav-pill-btn--primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #0E1014;
+      font-weight: 700;
+    }
+
+    .nav-pill-btn--primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      color: #0E1014;
+    }
+
+    /* HERO DISCIPLINE: NO EMPTY 100vh VOID */
+    .hero-section {
+      position: relative;
+      padding-top: clamp(3rem, 5.5vw, 4.75rem);
+      padding-bottom: clamp(2.5rem, 4.5vw, 3.75rem);
+      overflow: hidden;
+    }
+
+    .arch-grid-bg {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image: 
+        linear-gradient(to right, rgba(242, 244, 248, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(242, 244, 248, 0.04) 1px, transparent 1px);
+      background-size: 40px 40px;
+      mask-image: radial-gradient(ellipse at center, black 35%, transparent 82%);
+      -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 82%);
+    }
+
+    .hero-container {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+
+    @media (min-width: 980px) {
+      .hero-container {
+        grid-template-columns: 1.15fr 0.85fr;
+        align-items: center;
+        gap: 3.5rem;
+      }
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      width: fit-content;
+      max-width: 100%;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      background: rgba(232, 106, 36, 0.12);
+      border: 1px solid rgba(232, 106, 36, 0.35);
+      color: #FFA46C;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      margin-bottom: 1.25rem;
+    }
+
+    .badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 8px var(--accent);
+      flex-shrink: 0;
+    }
+
+    .hero-title {
+      font-size: clamp(2.35rem, 5.2vw, 3.85rem);
+      line-height: 1.05;
+      color: var(--ink);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-description {
+      font-size: clamp(1rem, 1.2vw, 1.125rem);
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 2rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      padding: 0.85rem 1.6rem;
+      border-radius: 12px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: background 180ms ease, border-color 180ms ease, transform 180ms var(--ease-tactile), box-shadow 180ms ease;
+      min-height: 48px;
+      cursor: pointer;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0E1014;
+      border: 1px solid var(--accent);
+      box-shadow: 0 4px 20px var(--specular-glow);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      box-shadow: 0 6px 24px rgba(232, 106, 36, 0.4);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--hairline);
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-elevated);
+      border-color: var(--hairline-strong);
+    }
+
+    /* 3D DEPTH STACK (CENTERPIECE) */
+    .depth-stage {
+      perspective: 1200px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .depth-monolith {
+      width: 100%;
+      max-width: 440px;
+      transform-style: preserve-3d;
+      transition: transform 180ms var(--ease-tactile);
+      will-change: transform;
+      position: relative;
+    }
+
+    /* Layer 0: Base Frame */
+    .depth-card-base {
+      position: relative;
+      background: linear-gradient(145deg, #171B22 0%, #11141A 100%);
+      border: 1px solid var(--hairline);
+      border-radius: 24px;
+      padding: 1.75rem;
+      transform: translateZ(0);
+      box-shadow: 0 20px 50px -10px rgba(0, 0, 0, 0.65);
+      overflow: hidden;
+    }
+
+    .depth-specular {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      border-radius: 24px;
+      background: radial-gradient(circle 340px at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, 0.08), transparent 70%);
+      opacity: 0.8;
+    }
+
+    /* Layer 1: Elevated Telemetry Panel */
+    .depth-card-elevated {
+      background: rgba(31, 36, 46, 0.88);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid var(--hairline-strong);
+      border-radius: 18px;
+      padding: 1.5rem;
+      transform: translateZ(28px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+      margin-bottom: 1.25rem;
+    }
+
+    .rating-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 0.6rem;
+    }
+
+    .score-block {
+      display: flex;
+      align-items: baseline;
+      gap: 0.35rem;
+    }
+
+    .score-large {
+      font-family: var(--font-display);
+      font-size: 2.75rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    .score-max {
+      font-size: 1.15rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .stars-cluster {
+      display: flex;
+      gap: 4px;
+      color: #FFB340;
+    }
+
+    .telemetry-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--hairline);
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    .telemetry-val {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* Layer 2: Floating Status Chip */
+    .depth-chip-floating {
+      transform: translateZ(52px);
+      background: linear-gradient(135deg, rgba(232, 106, 36, 0.95), rgba(199, 81, 16, 0.95));
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #0E1014;
+      padding: 0.85rem 1.15rem;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      box-shadow: 0 10px 25px rgba(232, 106, 36, 0.35);
+    }
+
+    .depth-chip-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: #0E1014;
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .depth-chip-text {
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .depth-chip-text span {
+      display: block;
+      font-size: 0.72rem;
+      font-family: var(--font-body);
+      font-weight: 500;
+      opacity: 0.85;
+    }
+
+    /* KINETIC SCROLL STRIP */
+    .kinetic-strip-wrap {
+      border-top: 1px solid var(--hairline);
+      border-bottom: 1px solid var(--hairline);
+      background: #11141B;
+      padding: 1rem 0;
+      overflow: hidden;
+      white-space: nowrap;
+      position: relative;
+    }
+
+    .kinetic-strip-inner {
+      display: inline-flex;
+      gap: 3rem;
+      transform: translateX(var(--scroll-x));
+      will-change: transform;
+    }
+
+    .kinetic-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.25rem;
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+
+    .kinetic-bullet {
+      width: 5px;
+      height: 5px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+
+    /* NUMBERED SERVICES SHOWCASE (01-04) */
+    .section-editorial {
+      padding: clamp(3.5rem, 6vw, 5.5rem) 0;
+      position: relative;
+    }
+
+    .section-eyebrow {
+      font-family: var(--font-display);
+      font-size: 0.8125rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .section-heading {
+      font-size: clamp(1.85rem, 3.5vw, 2.65rem);
+      margin-bottom: 1rem;
+    }
+
+    .section-subhead {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 3rem;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid var(--hairline);
+    }
+
+    @media (min-width: 768px) {
+      .services-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .service-row-card {
+      border-bottom: 1px solid var(--hairline);
+      padding: 2.25rem 1.75rem;
+      transition: background 200ms ease, transform 200ms var(--ease-tactile);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 230px;
+    }
+
+    @media (min-width: 768px) {
+      .service-row-card:nth-child(odd) {
+        border-right: 1px solid var(--hairline);
+        padding-left: 0;
+      }
+      .service-row-card:nth-child(even) {
+        padding-right: 0;
+      }
+    }
+
+    .service-row-card:hover {
+      background: rgba(23, 27, 34, 0.4);
+    }
+
+    .service-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1.5rem;
+    }
+
+    .service-index {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--accent);
+      opacity: 0.85;
+    }
+
+    .service-icon-wrap {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      display: grid;
+      place-items: center;
+      color: var(--ink);
+    }
+
+    .service-title {
+      font-size: 1.35rem;
+      margin-bottom: 0.6rem;
+      color: var(--ink);
+    }
+
+    .service-desc {
+      font-size: 0.95rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    /* CONTRAST BLUEPRINT BAND (DAYLIGHT / ARCHITECTURAL ALTERNATION) */
+    .blueprint-band {
+      background: var(--blueprint-bg);
+      color: var(--blueprint-ink);
+      padding: clamp(3.5rem, 6.5vw, 5.5rem) 0;
+      position: relative;
+    }
+
+    .blueprint-band .arch-grid-bg {
+      background-image: 
+        linear-gradient(to right, rgba(17, 20, 27, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(17, 20, 27, 0.05) 1px, transparent 1px);
+    }
+
+    .blueprint-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .blueprint-title {
+      color: var(--blueprint-ink);
+      font-size: clamp(1.85rem, 3.5vw, 2.65rem);
+      margin-bottom: 1rem;
+    }
+
+    .blueprint-desc {
+      color: var(--blueprint-muted);
+      font-size: 1.05rem;
+      margin-bottom: 2.75rem;
+    }
+
+    .blueprint-bento {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 880px) {
+      .blueprint-bento {
+        grid-template-columns: 1fr 1fr 1.2fr;
+      }
+    }
+
+    .bento-card {
+      background: #FFFFFF;
+      border: 1px solid var(--blueprint-hairline);
+      border-radius: 16px;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 4px 16px rgba(17, 20, 27, 0.04);
+    }
+
+    .bento-card-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--blueprint-ink);
+      margin-bottom: 0.5rem;
+    }
+
+    .bento-card-text {
+      font-size: 0.925rem;
+      color: var(--blueprint-muted);
+      line-height: 1.55;
+    }
+
+    .bento-card--accent {
+      background: var(--accent);
+      color: #0E1014;
+      border: 1px solid var(--accent);
+      box-shadow: 0 8px 30px rgba(232, 106, 36, 0.25);
+    }
+
+    .bento-card--accent .bento-card-title {
+      color: #0E1014;
+      font-size: 1.35rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .bento-card--accent .bento-card-text {
+      color: rgba(14, 16, 20, 0.88);
+      font-weight: 500;
+      font-size: 0.95rem;
+      margin-bottom: 1.25rem;
+    }
+
+    /* LOCATION & DISPATCH CARD */
+    .dispatch-section {
+      padding: clamp(3.5rem, 6vw, 5.5rem) 0;
+    }
+
+    .dispatch-card {
+      background: linear-gradient(145deg, #171B22 0%, #11141A 100%);
+      border: 1px solid var(--hairline);
+      border-radius: 20px;
+      padding: clamp(1.75rem, 4vw, 3rem);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.25rem;
+    }
+
+    @media (min-width: 900px) {
+      .dispatch-card {
+        grid-template-columns: 1.2fr 1fr;
+        align-items: center;
+      }
+    }
+
+    .dispatch-meta-label {
+      font-family: var(--font-display);
+      font-size: 0.8125rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .dispatch-title {
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      margin-bottom: 1rem;
+    }
+
+    .address-box {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      margin-bottom: 1.5rem;
+      color: var(--ink);
+      font-size: 1.05rem;
+    }
+
+    .address-icon {
+      color: var(--accent);
+      margin-top: 4px;
+      flex-shrink: 0;
+    }
+
+    .dispatch-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .timing-notice-card {
+      background: var(--surface-elevated);
+      border: 1px solid var(--hairline-strong);
+      border-radius: 14px;
+      padding: 1.5rem;
+    }
+
+    .timing-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .timing-text {
+      color: var(--muted);
+      font-size: 0.925rem;
+      line-height: 1.55;
+      margin-bottom: 1.25rem;
+    }
+
+    /* FOOTER */
+    .site-footer {
+      border-top: 1px solid var(--hairline);
+      padding: 2.5rem 0 3rem;
+      background: #0E1014;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .footer-inner {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    .footer-disclaimer {
+      font-size: 0.8rem;
+      color: #6D7787;
+      max-width: 60ch;
+      line-height: 1.5;
+    }
+
+    /* MOBILE DOCKED BAR (<768px) */
+    .mobile-dock {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 99;
+      background: rgba(17, 20, 26, 0.94);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-top: 1px solid var(--hairline-strong);
+      padding: 0.65rem 1rem env(safe-area-inset-bottom, 0.65rem);
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    @media (min-width: 769px) {
+      .mobile-dock {
+        display: none;
+      }
+    }
+
+    .dock-btn {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      min-height: 44px;
+      border-radius: 10px;
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--surface-elevated);
+      border: 1px solid var(--hairline);
+    }
+
+    .dock-btn--call {
+      background: var(--accent);
+      color: #0E1014;
+      border-color: var(--accent);
+    }
+
+    /* ACCESSIBILITY & PREFERS-REDUCED-MOTION */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .kinetic-strip-inner {
+        transform: none !important;
+      }
+      .depth-monolith {
+        transform: none !important;
+      }
+    }
+  </style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #E86A24; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
 </head>
-<body class="blueprint-bg">
+<body>
 
-    <!-- Sticky Navigation -->
-    <header>
-        <a href="#" class="nav-brand">
-            <div class="nav-logo-box">GT</div>
-            <div class="nav-title">
-                GT Motors
-                <span>Bezirk Spandau</span>
-            </div>
-        </a>
-        <a href="tel:+4917648992919" class="nav-cta">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Jetzt anrufen
-        </a>
-    </header>
-
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="status-pill">
-                    <div class="status-dot"></div>
-                    Bezirk Spandau · Altonaer Str. 95A
-                </div>
-                <h1>Präzise KFZ-Reparatur & Service in <span>Bezirk Spandau</span></h1>
-                <p class="hero-desc">Meisterhafte Kfz-Werkstatt für professionelle Instandsetzung, präzise Diagnose und zuverlässigen Autoservice direkt in Berlin Spandau.</p>
-                <div class="hero-actions">
-                    <a href="tel:+4917648992919" class="btn-primary">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                        Jetzt anrufen
-                    </a>
-                    <a href="https://wa.me/4917648992919" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-                        Per WhatsApp schreiben
-                    </a>
-                </div>
-            </div>
-
-            <!-- 3D Depth Deck -->
-            <div class="stage-3d-wrapper">
-                <div class="stage-3d" id="stage3d">
-                    <div class="layer-base"></div>
-                    <div class="layer-mid">
-                        <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em;">Google Verified Rating</div>
-                        <div>
-                            <div style="display: flex; align-items: baseline; gap: 8px; margin-bottom: 8px;">
-                                <span style="font-size: 3rem; font-weight: 800; font-family: var(--font-mono); color: var(--ink);" id="ratingTicker">5.0</span>
-                                <span style="color: #fbbf24; font-size: 1.5rem;">★★★★★</span>
-                            </div>
-                            <p style="color: var(--muted); font-size: 0.95rem;">Basierend auf <span id="reviewTicker" style="color: var(--ink); font-weight: 700;">11</span> echten Kundenbewertungen auf Google Maps.</p>
-                        </div>
-                        <div style="padding-top: 16px; border-top: 1px solid var(--hairline); display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; font-family: var(--font-mono); color: var(--muted);">
-                            <span>STANDORT SPANDAU</span>
-                            <span style="color: var(--accent);">AKTIV</span>
-                        </div>
-                    </div>
-                    <div class="layer-top">
-                        <div style="width: 10px; height: 10px; background: var(--accent); border-radius: 50%;"></div>
-                        <span style="font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700;">GT MOTORS</span>
-                    </div>
-                    <div class="specular-sheen" id="sheen"></div>
-                </div>
-            </div>
+  <!-- STICKY NAVIGATION -->
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a href="#" class="brand-link" aria-label="GT Motors Startseite">
+        <div class="brand-mark">
+          <!-- Monogram/Engine precision SVG -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
         </div>
-    </section>
-
-    <!-- Scroll-Linked Kinetic Trust Strip -->
-    <div class="trust-strip">
-        <div class="trust-track" id="trustTrack">
-            <div class="trust-item"><span>//</span> Meisterhafte KFZ-Reparatur</div>
-            <div class="trust-item"><span>//</span> Altonaer Str. 95A, 13581 Spandau</div>
-            <div class="trust-item"><span>//</span> 5.0 Google Bewertung</div>
-            <div class="trust-item"><span>//</span> Transparente Diagnose</div>
-            <div class="trust-item"><span>//</span> Schnelle Terminvergabe</div>
-            <div class="trust-item"><span>//</span> Meisterhafte KFZ-Reparatur</div>
-            <div class="trust-item"><span>//</span> Altonaer Str. 95A, 13581 Spandau</div>
-            <div class="trust-item"><span>//</span> 5.0 Google Bewertung</div>
-            <div class="trust-item"><span>//</span> Transparente Diagnose</div>
-            <div class="trust-item"><span>//</span> Schnelle Terminvergabe</div>
+        <div class="brand-name">
+          <span>GT MOTORS</span>
+          <small>BERLIN-SPANDAU</small>
         </div>
+      </a>
+
+      <div class="nav-actions">
+        <a href="https://wa.me/4917648992919" class="nav-pill-btn" target="_blank" rel="noopener noreferrer" aria-label="Per WhatsApp kontaktieren">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          <span class="desktop-only">WhatsApp</span>
+        </a>
+        <a href="tel:+4917648992919" class="nav-pill-btn nav-pill-btn--primary" aria-label="Jetzt Werkstatt anrufen">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="tabular">0176 48992919</span>
+        </a>
+      </div>
     </div>
+  </header>
 
-    <!-- Asymmetric Editorial Numbered Showcase -->
-    <section class="showcase">
-        <div class="section-header">
-            <span class="section-tag">Kernkompetenzen</span>
-            <h2 class="section-title">Fachgerechter Service für Ihr Fahrzeug.</h2>
+  <!-- HERO SECTION WITH EDITORIAL 3D DEPTH STACK -->
+  <section class="hero-section">
+    <div class="arch-grid-bg"></div>
+    <div class="container hero-container">
+      
+      <!-- Left Column: Value Prop & Actions -->
+      <div class="hero-text-block">
+        <div class="badge-pill">
+          <span class="badge-dot"></span>
+          <span>Meisterliche KFZ-Instandsetzung · Berlin-Spandau</span>
         </div>
-        <div class="showcase-grid">
-            <div class="showcase-card">
-                <span class="showcase-card-num">01 / DIAGNOSE & REPARATUR</span>
-                <h3>Präzise Fehlerdiagnose</h3>
-                <p>Modernste Prüftechnik und fundiertes Handwerkerwissen zur schnellen und exakten Identifikation von Defekten an Motor und Elektronik.</p>
-            </div>
-            <div class="showcase-card">
-                <span class="showcase-card-num">02 / MOTOR & MECHANIK</span>
-                <h3>Motoreninstandsetzung</h3>
-                <p>Fachmännische Reparaturen und Wartungsarbeiten an mechanischen Komponenten mit kompromisslosem Anspruch an Qualität.</p>
-            </div>
-            <div class="showcase-card">
-                <span class="showcase-card-num">03 / WARTUNG & SERVICE</span>
-                <h3>Inspektion & Pflege</h3>
-                <p>Regelmäßige Wartungsarbeiten nach Herstellervorgaben zur Erhaltung von Werterhalt, Betriebssicherheit und Langlebigkeit.</p>
-            </div>
-            <div class="showcase-card">
-                <span class="showcase-card-num">04 / FAHRWERK & BREMSEN</span>
-                <h3>Sicherheitsprüfung</h3>
-                <p>Fachgerechter Service rund um Bremsanlagen, Fahrwerk und Reifen für Ihre maximale Sicherheit im Straßenverkehr.</p>
-            </div>
-        </div>
-    </section>
+        
+        <h1 class="hero-title">
+          Präzises Handwerk für Ihr Fahrzeug in Berlin-Spandau.
+        </h1>
+        
+        <p class="hero-description">
+          Verlässliche Fehlerdiagnose, sorgfältige Wartung und lösungsorientierte Reparaturen. Bei GT Motors in der Altonaer Straße sprechen Sie direkt mit Fachleuten – ohne Zwischenstationen, transparent und lösungsorientiert.
+        </p>
 
-    <!-- Dramatic Full-Contrast Dark Showcase Band -->
-    <section class="obsidian-band">
-        <div class="obsidian-container">
+        <div class="hero-actions">
+          <a href="tel:+4917648992919" class="btn btn-primary" aria-label="Jetzt direkt anrufen">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>Jetzt anrufen</span>
+          </a>
+          <a href="https://wa.me/4917648992919" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" aria-label="Anfrage per WhatsApp senden">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            <span>WhatsApp schreiben</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column: 3D Isometric Telemetry Deck -->
+      <div class="depth-stage">
+        <div class="depth-monolith" id="monolith3d">
+          
+          <!-- Layer 0: Card Base with Specular Spotlight -->
+          <div class="depth-card-base">
+            <div class="depth-specular"></div>
+            
+            <!-- Layer 1: Elevated Proof Block (translateZ: 28px) -->
+            <div class="depth-card-elevated">
+              <div class="rating-header">
+                <div class="score-block">
+                  <span class="score-large tabular" id="ticker-rating">5.0</span>
+                  <span class="score-max">/ 5</span>
+                </div>
+                <div class="stars-cluster" aria-label="5 von 5 Sternen">
+                  <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+              </div>
+              
+              <div class="telemetry-row">
+                <span>Google-Bewertungen</span>
+                <span class="telemetry-val tabular"><span id="ticker-reviews">11</span> Rezensionen</span>
+              </div>
+              <div class="telemetry-row">
+                <span>Standort</span>
+                <span class="telemetry-val">Altonaer Str. 95A, Spandau</span>
+              </div>
+            </div>
+
+            <!-- Layer 2: Floating Status Chip (translateZ: 52px) -->
+            <div class="depth-chip-floating">
+              <div class="depth-chip-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </div>
+              <div class="depth-chip-text">
+                5,0 / 5 Sterne Kundenzufriedenheit
+                <span>100% positive Google-Rückmeldungen</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SCROLL-LINKED KINETIC RIBBON -->
+  <div class="kinetic-strip-wrap" aria-hidden="true">
+    <div class="kinetic-strip-inner" id="kineticStrip">
+      <div class="kinetic-item">KFZ-REPARATUREN <span class="kinetic-bullet"></span></div>
+      <div class="kinetic-item">INSPEKTION & WARTUNG <span class="kinetic-bullet"></span></div>
+      <div class="kinetic-item">FEHLERDIAGNOSE <span class="kinetic-bullet"></span></div>
+      <div class="kinetic-item">BREMSEN & FAHRWERK <span class="kinetic-bullet"></span></div>
+      <div class="kinetic-item">BERLIN-SPANDAU <span class="kinetic-bullet"></span></div>
+      <div class="kinetic-item">ALTONAER STRASSE 95A <span class="kinetic-bullet"></span></div>
+      <div class="kinetic-item">KFZ-REPARATUREN <span class="kinetic-bullet"></span></div>
+      <div class="kinetic-item">INSPEKTION & WARTUNG <span class="kinetic-bullet"></span></div>
+      <div class="kinetic-item">FEHLERDIAGNOSE <span class="kinetic-bullet"></span></div>
+      <div class="kinetic-item">BREMSEN & FAHRWERK <span class="kinetic-bullet"></span></div>
+      <div class="kinetic-item">BERLIN-SPANDAU <span class="kinetic-bullet"></span></div>
+      <div class="kinetic-item">ALTONAER STRASSE 95A <span class="kinetic-bullet"></span></div>
+    </div>
+  </div>
+
+  <!-- NUMBERED EDITORIAL SHOWCASE (01–04) -->
+  <section class="section-editorial">
+    <div class="container">
+      <div class="section-eyebrow">Werkstattleistungen</div>
+      <h2 class="section-heading">Fundiertes Kfz-Handwerk ohne Kompromisse.</h2>
+      <p class="section-subhead">
+        Jedes Fahrzeug erhält bei GT Motors eine präzise Begutachtung. Wir arbeiten systematisch und lösungsorientiert.
+      </p>
+
+      <div class="services-grid">
+        
+        <!-- 01 -->
+        <article class="service-row-card">
+          <div class="service-top">
+            <span class="service-index tabular">01</span>
+            <div class="service-icon-wrap">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+          </div>
+          <div>
+            <h3 class="service-title">Inspektion & regelmäßige Wartung</h3>
+            <p class="service-desc">
+              Sorgfältiger Ölwechsel, Filterwechsel, Flüssigkeitskontrollen und Sichtprüfungen nach aktuellen Vorgaben zur Werterhaltung Ihres Autos.
+            </p>
+          </div>
+        </article>
+
+        <!-- 02 -->
+        <article class="service-row-card">
+          <div class="service-top">
+            <span class="service-index tabular">02</span>
+            <div class="service-icon-wrap">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="m4.93 4.93 4.24 4.24"/>
+                <path d="m14.83 9.17 4.24-4.24"/>
+                <path d="m14.83 14.83 4.24 4.24"/>
+                <path d="m9.17 14.83-4.24 4.24"/>
+                <circle cx="12" cy="12" r="4"/>
+              </svg>
+            </div>
+          </div>
+          <div>
+            <h3 class="service-title">Bremsen- & Fahrwerksservice</h3>
+            <p class="service-desc">
+              Austausch von Bremsbelägen und Bremsscheiben, Prüfung von Stoßdämpfern, Querlenkern und Spurstangen für ein stabiles und sicheres Fahrverhalten.
+            </p>
+          </div>
+        </article>
+
+        <!-- 03 -->
+        <article class="service-row-card">
+          <div class="service-top">
+            <span class="service-index tabular">03</span>
+            <div class="service-icon-wrap">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+          </div>
+          <div>
+            <h3 class="service-title">Elektronik- & Systemdiagnose</h3>
+            <p class="service-desc">
+              Gezielte Fehlercode-Auslese bei Warnleuchten und Motorproblemen. Präzise Ursachenfindung vor Beginn kostenintensiver Reparaturen.
+            </p>
+          </div>
+        </article>
+
+        <!-- 04 -->
+        <article class="service-row-card">
+          <div class="service-top">
+            <span class="service-index tabular">04</span>
+            <div class="service-icon-wrap">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+          </div>
+          <div>
+            <h3 class="service-title">Mechanische Instandsetzung</h3>
+            <p class="service-desc">
+              Austausch von Verschleißteilen wie Kupplung, Auspuffanlage, Anlasser oder Lichtmaschine. Zuverlässig und handwerklich einwandfrei umgesetzt.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DAYLIGHT BLUEPRINT BAND -->
+  <section class="blueprint-band">
+    <div class="arch-grid-bg"></div>
+    <div class="container blueprint-content">
+      <h2 class="blueprint-title">Verlässlichkeit vor Ort in Berlin-Spandau.</h2>
+      <p class="blueprint-desc">
+        Warum Autobesitzer auf die direkte Werkstatt-Kommunikation bei GT Motors vertrauen.
+      </p>
+
+      <div class="blueprint-bento">
+        
+        <div class="bento-card">
+          <div>
+            <h3 class="bento-card-title">Direkter Fachkontakt</h3>
+            <p class="bento-card-text">
+              Keine Callcenter-Warteschleifen. Ihr Anliegen landet direkt in der Werkstatt bei den Mechanikern, die an Ihrem Fahrzeug arbeiten.
+            </p>
+          </div>
+          <div style="margin-top: 1.5rem; font-family: var(--font-display); font-size: 0.85rem; font-weight: 700; color: var(--blueprint-ink);">
+            KLARE ABSPRACHEN
+          </div>
+        </div>
+
+        <div class="bento-card">
+          <div>
+            <h3 class="bento-card-title">Transparente Befundung</h3>
+            <p class="bento-card-text">
+              Vor Arbeitsbeginn besprechen wir die notwendigen Schritte verständlich und nachvollziehbar mit Ihnen. Keine verdeckten Zusatzarbeiten.
+            </p>
+          </div>
+          <div style="margin-top: 1.5rem; font-family: var(--font-display); font-size: 0.85rem; font-weight: 700; color: var(--blueprint-ink);">
+            EHRLICHE BERATUNG
+          </div>
+        </div>
+
+        <!-- Signal Orange Accent Bento Card -->
+        <div class="bento-card bento-card--accent">
+          <div>
+            <h3 class="bento-card-title">5,0 Sterne auf Google</h3>
+            <p class="bento-card-text">
+              11 von 11 verifizierten Kundenstimmen vergeben die Bestnote für handwerkliche Präzision, Schnelligkeit und faire Zusammenarbeit in Spandau.
+            </p>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=GT%20Motors&query_place_id=ChIJ0QhWKgBXqEcRMXh7NBAv0f0" target="_blank" rel="noopener noreferrer" class="btn" style="background: #0E1014; color: #FFFFFF; border-color: #0E1014; width: fit-content; padding: 0.65rem 1.15rem; font-size: 0.85rem;">
+            <span>Bewertungen einsehen</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+              <line x1="10" y1="14" x2="21" y2="3"/>
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DISPATCH & LOCATION SECTION -->
+  <section class="dispatch-section">
+    <div class="container">
+      <div class="dispatch-card">
+        
+        <div>
+          <div class="dispatch-meta-label">Standort & Erreichbarkeit</div>
+          <h2 class="dispatch-title">GT Motors in der Altonaer Straße.</h2>
+          
+          <div class="address-box">
+            <svg class="address-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
             <div>
-                <span class="section-tag">Warum GT Motors</span>
-                <h2 class="section-title" style="margin-bottom: 24px;">Kompromisslose Zuverlässigkeit in Spandau.</h2>
-                <p style="color: var(--muted); line-height: 1.6; font-size: 1.05rem; margin-bottom: 32px;">Als etablierte KFZ-Werkstatt in Bezirk Spandau stehen wir für ehrliche Beratung, transparente Abläufe und handwerkliche Präzision bei jedem Auftrag.</p>
-                <a href="tel:+4917648992919" class="btn-primary">
-                    Direkt anrufen
-                </a>
+              <strong>GT Motors</strong><br>
+              Altonaer Str. 95A<br>
+              13581 Berlin-Spandau
             </div>
-            <div class="obsidian-card-grid">
-                <div class="obsidian-tile highlight">
-                    <div class="obsidian-tile-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-                    </div>
-                    <h4>100% Transparenz</h4>
-                    <p>Klare Absprachen vor jeder Reparatur. Keine versteckten Kosten, volle Kostenkontrolle.</p>
-                </div>
-                <div class="obsidian-tile">
-                    <div class="obsidian-tile-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                    </div>
-                    <h4>5.0 Google Rating</h4>
-                    <p>Von unseren Kunden in Spandau mit Bestnoten für Qualität und Service bewertet.</p>
-                </div>
-                <div class="obsidian-tile">
-                    <div class="obsidian-tile-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                    </div>
-                    <h4>Schnelle Abwicklung</h4>
-                    <p>Effiziente Arbeitsweise und zügige Terminvergabe für minimale Standzeiten.</p>
-                </div>
-                <div class="obsidian-tile">
-                    <div class="obsidian-tile-icon">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                    </div>
-                    <h4>Zentral in Spandau</h4>
-                    <p>Bequem erreichbar in der Altonaer Str. 95A, 13581 Berlin Spandau.</p>
-                </div>
-            </div>
+          </div>
+
+          <div class="dispatch-actions">
+            <a href="tel:+4917648992919" class="btn btn-primary" aria-label="Werkstatt telefonisch kontaktieren">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>+49 176 48992919</span>
+            </a>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=GT%20Motors&query_place_id=ChIJ0QhWKgBXqEcRMXh7NBAv0f0" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" aria-label="Route in Google Maps planen">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="3 11 22 2 13 21 11 13 3 11"/>
+              </svg>
+              <span>Route auf Google Maps</span>
+            </a>
+          </div>
         </div>
-    </section>
 
-    <!-- Contact & Map Section -->
-    <section class="contact-section">
-        <div class="section-header">
-            <span class="section-tag">Standort & Kontakt</span>
-            <h2 class="section-title">Besuchen Sie uns in Spandau.</h2>
+        <div class="timing-notice-card">
+          <div class="timing-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent);">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+            <span>Aktuelle Öffnungszeiten & Route</span>
+          </div>
+          <p class="timing-text">
+            Um Verzögerungen zu vermeiden und eine sofortige Begutachtung zu gewährleisten, bitten wir um kurze telefonische Ankündigung oder Terminabstimmung via WhatsApp.
+          </p>
+          <a href="https://www.google.com/maps/search/?api=1&query=GT%20Motors&query_place_id=ChIJ0QhWKgBXqEcRMXh7NBAv0f0" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width: 100%; font-size: 0.88rem;">
+            <span>Öffnungszeiten auf Google Maps prüfen</span>
+          </a>
         </div>
-        <div class="contact-grid">
-            <div class="contact-card">
-                <div class="contact-info-group">
-                    <div class="contact-row">
-                        <div class="contact-icon-box">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                        </div>
-                        <div>
-                            <div class="contact-label">Anschrift</div>
-                            <div class="contact-value">Altonaer Str. 95A<br>13581 Bezirk Spandau, Germany</div>
-                        </div>
-                    </div>
-                    <div class="contact-row">
-                        <div class="contact-icon-box">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                        </div>
-                        <div>
-                            <div class="contact-label">Telefon</div>
-                            <a href="tel:+4917648992919" class="contact-value">+49 176 48992919</a>
-                        </div>
-                    </div>
-                    <div class="contact-row">
-                        <div class="contact-icon-box">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-                        </div>
-                        <div>
-                            <div class="contact-label">WhatsApp / Mobil</div>
-                            <a href="https://wa.me/4917648992919" target="_blank" rel="noopener noreferrer" class="contact-value">Direkt per WhatsApp schreiben</a>
-                        </div>
-                    </div>
-                </div>
-                <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-                    <a href="tel:+4917648992919" class="btn-primary" style="flex: 1;">Jetzt anrufen</a>
-                    <a href="https://wa.me/4917648992919" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="flex: 1;">WhatsApp</a>
-                </div>
-            </div>
 
-            <div class="map-card">
-                <div>
-                    <span class="section-tag">Navigation & Routenplanung</span>
-                    <h3 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 12px; letter-spacing: -0.02em;">Google Maps Route</h3>
-                    <p style="color: var(--muted); font-size: 0.95rem; line-height: 1.5; margin-bottom: 24px;">Planen Sie Ihre direkte Anfahrt zu GT Motors in der Altonaer Str. 95A in Bezirk Spandau mit wenigen Klicks.</p>
-                </div>
-                <div style="background: var(--canvas); border: 1px solid var(--hairline); border-radius: 16px; padding: 24px; display: flex; align-items: center; justify-content: space-between;">
-                    <div>
-                        <div style="font-weight: 700; margin-bottom: 4px;">GT Motors Spandau</div>
-                        <div style="font-size: 0.85rem; color: var(--muted); font-family: var(--font-mono);">5.0 ★ (11 Rezensionen)</div>
-                    </div>
-                    <a href="https://www.google.com/maps/search/?api=1&query=GT%20Motors&query_place_id=ChIJ0QhWKgBXqEcRMXh7NBAv0f0" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding: 12px 20px; font-size: 0.9rem;">
-                        Route starten
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer Notice -->
-    <footer>
-        <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.<br>&copy; GT Motors, Bezirk Spandau. Alle Rechte vorbehalten.</p>
-    </footer>
-
-    <!-- Mobile Bottom Action Bar -->
-    <div class="mobile-bottom-bar">
-        <a href="tel:+4917648992919" class="m-action-btn primary">Anrufen</a>
-        <a href="https://wa.me/4917648992919" target="_blank" rel="noopener noreferrer" class="m-action-btn">WhatsApp</a>
-        <a href="https://www.google.com/maps/search/?api=1&query=GT%20Motors&query_place_id=ChIJ0QhWKgBXqEcRMXh7NBAv0f0" target="_blank" rel="noopener noreferrer" class="m-action-btn">Route</a>
+      </div>
     </div>
+  </section>
 
-    <!-- Inline Interaction Script -->
-    <script>
-        // 3D Tilt & Specular Sheen Effect
-        const stage = document.getElementById('stage3d');
-        const sheen = document.getElementById('sheen');
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div style="font-family: var(--font-display); font-weight: 700; color: var(--ink); margin-bottom: 0.25rem;">
+          GT Motors · Berlin-Spandau
+        </div>
+        <p class="footer-disclaimer">
+          Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum &amp; Datenschutz werden bei Live-Schaltung ergänzt.
+        </p>
+      </div>
+      <div style="font-size: 0.8rem; color: #6D7787;">
+        © 2025 GT Motors. Alle Rechte vorbehalten.
+      </div>
+    </div>
+  </footer>
 
-        if (stage && sheen) {
-            window.addEventListener('mousemove', (e) => {
-                const rect = stage.getBoundingClientRect();
-                const x = e.clientX - rect.left;
-                const y = e.clientY - rect.top;
-                
-                if (x >= -100 && x <= rect.width + 100 && y >= -100 && y <= rect.height + 100) {
-                    const centerX = rect.width / 2;
-                    const centerY = rect.height / 2;
-                    const rotateX = ((y - centerY) / centerY) * -6;
-                    const rotateY = ((x - centerX) / centerX) * 6;
+  <!-- MOBILE DOCKED ACTION BAR (<= 768px) -->
+  <nav class="mobile-dock" aria-label="Schnellzugriff Kontakte">
+    <a href="tel:+4917648992919" class="dock-btn dock-btn--call" aria-label="Direkt telefonieren">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span>Anrufen</span>
+    </a>
+    <a href="https://wa.me/4917648992919" class="dock-btn" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Nachricht verfassen">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="https://www.google.com/maps/search/?api=1&query=GT%20Motors&query_place_id=ChIJ0QhWKgBXqEcRMXh7NBAv0f0" class="dock-btn" target="_blank" rel="noopener noreferrer" aria-label="Navigieren auf Google Maps">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="3 11 22 2 13 21 11 13 3 11"/>
+      </svg>
+      <span>Route</span>
+    </a>
+  </nav>
 
-                    stage.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
-                    sheen.style.setProperty('--mx', `${x}px`);
-                    sheen.style.setProperty('--my', `${y}px`);
-                }
-            });
+  <!-- SCRIPT: CSS 3D TILT, KINETIC SCROLL & NUMBER TICKER -->
+  <script>
+    (function() {
+      'use strict';
+      
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-            window.addEventListener('mouseleave', () => {
-                stage.style.transform = `rotateX(0deg) rotateY(0deg)`;
-            });
-        }
-
-        // Animated Number Ticker for Rating & Reviews
-        function animateValue(id, start, end, duration, decimals = 0) {
-            const obj = document.getElementById(id);
-            if (!obj) return;
-            let startTimestamp = null;
-            const step = (timestamp) => {
-                if (!startTimestamp) startTimestamp = timestamp;
-                const progress = Math.min((timestamp - startTimestamp) / duration, 1);
-                let current = progress * (end - start) + start;
-                obj.innerHTML = decimals > 0 ? current.toFixed(decimals) : Math.floor(current);
-                if (progress < 1) {
-                    window.requestAnimationFrame(step);
-                } else {
-                    obj.innerHTML = decimals > 0 ? end.toFixed(decimals) : end;
-                }
-            };
-            window.requestAnimationFrame(step);
-        }
-
-        // Trigger Tickers on Load
-        window.addEventListener('load', () => {
-            setTimeout(() => {
-                animateValue('ratingTicker', 4.0, 5.0, 1200, 1);
-                animateValue('reviewTicker', 0, 11, 1200, 0);
-            }, 300);
+      // 1. CSS 3D Monolith Tilt & Specular Light
+      const monolith = document.getElementById('monolith3d');
+      if (monolith && !prefersReducedMotion) {
+        const stage = monolith.parentElement;
+        
+        stage.addEventListener('mousemove', (e) => {
+          const rect = stage.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          
+          const centerX = rect.width / 2;
+          const centerY = rect.height / 2;
+          
+          // Max ±6 degrees tilt
+          const rotX = ((y - centerY) / centerY) * -5.5;
+          const rotY = ((x - centerX) / centerX) * 5.5;
+          
+          monolith.style.transform = `rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg)`;
+          monolith.style.setProperty('--mx', `${x.toFixed(1)}px`);
+          monolith.style.setProperty('--my', `${y.toFixed(1)}px`);
         });
-    </script>
+
+        stage.addEventListener('mouseleave', () => {
+          monolith.style.transform = 'rotateX(0deg) rotateY(0deg)';
+          monolith.style.setProperty('--mx', '50%');
+          monolith.style.setProperty('--my', '50%');
+        });
+      }
+
+      // 2. Throttled Scroll-Linked Kinetic Ribbon
+      const strip = document.getElementById('kineticStrip');
+      if (strip && !prefersReducedMotion) {
+        let ticking = false;
+        window.addEventListener('scroll', () => {
+          if (!ticking) {
+            window.requestAnimationFrame(() => {
+              const scrolled = window.pageYOffset || document.documentElement.scrollTop;
+              const offset = - (scrolled * 0.35) % 400;
+              document.documentElement.style.setProperty('--scroll-x', `${offset.toFixed(1)}px`);
+              ticking = false;
+            });
+            ticking = true;
+          }
+        }, { passive: true });
+      }
+
+      // 3. Smooth Number Ticker for Rating (5.0) & Reviews (11)
+      const ratingEl = document.getElementById('ticker-rating');
+      const reviewsEl = document.getElementById('ticker-reviews');
+      
+      if (ratingEl && reviewsEl) {
+        let animated = false;
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting && !animated) {
+              animated = true;
+              
+              if (prefersReducedMotion) {
+                ratingEl.textContent = '5.0';
+                reviewsEl.textContent = '11';
+                return;
+              }
+
+              // Animate rating 0.0 -> 5.0
+              const duration = 1200;
+              const start = performance.now();
+              
+              function step(now) {
+                const elapsed = now - start;
+                const progress = Math.min(elapsed / duration, 1);
+                const ease = 1 - Math.pow(1 - progress, 3);
+                
+                const curRating = (ease * 5.0).toFixed(1);
+                const curReviews = Math.floor(ease * 11);
+                
+                ratingEl.textContent = curRating;
+                reviewsEl.textContent = curReviews;
+                
+                if (progress < 1) {
+                  requestAnimationFrame(step);
+                } else {
+                  ratingEl.textContent = '5.0';
+                  reviewsEl.textContent = '11';
+                }
+              }
+              requestAnimationFrame(step);
+            }
+          });
+        }, { threshold: 0.3 });
+
+        observer.observe(ratingEl);
+      }
+    })();
+  </script>
 </body>
 </html>
