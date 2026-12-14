@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peter Sprenger | Fahrzeugpflege & Autowäsche in Berlin-Reinickendorf</title>
+  <meta name="description" content="Peter Sprenger – Professionelle Autowäsche und Fahrzeugpflege in Berlin-Bezirk Reinickendorf. Gründliche Reinigung, Pflege und Werterhalt für Ihr Automobil.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FDFBF7;
+      --card-bg: #FFFFFF;
+      --text: #26161A;
+      --text-muted: #5C4B50;
+      --burgundy: #7A2334;
+      --burgundy-dark: #5C1926;
+      --burgundy-light: #F6EBEE;
+      --accent-gold: #C28B38;
+      --border: #EFE8E1;
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-sm: 0 4px 12px rgba(38, 22, 26, 0.04);
+      --shadow-md: 0 12px 30px rgba(38, 22, 26, 0.08);
+      --font-title: 'Fraunces', serif;
+      --font-body: 'Outfit', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      padding-bottom: 80px; /* Raum für mobile Sticky-Bar */
+      -webkit-font-smoothing: antialiased;
+    }
+
+    @media (min-width: 769px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      background: var(--card-bg);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: var(--font-title);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--burgundy);
+      letter-spacing: -0.02em;
+    }
+
+    .brand-subtitle {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+
+    .header-contact-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--burgundy-light);
+      color: var(--burgundy);
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(122, 35, 52, 0.2);
+      transition: all 0.2s ease;
+    }
+
+    .header-contact-btn:hover {
+      background-color: var(--burgundy);
+      color: #FFFFFF;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      padding: 40px 0 50px;
+    }
+
+    @media (min-width: 900px) {
+      .hero-section {
+        padding: 64px 0 72px;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 56px;
+      }
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--burgundy-light);
+      color: var(--burgundy);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 99px;
+      margin-bottom: 20px;
+    }
+
+    .hero-title {
+      font-family: var(--font-title);
+      font-size: clamp(2.1rem, 4vw, 3.2rem);
+      line-height: 1.15;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.03em;
+      margin-bottom: 20px;
+    }
+
+    .hero-title span {
+      color: var(--burgundy);
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    .hero-lead {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      max-width: 540px;
+      font-weight: 300;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 13px 24px;
+      border-radius: var(--radius-sm);
+      transition: all 0.2s ease;
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .btn-primary {
+      background-color: var(--burgundy);
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(122, 35, 52, 0.25);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--burgundy-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background-color: #FFFFFF;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background-color: #F8F5F0;
+      border-color: #DDD4CA;
+    }
+
+    /* Hero Summary Card */
+    .hero-card {
+      background: var(--card-bg);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--burgundy), #A33A4E);
+      border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    }
+
+    .rating-badge {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+
+    .rating-score {
+      font-family: var(--font-title);
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1;
+    }
+
+    .rating-stars {
+      display: flex;
+      gap: 3px;
+      color: var(--accent-gold);
+    }
+
+    .rating-meta {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .hero-card-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .hero-card-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      font-size: 0.95rem;
+    }
+
+    .hero-card-icon {
+      flex-shrink: 0;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--burgundy-light);
+      color: var(--burgundy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+
+    .hero-card-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .hero-card-value {
+      color: var(--text);
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    /* Section Styles */
+    .section {
+      padding: 60px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 48px;
+    }
+
+    .section-tag {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--burgundy);
+      font-weight: 600;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-title {
+      font-family: var(--font-title);
+      font-size: clamp(1.8rem, 3vw, 2.5rem);
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    .section-subtitle {
+      font-size: 1rem;
+      color: var(--text-muted);
+      margin-top: 12px;
+      font-weight: 300;
+    }
+
+    /* Editorial List Prestations */
+    .editorial-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .editorial-item {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 30px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    @media (min-width: 768px) {
+      .editorial-item {
+        grid-template-columns: 80px 1fr 1fr;
+        align-items: center;
+        gap: 24px;
+        padding: 32px 40px;
+      }
+    }
+
+    .editorial-item:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(122, 35, 52, 0.25);
+    }
+
+    .editorial-number {
+      font-family: var(--font-title);
+      font-size: 2.2rem;
+      font-weight: 600;
+      color: var(--burgundy);
+      opacity: 0.85;
+      line-height: 1;
+    }
+
+    .editorial-title {
+      font-family: var(--font-title);
+      font-size: 1.4rem;
+      color: var(--text);
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    .editorial-desc {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.55;
+    }
+
+    /* Info Cards 2 Columns */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    @media (min-width: 800px) {
+      .info-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .info-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .info-card-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .info-card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-sm);
+      background: var(--burgundy-light);
+      color: var(--burgundy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .info-card-title {
+      font-family: var(--font-title);
+      font-size: 1.35rem;
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .info-card-text {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+      line-height: 1.6;
+    }
+
+    .info-highlight-box {
+      background: #FAF7F2;
+      border: 1px dashed var(--border);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+      margin-bottom: 24px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .info-highlight-box strong {
+      color: var(--text);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    /* Callout Banner */
+    .callout-banner {
+      background: linear-gradient(135deg, var(--burgundy) 0%, #4E1420 100%);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 44px 32px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .callout-title {
+      font-family: var(--font-title);
+      font-size: clamp(1.6rem, 2.8vw, 2.2rem);
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+
+    .callout-text {
+      max-width: 580px;
+      margin: 0 auto 28px;
+      font-size: 1.05rem;
+      opacity: 0.9;
+      font-weight: 300;
+    }
+
+    .callout-banner .btn-secondary {
+      background: #FFFFFF;
+      color: var(--burgundy);
+      border: none;
+      font-weight: 600;
+    }
+
+    .callout-banner .btn-secondary:hover {
+      background: var(--burgundy-light);
+    }
+
+    /* Footer */
+    footer {
+      background: #F4EFEA;
+      border-top: 1px solid var(--border);
+      padding: 40px 0 30px;
+      margin-top: 60px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .footer-content {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      align-items: center;
+      text-align: center;
+    }
+
+    .preview-note {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 18px;
+      max-width: 600px;
+      font-size: 0.8rem;
+      line-height: 1.5;
+    }
+
+    /* Mobile Sticky Action Bar */
+    .mobile-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #FFFFFF;
+      border-top: 1px solid var(--border);
+      padding: 10px 16px;
+      display: flex;
+      gap: 12px;
+      z-index: 50;
+      box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    @media (min-width: 769px) {
+      .mobile-bar {
+        display: none;
+      }
+    }
+
+    .mobile-bar .btn {
+      flex: 1;
+      padding: 12px 14px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-name">Peter Sprenger</span>
+        <span class="brand-subtitle">Fahrzeugpflege · Reinickendorf</span>
+      </div>
+      <a href="tel:+493049918007" class="header-contact-btn" aria-label="Telefonisch anfragen">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+        <span>030 49918007</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          
+          <!-- Hero Links (Text & CTA) -->
+          <div>
+            <div class="hero-tag">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              Qualitätshandwerk in Berlin
+            </div>
+            <h1 class="hero-title">
+              Sorgfältige Autowäsche & Werterhalt <span>für Ihr Fahrzeug.</span>
+            </h1>
+            <p class="hero-lead">
+              Willkommen bei Peter Sprenger in Berlin-Reinickendorf. Wir sorgen für gründliche Sauberkeit, zuverlässige Pflege und ein rundum gepflegtes Erscheinungsbild Ihres Automobils.
+            </p>
+            <div class="hero-actions">
+              <a href="tel:+493049918007" class="btn btn-primary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                Jetzt anrufen
+              </a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Peter%20Sprenger&query_place_id=ChIJC8sE_TJSqEcRFbCpQEIUyFU" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+                Route & Öffnungszeiten
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Rechts (Elegante Übersichtskarte mit Google-Rating) -->
+          <div class="hero-card">
+            <div class="rating-badge">
+              <div class="rating-score">4,0</div>
+              <div>
+                <div class="rating-stars" aria-label="4 von 5 Sternen">
+                  <!-- 4 volle Sterne, 1 leerer Stern -->
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+                <div class="rating-meta">41 echte Bewertungen auf Google Maps</div>
+              </div>
+            </div>
+
+            <ul class="hero-card-list">
+              <li class="hero-card-item">
+                <div class="hero-card-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div>
+                  <span class="hero-card-label">Standort</span>
+                  <p class="hero-card-value">Residenzstraße 69, 13409 Berlin</p>
+                </div>
+              </li>
+              <li class="hero-card-item">
+                <div class="hero-card-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div>
+                  <span class="hero-card-label">Telefonische Auskunft</span>
+                  <p class="hero-card-value">+49 30 49918007</p>
+                </div>
+              </li>
+              <li class="hero-card-item">
+                <div class="hero-card-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+                </div>
+                <div>
+                  <span class="hero-card-label">Spezialisierung</span>
+                  <p class="hero-card-value">Fahrzeugwäsche & Außenreinigung</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section: Editorial Numbered List -->
+    <section class="section" style="background-color: #F8F4EE; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Leistungsspektrum</span>
+          <h2 class="section-title">Gründliche Pflege im Detail</h2>
+          <p class="section-subtitle">
+            Wir widmen uns der Sauberkeit Ihres Autos mit System, Erfahrung und handwerklichem Anspruch.
+          </p>
+        </div>
+
+        <div class="editorial-list">
+          <!-- 01 -->
+          <article class="editorial-item">
+            <span class="editorial-number">01</span>
+            <h3 class="editorial-title">Gründliche Außenwäsche</h3>
+            <p class="editorial-desc">
+              Schonende Beseitigung von Straßenschmutz, Bremsstaub und Umweltablagerungen. Für frischen Glanz und saubere Lackoberflächen auf Berliner Straßen.
+            </p>
+          </article>
+
+          <!-- 02 -->
+          <article class="editorial-item">
+            <span class="editorial-number">02</span>
+            <h3 class="editorial-title">Felgen- & Radkastenpflege</h3>
+            <p class="editorial-desc">
+              Gezielte Behandlung hartnäckiger Verschmutzungen an Rädern und Fahrwerksbereichen, damit Ihr Fahrzeug auch im Detail stets einen gepflegten Eindruck hinterlässt.
+            </p>
+          </article>
+
+          <!-- 03 -->
+          <article class="editorial-item">
+            <span class="editorial-number">03</span>
+            <h3 class="editorial-title">Lackpflege & Werterhalt</h3>
+            <p class="editorial-desc">
+              Regelmäßige Reinigung schützt die Karosserie vor aggressiven Umwelteinflüssen und erhält den optischen sowie wirtschaftlichen Wert Ihres Fahrzeugs nachhaltig.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Praktische Infos & Kontakt (2 Kolonnen) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Anfahrt & Kontakt</span>
+          <h2 class="section-title">Direkt vor Ort in Reinickendorf</h2>
+          <p class="section-subtitle">
+            Sie finden unseren Betrieb zentral gelegen in der Residenzstraße. Kommen Sie gerne vorbei oder rufen Sie uns bei Fragen direkt an.
+          </p>
+        </div>
+
+        <div class="info-grid">
+          
+          <!-- Karte 1: Adresse & Anreise -->
+          <div class="info-card">
+            <div>
+              <div class="info-card-header">
+                <div class="info-card-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <h3 class="info-card-title">Standort & Navigation</h3>
+              </div>
+              <p class="info-card-text">
+                Bequem erreichbar im Bezirk Reinickendorf, unweit wichtiger Hauptverkehrsachsen für Autofahrer aus ganz Berlin.
+              </p>
+              
+              <div class="info-highlight-box">
+                <strong>Peter Sprenger</strong>
+                Residenzstraße 69<br>
+                13409 Berlin-Bezirk Reinickendorf<br>
+                Deutschland
+              </div>
+            </div>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Peter%20Sprenger&query_place_id=ChIJC8sE_TJSqEcRFbCpQEIUyFU" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width: 100%;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+              Route auf Google Maps planen
+            </a>
+          </div>
+
+          <!-- Karte 2: Öffnungszeiten & Kontakt -->
+          <div class="info-card">
+            <div>
+              <div class="info-card-header">
+                <div class="info-card-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                </div>
+                <h3 class="info-card-title">Öffnungszeiten & Kontakt</h3>
+              </div>
+              <p class="info-card-text">
+                Um stets die tagesaktuellen Betriebs- und Öffnungszeiten einzusehen, nutzen Sie bitte den hinterlegten Google Maps Eintrag.
+              </p>
+
+              <div class="info-highlight-box">
+                <strong>Telefonischer Kontakt</strong>
+                Sie erreichen uns unter: <a href="tel:+493049918007" style="color: var(--burgundy); font-weight: 600;">+49 30 49918007</a><br>
+                <small style="color: var(--text-muted); display: block; margin-top: 4px;">Bitte beachten Sie, dass Anfragen per SMS oder WhatsApp derzeit nicht möglich sind.</small>
+              </div>
+            </div>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Peter%20Sprenger&query_place_id=ChIJC8sE_TJSqEcRFbCpQEIUyFU" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width: 100%;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              Aktuelle Öffnungszeiten auf Google prüfen
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Callout Banner -->
+        <div class="callout-banner">
+          <h3 class="callout-title">Haben Sie Fragen vor Ihrer Anfahrt?</h3>
+          <p class="callout-text">
+            Rufen Sie uns gerne direkt an. Wir stehen Ihnen während unserer Geschäftszeiten persönlich zur Verfügung.
+          </p>
+          <a href="tel:+493049918007" class="btn btn-secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            030 49918007 wählen
+          </a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <div class="brand">
+        <span class="brand-name" style="font-size: 1.15rem;">Peter Sprenger</span>
+        <span class="brand-subtitle">Residenzstraße 69 · 13409 Berlin</span>
+      </div>
+
+      <div class="preview-note">
+        <strong>Hinweis:</strong> Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen.
+      </div>
+
+      <p>&copy; <span id="year"></span> Peter Sprenger. Alle Rechte vorbehalten.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Action Bar -->
+  <div class="mobile-bar" aria-label="Schnellzugriff">
+    <a href="tel:+493049918007" class="btn btn-primary">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+      Anrufen
+    </a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Peter%20Sprenger&query_place_id=ChIJC8sE_TJSqEcRFbCpQEIUyFU" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+      Route & Maps
+    </a>
+  </div>
+
+  <script>
+    // Aktuelles Jahr automatisch im Footer setzen
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
