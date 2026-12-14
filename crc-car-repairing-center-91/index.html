@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de" class="scroll-smooth">
+<html lang="de" class="no-js">
 <head>
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
@@ -11,22 +11,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CRC Car Repairing Center | KFZ-Werkstatt in Berlin-Reinickendorf</title>
-    <meta name="description" content="Professionelle KFZ-Werkstatt & Service in Berlin-Reinickendorf. CRC Car Repairing Center bietet präzise Diagnostik und zuverlässige Reparaturen. Jetzt anrufen!">
+    <meta name="description" content="Professionelle KFZ-Werkstatt und Service in Berlin-Reinickendorf. Präzise Diagnostik, fachgerechte Reparaturen und direkter Kundenservice.">
     <link rel="stylesheet" href="../fonts/fonts.css">
     <style>
         :root {
             --bg-light: #F4F6F9;
             --surface-light: #E8ECF2;
             --bg-dark: #121620;
-            --surface-dark: #19202D;
-            --ink-light: #131822;
-            --ink-dark: #F2F4F8;
+            --surface-dark: #1A202C;
+            --ink-light: #F2F4F8;
+            --ink-dark: #131822;
             --muted-light: #4E586B;
             --muted-dark: #A0ABC0;
             --accent: #28559A;
-            --accent-hover: #1E427A;
-            --border-light: rgba(40, 85, 154, 0.15);
-            --border-dark: rgba(255, 255, 255, 0.1);
+            --accent-hover: #1D3F75;
+            --border-light: rgba(19, 24, 34, 0.12);
+            --border-dark: rgba(244, 245, 248, 0.28);
+            --font-heading: "Space Grotesk", system-ui, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            --radius: 12px;
+            --transition: cubic-bezier(0.16, 1, 0.3, 1);
         }
 
         *, *::before, *::after {
@@ -35,28 +39,21 @@
             padding: 0;
         }
 
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
         body {
-            font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+            font-family: var(--font-body);
             background-color: var(--bg-light);
-            color: var(--ink-light);
+            color: var(--ink-dark);
             line-height: 1.6;
             overflow-x: hidden;
-            padding-bottom: 72px; /* Space for mobile action bar */
+            padding-bottom: env(safe-area-inset-bottom);
         }
 
-        @media (min-width: 769px) {
-            body {
-                padding-bottom: 0;
-            }
-        }
-
-        h1, h2, h3, h4, h5, h6 {
-            font-family: 'Space Grotesk', system-ui, sans-serif;
-            font-weight: 700;
-            letter-spacing: -0.03em;
-        }
-
-        /* Reading progress bar */
+        /* Reading Progress Bar */
         .progress-bar {
             position: fixed;
             top: 0;
@@ -68,241 +65,297 @@
             transition: width 0.1s linear;
         }
 
-        /* Navbar */
-        .navbar {
+        /* Navigation */
+        .site-header {
             position: sticky;
             top: 0;
+            left: 0;
+            width: 100%;
             background-color: rgba(244, 246, 249, 0.95);
             backdrop-filter: blur(12px);
             border-bottom: 1px solid var(--border-light);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1rem 2rem;
             z-index: 900;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.875rem 2rem;
         }
 
-        .nav-brand {
-            display: flex;
+        .brand-logo {
+            display: inline-flex;
             align-items: center;
             gap: 0.75rem;
             text-decoration: none;
-            color: var(--ink-light);
-            font-family: 'Space Grotesk', system-ui, sans-serif;
+            color: var(--ink-dark);
+            font-family: var(--font-heading);
             font-weight: 700;
-            font-size: 1.1rem;
+            font-size: 1.125rem;
+            letter-spacing: -0.03em;
         }
 
-        .nav-brand svg {
-            width: 32px;
-            height: 32px;
-            color: var(--accent);
-        }
-
-        .btn-primary {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.55rem;
+        .brand-monogram {
+            width: 36px;
+            height: 36px;
             background-color: var(--accent);
-            color: #FFFFFF;
-            padding: 0.75rem 1.5rem;
+            color: #fff;
             border-radius: 8px;
-            font-weight: 650;
-            text-decoration: none;
-            transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.1s cubic-bezier(0.16, 1, 0.3, 1);
-            box-shadow: 0 4px 12px rgba(40, 85, 154, 0.2);
-            min-height: 44px;
-            min-width: 44px;
-            font-size: 0.95rem;
-        }
-
-        .btn-primary:hover {
-            background-color: var(--accent-hover);
-        }
-
-        .btn-primary:active {
-            transform: scale(0.98);
-        }
-
-        .btn-secondary {
-            display: inline-flex;
+            display: flex;
             align-items: center;
             justify-content: center;
-            gap: 0.55rem;
-            background-color: transparent;
-            color: var(--ink-light);
-            border: 1px solid var(--border-light);
-            padding: 0.75rem 1.5rem;
-            border-radius: 8px;
-            font-weight: 600;
-            text-decoration: none;
-            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-            min-height: 44px;
-            min-width: 44px;
-            font-size: 0.95rem;
+            font-size: 0.875rem;
+            font-weight: 700;
+            letter-spacing: -0.05em;
         }
 
-        .btn-secondary:hover {
-            background-color: var(--surface-light);
-            border-color: var(--accent);
+        .nav-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: var(--accent);
+            color: #fff;
+            padding: 0.625rem 1.25rem;
+            border-radius: var(--radius);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: background-color 0.2s var(--transition), transform 0.2s var(--transition);
+        }
+
+        .nav-cta:hover {
+            background-color: var(--accent-hover);
+            transform: scale(1.02);
+        }
+
+        .nav-cta:active {
+            transform: scale(0.98);
         }
 
         /* Hero Section */
         .hero {
-            padding: 5rem 1.5rem 6rem;
-            max-width: 1300px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 4rem;
-            align-items: center;
-        }
-
-        @media (min-width: 992px) {
-            .hero {
-                grid-template-columns: 1.1fr 0.9fr;
-                padding: 6rem 2rem 8rem;
-            }
-        }
-
-        .hero-content {
+            position: relative;
+            padding: 5rem 2rem 6rem;
+            background-color: var(--bg-light);
             display: flex;
             flex-direction: column;
-            align-items: flex-start;
-            gap: 1.5rem;
+            align-items: center;
+            text-align: center;
         }
 
-        .badge-trust {
+        .hero-badge {
             display: inline-flex;
             width: fit-content;
             max-width: 100%;
             align-items: center;
             gap: 0.5rem;
             background-color: var(--surface-light);
-            color: var(--accent);
-            padding: 0.4rem 0.9rem;
+            color: var(--muted-light);
+            padding: 0.5rem 1rem;
             border-radius: 50px;
-            font-size: 0.85rem;
+            font-size: 0.875rem;
             font-weight: 600;
+            margin-bottom: 1.5rem;
             border: 1px solid var(--border-light);
         }
 
         .hero h1 {
-            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-family: var(--font-heading);
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            font-weight: 700;
             line-height: 1.1;
-            color: var(--ink-light);
+            letter-spacing: -0.03em;
+            color: var(--ink-dark);
+            max-width: 24ch;
+            margin-bottom: 1.25rem;
         }
 
         .hero p {
-            font-size: clamp(1.05rem, 2vw, 1.2rem);
+            font-size: clamp(1rem, 1.5vw, 1.2rem);
             color: var(--muted-light);
-            max-width: 62ch;
+            max-width: 58ch;
+            margin-bottom: 2.5rem;
         }
 
         .hero-actions {
             display: flex;
             flex-wrap: wrap;
             gap: 1rem;
-            margin-top: 0.5rem;
+            justify-content: center;
+            margin-bottom: 3.5rem;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.625rem;
+            background-color: var(--accent);
+            color: #fff;
+            padding: 0.875rem 1.75rem;
+            border-radius: var(--radius);
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s var(--transition);
+            box-shadow: 0 10px 25px -5px rgba(40, 85, 154, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.625rem;
+            background-color: var(--surface-light);
+            color: var(--ink-dark);
+            padding: 0.875rem 1.75rem;
+            border-radius: var(--radius);
+            font-weight: 600;
+            text-decoration: none;
+            border: 1px solid var(--border-light);
+            transition: all 0.2s var(--transition);
+        }
+
+        .btn-secondary:hover {
+            background-color: #dde3ed;
+            transform: translateY(-2px);
         }
 
         /* Hero 3D Monolith Card */
-        .hero-card-container {
-            perspective: 1400px;
+        .hero-dock {
             width: 100%;
-            display: flex;
-            justify-content: center;
-            overflow: visible;
+            max-width: 680px;
+            perspective: 1400px;
+            margin: 0 auto;
         }
 
         .hero-card {
             background-color: var(--surface-light);
             border: 1px solid var(--border-light);
             border-radius: 20px;
-            padding: 2rem;
-            width: 100%;
-            max-width: 480px;
+            padding: 2.5rem;
+            text-align: left;
+            position: relative;
             transform-style: preserve-3d;
             transform: rotateY(-10deg) rotateX(6deg);
-            transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+            transition: transform 0.5s var(--transition), box-shadow 0.5s var(--transition);
             box-shadow: 0 25px 50px -12px rgba(19, 24, 34, 0.15);
-            position: relative;
             overflow: visible;
         }
 
         .hero-card:hover {
             transform: rotateY(0deg) rotateX(0deg);
+            box-shadow: 0 30px 60px -15px rgba(19, 24, 34, 0.25);
         }
 
-        .rating-row {
+        .floating-badge {
+            position: absolute;
+            top: -18px;
+            right: 24px;
+            background-color: var(--accent);
+            color: #fff;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            transform: translateZ(48px);
+            box-shadow: 0 8px 20px rgba(40, 85, 154, 0.4);
+            letter-spacing: -0.01em;
+        }
+
+        .trade-visual-slot {
+            width: 100%;
+            height: 120px;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(40, 85, 154, 0.05);
+            border-radius: 12px;
+            border: 1px dashed rgba(40, 85, 154, 0.2);
+            color: var(--accent);
+        }
+
+        .card-rating-row {
             display: flex;
             align-items: center;
             gap: 0.75rem;
-            margin: 1.5rem 0 1rem;
-            padding-bottom: 1rem;
-            border-bottom: 1px solid var(--border-light);
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--ink-dark);
         }
 
         .stars {
-            color: #D97706;
+            color: #F59E0B;
+            letter-spacing: 2px;
+        }
+
+        .card-address-row {
             display: flex;
-            gap: 0.2rem;
-        }
-
-        .rating-text {
-            font-weight: 700;
-            font-size: 1.1rem;
-        }
-
-        .rating-sub {
-            color: var(--muted-light);
-            font-size: 0.9rem;
-        }
-
-        .address-box {
-            background-color: var(--bg-light);
-            padding: 1rem;
-            border-radius: 12px;
-            border: 1px solid var(--border-light);
-            display: flex;
-            flex-direction: column;
-            gap: 0.75rem;
-            margin-top: 1rem;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 1rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid var(--border-light);
+            margin-top: 1.25rem;
         }
 
         .address-text {
             font-size: 0.95rem;
-            color: var(--ink-light);
-            font-weight: 500;
+            color: var(--muted-light);
+            line-height: 1.5;
         }
 
-        .card-actions {
+        .address-text strong {
+            color: var(--ink-dark);
+            display: block;
+            margin-bottom: 0.15rem;
+            font-family: var(--font-heading);
+            font-size: 1.05rem;
+        }
+
+        .card-btn-group {
             display: flex;
-            gap: 0.75rem;
+            gap: 0.5rem;
         }
 
-        .card-actions .btn-secondary, .card-actions .btn-primary {
-            flex: 1;
-            padding: 0.6rem 1rem;
-            font-size: 0.9rem;
+        .icon-btn {
+            background: #fff;
+            border: 1px solid var(--border-light);
+            color: var(--ink-dark);
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s var(--transition);
+            text-decoration: none;
         }
 
-        /* Toast notification */
+        .icon-btn:hover {
+            background-color: var(--accent);
+            color: #fff;
+            border-color: var(--accent);
+        }
+
+        /* Toast Notification */
         .toast {
             position: fixed;
-            bottom: 90px;
+            bottom: 2rem;
             left: 50%;
             transform: translateX(-50%) translateY(100px);
-            background-color: var(--ink-light);
-            color: #FFFFFF;
+            background-color: var(--ink-dark);
+            color: #fff;
             padding: 0.75rem 1.5rem;
-            border-radius: 8px;
-            font-weight: 600;
+            border-radius: var(--radius);
             font-size: 0.9rem;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-            z-index: 2000;
+            font-weight: 500;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.3s var(--transition);
+            z-index: 1100;
             pointer-events: none;
         }
 
@@ -310,67 +363,88 @@
             transform: translateX(-50%) translateY(0);
         }
 
-        @media (min-width: 769px) {
-            .toast {
-                bottom: 30px;
-            }
-        }
-
         /* Kinetic Typography Band */
         .kinetic-band {
-            background-color: var(--bg-dark);
-            color: var(--ink-dark);
+            background-color: var(--ink-dark);
+            color: #fff;
             padding: 1.5rem 0;
             overflow: hidden;
             white-space: nowrap;
-            border-top: 1px solid var(--border-dark);
-            border-bottom: 1px solid var(--border-dark);
+            display: flex;
+            align-items: center;
+            position: relative;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
         }
 
         .kinetic-track {
-            display: inline-block;
-            animation: scrollText 25s linear infinite;
-            font-family: 'Space Grotesk', system-ui, sans-serif;
-            font-size: 2rem;
+            display: inline-flex;
+            gap: 2rem;
+            animation: scrollMarquee 25s linear infinite;
+            will-change: transform;
+        }
+
+        .kinetic-item {
+            font-family: var(--font-heading);
+            font-size: 1.75rem;
             font-weight: 700;
             text-transform: uppercase;
+            letter-spacing: -0.03em;
+            display: inline-flex;
+            align-items: center;
+            gap: 2rem;
         }
 
-        .kinetic-track span {
-            margin-right: 2rem;
-            display: inline-block;
+        .kinetic-item span.solid {
+            color: #fff;
         }
 
-        .kinetic-track span.outline {
+        .kinetic-item span.outline {
             color: transparent;
-            -webkit-text-stroke: 1px var(--muted-dark);
+            -webkit-text-stroke: 1.5px rgba(244, 245, 248, 0.4);
         }
 
-        @keyframes scrollText {
+        @keyframes scrollMarquee {
             0% { transform: translateX(0); }
             100% { transform: translateX(-50%); }
         }
 
-        /* Deep Dark Section (Services) */
-        .section-dark {
+        /* Dark Architectural Section (Services) */
+        .services-section {
             background-color: var(--bg-dark);
-            color: var(--ink-dark);
-            padding: 6rem 1.5rem;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
+            color: var(--ink-light);
+            padding: 6rem 2rem;
+            position: relative;
         }
 
         .section-header {
-            margin-bottom: 4rem;
-            max-width: 700px;
+            max-width: 800px;
+            margin: 0 auto 4rem;
+            text-align: center;
+        }
+
+        .section-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: var(--surface-dark);
+            color: var(--muted-dark);
+            padding: 0.4rem 0.875rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            border: 1px solid var(--border-dark);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
         }
 
         .section-header h2 {
-            font-size: clamp(2rem, 4vw, 3rem);
-            color: #F4F2ED;
+            font-family: var(--font-heading);
+            font-size: clamp(2rem, 4vw, 3.25rem);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            color: #F4F5F8;
             margin-bottom: 1rem;
         }
 
@@ -379,22 +453,13 @@
             font-size: 1.1rem;
         }
 
+        /* Numbered Service Rows (01-04) */
         .services-grid {
+            max-width: 1100px;
+            margin: 0 auto;
             display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
-        }
-
-        @media (min-width: 768px) {
-            .services-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (min-width: 1024px) {
-            .services-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
         }
 
         .service-card {
@@ -402,63 +467,69 @@
             border: 1px solid var(--border-dark);
             border-radius: 16px;
             padding: 2.5rem 2rem;
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s;
             position: relative;
+            transition: transform 0.3s var(--transition), border-color 0.3s var(--transition);
         }
 
         .service-card:hover {
-            transform: translateY(-5px);
-            border-color: var(--accent);
+            transform: translateY(-4px);
+            border-color: rgba(244, 245, 248, 0.6);
         }
 
         .service-number {
-            font-family: 'Space Grotesk', system-ui, sans-serif;
+            font-family: var(--font-heading);
             font-size: 0.9rem;
             font-weight: 700;
             color: var(--accent);
-            background: rgba(40, 85, 154, 0.15);
-            padding: 0.3rem 0.7rem;
-            border-radius: 6px;
-            width: fit-content;
+            margin-bottom: 1rem;
+            display: block;
+            letter-spacing: 0.05em;
         }
 
         .service-card h3 {
-            font-size: 1.4rem;
-            color: #F4F2ED;
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #F4F5F8;
+            margin-bottom: 0.75rem;
+            letter-spacing: -0.02em;
         }
 
         .service-card p {
             color: var(--muted-dark);
             font-size: 0.95rem;
-            line-height: 1.6;
+            line-height: 1.5;
         }
 
-        /* Light Section (Info & FAQ) */
-        .section-light {
+        /* Info & FAQ Section */
+        .info-section {
             background-color: var(--bg-light);
-            color: var(--ink-light);
-            padding: 6rem 1.5rem;
+            color: var(--ink-dark);
+            padding: 6rem 2rem;
         }
 
         .info-grid {
+            max-width: 1100px;
+            margin: 0 auto;
             display: grid;
-            grid-template-columns: 1fr;
+            grid-template-columns: 1fr 1fr;
             gap: 4rem;
+            align-items: center;
         }
 
-        @media (min-width: 992px) {
+        @media (max-width: 900px) {
             .info-grid {
-                grid-template-columns: 1fr 1fr;
-                align-items: center;
+                grid-template-columns: 1fr;
+                gap: 3rem;
             }
         }
 
         .info-content h2 {
+            font-family: var(--font-heading);
             font-size: clamp(2rem, 3.5vw, 2.75rem);
-            margin-bottom: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            margin-bottom: 1.25rem;
         }
 
         .info-content p {
@@ -467,7 +538,7 @@
             margin-bottom: 2rem;
         }
 
-        .faq-accordion {
+        .faq-list {
             display: flex;
             flex-direction: column;
             gap: 1rem;
@@ -476,188 +547,137 @@
         .faq-item {
             background-color: var(--surface-light);
             border: 1px solid var(--border-light);
-            border-radius: 12px;
-            overflow: hidden;
-            transition: border-color 0.2s;
+            border-radius: var(--radius);
+            padding: 1.5rem;
         }
 
-        .faq-item:hover {
-            border-color: var(--accent);
-        }
-
-        .faq-question {
-            width: 100%;
-            background: none;
-            border: none;
-            padding: 1.25rem 1.5rem;
-            text-align: left;
-            font-family: 'Space Grotesk', system-ui, sans-serif;
+        .faq-item h3 {
+            font-family: var(--font-heading);
+            font-size: 1.05rem;
             font-weight: 600;
-            font-size: 1.05rem;
-            color: var(--ink-light);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            cursor: pointer;
-        }
-
-        .faq-question svg {
-            width: 20px;
-            height: 20px;
-            transition: transform 0.3s;
-            color: var(--accent);
-            flex-shrink: 0;
-        }
-
-        .faq-item.active .faq-question svg {
-            transform: rotate(180deg);
-        }
-
-        .faq-answer {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-            padding: 0 1.5rem;
-            color: var(--muted-light);
-            font-size: 0.95rem;
-        }
-
-        .faq-item.active .faq-answer {
-            max-height: 200px;
-            padding-bottom: 1.25rem;
-        }
-
-        /* Footer */
-        .footer {
-            background-color: var(--bg-dark);
+            margin-bottom: 0.5rem;
             color: var(--ink-dark);
-            padding: 5rem 1.5rem 3rem;
-            border-top: 1px solid var(--border-dark);
         }
 
-        .footer-content {
-            max-width: 1200px;
+        .faq-item p {
+            color: var(--muted-light);
+            font-size: 0.925rem;
+            margin: 0;
+        }
+
+        /* High-Contrast Closing Footer Band */
+        .footer-band {
+            background-color: var(--bg-dark);
+            color: #F4F5F8;
+            padding: 6rem 2rem 4rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .footer-container {
+            max-width: 800px;
             margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 3rem;
-            padding-bottom: 3rem;
-            border-bottom: 1px solid var(--border-dark);
         }
 
-        @media (min-width: 768px) {
-            .footer-content {
-                grid-template-columns: 2fr 1fr;
-            }
+        .footer-band h2 {
+            font-family: var(--font-heading);
+            font-size: clamp(2.25rem, 4vw, 3.5rem);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            color: #F4F5F8;
+            margin-bottom: 1.25rem;
         }
 
-        .footer h2 {
-            font-size: clamp(1.75rem, 3vw, 2.5rem);
-            color: #F4F2ED;
-            margin-bottom: 1rem;
-        }
-
-        .footer p {
+        .footer-band p {
             color: var(--muted-dark);
-            font-size: 1.05rem;
-            margin-bottom: 2rem;
-            max-width: 50ch;
+            font-size: 1.125rem;
+            max-width: 52ch;
+            margin: 0 auto 2.5rem;
         }
 
         .footer-actions {
             display: flex;
             flex-wrap: wrap;
             gap: 1rem;
+            justify-content: center;
+            margin-bottom: 4rem;
         }
 
-        .footer-info {
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
+        /* Explicit Dark Section Button Contrast Fix */
+        .footer-band .btn-primary {
+            background-color: #3B75D7;
+            color: #F4F5F8 !important;
+            border: 1px solid rgba(244, 245, 248, 0.4);
         }
 
-        .footer-info h4 {
-            color: #F4F2ED;
-            font-size: 1.1rem;
+        .footer-band .btn-primary:hover {
+            background-color: #4A85E8;
         }
 
-        .footer-info p {
-            color: var(--muted-dark);
-            font-size: 0.95rem;
-            margin-bottom: 0;
+        .footer-band .btn-secondary {
+            background-color: var(--surface-dark);
+            color: #F4F5F8 !important;
+            border: 1px solid rgba(244, 245, 248, 0.38) !important;
         }
 
-        .footer-bottom {
-            max-width: 1200px;
-            margin: 3rem auto 0;
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-            text-align: center;
-            color: var(--muted-dark);
+        .footer-band .btn-secondary:hover {
+            background-color: rgba(255,255,255,0.1);
+        }
+
+        .footer-legal {
+            border-top: 1px solid rgba(244, 245, 248, 0.15);
+            padding-top: 2rem;
             font-size: 0.85rem;
+            color: var(--muted-dark);
+            max-width: 60ch;
+            margin: 0 auto;
+            line-height: 1.5;
         }
 
-        @media (min-width: 768px) {
-            .footer-bottom {
-                flex-direction: row;
-                justify-content: space-between;
-                text-align: left;
-            }
-        }
-
-        /* Mobile Action Bar */
-        .mobile-action-bar {
+        /* Mobile Bottom Action Bar */
+        .mobile-bottom-bar {
+            display: none;
             position: fixed;
             bottom: 0;
             left: 0;
-            right: 0;
-            background-color: rgba(244, 246, 249, 0.95);
-            backdrop-filter: blur(12px);
-            border-top: 1px solid var(--border-light);
+            width: 100%;
+            background-color: rgba(18, 22, 32, 0.95);
+            backdrop-filter: blur(10px);
+            border-top: 1px solid rgba(244, 245, 248, 0.2);
             padding: 0.75rem 1rem;
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 0.5rem;
             z-index: 950;
-        }
-
-        @media (min-width: 769px) {
-            .mobile-action-bar {
-                display: none;
-            }
+            justify-content: space-around;
+            gap: 0.5rem;
         }
 
         .mobile-action-btn {
-            display: flex;
-            flex-direction: column;
+            flex: 1;
+            min-height: 46px;
+            display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 0.2rem;
-            background-color: var(--surface-light);
-            border: 1px solid var(--border-light);
-            color: var(--ink-light);
-            padding: 0.5rem;
-            border-radius: 8px;
-            font-size: 0.75rem;
+            gap: 0.5rem;
+            background-color: var(--surface-dark);
+            color: #F4F5F8;
+            border: 1px solid rgba(244, 245, 248, 0.3);
+            border-radius: 10px;
             font-weight: 600;
+            font-size: 0.875rem;
             text-decoration: none;
-            min-height: 44px;
-        }
-
-        .mobile-action-btn svg {
-            width: 18px;
-            height: 18px;
-            color: var(--accent);
         }
 
         .mobile-action-btn.primary {
             background-color: var(--accent);
-            color: #FFFFFF;
+            border-color: transparent;
         }
 
-        .mobile-action-btn.primary svg {
-            color: #FFFFFF;
+        @media (max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 76px;
+            }
         }
     </style>
 
@@ -799,45 +819,41 @@
 </head>
 <body>
 
-    <!-- Reading Progress Bar -->
     <div class="progress-bar" id="progressBar"></div>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <a href="#" class="nav-brand">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
-            </svg>
-            CRC Car Repairing Center
+    <header class="site-header">
+        <a href="#" class="brand-logo">
+            <div class="brand-monogram">CRC</div>
+            <span>CRC Car Repairing Center</span>
         </a>
-        <a href="tel:+491723013728" class="btn-primary">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-            Jetzt anrufen
+        <a href="tel:+491723013728" class="nav-cta">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span>Jetzt anrufen</span>
         </a>
-    </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <header class="hero">
-        <div class="hero-content">
-            <div class="badge-trust">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                KFZ-Werkstatt in Berlin-Reinickendorf
-            </div>
-            <h1>Präzise Fahrzeugtechnik & professioneller Service</h1>
-            <p>Willkommen im CRC Car Repairing Center in Berlin-Reinickendorf. Wir bieten Ihnen fachgerechte Diagnostik, transparente Reparaturen und zuverlässige Instandhaltung für Ihr Fahrzeug.</p>
-            <div class="hero-actions">
-                <a href="tel:+491723013728" class="btn-primary">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                    Telefonisch anfragen
-                </a>
-                <a href="https://wa.me/491723013728" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-                    Per WhatsApp schreiben
-                </a>
-            </div>
+    <section class="hero">
+        <div class="hero-badge">
+            <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg>
+            <span>KFZ-Werkstatt & Service • Berlin-Reinickendorf</span>
+        </div>
+        <h1>Präzise KFZ-Reparaturen & Fachkompetenz</h1>
+        <p>Willkommen bei CRC Car Repairing Center in Berlin-Reinickendorf. Wir bieten Ihnen zuverlässige Diagnostik, fachgerechte Instandhaltung und transparente Betreuung für Ihr Fahrzeug.</p>
+        
+        <div class="hero-actions">
+            <a href="tel:+491723013728" class="btn-primary">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <span>Direkt anrufen</span>
+            </a>
+            <a href="https://wa.me/491723013728" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                <span>Per WhatsApp schreiben</span>
+            </a>
         </div>
 
-        <div class="hero-card-container">
+        <div class="hero-dock">
             <div class="hero-card">
+                <div class="floating-badge">Top-Bewertet (5.0 ★)</div>
                 <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="KFZ-Werkstatt &amp; Service">
     <div class="tv10-svg-wrap">
       <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
@@ -861,160 +877,155 @@
       <span class="tv10-sub">Diagnose · Wartung · Reparatur</span>
     </div>
   </div>
-                <div class="rating-row">
-                    <div class="stars">
-                        ★★★★★
-                    </div>
-                    <div>
-                        <div class="rating-text">5.0 von 5 Sternen</div>
-                        <div class="rating-sub">Basierend auf 10 Google-Bewertungen</div>
-                    </div>
+                
+                <div class="card-rating-row">
+                    <span class="stars">★★★★★</span>
+                    <span>5.0 / 5.0 (10 Google-Bewertungen)</span>
                 </div>
-                <div class="address-box">
-                    <div class="address-text" id="addressText">Granatenstraße 17, 13409 Berlin-Reinickendorf</div>
-                    <div class="card-actions">
-                        <button class="btn-secondary" onclick="copyAddress()">Adresse kopieren</button>
-                        <a href="https://www.google.com/maps/search/?api=1&query=CRC%20Car%20Repairing%20Center&query_place_id=ChIJMaPINThTqEcRoClvMbwhaSE" target="_blank" rel="noopener noreferrer" class="btn-primary">Route starten</a>
+
+                <div class="card-address-row">
+                    <div class="address-text">
+                        <strong>CRC Car Repairing Center</strong>
+                        Granatenstraße 17<br>
+                        13409 Berlin-Reinickendorf
+                    </div>
+                    <div class="card-btn-group">
+                        <button class="icon-btn" id="copyAddressBtn" title="Adresse kopieren">
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        </button>
+                        <a href="https://www.google.com/maps/search/?api=1&query=CRC%20Car%20Repairing%20Center&query_place_id=ChIJMaPINThTqEcRoClvMbwhaSE" target="_blank" rel="noopener noreferrer" class="icon-btn" title="Route auf Google Maps öffnen">
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        </a>
                     </div>
                 </div>
             </div>
         </div>
-    </header>
+    </section>
 
-    <!-- Kinetic Typography Band -->
     <div class="kinetic-band">
         <div class="kinetic-track">
-            <span>Fahrzeugtechnik</span>
-            <span class="outline">Präzision</span>
-            <span>Diagnostik</span>
-            <span class="outline">Reparatur</span>
-            <span>Service</span>
-            <span class="outline">Berlin-Reinickendorf</span>
-            <span>Fahrzeugtechnik</span>
-            <span class="outline">Präzision</span>
-            <span>Diagnostik</span>
-            <span class="outline">Reparatur</span>
-            <span>Service</span>
-            <span class="outline">Berlin-Reinickendorf</span>
+            <div class="kinetic-item">
+                <span class="solid">Fachgerechte Reparatur</span>
+                <span class="outline">•</span>
+                <span class="solid">Präzise Diagnostik</span>
+                <span class="outline">•</span>
+                <span class="solid">Zuverlässiger Service</span>
+                <span class="outline">•</span>
+                <span class="solid">Berlin-Reinickendorf</span>
+                <span class="outline">•</span>
+            </div>
+            <div class="kinetic-item">
+                <span class="solid">Fachgerechte Reparatur</span>
+                <span class="outline">•</span>
+                <span class="solid">Präzise Diagnostik</span>
+                <span class="outline">•</span>
+                <span class="solid">Zuverlässiger Service</span>
+                <span class="outline">•</span>
+                <span class="solid">Berlin-Reinickendorf</span>
+                <span class="outline">•</span>
+            </div>
         </div>
     </div>
 
-    <!-- Services Section (Deep Dark) -->
-    <section class="section-dark">
-        <div class="container">
-            <div class="section-header">
-                <h2>Unsere Fachleistungen im Überblick</h2>
-                <p>Fachmännische Ausführung und modernste Technik für Ihr Auto direkt in Berlin-Reinickendorf.</p>
+    <section class="services-section">
+        <div class="section-header">
+            <div class="section-tag">Unsere Leistungen</div>
+            <h2>Fachkompetenz für Ihr Fahrzeug</h2>
+            <p>Wir bieten Ihnen strukturierte Abläufe, moderne Technik und fundiertes Fachwissen direkt in Berlin-Reinickendorf.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <span class="service-number">01</span>
+                <h3>Professionelle Diagnostik</h3>
+                <p>Fehleranalyse mittels moderner Prüftechnik zur schnellen und exakten Lokalisierung von technischen Problemen.</p>
             </div>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-number">01</div>
-                    <h3>Fahrzeugdiagnostik</h3>
-                    <p>Präzise Fehlerlesung und Ursachenanalyse modernster Elektronik- und Motorsysteme zur schnellen und gezielten Behebung von Defekten.</p>
+            <div class="service-card">
+                <span class="service-number">02</span>
+                <h3>Motor- & Getriebeservice</h3>
+                <p>Fachgerechte Instandsetzung und Wartung wichtiger Antriebskomponenten für einen sicheren und ruhigen Lauf.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-number">03</span>
+                <h3>Bremsen- & Fahrwerksservice</h3>
+                <p>Überprüfung und Austausch sicherheitsrelevanter Verschleißteile nach Herstellervorgaben.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-number">04</span>
+                <h3>Allgemeine Instandhaltung</h3>
+                <p>Zuverlässige Reparaturen, Durchsichten und Servicearbeiten für Fahrzeuge aller gängigen Ausführungen.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-section">
+        <div class="info-grid">
+            <div class="info-content">
+                <div class="section-tag">Standort & Kontakt</div>
+                <h2>Ihr Weg zu uns in Berlin-Reinickendorf</h2>
+                <p>Besuchen Sie uns direkt in unserer Werkstatt in der Granatenstraße 17 oder kontaktieren Sie uns vorab telefonisch oder via WhatsApp für eine persönliche Absprache.</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=CRC%20Car%20Repairing%20Center&query_place_id=ChIJMaPINThTqEcRoClvMbwhaSE" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    <span>Aktuelle Öffnungszeiten & Route auf Google Maps</span>
+                </a>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3>Wie kann ich einen Termin vereinbaren?</h3>
+                    <p>Sie erreichen uns unkompliziert telefonisch unter +49 172 3013728 oder direkt per WhatsApp.</p>
                 </div>
-                <div class="service-card">
-                    <div class="service-number">02</div>
-                    <h3>Mechanische Reparaturen</h3>
-                    <p>Fachgerechte Instandsetzung von Fahrwerk, Bremsanlagen, Auspuffanlagen und Motorkomponenten nach Herstellervorgaben.</p>
+                <div class="faq-item">
+                    <h3>Wo befindet sich die Werkstatt genau?</h3>
+                    <p>Unser Standort ist die Granatenstraße 17, 13409 Berlin-Reinickendorf. Details zur Anfahrt finden Sie auf Google Maps.</p>
                 </div>
-                <div class="service-card">
-                    <div class="service-number">03</div>
-                    <h3>Inspektion & Wartung</h3>
-                    <p>Regelmäßige Durchsichten und Ölwechsel zur Werterhaltung und Sicherung der technischen Zuverlässigkeit Ihres Kraftfahrzeugs.</p>
+                <div class="faq-item">
+                    <h3>Welche Serviceleistungen werden angeboten?</h3>
+                    <p>Wir decken ein breites Spektrum von der Elektronikdiagnostik bis hin zu mechanischen Reparaturen ab.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Info & FAQ Section (Light) -->
-    <section class="section-light">
-        <div class="container">
-            <div class="info-grid">
-                <div class="info-content">
-                    <h2>Häufig gestellte Fragen</h2>
-                    <p>Hier finden Sie schnelle Antworten auf wichtige Fragen rund um unsere KFZ-Werkstatt und die direkte Auftragsabwicklung.</p>
-                    <a href="https://www.google.com/maps/search/?api=1&query=CRC%20Car%20Repairing%20Center&query_place_id=ChIJMaPINThTqEcRoClvMbwhaSE" target="_blank" rel="noopener noreferrer" class="btn-primary">
-                        Aktuelle Öffnungszeiten & Route auf Google Maps
-                    </a>
-                </div>
-                <div class="faq-accordion">
-                    <div class="faq-item">
-                        <button class="faq-question" onclick="toggleFaq(this)">
-                            Muss ich vorab einen Termin vereinbaren?
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                        </button>
-                        <div class="faq-answer">
-                            <p>Um Wartezeiten zu vermeiden und eine zügige Bearbeitung Ihres Anliegens zu gewährleisten, empfehlen wir eine vorherige telefonische Absprache oder Kontaktaufnahme via WhatsApp.</p>
-                        </div>
-                    </div>
-                    <div class="faq-item">
-                        <button class="faq-question" onclick="toggleFaq(this)">
-                            Wo genau befindet sich die Werkstatt?
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                        </button>
-                        <div class="faq-answer">
-                            <p>Unser Standort ist die Granatenstraße 17 in 13409 Berlin-Reinickendorf. Sie erreichen uns unkompliziert über die umliegenden Hauptverkehrswege.</p>
-                        </div>
-                    </div>
-                    <div class="faq-item">
-                        <button class="faq-question" onclick="toggleFaq(this)">
-                            Wie erfahre ich die genauen tagesaktuellen Öffnungszeiten?
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                        </button>
-                        <div class="faq-answer">
-                            <p>Unsere tagesaktuellen Öffnungszeiten entnehmen Sie bitte unserem offiziellen Google Maps Eintrag oder Sie kontaktieren uns direkt per Telefon.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <footer class="footer-band">
+        <div class="footer-container">
+            <div class="section-tag" style="background-color: var(--surface-dark); color: var(--muted-dark); border-color: rgba(244,245,248,0.2);">Direkter Draht</div>
+            <h2>Bereit für Ihren Werkstatt-Service?</h2>
+            <p>Nehmen Sie jetzt Kontakt auf oder besuchen Sie uns direkt vor Ort in Berlin-Reinickendorf.</p>
 
-    <!-- Footer Section -->
-    <footer class="footer">
-        <div class="footer-content">
-            <div>
-                <h2>Bereit für zuverlässigen KFZ-Service?</h2>
-                <p>Kontaktieren Sie das CRC Car Repairing Center in Berlin-Reinickendorf für eine kompetente Beratung und professionelle Betreuung Ihres Fahrzeugs.</p>
-                <div class="footer-actions">
-                    <a href="tel:+491723013728" class="btn-primary">
-                        Jetzt anrufen (+49 172 3013728)
-                    </a>
-                    <a href="https://wa.me/491723013728" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-                        Per WhatsApp schreiben
-                    </a>
-                </div>
+            <div class="footer-actions">
+                <a href="tel:+491723013728" class="btn-primary">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    <span>Jetzt anrufen</span>
+                </a>
+                <a href="https://wa.me/491723013728" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                    <span>Per WhatsApp schreiben</span>
+                </a>
             </div>
-            <div class="footer-info">
-                <h4>Standort</h4>
-                <p>CRC Car Repairing Center<br>Granatenstraße 17<br>13409 Berlin-Reinickendorf</p>
-                <p style="margin-top: 1rem;"><a href="https://www.google.com/maps/search/?api=1&query=CRC%20Car%20Repairing%20Center&query_place_id=ChIJMaPINThTqEcRoClvMbwhaSE" target="_blank" rel="noopener noreferrer" style="color: #F4F2ED; text-decoration: underline;">In Google Maps öffnen</a></p>
+
+            <div class="footer-legal">
+                Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
             </div>
-        </div>
-        <div class="footer-bottom">
-            <div>&copy; CRC Car Repairing Center. Alle Rechte vorbehalten.</div>
-            <div>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</div>
         </div>
     </footer>
 
-    <!-- Mobile Action Bar -->
-    <div class="mobile-action-bar">
+    <div class="mobile-bottom-bar">
         <a href="tel:+491723013728" class="mobile-action-btn primary">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-            Anrufen
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span>Anrufen</span>
         </a>
         <a href="https://wa.me/491723013728" target="_blank" rel="noopener noreferrer" class="mobile-action-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-            WhatsApp
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            <span>WhatsApp</span>
         </a>
         <a href="https://www.google.com/maps/search/?api=1&query=CRC%20Car%20Repairing%20Center&query_place_id=ChIJMaPINThTqEcRoClvMbwhaSE" target="_blank" rel="noopener noreferrer" class="mobile-action-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon><line x1="8" y1="2" x2="8" y2="18"></line><line x1="16" y1="6" x2="16" y2="22"></line></svg>
-            Route
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <span>Route</span>
         </a>
     </div>
 
-    <!-- Toast Notification -->
-    <div class="toast" id="toast">Adresse kopiert ✓</div>
+    <div class="toast" id="toast">Adresse in die Zwischenablage kopiert ✓</div>
 
     <script>
         // Reading Progress Bar
@@ -1025,33 +1036,84 @@
             document.getElementById('progressBar').style.width = scrolled + '%';
         });
 
-        // Copy Address Functionality
-        function copyAddress() {
-            const addressText = document.getElementById('addressText').innerText;
-            navigator.clipboard.writeText(addressText).then(() => {
-                const toast = document.getElementById('toast');
-                toast.classList.add('show');
-                setTimeout(() => {
-                    toast.classList.remove('show');
-                }, 2000);
-            });
-        }
+        // Copy Address Functionality with Toast
+        const copyBtn = document.getElementById('copyAddressBtn');
+        const toast = document.getElementById('toast');
 
-        // FAQ Accordion
-        function toggleFaq(button) {
-            const item = button.parentElement;
-            const isActive = item.classList.contains('active');
-            
-            // Close all items
-            document.querySelectorAll('.faq-item').forEach(faq => {
-                faq.classList.remove('active');
+        if (copyBtn) {
+            copyBtn.addEventListener('click', () => {
+                const addressText = "CRC Car Repairing Center, Granatenstraße 17, 13409 Berlin-Reinickendorf";
+                navigator.clipboard.writeText(addressText).then(() => {
+                    toast.classList.add('show');
+                    setTimeout(() => {
+                        toast.classList.remove('show');
+                    }, 2500);
+                });
             });
-
-            // If it wasn't active, open it
-            if (!isActive) {
-                item.classList.add('active');
-            }
         }
     </script>
+<script id="v10-contrast-guard">
+(function(){
+  function parseRgb(str){
+    if(!str||str==='transparent') return null;
+    var m=str.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);
+    if(!m) return null;
+    var a=m[4]!==undefined?parseFloat(m[4]):1;
+    return {r:parseFloat(m[1]),g:parseFloat(m[2]),b:parseFloat(m[3]),a:a};
+  }
+  function lum(c){
+    var arr=[c.r,c.g,c.b].map(function(v){
+      v/=255;
+      return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);
+    });
+    return 0.2126*arr[0]+0.7152*arr[1]+0.0722*arr[2];
+  }
+  function ratio(c1,c2){
+    var l1=lum(c1),l2=lum(c2);
+    return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);
+  }
+  function effectiveBg(el){
+    var cur=el;
+    while(cur&&cur.nodeType===1){
+      var cs=getComputedStyle(cur);
+      var bg=parseRgb(cs.backgroundColor);
+      if(bg&&bg.a>=0.5) return bg;
+      cur=cur.parentElement;
+    }
+    return parseRgb(getComputedStyle(document.body).backgroundColor)||{r:245,g:245,b:245,a:1};
+  }
+  function runContrastGuard(){
+    var white={r:244,g:245,b:248,a:1}, dark={r:20,g:23,b:31,a:1};
+    var sel='a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]';
+    var nodes=document.querySelectorAll(sel);
+    for(var i=0;i<nodes.length;i++){
+      var el=nodes[i];
+      if(el.closest&&el.closest('#trade-visual-v10')) continue;
+      var cs=getComputedStyle(el);
+      if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0)) continue;
+      var fg=parseRgb(cs.color);
+      if(!fg||fg.a<0.15) continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1) continue;
+      var bg=effectiveBg(el);
+      var cr=ratio(fg,bg);
+      var isBody=(el.tagName==='P'||el.tagName==='LI');
+      var minCr=isBody?4.0:3.4;
+      if(cr<minCr){
+        var useLight=ratio(white,bg)>=ratio(dark,bg);
+        el.style.setProperty('color',useLight?'#F4F5F8':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ownBg=parseRgb(cs.backgroundColor);
+          if(!ownBg||ownBg.a<0.5){
+            el.style.setProperty('border-color',useLight?'rgba(244,245,248,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',useLight?'rgba(244,245,248,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',runContrastGuard);}
+  else{runContrastGuard();}
+})();
+</script>
 </body>
 </html>
