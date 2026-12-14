@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coiffeur Angel – Ihr Friseursalon in Berlin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #F9F7F1;
+            --card-bg: #FFFFFF;
+            --text-color: #24261E;
+            --accent-color: #5E6B38;
+            --accent-hover: #4B552C;
+            --border-color: #E3E0D5;
+            --font-serif: 'Playfair Display', serif;
+            --font-sans: 'Inter', sans-serif;
+            --shadow: 0 10px 30px rgba(36, 38, 30, 0.05);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-sans);
+            line-height: 1.6;
+            padding-bottom: 80px; /* Platz für die mobile Bottom-Bar */
+        }
+
+        @media (min-width: 769px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        h1, h2, h3 {
+            font-family: var(--font-serif);
+            font-weight: 600;
+            color: var(--text-color);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header / Nav */
+        header {
+            padding: 24px 0;
+            border-bottom: 1px solid var(--border-color);
+            background-color: var(--bg-color);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+
+        .nav-cta {
+            display: flex;
+            gap: 12px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 24px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            border-radius: 4px;
+            transition: var(--transition);
+            cursor: pointer;
+            border: 1px solid transparent;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-color);
+            color: #FFFFFF;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border-color: var(--border-color);
+            color: var(--text-color);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+
+        /* Hero Asymmetrisch */
+        .hero {
+            padding: 60px 0 80px 0;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        @media (min-width: 769px) {
+            .hero-grid {
+                grid-template-columns: 1.2fr 0.8fr;
+                gap: 60px;
+            }
+        }
+
+        .hero-content h1 {
+            font-size.clamp: 2.5rem;
+            font-size: clamp(2.5rem, 4vw, 3.5rem);
+            line-height: 1.15;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            color: #55584E;
+            margin-bottom: 32px;
+            max-width: 540px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        /* Resümee Karte im Hero */
+        .hero-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 32px;
+            box-shadow: var(--shadow);
+        }
+
+        .rating-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background-color: #F4F6EE;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--accent-color);
+            margin-bottom: 16px;
+        }
+
+        .stars {
+            display: flex;
+            gap: 2px;
+            color: #D4A373;
+        }
+
+        .stars svg {
+            width: 16px;
+            height: 16px;
+            fill: currentColor;
+        }
+
+        .hero-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 8px;
+        }
+
+        .hero-card p {
+            font-size: 0.95rem;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .address-block {
+            font-style: normal;
+            font-size: 0.95rem;
+            border-top: 1px solid var(--border-color);
+            padding-top: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .address-block span {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .address-block svg {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+            margin-top: 2px;
+            stroke: var(--accent-color);
+        }
+
+        /* Sektionen Allgemein */
+        section {
+            padding: 80px 0;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 50px auto;
+        }
+
+        .section-header h2 {
+            font-size: 2.2rem;
+            margin-bottom: 16px;
+        }
+
+        .section-header p {
+            color: #55584E;
+            font-size: 1.05rem;
+        }
+
+        /* 3 Cards Layout */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+        }
+
+        @media (min-width: 769px) {
+            .cards-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .feature-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 32px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent-color);
+        }
+
+        .card-icon {
+            width: 48px;
+            height: 48px;
+            background-color: #F4F6EE;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            color: var(--accent-color);
+        }
+
+        .card-icon svg {
+            width: 24px;
+            height: 24px;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 2;
+        }
+
+        .feature-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+        }
+
+        .feature-card p {
+            color: #55584E;
+            font-size: 0.95rem;
+        }
+
+        /* Info & FAQ Sektion */
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+        }
+
+        @media (min-width: 769px) {
+            .info-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 60px;
+            }
+        }
+
+        .info-box {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 40px;
+        }
+
+        .info-box h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+
+        .info-box p {
+            color: #55584E;
+            margin-bottom: 24px;
+        }
+
+        /* Accordion FAQ */
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        details {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 16px 20px;
+            transition: var(--transition);
+        }
+
+        details[open] {
+            border-color: var(--accent-color);
+        }
+
+        summary {
+            font-weight: 500;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: "+";
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            font-weight: 400;
+        }
+
+        details[open] summary::after {
+            content: "−";
+        }
+
+        details p {
+            margin-top: 12px;
+            color: #55584E;
+            font-size: 0.95rem;
+            border-top: 1px solid var(--border-color);
+            padding-top: 12px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #24261E;
+            color: #F9F7F1;
+            padding: 60px 0 40px 0;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 600px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .footer-logo {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        .footer-text {
+            color: #C2C5B8;
+            font-size: 0.95rem;
+        }
+
+        .preview-notice {
+            margin-top: 40px;
+            font-size: 0.85rem;
+            color: #8C9082;
+            border-top: 1px solid #36392F;
+            padding-top: 20px;
+            width: 100%;
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: var(--card-bg);
+            border-top: 1px solid var(--border-color);
+            padding: 12px 20px;
+            display: flex;
+            gap: 12px;
+            z-index: 1000;
+            box-shadow: 0 -4px 20px rgba(0,0,0,0.05);
+        }
+
+        .mobile-bottom-bar a {
+            flex: 1;
+            padding: 10px;
+            text-align: center;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        @media (min-width: 769px) {
+            .mobile-bottom-bar {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <div class="logo">Coiffeur Angel</div>
+            <div class="nav-cta">
+                <a href="tel:+493045799499" class="btn btn-primary">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    Anrufen
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Asymmetrisch -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="rating-badge">
+                        <div class="stars">
+                            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        </div>
+                        5.0 von 5 Sternen (52 Bewertungen)
+                    </div>
+                    <h1>Ihr Friseursalon für Stil und Ästhetik in Berlin</h1>
+                    <p>Willkommen bei Coiffeur Angel in der Müllerstraße. Genießen Sie professionelle Haarpflege, individuelle Schnitte und erstklassigen Service in entspannter Atmosphäre.</p>
+                    <div class="hero-buttons">
+                        <a href="tel:+493045799499" class="btn btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            Jetzt Termin vereinbaren
+                        </a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Coiffeur%20Angel&query_place_id=ChIJB3ZS7NlTqEcRfuvHwzAOVak" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                            Route auf Google Maps
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <div class="hero-card">
+                        <h3>Coiffeur Angel</h3>
+                        <p>Ihr vertrauenswürdiger Friseursalon mitten in Berlin. Exzellenter Service, geschätzt von unseren Kundinnen und Kunden.</p>
+                        <div class="address-block">
+                            <span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                Müllerstraße 118, 13349 Berlin, Germany
+                            </span>
+                            <span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                +49 30 45799499
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leistungsbereiche (3 Cards) -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <h2>Unsere Leistungen</h2>
+                <p>Wir bieten Ihnen professionelle Friseurdienstleistungen, abgestimmt auf Ihre persönlichen Wünsche und Ihren Haartyp.</p>
+            </div>
+            <div class="cards-grid">
+                <div class="feature-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24"><path d="M6 3v12m0 0a3 3 0 1 0 3 3M6 15a3 3 0 1 1 3 3M18 6l-6 6m0 0l-6-6m6 6v9"/></svg>
+                    </div>
+                    <h3>Haarschnitt & Styling</h3>
+                    <p>Ob klassischer Schnitt, moderner Trend-Look oder individuelles Styling für den Alltag – wir bringen Ihre Haare in Form.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+                    </div>
+                    <h3>Coloration & Tönung</h3>
+                    <p>Von strahlenden Highlights über komplexe Farbbehandlungen bis hin zur sanften Tönung – für ein lebendiges und gepflegtes Ergebnis.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24"><path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 0C1.46 6.7 1.33 10.28 4 13l8 8 8-8c2.67-2.72 2.54-6.3.42-8.42z"/></svg>
+                    </div>
+                    <h3>Pflege & Beratung</h3>
+                    <p>Gesundes Haar fängt bei der Pflege an. Wir beraten Sie umfassend zu den passenden Produkten und Behandlungen für Ihre Haarstruktur.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info & FAQ -->
+    <section>
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-box">
+                    <h3>Besuchen Sie uns in Berlin</h3>
+                    <p>Unser Salon befindet sich zentral gelegen in der Müllerstraße. Kommen Sie vorbei oder rufen Sie uns an, um Ihren persönlichen Wunschtermin zu vereinbaren.</p>
+                    <p><strong>Adresse:</strong><br>Müllerstraße 118, 13349 Berlin</p>
+                    <p><strong>Telefon:</strong><br><a href="tel:+493045799499" style="color: var(--accent-color); font-weight: 500;">+49 30 45799499</a></p>
+                    <div style="margin-top: 24px;">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Coiffeur%20Angel&query_place_id=ChIJB3ZS7NlTqEcRfuvHwzAOVak" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            Aktuelle Öffnungszeiten & Route auf Google Maps
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <div class="section-header" style="text-align: left; margin-bottom: 24px;">
+                        <h2 style="font-size: 1.8rem;">Häufig gestellte Fragen</h2>
+                    </div>
+                    <div class="faq-list">
+                        <details>
+                            <summary>Brauche ich einen Termin?</summary>
+                            <p>Um Wartezeiten zu vermeiden und Ihnen den bestmöglichen Service zu bieten, empfehlen wir Ihnen, vorab telefonisch einen Termin zu vereinbaren.</p>
+                        </details>
+                        <details>
+                            <summary>Wie kann ich einen Termin vereinbaren?</summary>
+                            <p>Sie erreichen uns ganz einfach telefonisch unter der Nummer +49 30 45799499, um Ihren Wunschtermin abzustimmen.</p>
+                        </details>
+                        <details>
+                            <summary>Wo befindet sich der Salon genau?</summary>
+                            <p>Coiffeur Angel liegt in der Müllerstraße 118 in 13349 Berlin. Detaillierte Routeninformationen und die aktuellen Öffnungszeiten finden Sie direkt über unseren Google-Maps-Eintrag.</p>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Coiffeur Angel</div>
+                <div class="footer-text">
+                    Müllerstraße 118, 13349 Berlin<br>
+                    Telefon: +49 30 45799499
+                </div>
+                <div class="preview-notice">
+                    Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+493045799499" class="btn btn-primary">Anrufen</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Coiffeur%20Angel&query_place_id=ChIJB3ZS7NlTqEcRfuvHwzAOVak" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="background-color: var(--card-bg);">Route</a>
+    </div>
+
+</body>
+</html>
