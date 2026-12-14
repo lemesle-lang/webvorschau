@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="SME Fahrzeugaufbereitung in Stuttgart-Plieningen. Bewertet mit 5★ (13 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="SME Fahrzeugaufbereitung — Car detailing service in Stuttgart-Plieningen">
+  <meta property="og:description" content="SME Fahrzeugaufbereitung in Stuttgart-Plieningen. Bewertet mit 5★ (13 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23111827%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F8FAFC%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ES%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SME Fahrzeugaufbereitung | Premium Car Detailing Stuttgart-Plieningen</title>
+<style>
+:root {
+    --bg: #F9FAFC; --card: #FFFFFF; --text: #0F172A; --muted: #475569;
+    --accent: #2563EB; --glow-1: #DBEAFE; --glow-2: #E0E7FF;
+    --font-serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    --font-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.6; overflow-x: hidden; padding-bottom: 80px; }
+h1, h2, h3 { font-family: var(--font-serif); letter-spacing: -0.02em; }
+
+/* Aurora Background */
+.aurora { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; overflow: hidden; }
+.aurora::before, .aurora::after { content: ''; position: absolute; width: 60vw; height: 60vw; border-radius: 50%; filter: blur(100px); opacity: 0.6; animation: drift 14s infinite alternate; }
+.aurora::before { background: var(--glow-1); top: -10%; left: -10%; }
+.aurora::after { background: var(--glow-2); bottom: -10%; right: -10%; animation-delay: -7s; }
+@keyframes drift { from { transform: translate(-10%, -10%); } to { transform: translate(10%, 10%); } }
+
+/* Navbar */
+nav { position: sticky; top: 0; z-index: 100; backdrop-filter: blur(14px); border-bottom: 1px solid rgba(0,0,0,0.05); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+.logo { font-weight: 700; font-size: 1.2rem; }
+
+/* Hero */
+.hero { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; padding: 4rem 5%; align-items: center; min-height: 80vh; }
+.hero-content h1 { font-size: clamp(2.5rem, 6vw, 4rem); line-height: 1.1; margin-bottom: 1.5rem; }
+.hero-content .accent { color: var(--accent); }
+.pill { display: inline-block; padding: 0.5rem 1rem; border-radius: 99px; background: var(--glow-1); color: var(--accent); font-size: 0.85rem; font-weight: 600; margin-bottom: 1rem; }
+
+/* Trust Card */
+.trust-card { position: relative; width: 320px; padding: 2rem; background: var(--card); border-radius: 24px; border: 1.5px solid transparent; background-clip: padding-box; box-shadow: 0 20px 40px -10px rgba(0,0,0,0.1); }
+.trust-card::before { content: ''; position: absolute; inset: -2px; border-radius: 24px; background: conic-gradient(from 0deg, var(--accent), transparent, var(--accent)); -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0); mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0); animation: spin 4s linear infinite; }
+@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+/* Bento Grid */
+.bento { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; padding: 4rem 5%; }
+.card { background: var(--card); padding: 2rem; border-radius: 20px; transition: transform 0.3s ease; border: 1px solid rgba(0,0,0,0.05); }
+.card:hover { transform: translateY(-5px); }
+
+/* Bottom Bar Mobile */
+.mobile-nav { position: fixed; bottom: 0; left: 0; width: 100%; display: none; padding: 1rem; background: #fff; border-top: 1px solid #eee; display: flex; gap: 0.5rem; justify-content: space-between; z-index: 1000; }
+.btn { padding: 0.8rem 1.5rem; border-radius: 12px; text-decoration: none; font-weight: 600; text-align: center; border: none; cursor: pointer; transition: 0.2s; }
+.btn-primary { background: var(--accent); color: white; }
+.btn-outline { border: 1px solid var(--accent); color: var(--accent); }
+
+@media (max-width: 768px) {
+    .hero { grid-template-columns: 1fr; text-align: center; }
+    .mobile-nav { display: flex; }
+    .desktop-only { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="aurora"></div>
+
+<nav>
+    <div class="logo">SME Fahrzeugaufbereitung</div>
+    <a href="https://wa.me/4915222725079" class="btn btn-primary desktop-only" style="padding: 0.5rem 1rem;">Jetzt anfragen</a>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <div class="pill">Stuttgart-Plieningen</div>
+        <h1>Premium Pflege für Ihr <span class="accent">Fahrzeug</span>.</h1>
+        <p style="color: var(--muted); margin-bottom: 2rem; font-size: 1.2rem;">Professionelles Car Detailing in Stuttgart. Wir bringen Ihr Fahrzeug zurück in den Neuwagen-Zustand mit Liebe zum Detail.</p>
+        <div style="display: flex; gap: 1rem;">
+            <a href="tel:+4915222725079" class="btn btn-primary">Jetzt anrufen</a>
+        </div>
+    </div>
+    <div class="trust-card" id="trust">
+        <h3 style="margin-bottom: 1rem;">Google Bewertung</h3>
+        <div style="font-size: 3rem; font-weight: 800;" id="rating">5.0</div>
+        <p style="color: var(--muted);" id="count">13 Kundenbewertungen</p>
+    </div>
+</section>
+
+<section class="bento">
+    <div class="card"><h3>Innenraumreinigung</h3><p>Tiefenreinigung und Pflege aller Oberflächen.</p></div>
+    <div class="card"><h3>Lackaufbereitung</h3><p>Politur und Versiegelung für strahlenden Glanz.</p></div>
+    <div class="card"><h3>Komplettservice</h3><p>Das Rundum-Sorglos-Paket für Ihr Auto.</p></div>
+</section>
+
+<section style="padding: 4rem 5%; text-align: center;">
+    <h2>Standort & Kontakt</h2>
+    <p style="margin: 1rem 0;">Hans-Kächele-Straße, 70599 Stuttgart-Plieningen</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=SME%20Fahrzeugaufbereitung&query_place_id=ChIJm7jwNn3DmUcRwg79CWdvBEs" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Auf Google Maps öffnen</a>
+</section>
+
+<footer style="padding: 2rem; text-align: center; font-size: 0.8rem; color: var(--muted);">
+    <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Daten.</p>
+</footer>
+
+<div class="mobile-nav">
+    <a href="tel:+4915222725079" class="btn btn-primary" style="flex:1;">Anrufen</a>
+    <a href="https://wa.me/4915222725079" class="btn btn-primary" style="flex:1;">WhatsApp</a>
+</div>
+
+<script>
+    // Intersection Observer for animation
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting) {
+                animateNumber('rating', 5.0, 1);
+                animateNumber('count', 13, 0);
+                observer.unobserve(entry.target);
+            }
+        });
+    });
+    observer.observe(document.getElementById('trust'));
+
+    function animateNumber(id, target, decimals) {
+        let current = 0;
+        const el = document.getElementById(id);
+        const step = target / 50;
+        const timer = setInterval(() => {
+            current += step;
+            if(current >= target) {
+                el.innerText = target.toFixed(decimals);
+                clearInterval(timer);
+            } else {
+                el.innerText = current.toFixed(decimals);
+            }
+        }, 20);
+    }
+</script>
+</body>
+</html>
