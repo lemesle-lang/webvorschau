@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Laser Glow Institut in Frankfurt am Main West. Bewertet mit 5★ (17 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="Laser Glow Institut — Beautician in Frankfurt am Main West">
+  <meta property="og:description" content="Laser Glow Institut in Frankfurt am Main West. Bewertet mit 5★ (17 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23111827%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F8FAFC%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EL%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laser Glow Institut | Ästhetik & Laser in Frankfurt West</title>
+    <style>
+        :root {
+            --bg: #F8F5F0;
+            --surface: #FFFFFF;
+            --border: #E6DFD5;
+            --text-main: #171614;
+            --text-muted: #5E5A54;
+            --accent: #B85A3A;
+            --glow-1: #E8C5B0;
+            --glow-2: #D6CFC2;
+            --font-display: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+            --font-ui: system-ui, -apple-system, "Segoe UI", sans-serif;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--bg); color: var(--text-main); font-family: var(--font-ui); line-height: 1.6; overflow-x: hidden; }
+
+        /* Atmospheric Aurora */
+        .aurora { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; overflow: hidden; background: var(--bg); }
+        .aurora::before, .aurora::after { content: ''; position: absolute; width: 60vw; height: 60vw; border-radius: 50%; filter: blur(120px); opacity: 0.4; animation: drift 14s infinite alternate; }
+        .aurora::before { background: var(--glow-1); top: -10%; left: -10%; }
+        .aurora::after { background: var(--glow-2); bottom: -10%; right: -10%; animation-delay: -7s; }
+        @keyframes drift { from { transform: translate(-10%, -10%); } to { transform: translate(20%, 20%); } }
+
+        /* Navigation */
+        .navbar { position: fixed; top: 0; width: 100%; z-index: 100; padding: 1.5rem 2rem; backdrop-filter: blur(14px); background: rgba(248, 245, 240, 0.7); border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; }
+        .cta-pill { background: var(--text-main); color: #fff; padding: 0.6rem 1.5rem; border-radius: 50px; text-decoration: none; font-size: 0.9rem; transition: transform 0.3s ease; }
+        .cta-pill:hover { transform: translateY(-2px); }
+
+        /* Hero */
+        .hero { min-height: 80vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2rem; }
+        h1 { font-family: var(--font-display); font-size: clamp(2.5rem, 8vw, 4.5rem); letter-spacing: -0.02em; margin-bottom: 1.5rem; }
+        
+        /* Stats Dock */
+        .stats-dock { display: flex; gap: 2rem; padding: 1.5rem 2.5rem; background: var(--surface); border: 1px solid var(--border); border-radius: 100px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .stat { text-align: center; }
+        .stat-val { font-weight: bold; font-size: 1.2rem; display: block; }
+        .stat-label { font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.1em; }
+
+        /* Cards */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; padding: 4rem 2rem; max-width: 1200px; margin: 0 auto; }
+        .card { background: var(--surface); padding: 2.5rem; border: 1px solid var(--border); border-radius: 20px; transition: transform 0.4s ease; }
+        .card:hover { transform: translateY(-10px); }
+        .card h3 { font-family: var(--font-display); margin-bottom: 1rem; }
+
+        /* Contact Section */
+        .contact-section { background: #181715; color: #fff; padding: 6rem 2rem; text-align: center; }
+        .contact-grid { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; }
+        .btn-link { padding: 1rem 2rem; border: 1px solid #333; color: #fff; text-decoration: none; border-radius: 8px; transition: 0.3s; }
+        .btn-link:hover { background: #fff; color: #000; }
+
+        /* Mobile Bottom Bar */
+        @media (max-width: 768px) {
+            .mobile-nav { position: fixed; bottom: 0; width: 100%; display: flex; background: var(--surface); border-top: 1px solid var(--border); padding: 1rem; gap: 0.5rem; z-index: 200; }
+            .mobile-nav a { flex: 1; text-align: center; font-size: 0.8rem; padding: 0.5rem; border: 1px solid var(--border); border-radius: 8px; text-decoration: none; color: var(--text-main); }
+            body { padding-bottom: 80px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="aurora"></div>
+
+    <nav class="navbar">
+        <div class="logo">Laser Glow Institut</div>
+        <a href="https://wa.me/4917645826433" class="cta-pill" target="_blank" rel="noopener noreferrer">Termin anfragen</a>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <h1>Exzellenz in der<br>ästhetischen Laserbehandlung.</h1>
+            <div class="stats-dock">
+                <div class="stat"><span class="stat-val" id="rating">5.0</span><span class="stat-label">Google Rating</span></div>
+                <div class="stat"><span class="stat-val" id="reviews">17</span><span class="stat-label">Rezensionen</span></div>
+                <div class="stat"><span class="stat-val">FFM</span><span class="stat-label">West</span></div>
+            </div>
+        </section>
+
+        <section class="grid">
+            <div class="card"><h3>Laser-Haarentfernung</h3><p>Präzise und hautschonende Methoden für langanhaltende Glätte in unserem Institut in Frankfurt West.</p></div>
+            <div class="card"><h3>Skin Rejuvenation</h3><p>Revitalisierende Anwendungen für ein ebenmäßiges, strahlendes Hautbild auf medizinischem Niveau.</p></div>
+            <div class="card"><h3>Individuelle Beratung</h3><p>Ihr Hauttyp ist einzigartig. Wir erstellen gemeinsam den perfekten Behandlungsplan für Ihre Bedürfnisse.</p></div>
+        </section>
+
+        <section class="contact-section">
+            <h2>Besuchen Sie uns</h2>
+            <p>Königsteiner Str. 54, 65929 Frankfurt am Main West</p>
+            <div class="contact-grid">
+                <a href="tel:+4917645826433" class="btn-link">Anrufen</a>
+                <a href="https://wa.me/4917645826433" class="btn-link" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Laser%20Glow%20Institut%20K%C3%B6nigsteiner%20Str.%2054%2C%2065929%20Frankfurt%20am%20Main%20West%2C%20Germany" class="btn-link" target="_blank" rel="noopener noreferrer">Route auf Google Maps</a>
+            </div>
+        </section>
+    </main>
+
+    <div class="mobile-nav" style="display: none;">
+        <a href="tel:+4917645826433">Anruf</a>
+        <a href="https://wa.me/4917645826433">WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Laser%20Glow%20Institut%20K%C3%B6nigsteiner%20Str.%2054%2C%2065929%20Frankfurt%20am%20Main%20West%2C%20Germany">Route</a>
+    </div>
+
+    <footer style="text-align: center; padding: 2rem; font-size: 0.7rem; color: var(--text-muted);">
+        Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+    </footer>
+
+    <script>
+        // Intersection Observer for Animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateValue("rating", 0, 5.0, 1500);
+                    animateValue("reviews", 0, 17, 1500);
+                    observer.disconnect();
+                }
+            });
+        });
+        observer.observe(document.querySelector('.stats-dock'));
+
+        function animateValue(id, start, end, duration) {
+            let startTimestamp = null;
+            const obj = document.getElementById(id);
+            const step = (timestamp) => {
+                if (!startTimestamp) startTimestamp = timestamp;
+                const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                obj.innerHTML = (progress * (end - start) + start).toFixed(id === 'rating' ? 1 : 0);
+                if (progress < 1) window.requestAnimationFrame(step);
+            };
+            window.requestAnimationFrame(step);
+        }
+
+        // Show mobile nav on small screens
+        if (window.innerWidth <= 768) {
+            document.querySelector('.mobile-nav').style.display = 'flex';
+        }
+    </script>
+</body>
+</html>
