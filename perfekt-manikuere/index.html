@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="PERFEKT MANIKÜRE in Weilimdorf. Bewertet mit 5★ (22 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="PERFEKT MANIKÜRE — Nail salon in Weilimdorf">
+  <meta property="og:description" content="PERFEKT MANIKÜRE in Weilimdorf. Bewertet mit 5★ (22 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23111827%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F8FAFC%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EP%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PERFEKT MANIKÜRE | Weilimdorf</title>
+    <style>
+        :root {
+            --bg: #F3F6F2;
+            --surface: #FFFFFF;
+            --surface-elevated: #FFFFFF;
+            --pine-deep: #152820;
+            --text-main: #14221B;
+            --text-muted: #4A5D53;
+            --accent: #2F6F55;
+            --accent-hover: #235540;
+            --aurora-1: rgba(203, 228, 214, 0.6);
+            --aurora-2: rgba(229, 239, 232, 0.8);
+            --border-subtle: rgba(21, 40, 32, 0.08);
+            --border-hover: rgba(47, 111, 85, 0.25);
+            --shadow-sm: 0 4px 20px -2px rgba(20, 34, 27, 0.04);
+            --shadow-lg: 0 20px 40px -10px rgba(20, 34, 27, 0.08);
+            --radius-pill: 9999px;
+            --radius-card: 20px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-main);
+            font-family: "Helvetica Neue", system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+            padding-bottom: 90px; /* Space for mobile bottom bar */
+        }
+
+        @media (min-width: 769px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        h1, h2, h3, .display-font {
+            font-family: "Didot", "Bodoni MT", Georgia, serif;
+            letter-spacing: -0.02em;
+        }
+
+        /* --- ATMOSPHERIC AURORA & MESH --- */
+        .aurora-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .aurora-orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.7;
+            animation: drift 14s ease-in-out infinite alternate;
+        }
+
+        .orb-1 {
+            width: 450px;
+            height: 450px;
+            background: var(--aurora-1);
+            top: -100px;
+            left: 10%;
+        }
+
+        .orb-2 {
+            width: 550px;
+            height: 550px;
+            background: var(--aurora-2);
+            top: 10vh;
+            right: 5%;
+            animation-delay: -5s;
+        }
+
+        @keyframes drift {
+            0% { transform: translateY(0) scale(1); }
+            100% { transform: translateY(40px) scale(1.08); }
+        }
+
+        .architectural-grid {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: linear-gradient(to right, rgba(21, 40, 32, 0.03) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(21, 40, 32, 0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* --- FLOATING GLASS NAVBAR --- */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            background-color: rgba(243, 246, 242, 0.85);
+            border-bottom: 1px solid var(--border-subtle);
+            transition: all 0.3s ease;
+        }
+
+        .nav-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0.85rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--pine-deep);
+        }
+
+        .monogram-badge {
+            width: 38px;
+            height: 38px;
+            background: var(--pine-deep);
+            color: #FFFFFF;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: "Didot", Georgia, serif;
+            font-size: 1.1rem;
+            font-weight: bold;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-title {
+            font-size: 0.95rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .brand-sub {
+            font-size: 0.7rem;
+            color: var(--text-muted);
+            letter-spacing: 0.02em;
+        }
+
+        .nav-cta {
+            background: var(--pine-deep);
+            color: #FFFFFF;
+            padding: 0.55rem 1.25rem;
+            border-radius: var(--radius-pill);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+            transition: all 0.2s ease;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .nav-cta:hover {
+            background: var(--accent);
+            transform: translateY(-1px);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero-section {
+            position: relative;
+            padding: 8rem 1.5rem 4rem 1.5rem;
+            min-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 1;
+        }
+
+        .hero-container {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .pill-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(47, 111, 85, 0.08);
+            border: 1px solid var(--border-hover);
+            padding: 0.4rem 1rem;
+            border-radius: var(--radius-pill);
+            font-size: 0.8rem;
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-sm);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pill-badge::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            animation: shimmer 3s infinite;
+        }
+
+        @keyframes shimmer {
+            0% { left: -100%; }
+            20% { left: 200%; }
+            100% { left: 200%; }
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            line-height: 1.1;
+            color: var(--pine-deep);
+            margin-bottom: 1.5rem;
+            font-weight: 400;
+        }
+
+        .hero-title span {
+            font-style: italic;
+            color: var(--accent);
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            color: var(--text-muted);
+            max-width: 600px;
+            margin-bottom: 2.5rem;
+            line-height: 1.7;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 3rem;
+            width: 100%;
+        }
+
+        .btn-primary {
+            background: var(--pine-deep);
+            color: #FFFFFF;
+            padding: 0.9rem 2rem;
+            border-radius: var(--radius-pill);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: var(--surface);
+            color: var(--pine-deep);
+            border: 1px solid var(--border-subtle);
+            padding: 0.9rem 2rem;
+            border-radius: var(--radius-pill);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            transition: all 0.2s ease;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--accent);
+            background: #FFFFFF;
+            transform: translateY(-2px);
+        }
+
+        /* --- ANIMATED BORDER BEAM DOCK --- */
+        .trust-dock-wrapper {
+            width: 100%;
+            max-width: 850px;
+            position: relative;
+            padding: 2px;
+            border-radius: calc(var(--radius-card) + 2px);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .border-beam {
+            position: absolute;
+            inset: -50%;
+            background: conic-gradient(from 0deg at 50% 50%, transparent 0deg, var(--accent) 90deg, transparent 180deg, rgba(21,40,32,0.1) 270deg, transparent 360deg);
+            animation: spinBeam 6s linear infinite;
+        }
+
+        @keyframes spinBeam {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .trust-dock {
+            position: relative;
+            background: var(--surface);
+            border-radius: var(--radius-card);
+            padding: 1.5rem 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            align-items: center;
+            z-index: 1;
+        }
+
+        .dock-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+
+        @media (min-width: 769px) {
+            .dock-item:not(:last-child)::after {
+                content: '';
+                position: absolute;
+                right: -0.75rem;
+                top: 20%;
+                height: 60%;
+                width: 1px;
+                background: var(--border-subtle);
+            }
+        }
+
+        .dock-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--pine-deep);
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+            font-family: "Didot", Georgia, serif;
+        }
+
+        .dock-label {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-top: 0.2rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .stars-gold {
+            color: #D4AF37;
+            font-size: 1rem;
+            letter-spacing: 2px;
+        }
+
+        /* --- INFINITE SMOOTH MARQUEE --- */
+        .marquee-section {
+            background: var(--pine-deep);
+            color: #FFFFFF;
+            padding: 1.2rem 0;
+            overflow: hidden;
+            position: relative;
+            margin: 3rem 0;
+            transform: skewY(-0.5deg);
+        }
+
+        .marquee-track {
+            display: flex;
+            width: max-content;
+            animation: scrollMarquee 30s linear infinite;
+        }
+
+        .marquee-track:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes scrollMarquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .marquee-item {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            padding: 0 2rem;
+            font-size: 0.9rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            white-space: nowrap;
+            font-weight: 500;
+            opacity: 0.9;
+        }
+
+        .marquee-item span.dot {
+            width: 5px;
+            height: 5px;
+            background: var(--accent);
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        /* --- SECTIONS GENERAL --- */
+        .section-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 5rem 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 650px;
+            margin: 0 auto 3.5rem auto;
+        }
+
+        .section-tag {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--accent);
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            display: block;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 2.75rem);
+            color: var(--pine-deep);
+            margin-bottom: 1rem;
+            font-weight: 400;
+        }
+
+        .section-desc {
+            color: var(--text-muted);
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+
+        /* --- SERVICES BENTO GRID & TILT CARDS --- */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .bento-card {
+            background: var(--surface-elevated);
+            border-radius: var(--radius-card);
+            padding: 2.5rem;
+            border: 1px solid var(--border-subtle);
+            box-shadow: var(--shadow-sm);
+            position: relative;
+            overflow: hidden;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+            transform-style: preserve-3d;
+            will-change: transform;
+        }
+
+        .bento-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(800px circle at var(--mx, 50%) var(--my, 50%), rgba(47, 111, 85, 0.04), transparent 40%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            pointer-events: none;
+        }
+
+        .bento-card:hover::before {
+            opacity: 1;
+        }
+
+        .bento-card:hover {
+            border-color: var(--border-hover);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .service-icon-box {
+            width: 50px;
+            height: 50px;
+            background: rgba(47, 111, 85, 0.08);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+        }
+
+        .service-title {
+            font-size: 1.35rem;
+            color: var(--pine-deep);
+            margin-bottom: 0.75rem;
+            font-weight: 500;
+        }
+
+        .service-text {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-features {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            border-top: 1px solid var(--border-subtle);
+            padding-top: 1.25rem;
+        }
+
+        .service-features li {
+            font-size: 0.85rem;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .service-features li svg {
+            color: var(--accent);
+            flex-shrink: 0;
+        }
+
+        /* --- TRUST & REPUTATION PROOF STRIP --- */
+        .proof-strip {
+            background: #FFFFFF;
+            border-radius: var(--radius-card);
+            border: 1px solid var(--border-subtle);
+            padding: 3rem 2rem;
+            margin: 2rem 0;
+            box-shadow: var(--shadow-sm);
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            align-items: center;
+            text-align: center;
+        }
+
+        .proof-col h4 {
+            font-family: "Didot", Georgia, serif;
+            font-size: 1.25rem;
+            color: var(--pine-deep);
+            margin-bottom: 0.5rem;
+        }
+
+        .proof-col p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* --- CONTACT & MAP FULL-WIDTH CARD --- */
+        .contact-card {
+            background: var(--pine-deep);
+            color: #FFFFFF;
+            border-radius: calc(var(--radius-card) + 8px);
+            padding: 4rem 3rem;
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+            position: relative;
+            z-index: 1;
+            align-items: center;
+        }
+
+        .contact-info h3 {
+            font-size: clamp(2rem, 3vw, 2.5rem);
+            margin-bottom: 1.25rem;
+            font-weight: 400;
+        }
+
+        .contact-info p {
+            color: rgba(255, 255, 255, 0.75);
+            font-size: 1rem;
+            line-height: 1.7;
+            margin-bottom: 2rem;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            color: #FFFFFF;
+            text-decoration: none;
+            transition: opacity 0.2s ease;
+        }
+
+        .contact-item:hover {
+            opacity: 0.85;
+        }
+
+        .contact-item svg {
+            color: var(--accent);
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+
+        .contact-item div span {
+            display: block;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: rgba(255, 255, 255, 0.5);
+            margin-bottom: 0.1rem;
+        }
+
+        .contact-item div strong {
+            font-size: 1rem;
+            font-weight: 500;
+        }
+
+        .map-wrapper {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-card);
+            padding: 2.5rem;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(10px);
+        }
+
+        .map-wrapper h4 {
+            font-size: 1.25rem;
+            margin-bottom: 0.75rem;
+            font-family: "Didot", Georgia, serif;
+        }
+
+        .map-wrapper p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            margin-bottom: 1.75rem;
+            line-height: 1.5;
+        }
+
+        .btn-map {
+            background: #FFFFFF;
+            color: var(--pine-deep);
+            padding: 0.85rem 1.75rem;
+            border-radius: var(--radius-pill);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn-map:hover {
+            background: var(--aurora-1);
+            transform: translateY(-2px);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: var(--bg);
+            padding: 3rem 1.5rem;
+            text-align: center;
+            border-top: 1px solid var(--border-subtle);
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .footer-text {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        /* --- MOBILE BOTTOM ACTION BAR --- */
+        .mobile-bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(21, 40, 32, 0.95);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            padding: 0.75rem 1rem;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.5rem;
+            z-index: 1000;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 -10px 25px rgba(0,0,0,0.15);
+        }
+
+        @media (min-width: 769px) {
+            .mobile-bottom-bar {
+                display: none;
+            }
+        }
+
+        .mob-btn {
+            background: rgba(255, 255, 255, 0.08);
+            color: #FFFFFF;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 0.6rem 0.4rem;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 0.75rem;
+            font-weight: 500;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.2rem;
+            transition: background 0.2s ease;
+        }
+
+        .mob-btn svg {
+            color: #CBE4D6;
+        }
+
+        .mob-btn:active {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        /* --- SCROLL REVEAL UTILS --- */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .reveal, .aurora-orb, .border-beam, .marquee-track {
+                animation: none !important;
+                opacity: 1 !important;
+                transform: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ATMOSPHERIC BACKGROUND -->
+    <div class="aurora-container">
+        <div class="aurora-orb orb-1"></div>
+        <div class="aurora-orb orb-2"></div>
+        <div class="architectural-grid"></div>
+    </div>
+
+    <!-- FLOATING NAVBAR -->
+    <header class="navbar">
+        <div class="nav-content">
+            <a href="#" class="brand-logo">
+                <div class="monogram-badge">PM</div>
+                <div class="brand-text">
+                    <span class="brand-title">Perfekt Maniküre</span>
+                    <span class="brand-sub">Weilimdorf</span>
+                </div>
+            </a>
+            <a href="tel:+4917680788842" class="nav-cta">Anrufen</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="pill-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <span>5.0 Google Bewertung (22 Rezensionen)</span>
+            </div>
+
+            <h1 class="hero-title">
+                Ästhetische Handpflege & Nageldesign in <span>Weilimdorf</span>
+            </h1>
+            
+            <p class="hero-subtitle">
+                Willkommen bei PERFEKT MANIKÜRE Beim Fasanengarten. Genießen Sie erstklassige Präzision, hochwertige Nagelpflege und exklusive Ästhetik in entspannter Atmosphäre.
+            </p>
+
+            <div class="hero-cta-group">
+                <a href="https://wa.me/4917680788842" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                    Per WhatsApp anfragen
+                </a>
+                <a href="tel:+4917680788842" class="btn-secondary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    Jetzt anrufen
+                </a>
+            </div>
+
+            <!-- ANIMATED BORDER-BEAM TRUST DOCK -->
+            <div class="trust-dock-wrapper reveal">
+                <div class="border-beam"></div>
+                <div class="trust-dock">
+                    <div class="dock-item">
+                        <div class="dock-value">
+                            <span id="ratingTicker">0.0</span>
+                            <span class="stars-gold">★★★★★</span>
+                        </div>
+                        <span class="dock-label">Google Rating</span>
+                    </div>
+                    <div class="dock-item">
+                        <div class="dock-value" id="reviewTicker">0+</div>
+                        <span class="dock-label">Verifizierte Bewertungen</span>
+                    </div>
+                    <div class="dock-item">
+                        <div class="dock-value" style="font-size: 1.25rem;">Stuttgart-West</div>
+                        <span class="dock-label">Standort Weilimdorf</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- INFINITE SMOOTH TRUST MARQUEE -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-item">PERFEKT MANIKÜRE Weilimdorf <span class="dot"></span></div>
+            <div class="marquee-item">Präzise Nagelpflege <span class="dot"></span></div>
+            <div class="marquee-item">5.0 Sterne Google Bewertung <span class="dot"></span></div>
+            <div class="marquee-item">Beim Fasanengarten 10 <span class="dot"></span></div>
+            <div class="marquee-item">Professionelles Nageldesign <span class="dot"></span></div>
+            <!-- Duplicate for infinite seamless flow -->
+            <div class="marquee-item">PERFEKT MANIKÜRE Weilimdorf <span class="dot"></span></div>
+            <div class="marquee-item">Präzise Nagelpflege <span class="dot"></span></div>
+            <div class="marquee-item">5.0 Sterne Google Bewertung <span class="dot"></span></div>
+            <div class="marquee-item">Beim Fasanengarten 10 <span class="dot"></span></div>
+            <div class="marquee-item">Professionelles Nageldesign <span class="dot"></span></div>
+        </div>
+    </div>
+
+    <!-- SERVICES / LEISTUNGEN SECTION -->
+    <section class="section-container">
+        <div class="section-header reveal">
+            <span class="section-tag">Unsere Expertise</span>
+            <h2 class="section-title">Ästhetik für Ihre Hände</h2>
+            <p class="section-desc">Entdecken Sie unser spezialisiertes Leistungsspektrum für gepflegte Hände und perfekt modellierte Nägel in Weilimdorf.</p>
+        </div>
+
+        <div class="services-grid">
+            <!-- Card 1 -->
+            <div class="bento-card reveal" style="transition-delay: 0.1s;">
+                <div class="service-icon-box">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                </div>
+                <h3 class="service-title">Klassische & Med. Maniküre</h3>
+                <p class="service-text">Sorgfältige Nagelpflege, schonendes Kürzen, professionelle Nagelhautpflege und ein ebenmäßiges Finish für gesunde, gepflegte Hände.</p>
+                <ul class="service-features">
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Sanfte Nagelhautentfernung
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Individuelle Nagelformung
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Pflegende Handabschlusspflege
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bento-card reveal" style="transition-delay: 0.2s;">
+                <div class="service-icon-box">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                </div>
+                <h3 class="service-title">Nageldesign & Gelmodellage</h3>
+                <p class="service-text">Langanhaltende, formschöne Nagelverstärkung oder Verlängerung mit hochwertigen Materialien für einen makellosen Auftritt im Alltag.</p>
+                <ul class="service-features">
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Natürliche Gelverstärkung
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Individuelle Farb- & Trenddesigns
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Hohe Haltbarkeit & Stabilität
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bento-card reveal" style="transition-delay: 0.3s;">
+                <div class="service-icon-box">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                </div>
+                <h3 class="service-title">Shellac & langanhaltender Lack</h3>
+                <p class="service-text">Die ideale Verbindung aus klassischem Nagellack und UV-Gel. Splitterfrei, hochglänzend und wochenlang makellos schön.</p>
+                <ul class="service-features">
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Sofort trocken & stoßfest
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Intensiver Hochglanz
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        Schonend zum Naturnagel
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- REPUTATION PROOF STRIP -->
+        <div class="proof-strip reveal">
+            <div class="proof-col">
+                <h4>5,0 von 5 Sternen</h4>
+                <p>Basierend auf 22 authentischen Google-Kundenbewertungen.</p>
+            </div>
+            <div class="proof-col">
+                <h4>Höchste Sorgfalt</h4>
+                <p>Höchste Standards bei Hygiene, Material und Präzision.</p>
+            </div>
+            <div class="proof-col">
+                <h4>Direkt in Weilimdorf</h4>
+                <p>Bequem erreichbar Beim Fasanengarten 10 mit guter Anbindung.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- CONTACT & GOOGLE MAPS CARD SECTION -->
+    <section class="section-container">
+        <div class="contact-card reveal">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Besuchen Sie uns in Weilimdorf</h3>
+                    <p>Haben Sie Fragen oder möchten Sie direkt einen persönlichen Termin vereinbaren? Kontaktieren Sie uns unkompliziert per Telefon oder WhatsApp.</p>
+                    
+                    <div class="contact-details">
+                        <a href="https://www.google.com/maps/search/?api=1&query=PERFEKT%20MANIK%C3%9CRE&query_place_id=ChIJ5wDsJADZmUcRIHA90gvJ6sI" target="_blank" rel="noopener noreferrer" class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <div>
+                                <span>Adresse</span>
+                                <strong>Beim Fasanengarten 10, 70499 Weilimdorf</strong>
+                            </div>
+                        </a>
+
+                        <a href="tel:+4917680788842" class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <div>
+                                <span>Telefon / Mobil</span>
+                                <strong>+49 176 80788842</strong>
+                            </div>
+                        </a>
+
+                        <a href="https://wa.me/4917680788842" target="_blank" rel="noopener noreferrer" class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            <div>
+                                <span>WhatsApp Chat</span>
+                                <strong>Direkt Nachricht senden</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="map-wrapper">
+                    <h4>Google Maps & Öffnungszeiten</h4>
+                    <p>Prüfen Sie tagesaktuelle Öffnungszeiten, Routenplanungen und Kundenbewertungen direkt auf Google Maps.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=PERFEKT%20MANIK%C3%9CRE&query_place_id=ChIJ5wDsJADZmUcRIHA90gvJ6sI" target="_blank" rel="noopener noreferrer" class="btn-map">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+                        Google Maps öffnen
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <p class="footer-text">
+                &copy; PERFEKT MANIKÜRE &bull; Beim Fasanengarten 10, 70499 Weilimdorf.<br>
+                Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+            </p>
+        </div>
+    </footer>
+
+    <!-- MOBILE BOTTOM ACTION BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+4917680788842" class="mob-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Anrufen
+        </a>
+        <a href="https://wa.me/4917680788842" target="_blank" rel="noopener noreferrer" class="mob-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            WhatsApp
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=PERFEKT%20MANIK%C3%9CRE&query_place_id=ChIJ5wDsJADZmUcRIHA90gvJ6sI" target="_blank" rel="noopener noreferrer" class="mob-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/></svg>
+            Route
+        </a>
+    </div>
+
+    <!-- VANILLA INLINE SCRIPT: TICKERS, OBSERVERS & SPOTLIGHT -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Intersection Observer for Scroll Reveals
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            });
+
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // 2. Animated Number Tickers for Google Rating & Reviews
+            const ratingTicker = document.getElementById('ratingTicker');
+            const reviewTicker = document.getElementById('reviewTicker');
+            let hasAnimated = false;
+
+            const runTicker = () => {
+                if (hasAnimated) return;
+                hasAnimated = true;
+
+                // Animate Rating (0.0 -> 5.0)
+                let startRating = 0.0;
+                const targetRating = 5.0;
+                const duration = 1200;
+                let startTime = null;
+
+                const stepRating = (timestamp) => {
+                    if (!startTime) startTime = timestamp;
+                    const progress = Math.min((timestamp - startTime) / duration, 1);
+                    const current = progress * targetRating;
+                    ratingTicker.textContent = current.toFixed(1);
+                    if (progress < 1) {
+                        requestAnimationFrame(stepRating);
+                    }
+                };
+                requestAnimationFrame(stepRating);
+
+                // Animate Reviews (0 -> 22)
+                let startReviews = 0;
+                const targetReviews = 22;
+                let startReviewsTime = null;
+
+                const stepReviews = (timestamp) => {
+                    if (!startReviewsTime) startReviewsTime = timestamp;
+                    const progress = Math.min((timestamp - startReviewsTime) / duration, 1);
+                    const current = Math.floor(progress * targetReviews);
+                    reviewTicker.textContent = current + '+';
+                    if (progress < 1) {
+                        requestAnimationFrame(stepReviews);
+                    }
+                };
+                requestAnimationFrame(stepReviews);
+            };
+
+            const dockElement = document.querySelector('.trust-dock-wrapper');
+            if (dockElement) {
+                const dockObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            runTicker();
+                            dockObserver.disconnect();
+                        }
+                    });
+                }, { threshold: 0.3 });
+                dockObserver.observe(dockElement);
+            }
+
+            // 3. Interactive Cursor Spotlight on Bento Cards (Desktop only)
+            const bentoCards = document.querySelectorAll('.bento-card');
+            const isTouch = window.matchMedia('(pointer: coarse)').matches;
+
+            if (!isTouch) {
+                bentoCards.forEach(card => {
+                    card.addEventListener('mousemove', (e) => {
+                        const rect = card.getBoundingClientRect();
+                        const x = e.clientX - rect.left;
+                        const y = e.clientY - rect.top;
+                        card.style.setProperty('--mx', `${x}px`);
+                        card.style.setProperty('--my', `${y}px`);
+
+                        // Subtle 3D tilt
+                        const centerX = rect.width / 2;
+                        const centerY = rect.height / 2;
+                        const rotateX = ((y - centerY) / centerY) * -3;
+                        const rotateY = ((x - centerX) / centerX) * 3;
+                        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-4px)`;
+                    });
+
+                    card.addEventListener('mouseleave', () => {
+                        card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0)';
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>

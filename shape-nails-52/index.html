@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Shape Nails — Nail salon in Stuttgart">
+  <meta property="og:description" content="Shape Nails in Stuttgart. Bewertet mit 5★ (23 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23111827%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F8FAFC%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ES%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shape Nails | Exklusives Nagelstudio in Stuttgart</title>
+  <meta name="description" content="Shape Nails in Stuttgart (Schubartstraße 8). Erstklassige Nagelpflege, individuelle Modellage &amp; höchste Präzision. 5.0 Sterne Google-Bewertung.">
+  <style>
+    /* ==========================================================================
+       DESIGN SYSTEM & VARIABLES (Nordic Midnight & Amber)
+       ========================================================================== */
+    :root {
+      --bg: #0D1117;
+      --card-bg: #151B24;
+      --card-border: #242E3D;
+      --text-main: #F0F4F8;
+      --text-muted: #94A3B8;
+      --accent: #F59E0B;
+      --accent-glow: rgba(245, 158, 11, 0.25);
+      --aurora-blue: rgba(30, 58, 95, 0.4);
+      --font-heading: "Baskerville", Georgia, "Times New Roman", serif;
+      --font-body: "Avenir Next", "Helvetica Neue", system-ui, -apple-system, sans-serif;
+      --transition-fast: 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      --transition-smooth: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Padding for Mobile Bottom Bar */
+    @media (max-width: 768px) {
+      body {
+        padding-bottom: 84px;
+      }
+    }
+
+    /* ==========================================================================
+       BACKGROUND ATMOSPHERE (Aurora + Architectural Grid)
+       ========================================================================== */
+    .bg-grid-mask {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image: 
+        linear-gradient(to right, rgba(36, 46, 61, 0.25) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(36, 46, 61, 0.25) 1px, transparent 1px);
+      background-size: 40px 40px;
+      mask-image: radial-gradient(ellipse at center, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 80%);
+      -webkit-mask-image: radial-gradient(ellipse at center, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 80%);
+    }
+
+    .aurora-orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(100px);
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.6;
+      animation: auroraDrift 14s ease-in-out infinite alternate;
+    }
+
+    .aurora-orb-1 {
+      top: -10%;
+      right: -10%;
+      width: 500px;
+      height: 500px;
+      background: var(--accent-glow);
+    }
+
+    .aurora-orb-2 {
+      top: 30%;
+      left: -15%;
+      width: 600px;
+      height: 600px;
+      background: var(--aurora-blue);
+      animation-delay: -7s;
+    }
+
+    @keyframes auroraDrift {
+      0% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(-30px, 40px) scale(1.1); }
+      100% { transform: translate(40px, -20px) scale(0.95); }
+    }
+
+    /* ==========================================================================
+       TYPOGRAPHY & ACCENTS
+       ========================================================================== */
+    h1, h2, h3, .heading-font {
+      font-family: var(--font-heading);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+    }
+
+    .accent-text {
+      color: var(--accent);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 100px;
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      color: var(--accent);
+      font-size: 0.825rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .badge-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--accent);
+      box-shadow: 0 0 8px var(--accent);
+    }
+
+    /* ==========================================================================
+       BUTTONS & MAGNETIC SHIMMER
+       ========================================================================== */
+    .btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast);
+      overflow: hidden;
+      border: 1px solid transparent;
+      z-index: 1;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0D1117;
+      box-shadow: 0 4px 20px rgba(245, 158, 11, 0.25);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(245, 158, 11, 0.4);
+      background: #fbbf24;
+    }
+
+    .btn-secondary {
+      background: rgba(21, 27, 36, 0.8);
+      color: var(--text-main);
+      border-color: var(--card-border);
+      backdrop-filter: blur(10px);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(36, 46, 61, 0.8);
+      border-color: rgba(245, 158, 11, 0.4);
+      transform: translateY(-2px);
+    }
+
+    /* Shimmer Sweep Animation */
+    .btn-shimmer::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: linear-gradient(
+        60deg,
+        transparent 30%,
+        rgba(255, 255, 255, 0.25) 50%,
+        transparent 70%
+      );
+      transform: rotate(30deg) translateY(-100%);
+      animation: shimmerSweep 6s infinite;
+    }
+
+    @keyframes shimmerSweep {
+      0% { transform: rotate(30deg) translateY(-100%); }
+      20% { transform: rotate(30deg) translateY(100%); }
+      100% { transform: rotate(30deg) translateY(100%); }
+    }
+
+    /* ==========================================================================
+       FLOATING GLASS NAVBAR
+       ========================================================================== */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      width: 100%;
+      background: rgba(13, 17, 23, 0.75);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(36, 46, 61, 0.6);
+      transition: background var(--transition-fast);
+    }
+
+    .navbar-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+
+    .brand-monogram {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #151B24, #242E3D);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--accent);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    }
+
+    .brand-name {
+      font-family: var(--font-heading);
+      font-size: 1.3rem;
+      letter-spacing: 0.02em;
+    }
+
+    .navbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    /* ==========================================================================
+       HERO SECTION WITH BORDER-BEAM CARD & SPINNING STAMP
+       ========================================================================== */
+    .hero-section {
+      position: relative;
+      z-index: 1;
+      padding: 80px 24px 60px;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    @media (max-width: 968px) {
+      .hero-section {
+        grid-template-columns: 1fr;
+        padding-top: 40px;
+        gap: 40px;
+      }
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .hero-title {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      line-height: 1.1;
+      color: var(--text-main);
+    }
+
+    .hero-subtitle {
+      font-size: 1.125rem;
+      color: var(--text-muted);
+      max-width: 580px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+      margin-top: 8px;
+    }
+
+    /* Circular Spinning Stamp */
+    .stamp-container {
+      position: relative;
+      width: 100px;
+      height: 100px;
+      margin-top: 12px;
+    }
+
+    .stamp-svg {
+      width: 100%;
+      height: 100%;
+      animation: spinBadge 20s linear infinite;
+    }
+
+    @keyframes spinBadge {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .stamp-center {
+      position: absolute;
+      inset: 0;
+      margin: auto;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+    }
+
+    /* Animated Border-Beam Rating Card */
+    .border-beam-card {
+      position: relative;
+      background: var(--card-bg);
+      border-radius: 24px;
+      padding: 32px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+      z-index: 1;
+    }
+
+    .border-beam-card::before {
+      content: '';
+      position: absolute;
+      inset: -50%;
+      background: conic-gradient(
+        from 0deg,
+        transparent 0deg,
+        transparent 280deg,
+        var(--accent) 360deg
+      );
+      animation: beamRotate 6s linear infinite;
+      z-index: -2;
+    }
+
+    .border-beam-card::after {
+      content: '';
+      position: absolute;
+      inset: 1.5px;
+      background: var(--card-bg);
+      border-radius: 22.5px;
+      z-index: -1;
+    }
+
+    @keyframes beamRotate {
+      100% { transform: rotate(360deg); }
+    }
+
+    .rating-hero-box {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .rating-header {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .rating-score {
+      font-family: var(--font-heading);
+      font-size: 4rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--text-main);
+    }
+
+    .rating-stars {
+      display: flex;
+      gap: 4px;
+      color: var(--accent);
+    }
+
+    .rating-stars svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    .rating-meta {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .location-info {
+      padding-top: 16px;
+      border-top: 1px solid var(--card-border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.95rem;
+    }
+
+    .location-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text-muted);
+    }
+
+    .location-item svg {
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       INFINITE SMOOTH MARQUEE
+       ========================================================================== */
+    .marquee-container {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      overflow: hidden;
+      background: rgba(21, 27, 36, 0.4);
+      border-y: 1px solid var(--card-border);
+      padding: 16px 0;
+      margin: 40px 0;
+      mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+      -webkit-mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+    }
+
+    .marquee-track {
+      display: flex;
+      gap: 40px;
+      width: max-content;
+      animation: marqueeScroll 25s linear infinite;
+    }
+
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+
+    .marquee-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .marquee-bullet {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* ==========================================================================
+       EDITORIAL SHOWCASE (01, 02, 03, 04)
+       ========================================================================== */
+    .section-wrapper {
+      position: relative;
+      z-index: 1;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 80px 24px;
+    }
+
+    .section-header {
+      margin-bottom: 56px;
+      max-width: 640px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1.1rem;
+      margin-top: 12px;
+    }
+
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .tilt-card {
+      position: relative;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      overflow: hidden;
+      transform-style: preserve-3d;
+    }
+
+    /* Radial Cursor Spotlight */
+    .tilt-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        600px circle at var(--mx, 50%) var(--my, 50%),
+        rgba(245, 158, 11, 0.08),
+        transparent 40%
+      );
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .tilt-card:hover::before {
+      opacity: 1;
+    }
+
+    .tilt-card:hover {
+      border-color: rgba(245, 158, 11, 0.4);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.3);
+    }
+
+    .numeral {
+      font-family: var(--font-heading);
+      font-size: 3.5rem;
+      font-weight: 700;
+      line-height: 1;
+      color: rgba(148, 163, 184, 0.15);
+      margin-bottom: 20px;
+      transition: color 0.3s ease;
+    }
+
+    .tilt-card:hover .numeral {
+      color: rgba(245, 158, 11, 0.3);
+    }
+
+    .card-title {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+      color: var(--text-main);
+    }
+
+    .card-text {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* ==========================================================================
+       SPLIT CARD & FAQ ACCORDION
+       ========================================================================== */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    @media (max-width: 868px) {
+      .split-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .brand-value-box {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .faq-accordion {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .faq-item {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: border-color var(--transition-fast);
+    }
+
+    .faq-item[open] {
+      border-color: rgba(245, 158, 11, 0.3);
+    }
+
+    .faq-summary {
+      padding: 20px 24px;
+      font-weight: 600;
+      font-size: 1.05rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      user-select: none;
+    }
+
+    .faq-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-summary::after {
+      content: '+';
+      font-size: 1.4rem;
+      color: var(--accent);
+      transition: transform var(--transition-fast);
+      font-weight: 400;
+    }
+
+    .faq-item[open] .faq-summary::after {
+      transform: rotate(45deg);
+    }
+
+    .faq-content {
+      padding: 0 24px 20px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* ==========================================================================
+       HIGH-CONTRAST CONVERSION CARD
+       ========================================================================== */
+    .conversion-card {
+      position: relative;
+      background: linear-gradient(135deg, #151B24 0%, #1E293B 100%);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      border-radius: 28px;
+      padding: 56px 40px;
+      text-align: center;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+    }
+
+    .conversion-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+    }
+
+    .conversion-content {
+      position: relative;
+      z-index: 1;
+      max-width: 600px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .conversion-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    /* ==========================================================================
+       FOOTER & DISCLAIMER
+       ========================================================================== */
+    .site-footer {
+      position: relative;
+      z-index: 1;
+      border-top: 1px solid var(--card-border);
+      padding: 40px 24px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.875rem;
+      background: var(--bg);
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .footer-disclaimer {
+      max-width: 680px;
+      line-height: 1.5;
+      opacity: 0.75;
+    }
+
+    /* ==========================================================================
+       MOBILE BOTTOM FIXED ACTION BAR
+       ========================================================================== */
+    .mobile-bottom-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 999;
+      background: rgba(13, 17, 23, 0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-top: 1px solid var(--card-border);
+      padding: 12px 16px;
+    }
+
+    @media (max-width: 768px) {
+      .mobile-bottom-bar {
+        display: flex;
+        gap: 8px;
+      }
+    }
+
+    .mobile-action-btn {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 8px 4px;
+      border-radius: 10px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.75rem;
+      font-weight: 500;
+    }
+
+    .mobile-action-btn.primary-action {
+      background: var(--accent);
+      color: #0D1117;
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+
+    .mobile-action-btn svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    /* ==========================================================================
+       REVEAL ON SCROLL
+       ========================================================================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .aurora-orb, .stamp-svg, .marquee-track, .btn-shimmer::after, .border-beam-card::before {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Atmosphere -->
+  <div class="bg-grid-mask"></div>
+  <div class="aurora-orb aurora-orb-1"></div>
+  <div class="aurora-orb aurora-orb-2"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="#" class="brand-logo" aria-label="Shape Nails Startseite">
+        <div class="brand-monogram">SN</div>
+        <span class="brand-name">Shape Nails</span>
+      </a>
+      <div class="navbar-actions">
+        <a href="https://wa.me/491784575307" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-shimmer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.031 2c-5.514 0-9.996 4.478-9.996 9.988 0 1.761.459 3.477 1.33 4.996l-1.413 5.163 5.289-1.387c1.468.802 3.129 1.223 4.79 1.223 5.514 0 9.996-4.477 9.996-9.987 0-5.511-4.482-9.996-9.996-9.996zm0 18.293c-1.503 0-2.977-.404-4.264-1.168l-.306-.182-3.167.83.845-3.087-.199-.317c-.838-1.336-1.282-2.887-1.282-4.477 0-4.52 3.678-8.196 8.373-8.196 4.516 0 8.195 3.676 8.195 8.196 0 4.52-3.679 8.197-8.195 8.197z"/>
+          </svg>
+          <span>Termin anfragen</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-content reveal">
+      <div class="badge">
+        <span class="badge-dot"></span>
+        <span>Stuttgart-Ost &bull; Premium Nagelstudio</span>
+      </div>
+
+      <h1 class="hero-title">
+        Ästhetik &amp; Präzision <br>
+        <span class="accent-text">für Ihre Nägel</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Perfekt gepflegte Hände, elegante Nagelmodellage und erstklassiger Service. Erleben Sie höchstes Niveau in entspannter Atmosphäre bei Shape Nails in Stuttgart.
+      </p>
+
+      <div class="hero-cta-group">
+        <a href="https://wa.me/491784575307" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-shimmer">
+          Termin per WhatsApp
+        </a>
+        <a href="tel:+491784575307" class="btn btn-secondary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          0178 4575307
+        </a>
+      </div>
+
+      <!-- Spinning SVG Stamp -->
+      <div class="stamp-container" title="5 Stern Service">
+        <svg class="stamp-svg" viewBox="0 0 100 100">
+          <path id="textPath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="none" />
+          <text font-size="8.8" font-family="var(--font-body)" font-weight="600" fill="#94A3B8" letter-spacing="2">
+            <textPath href="#textPath">
+              SHAPE NAILS STUTTGART &bull; 5.0 STERNE &bull;
+            </textPath>
+          </text>
+        </svg>
+        <div class="stamp-center">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Side: Border Beam Rating Ticker Card -->
+    <div class="border-beam-card reveal">
+      <div class="rating-hero-box">
+        <div class="badge" style="align-self: flex-start;">
+          <span>Google Verifiziert</span>
+        </div>
+
+        <div class="rating-header">
+          <span class="rating-score ticker" data-target="5.0" data-decimals="1">0.0</span>
+          <div style="display:flex; flex-direction:column; gap:4px;">
+            <div class="rating-stars">
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <div class="rating-meta">
+              Basierend auf <strong style="color:var(--text-main)" class="ticker" data-target="23" data-decimals="0">0</strong> echten Bewertungen
+            </div>
+          </div>
+        </div>
+
+        <div class="location-info">
+          <div class="location-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>Schubartstraße 8, 70190 Stuttgart</span>
+          </div>
+          <div class="location-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+            </svg>
+            <span>Termine nach individueller Vereinbarung</span>
+          </div>
+        </div>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Shape%20Nails&query_place_id=ChIJlcC60cPFmUcRLbWOH5UpWM0" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width: 100%;">
+          <span>Route auf Google Maps</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Infinite Trust Marquee -->
+  <div class="marquee-container">
+    <div class="marquee-track">
+      <div class="marquee-item"><span class="marquee-bullet"></span> Stuttgart-Ost</div>
+      <div class="marquee-item"><span class="marquee-bullet"></span> 5.0 Google Sterne</div>
+      <div class="marquee-item"><span class="marquee-bullet"></span> Präzise Nagelmodellage</div>
+      <div class="marquee-item"><span class="marquee-bullet"></span> Höchste Hygiene-Standards</div>
+      <div class="marquee-item"><span class="marquee-bullet"></span> Individuelle Beratung</div>
+      <div class="marquee-item"><span class="marquee-bullet"></span> Exklusives Wohlfühl-Ambiente</div>
+      <!-- Duplicate for infinite loop -->
+      <div class="marquee-item"><span class="marquee-bullet"></span> Stuttgart-Ost</div>
+      <div class="marquee-item"><span class="marquee-bullet"></span> 5.0 Google Sterne</div>
+      <div class="marquee-item"><span class="marquee-bullet"></span> Präzise Nagelmodellage</div>
+      <div class="marquee-item"><span class="marquee-bullet"></span> Höchste Hygiene-Standards</div>
+      <div class="marquee-item"><span class="marquee-bullet"></span> Individuelle Beratung</div>
+      <div class="marquee-item"><span class="marquee-bullet"></span> Exklusives Wohlfühl-Ambiente</div>
+    </div>
+  </div>
+
+  <!-- Editorial Showcase Section -->
+  <section class="section-wrapper">
+    <div class="section-header reveal">
+      <h2 class="heading-font" style="font-size: clamp(2rem, 4vw, 3rem);">Leistungsbereiche &amp; Qualitätsanspruch</h2>
+      <p>Handwerkskunst trifft auf Ästhetik: Bei Shape Nails steht Ihre Zufriedenheit und die Gesundheit Ihrer Nägel an erster Stelle.</p>
+    </div>
+
+    <div class="showcase-grid">
+      <div class="tilt-card reveal">
+        <div class="numeral">01</div>
+        <h3 class="card-title">Neumodellage &amp; Verstärkung</h3>
+        <p class="card-text">
+          Formvollendeter Aufbau und natürliche Naturnagelverstärkung. Wir achten auf optimale Stabilität, die Ihre Nägel im Alltag perfekt schützt und edel aussehen lässt.
+        </p>
+      </div>
+
+      <div class="tilt-card reveal">
+        <div class="numeral">02</div>
+        <h3 class="card-title">Maniküre &amp; Pflege</h3>
+        <p class="card-text">
+          Akkurate Nagelhautpflege, sanftes Feilen und intensiv pflegende Treatments für ein rundum gepflegtes, geschmeidiges Haut- und Nagelgefühl.
+        </p>
+      </div>
+
+      <div class="tilt-card reveal">
+        <div class="numeral">03</div>
+        <h3 class="card-title">Design &amp; Nailart</h3>
+        <p class="card-text">
+          Von minimalistisch-eleganten Looks bis hin zu individuellen Akzenten: Ihre Wünsche werden mit ruhiger Hand und Blick fürs Detail umgesetzt.
+        </p>
+      </div>
+
+      <div class="tilt-card reveal">
+        <div class="numeral">04</div>
+        <h3 class="card-title">Hygiene &amp; Präzision</h3>
+        <p class="card-text">
+          Wir arbeiten nach strengen Hygienestandards mit sorgfältig sterilisierten Werkzeugen und hochwertigen Qualitätsprodukten.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Locals Choose Us & FAQ Section -->
+  <section class="section-wrapper">
+    <div class="split-grid">
+      
+      <!-- Brand Values -->
+      <div class="brand-value-box reveal">
+        <div>
+          <div class="badge" style="margin-bottom: 12px;">Warum Kunden uns vertrauen</div>
+          <h2 class="heading-font" style="font-size: 2.2rem; line-height: 1.2;">Erstklassiger Service mitten in Stuttgart</h2>
+        </div>
+        <p style="color: var(--text-muted); line-height: 1.7;">
+          Bei Shape Nails erwartet Sie keine hektische Massenabfertigung, sondern eine ruhige, angenehme Atmosphäre, in der Ihre individuellen Vorstellungen im Mittelpunkt stehen.
+        </p>
+        <div style="display:flex; flex-direction:column; gap:12px; border-top: 1px solid var(--card-border); padding-top: 20px;">
+          <div style="display:flex; align-items:center; gap:12px; font-weight: 500;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>5.0 / 5 Sternen Kundenzufriedenheit</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:12px; font-weight: 500;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Zentrale Lage in Stuttgart (Schubartstraße 8)</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:12px; font-weight: 500;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Flexible Terminvereinbarung via WhatsApp</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Accordion FAQ -->
+      <div class="faq-accordion reveal">
+        <details class="faq-item" open>
+          <summary class="faq-summary">Wie vereinbare ich am besten einen Termin?</summary>
+          <div class="faq-content">
+            Sie können Ihren Wunschtermin ganz unkompliziert per WhatsApp oder telefonisch anfragen. Wir melden uns umgehend bei Ihnen zurück, um die Details abzustimmen.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-summary">Wo befindet sich das Nagelstudio genau?</summary>
+          <div class="faq-content">
+            Shape Nails befindet sich in der Schubartstraße 8 in 70190 Stuttgart. Sie erreichen uns bequem mit den öffentlichen Verkehrsmitteln oder dem Pkw.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-summary">Werden individuelle Nailart-Wünsche umgesetzt?</summary>
+          <div class="faq-content">
+            Ja, sehr gerne! Bringen Sie einfach Ihre Inspirationen oder Beispielfotos mit zum Termin – wir beraten Sie ausführlich zu Machbarkeit und Design.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-summary">Wo finde ich aktuelle Öffnungszeiten &amp; Anfahrt?</summary>
+          <div class="faq-content">
+            Alle aktuellen Informationen bezüglich Anfahrt, Routenplaner sowie tagesaktueller Öffnungszeiten finden Sie direkt auf unserem offiziellen Google Maps Profil.
+          </div>
+        </details>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- High-Contrast Conversion Card -->
+  <section class="section-wrapper">
+    <div class="conversion-card reveal">
+      <div class="conversion-content">
+        <h2 class="heading-font" style="font-size: clamp(2rem, 3.5vw, 2.8rem);">
+          Bereit für makellose Nägel?
+        </h2>
+        <p style="color: var(--text-muted); font-size: 1.05rem;">
+          Sichern Sie sich Ihren persönlichen Wunschtermin bei Shape Nails in Stuttgart. Wir freuen uns auf Ihren Besuch.
+        </p>
+
+        <div class="conversion-actions">
+          <a href="https://wa.me/491784575307" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-shimmer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12.031 2c-5.514 0-9.996 4.478-9.996 9.988 0 1.761.459 3.477 1.33 4.996l-1.413 5.163 5.289-1.387c1.468.802 3.129 1.223 4.79 1.223 5.514 0 9.996-4.477 9.996-9.987 0-5.511-4.482-9.996-9.996-9.996zm0 18.293c-1.503 0-2.977-.404-4.264-1.168l-.306-.182-3.167.83.845-3.087-.199-.317c-.838-1.336-1.282-2.887-1.282-4.477 0-4.52 3.678-8.196 8.373-8.196 4.516 0 8.195 3.676 8.195 8.196 0 4.52-3.679 8.197-8.195 8.197z"/>
+            </svg>
+            <span>WhatsApp Anfrage</span>
+          </a>
+
+          <a href="tel:+491784575307" class="btn btn-secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>Jetzt anrufen</span>
+          </a>
+
+          <a href="https://www.google.com/maps/search/?api=1&query=Shape%20Nails&query_place_id=ChIJlcC60cPFmUcRLbWOH5UpWM0" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <span>Google Maps Route</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div style="font-family: var(--font-heading); font-size: 1.2rem; color: var(--text-main);">
+        Shape Nails &bull; Stuttgart
+      </div>
+      <p class="footer-disclaimer">
+        Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum &amp; Datenschutz werden bei Live-Schaltung ergänzt.
+      </p>
+      <div style="opacity: 0.5; font-size: 0.8rem;">
+        &copy; <span id="year"></span> Shape Nails. Alle Rechte vorbehalten.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Fixed Bottom Action Bar -->
+  <div class="mobile-bottom-bar">
+    <a href="tel:+491784575307" class="mobile-action-btn">
+      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>Anrufen</span>
+    </a>
+    <a href="https://wa.me/491784575307" target="_blank" rel="noopener noreferrer" class="mobile-action-btn primary-action">
+      <svg viewBox="0 0 24 24"><path d="M12.031 2c-5.514 0-9.996 4.478-9.996 9.988 0 1.761.459 3.477 1.33 4.996l-1.413 5.163 5.289-1.387c1.468.802 3.129 1.223 4.79 1.223 5.514 0 9.996-4.477 9.996-9.987 0-5.511-4.482-9.996-9.996-9.996zm0 18.293c-1.503 0-2.977-.404-4.264-1.168l-.306-.182-3.167.83.845-3.087-.199-.317c-.838-1.336-1.282-2.887-1.282-4.477 0-4.52 3.678-8.196 8.373-8.196 4.516 0 8.195 3.676 8.195 8.196 0 4.52-3.679 8.197-8.195 8.197z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Shape%20Nails&query_place_id=ChIJlcC60cPFmUcRLbWOH5UpWM0" target="_blank" rel="noopener noreferrer" class="mobile-action-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span>Route</span>
+    </a>
+  </div>
+
+  <!-- Inline Tiny JavaScript -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Set current year in footer
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // 1. Staggered Scroll Reveal
+      const revealElems = document.querySelectorAll('.reveal');
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      revealElems.forEach(el => revealObserver.observe(el));
+
+      // 2. Animated Rating Number Ticker
+      const tickers = document.querySelectorAll('.ticker');
+      const tickerObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const el = entry.target;
+            const target = parseFloat(el.getAttribute('data-target'));
+            const decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+            const duration = 1200; // ms
+            const startTime = performance.now();
+
+            const updateNumber = (currentTime) => {
+              const elapsed = currentTime - startTime;
+              const progress = Math.min(elapsed / duration, 1);
+              // Ease out cubic
+              const easeProgress = 1 - Math.pow(1 - progress, 3);
+              const currentVal = (target * easeProgress).toFixed(decimals);
+              el.textContent = currentVal;
+
+              if (progress < 1) {
+                requestAnimationFrame(updateNumber);
+              } else {
+                el.textContent = target.toFixed(decimals);
+              }
+            };
+
+            requestAnimationFrame(updateNumber);
+            tickerObserver.unobserve(el);
+          }
+        });
+      }, { threshold: 0.5 });
+
+      tickers.forEach(t => tickerObserver.observe(t));
+
+      // 3. Spotlight & 3D Tilt Effect for Desktop
+      const isTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+      if (!isTouch) {
+        const tiltCards = document.querySelectorAll('.tilt-card');
+        tiltCards.forEach(card => {
+          card.addEventListener('pointermove', (e) => {
+            const rect = card.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+
+            card.style.setProperty('--mx', `${x}px`);
+            card.style.setProperty('--my', `${y}px`);
+
+            const centerX = rect.width / 2;
+            const centerY = rect.height / 2;
+            const rotateX = ((y - centerY) / centerY) * -4;
+            const rotateY = ((x - centerX) / centerX) * 4;
+
+            card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+          });
+
+          card.addEventListener('pointerleave', () => {
+            card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg)';
+          });
+        });
+      }
+    });
+  </script>
+</body>
+</html>
