@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="BALACCI Beauty Studio in Berlin. Bewertet mit 5★ (82 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="BALACCI Beauty Studio — Permanent make-up clinic in Berlin">
+  <meta property="og:description" content="BALACCI Beauty Studio in Berlin. Bewertet mit 5★ (82 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BALACCI Beauty Studio | Permanent Make-up Clinic Berlin</title>
+    <!-- Self-hosted local font fallback & typography definition -->
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        
+
+        :root {
+            --bg-canvas: #F5F7F4;
+            --bg-surface: #EAEFE8;
+            --bg-dark: #121C17;
+            --ink-primary: #18231D;
+            --ink-muted: #526259;
+            --ink-light: #F4F2ED;
+            --hairline: rgba(24, 35, 29, 0.10);
+            --hairline-dark: rgba(244, 242, 237, 0.12);
+            --accent: #366D55;
+            --accent-hover: #2d5a47;
+            --specular: rgba(54, 109, 85, 0.22);
+            
+            --font-serif: 'Fraunces', Georgia, serif;
+            --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-canvas);
+            color: var(--ink-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+            padding-bottom: 90px; /* space for mobile bottom bar */
+        }
+
+        @media (min-width: 769px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        /* Reading Progress Bar */
+        .reading-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 2px;
+            background-color: var(--accent);
+            width: 0%;
+            z-index: 1000;
+            transition: width 0.1s linear;
+        }
+
+        /* Sticky Navigation */
+        nav.site-nav {
+            position: fixed;
+            top: 2px;
+            left: 0;
+            right: 0;
+            height: 72px;
+            background: rgba(245, 247, 244, 0.85);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--hairline);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 max(5vw, 24px);
+            z-index: 900;
+        }
+
+        .nav-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--ink-primary);
+            font-weight: 700;
+            font-family: var(--font-serif);
+            font-size: 1.15rem;
+            letter-spacing: -0.02em;
+        }
+
+        .nav-brand svg {
+            width: 36px;
+            height: 36px;
+            flex-shrink: 0;
+        }
+
+        .nav-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--accent);
+            color: var(--ink-light);
+            padding: 10px 20px;
+            border-radius: 99px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 0 4px 16px rgba(54, 109, 85, 0.25);
+        }
+
+        .nav-cta:hover {
+            background-color: var(--accent-hover);
+            transform: scale(1.02);
+        }
+
+        .nav-cta:active {
+            transform: scale(0.98);
+        }
+
+        /* Architecture Grid Background Vignette */
+        .vignette-grid {
+            background-image: 
+                linear-gradient(to right, var(--hairline) 1px, transparent 1px),
+                linear-gradient(to bottom, var(--hairline) 1px, transparent 1px);
+            background-size: 48px 48px;
+            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+        }
+
+        .vignette-grid-dark {
+            background-image: 
+                linear-gradient(to right, var(--hairline-dark) 1px, transparent 1px),
+                linear-gradient(to bottom, var(--hairline-dark) 1px, transparent 1px);
+            background-size: 48px 48px;
+            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+        }
+
+        /* Hero Section */
+        header.hero {
+            position: relative;
+            padding-top: calc(72px + 48px);
+            padding-bottom: 64px;
+            padding-left: max(5vw, 24px);
+            padding-right: max(5vw, 24px);
+            min-height: auto;
+        }
+
+        .hero-container {
+            max-width: 1320px;
+            margin: 0 auto;
+        }
+
+        .hero-eyebrow {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--bg-surface);
+            border: 1px solid var(--hairline);
+            padding: 6px 14px;
+            border-radius: 99px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--accent);
+            margin-bottom: 24px;
+        }
+
+        h1.hero-title {
+            font-family: var(--font-serif);
+            font-size: clamp(2.7rem, 6.2vw, 5.5rem);
+            font-weight: 700;
+            line-height: 1.05;
+            letter-spacing: -0.03em;
+            color: var(--ink-primary);
+            max-width: 24ch;
+            margin-bottom: 32px;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-grid {
+                grid-template-columns: 1.1fr 0.9fr;
+                gap: 64px;
+            }
+        }
+
+        .hero-content-left {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .hero-desc {
+            font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+            color: var(--ink-muted);
+            max-width: 54ch;
+            line-height: 1.6;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 8px;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: var(--accent);
+            color: var(--ink-light);
+            padding: 16px 28px;
+            border-radius: 99px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 0 8px 24px rgba(54, 109, 85, 0.25);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-primary:active {
+            transform: scale(0.98);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: transparent;
+            color: var(--ink-primary);
+            border: 1.5px solid var(--hairline);
+            padding: 16px 28px;
+            border-radius: 99px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+            background-color: rgba(54, 109, 85, 0.04);
+        }
+
+        .btn-secondary:active {
+            transform: scale(0.98);
+        }
+
+        /* TRUE RESTING 3D MONOLITH (Anti-Clipping & 3-Layer Depth) */
+        .hero-3d-scene {
+            perspective: 1200px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 24px 0;
+        }
+
+        .hero-3d-card-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 440px;
+            transform-style: preserve-3d;
+            transform: rotateY(-10deg) rotateX(5deg);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            cursor: pointer;
+            overflow: visible; /* CRITICAL: Never clip floating badges */
+        }
+
+        /* Layer 1: Recessed Back Wireframe / Backdrop Plane */
+        .layer-back {
+            position: absolute;
+            inset: -16px;
+            border: 1.5px dashed rgba(54, 109, 85, 0.25);
+            border-radius: 28px;
+            transform: translateZ(-24px);
+            background: rgba(234, 239, 232, 0.4);
+            pointer-events: none;
+        }
+
+        /* Layer 2: Unified Elevated Main Surface (Inner background wrapper for border-beam/sheen) */
+        .layer-main {
+            position: relative;
+            background: #FFFFFF;
+            border: 1px solid var(--hairline);
+            border-radius: 20px;
+            padding: 36px 32px;
+            transform: translateZ(0);
+            box-shadow: 0 24px 48px -12px rgba(24, 35, 29, 0.12), 0 0 0 1px rgba(24, 35, 29, 0.04);
+            overflow: hidden; /* Safe inside wrapper */
+        }
+
+        .layer-main::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent), #549275);
+        }
+
+        /* Specular radial highlight following cursor */
+        .specular-sheen {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle 300px at var(--mx, 50%) var(--my, 50%), var(--specular), transparent 70%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            pointer-events: none;
+            mix-blend-mode: overlay;
+        }
+
+        .hero-3d-card-wrapper:hover .specular-sheen {
+            opacity: 1;
+        }
+
+        /* Layer 3: Unclipped Floating Corner Badge */
+        .layer-badge {
+            position: absolute;
+            top: -22px;
+            right: -16px;
+            background: var(--ink-primary);
+            color: var(--ink-light);
+            padding: 10px 18px;
+            border-radius: 99px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+            transform: translateZ(48px);
+            box-shadow: 0 12px 32px rgba(24, 35, 29, 0.25);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            z-index: 10;
+            pointer-events: none;
+        }
+
+        .layer-badge svg {
+            width: 14px;
+            height: 14px;
+            fill: #E9B338;
+        }
+
+        /* Card Content Elements (Strictly 3 real elements: Rating, Address + Copy, Maps) */
+        .proof-rating-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--hairline);
+        }
+
+        .rating-stars {
+            display: flex;
+            gap: 4px;
+        }
+
+        .rating-stars svg {
+            width: 18px;
+            height: 18px;
+            fill: #E9B338;
+        }
+
+        .rating-text {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--ink-primary);
+        }
+
+        .rating-sub {
+            font-size: 0.85rem;
+            color: var(--ink-muted);
+        }
+
+        .proof-address-box {
+            margin-bottom: 24px;
+        }
+
+        .business-name-exact {
+            font-family: var(--font-serif);
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--ink-primary);
+            margin-bottom: 6px;
+        }
+
+        .address-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: var(--ink-muted);
+            background: var(--bg-canvas);
+            padding: 12px 16px;
+            border-radius: 12px;
+            border: 1px solid var(--hairline);
+        }
+
+        .copy-btn {
+            background: var(--bg-surface);
+            border: 1px solid var(--hairline);
+            color: var(--ink-primary);
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            white-space: nowrap;
+        }
+
+        .copy-btn:hover {
+            background: var(--accent);
+            color: var(--ink-light);
+            border-color: var(--accent);
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--ink-primary);
+            color: var(--ink-light);
+            padding: 12px 24px;
+            border-radius: 99px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 2000;
+            pointer-events: none;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        .maps-action-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            background-color: var(--bg-surface);
+            color: var(--ink-primary);
+            border: 1.5px solid var(--hairline);
+            padding: 14px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .maps-action-btn:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+            background-color: rgba(54, 109, 85, 0.04);
+        }
+
+        /* Kinetic Scroll Typography Band */
+        .kinetic-band {
+            background-color: var(--ink-primary);
+            color: var(--ink-light);
+            padding: 32px 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            border-top: 1px solid rgba(244, 242, 237, 0.1);
+            border-bottom: 1px solid rgba(244, 242, 237, 0.1);
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            white-space: nowrap;
+            will-change: transform;
+            font-family: var(--font-serif);
+            font-size: clamp(2.2rem, 4.8vw, 4rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+        }
+
+        .kinetic-item {
+            display: inline-block;
+            padding: 0 24px;
+        }
+
+        .kinetic-item.outline {
+            color: transparent;
+            -webkit-text-stroke: 1px rgba(244, 242, 237, 0.6);
+        }
+
+        /* CONTRAST LOCK SECTION 1: Deep Pine Showcase Band */
+        section.showcase-band {
+            background-color: var(--bg-dark);
+            color: var(--ink-light);
+            padding: 100px max(5vw, 24px);
+            position: relative;
+        }
+
+        /* CONTRAST LOCK: Explicitly set headings and muted labels on dark bands */
+        section.showcase-band h1,
+        section.showcase-band h2,
+        section.showcase-band h3 {
+            color: var(--ink-light) !important;
+        }
+
+        section.showcase-band .section-eyebrow {
+            color: #8AB8A3 !important; /* >= 4.5:1 contrast */
+        }
+
+        section.showcase-band p {
+            color: #D1D8D4 !important; /* high contrast body ink */
+        }
+
+        .section-header {
+            max-width: 800px;
+            margin-bottom: 64px;
+        }
+
+        .section-eyebrow {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 8px;
+            background: rgba(54, 109, 85, 0.2);
+            border: 1px solid rgba(54, 109, 85, 0.4);
+            padding: 6px 14px;
+            border-radius: 99px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(2.2rem, 4vw, 3.5rem);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+        }
+
+        /* Asymmetric Editorial Numbered Showcase (01–04) */
+        .showcase-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2px;
+            background: rgba(244, 242, 237, 0.12);
+            border: 1px solid rgba(244, 242, 237, 0.12);
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        @media (min-width: 768px) {
+            .showcase-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .showcase-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        .showcase-card {
+            background: var(--bg-dark);
+            padding: 40px 32px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: background 0.3s ease, transform 0.3s ease;
+            position: relative;
+        }
+
+        .showcase-card:hover {
+            background: #18231D;
+            transform: translateY(-4px);
+            z-index: 2;
+        }
+
+        .showcase-number {
+            font-family: var(--font-serif);
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #8AB8A3 !important;
+            margin-bottom: 48px;
+        }
+
+        .showcase-card-title {
+            font-family: var(--font-serif);
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: var(--ink-light) !important;
+        }
+
+        .showcase-card-desc {
+            font-size: 0.95rem;
+            color: #C2CCD6 !important;
+            line-height: 1.6;
+        }
+
+        /* CONTRAST LOCK SECTION 2: Light Canvas Why Locals Recommend Us Band */
+        section.recommend-band {
+            background-color: var(--bg-canvas);
+            color: var(--ink-primary);
+            padding: 100px max(5vw, 24px);
+            position: relative;
+        }
+
+        .recommend-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 64px;
+            align-items: center;
+        }
+
+        @media (min-width: 1024px) {
+            .recommend-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .recommend-content h2 {
+            font-family: var(--font-serif);
+            font-size: clamp(2.2rem, 4vw, 3.5rem);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            margin-bottom: 24px;
+        }
+
+        .recommend-content p {
+            font-size: 1.1rem;
+            color: var(--ink-muted);
+            margin-bottom: 32px;
+        }
+
+        .feature-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .feature-item {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+        }
+
+        .feature-icon-wrap {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: rgba(54, 109, 85, 0.12);
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-weight: 700;
+            font-size: 0.85rem;
+            margin-top: 2px;
+        }
+
+        .feature-text h4 {
+            font-family: var(--font-serif);
+            font-size: 1.15rem;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .feature-text p {
+            font-size: 0.95rem;
+            color: var(--ink-muted);
+            margin: 0;
+        }
+
+        /* Architectural Line Art Box */
+        .architectural-art-box {
+            background: var(--bg-surface);
+            border: 1px solid var(--hairline);
+            border-radius: 24px;
+            padding: 48px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 380px;
+        }
+
+        .architectural-art-box svg.line-art {
+            width: 100%;
+            max-width: 320px;
+            height: auto;
+            opacity: 0.85;
+        }
+
+        /* CONTRAST LOCK SECTION 3: High-Contrast Direct Contact & Hours Band */
+        section.contact-band {
+            background-color: var(--bg-dark);
+            color: var(--ink-light);
+            padding: 100px max(5vw, 24px);
+            position: relative;
+        }
+
+        section.contact-band h2 {
+            color: var(--ink-light) !important;
+        }
+
+        section.contact-band .section-eyebrow {
+            color: #8AB8A3 !important;
+        }
+
+        section.contact-band p {
+            color: #D1D8D4 !important;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 48px;
+            margin-top: 48px;
+        }
+
+        @media (min-width: 1024px) {
+            .contact-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .contact-card-box {
+            background: rgba(244, 242, 237, 0.04);
+            border: 1px solid rgba(244, 242, 237, 0.1);
+            border-radius: 20px;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .contact-card-box h3 {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--ink-light) !important;
+            margin-bottom: 16px;
+        }
+
+        .contact-card-box p {
+            color: #C2CCD6 !important;
+            margin-bottom: 32px;
+            font-size: 1rem;
+        }
+
+        .contact-buttons-group {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .btn-whatsapp {
+            display: inline-flex;
+            width: 100%;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            background-color: #25D366;
+            color: #FFFFFF;
+            padding: 16px 24px;
+            border-radius: 99px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.25);
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #22bf5b;
+            transform: translateY(-2px);
+        }
+
+        .btn-call {
+            display: inline-flex;
+            width: 100%;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            background-color: var(--accent);
+            color: var(--ink-light);
+            padding: 16px 24px;
+            border-radius: 99px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            box-shadow: 0 8px 24px rgba(54, 109, 85, 0.25);
+        }
+
+        .btn-call:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .hours-note {
+            background: rgba(244, 242, 237, 0.03);
+            border: 1px solid rgba(244, 242, 237, 0.08);
+            padding: 24px;
+            border-radius: 14px;
+            margin-bottom: 32px;
+            font-size: 0.95rem;
+            color: #C2CCD6 !important;
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        footer.site-footer {
+            background-color: #0A100D;
+            color: #8C9E93;
+            padding: 48px max(5vw, 24px);
+            border-top: 1px solid rgba(244, 242, 237, 0.08);
+            font-size: 0.85rem;
+            text-align: center;
+        }
+
+        footer.site-footer p {
+            max-width: 68ch;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Mobile Bottom Action Bar (<= 768px) */
+        .mobile-bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(18, 28, 23, 0.95);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-top: 1px solid rgba(244, 242, 237, 0.15);
+            padding: 12px 16px;
+            display: flex;
+            gap: 10px;
+            z-index: 1000;
+        }
+
+        @media (min-width: 769px) {
+            .mobile-bottom-bar {
+                display: none;
+            }
+        }
+
+        .mobile-action-btn {
+            flex: 1;
+            min-height: 46px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            border-radius: 99px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-decoration: none;
+            color: var(--ink-light);
+            border: 1px solid rgba(244, 242, 237, 0.15);
+            background: rgba(244, 242, 237, 0.06);
+            transition: background 0.2s ease;
+        }
+
+        .mobile-action-btn.call {
+            background-color: var(--accent);
+            border-color: var(--accent);
+        }
+
+        .mobile-action-btn.wa {
+            background-color: #25D366;
+            border-color: #25D366;
+            color: #FFFFFF;
+        }
+
+        /* Reduced Motion */
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+            .hero-3d-card-wrapper {
+                transform: none !important;
+                transition: none !important;
+            }
+            .kinetic-track {
+                transform: none !important;
+                animation: none !important;
+            }
+        }
+    </style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #366D55; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
+</head>
+<body>
+
+    <!-- Reading Progress Bar -->
+    <div class="reading-progress" id="readingProgress"></div>
+
+    <!-- Sticky Navigation -->
+    <nav class="site-nav">
+        <a href="#" class="nav-brand">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="18" cy="18" r="16" stroke="currentColor" stroke-width="2" stroke-dasharray="4 2"/>
+                <path d="M12 18L16 22L24 14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            BALACCI Beauty Studio
+        </a>
+        <a href="tel:+4915732121378" class="nav-cta">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Jetzt anrufen
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero vignette-grid">
+        <div class="hero-container">
+            <div class="hero-eyebrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Permanent Make-up Clinic in Berlin
+            </div>
+
+            <h1 class="hero-title">Ästhetische Präzision & Natürliche Perfektion.</h1>
+
+            <div class="hero-grid">
+                <div class="hero-content-left">
+                    <p class="hero-desc">
+                        Willkommen im BALACCI Beauty Studio in Berlin. Wir sind spezialisiert auf makellose Permanent Make-up Behandlungen, die Ihre natürliche Ausstrahlung dezent betonen und zeitlose Eleganz schenken.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="tel:+4915732121378" class="btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            Termin anfragen & anrufen
+                        </a>
+                        <a href="https://wa.me/4915732121378" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            Per WhatsApp schreiben
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Side: True Resting 3D Monolith (3 Depth Layers, Unclipped Badge) -->
+                <div class="hero-3d-scene">
+                    <div class="hero-3d-card-wrapper" id="heroCard">
+                        <!-- Layer 1: Recessed Back Plane -->
+                        <div class="layer-back"></div>
+
+                        <!-- Layer 2: Unified Elevated Main Surface -->
+                        <div class="layer-main">
+                            <div class="specular-sheen" id="specularSheen"></div>
+                            
+                            <!-- Rating Box -->
+                            <div class="proof-rating-box">
+                                <div class="rating-stars">
+                                    <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                </div>
+                                <div>
+                                    <div class="rating-text">5.0 von 5 Sternen</div>
+                                    <div class="rating-sub">Basierend auf 82 verifizierten Google-Rezensionen</div>
+                                </div>
+                            </div>
+
+                            <!-- Address Box with 1-Click Copy -->
+                            <div class="proof-address-box">
+                                <h3 class="business-name-exact">BALACCI Beauty Studio</h3>
+                                <div class="address-row">
+                                    <span>Glasgower Str. 29, 13349 Berlin</span>
+                                    <button class="copy-btn" onclick="copyAddress(this)">Adresse kopieren</button>
+                                </div>
+                            </div>
+
+                            <!-- Google Maps Button -->
+                            <a href="https://www.google.com/maps/search/?api=1&query=BALACCI%20Beauty%20Studio&query_place_id=ChIJmRiCwXNTqEcRA2YJ5zdQm-g" target="_blank" rel="noopener noreferrer" class="maps-action-btn">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                Auf Google Maps ansehen
+                            </a>
+                        </div>
+
+                        <!-- Layer 3: Unclipped Floating Corner Badge -->
+                        <div class="layer-badge">
+                            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            Top-Studio Berlin
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Oversized Scroll-Linked Kinetic Typography Band -->
+    <section class="kinetic-band">
+        <div class="kinetic-track" id="kineticTrack">
+            <span class="kinetic-item">Permanent Make-up</span>
+            <span class="kinetic-item outline">Berlin</span>
+            <span class="kinetic-item">Ästhetik</span>
+            <span class="kinetic-item outline">Präzision</span>
+            <span class="kinetic-item">BALACCI Studio</span>
+            <span class="kinetic-item outline">Natürlichkeit</span>
+            <span class="kinetic-item">Permanent Make-up</span>
+            <span class="kinetic-item outline">Berlin</span>
+            <span class="kinetic-item">Ästhetik</span>
+            <span class="kinetic-item outline">Präzision</span>
+        </div>
+    </section>
+
+    <!-- CONTRAST LOCK SECTION 1: Deep Pine Showcase Band -->
+    <section class="showcase-band vignette-grid-dark">
+        <div class="section-header">
+            <div class="section-eyebrow">Fachkompetenz & Behandlungen</div>
+            <h2 class="section-title">Spezialisiert auf höchste Ansprüche in Berlin.</h2>
+            <p style="margin-top: 16px; font-size: 1.1rem; color: #D1D8D4;">Erfahren Sie höchste Präzision in ruhiger, exklusiver Atmosphäre. Jede Behandlung wird individuell auf Ihre Gesichtszüge abgestimmt.</p>
+        </div>
+
+        <div class="showcase-grid">
+            <div class="showcase-card">
+                <div>
+                    <div class="showcase-number">01</div>
+                    <h3 class="showcase-card-title">Powder Brows</h3>
+                    <p class="showcase-card-desc">Sanfte Schattierungstechnik für pudrig zarte, perfekt definierte Augenbrauen mit natürlichem Volumeneffekt.</p>
+                </div>
+            </div>
+
+            <div class="showcase-card">
+                <div>
+                    <div class="showcase-number">02</div>
+                    <h3 class="showcase-card-title">Aquarell Lips</h3>
+                    <p class="showcase-card-desc">Lippenpigmentierung für frische, lebendige Farbnuancen ohne harten Konturstrich – für langanhaltende Vitalität.</p>
+                </div>
+            </div>
+
+            <div class="showcase-card">
+                <div>
+                    <div class="showcase-number">03</div>
+                    <h3 class="showcase-card-title">Lidstrich & Eyeliner</h3>
+                    <p class="showcase-card-desc">Feine Wimpernkranzverdichtung oder klassischer Eyeliner für dauerhaft strahlende und ausdrucksstarke Augen.</p>
+                </div>
+            </div>
+
+            <div class="showcase-card">
+                <div>
+                    <div class="showcase-number">04</div>
+                    <h3 class="showcase-card-title">Individuelle Beratung</h3>
+                    <p class="showcase-card-desc">Ausführliche Vorbesprechung und exakter Vorab-Entwurf, um Ihre persönlichen Wünsche sicher umzusetzen.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTRAST LOCK SECTION 2: Light Canvas Why Locals Recommend Us Band -->
+    <section class="recommend-band vignette-grid">
+        <div class="recommend-grid">
+            <div class="recommend-content">
+                <div class="section-eyebrow">Warum Kunden uns vertrauen</div>
+                <h2>Exzellenz, die in Berlin geschätzt wird.</h2>
+                <p>Das BALACCI Beauty Studio steht für kompromisslose Hygiene, hochwertige Pigmente und ein feines Gespür für harmonische Proportionen.</p>
+
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <div class="feature-icon-wrap">✓</div>
+                        <div class="feature-text">
+                            <h4>Höchste Hygienestandards</h4>
+                            <p>Sterile Einwegmaterialien und zertifizierte Pigmente garantieren maximale Sicherheit.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-wrap">✓</div>
+                        <div class="feature-text">
+                            <h4>Maßgeschneiderte Formgebung</h4>
+                            <p>Keine Fließbandarbeit – jede Pigmentierung wird exakt auf Ihre Gesichts-Symmetrie angepasst.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-wrap">✓</div>
+                        <div class="feature-text">
+                            <h4>Hervorragende Reputation</h4>
+                            <p>Mit 5 von 5 Sternen aus über 80 Bewertungen gehören wir zu den vertrauenswürdigsten Adressen.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Architectural Line Art Box -->
+            <div class="architectural-art-box">
+                <svg class="line-art" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.2">
+                    <circle cx="100" cy="100" r="80" stroke-dasharray="4 4" opacity="0.6"/>
+                    <circle cx="100" cy="100" r="60"/>
+                    <circle cx="100" cy="100" r="40" stroke-dasharray="2 2"/>
+                    <line x1="20" y1="100" x2="180" y2="100" opacity="0.4"/>
+                    <line x1="100" y1="20" x2="100" y2="180" opacity="0.4"/>
+                    <path d="M70 100 Q100 60 130 100 Q100 140 70 100 Z" fill="rgba(54, 109, 85, 0.08)"/>
+                </svg>
+                <div style="margin-top: 24px; font-family: var(--font-serif); font-size: 1.1rem; font-weight: 600; text-align: center; color: var(--ink-primary);">
+                    BALACCI Studio Berlin • Ästhetik im Fokus
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTRAST LOCK SECTION 3: High-Contrast Direct Contact & Hours Band -->
+    <section class="contact-band vignette-grid-dark">
+        <div class="section-header">
+            <div class="section-eyebrow">Kontakt & Standort</div>
+            <h2 class="section-title">Besuchen Sie uns in Berlin.</h2>
+            <p style="margin-top: 16px; font-size: 1.1rem; color: #D1D8D4;">Haben Sie Fragen oder möchten Sie einen persönlichen Termin vereinbaren? Wir freuen uns auf Sie.</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-card-box">
+                <div>
+                    <h3>Direkter Kontakt</h3>
+                    <p>Erreichen Sie uns telefonisch oder bequem per WhatsApp für eine unverbindliche Beratung.</p>
+                    
+                    <div class="contact-buttons-group">
+                        <a href="tel:+4915732121378" class="btn-call">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            +49 1573 2121378 anrufen
+                        </a>
+                        <a href="https://wa.me/4915732121378" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            Per WhatsApp schreiben
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-card-box">
+                <div>
+                    <h3>Öffnungszeiten & Anfahrt</h3>
+                    <div class="hours-note">
+                        Behandlungen finden nach vorheriger Terminvereinbarung statt. Die tagesaktuellen Öffnungszeiten sowie die direkte Routenplanung entnehmen Sie bitte unserem Google Maps Profil.
+                    </div>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=BALACCI%20Beauty%20Studio&query_place_id=ChIJmRiCwXNTqEcRA2YJ5zdQm-g" target="_blank" rel="noopener noreferrer" class="maps-action-btn" style="background: rgba(244,242,237,0.08); color: var(--ink-light); border-color: rgba(244,242,237,0.15);">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    Aktuelle Öffnungszeiten & Route auf Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+4915732121378" class="mobile-action-btn call">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Anrufen
+        </a>
+        <a href="https://wa.me/4915732121378" target="_blank" rel="noopener noreferrer" class="mobile-action-btn wa">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            WhatsApp
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=BALACCI%20Beauty%20Studio&query_place_id=ChIJmRiCwXNTqEcRA2YJ5zdQm-g" target="_blank" rel="noopener noreferrer" class="mobile-action-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Route
+        </a>
+    </div>
+
+    <!-- Toast Element -->
+    <div class="toast" id="toast">Adresse kopiert ✓</div>
+
+    <script>
+        // Reading Progress Bar
+        window.addEventListener('scroll', () => {
+            const winScroll = document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('readingProgress').style.width = scrolled + '%';
+        });
+
+        // 1-Click Copy Address Function
+        function copyAddress(btn) {
+            const textToCopy = "Glasgower Str. 29, 13349 Berlin";
+            navigator.clipboard.writeText(textToCopy).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                btn.textContent = "Kopiert ✓";
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                    btn.textContent = "Adresse kopieren";
+                }, 2000);
+            }).catch(err => {
+                console.error('Failed to copy text: ', err);
+            });
+        }
+
+        // 3D Tilt & Specular Sheen Effect on Desktop
+        const cardWrapper = document.getElementById('heroCard');
+        const card = document.getElementById('heroCard');
+        
+        if (window.matchMedia('(min-width: 1024px)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            cardWrapper.addEventListener('mousemove', (e) => {
+                const rect = cardWrapper.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                
+                const rotateX = ((y - centerY) / centerY) * -7 + 5;
+                const rotateY = ((x - centerX) / centerX) * 7 - 10;
+                
+                cardWrapper.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+                
+                // Specular coordinates
+                const percentX = (x / rect.width) * 100;
+                const percentY = (y / rect.height) * 100;
+                cardWrapper.style.setProperty('--mx', `${percentX}%`);
+                cardWrapper.style.setProperty('--my', `${percentY}%`);
+            });
+
+            cardWrapper.addEventListener('mouseleave', () => {
+                cardWrapper.style.transform = 'rotateY(-10deg) rotateX(5deg)';
+            });
+        }
+
+        // Kinetic Typography Scroll Sync
+        const kineticTrack = document.getElementById('kineticTrack');
+        let currentScroll = window.pageYOffset;
+        let targetScroll = currentScroll;
+        let currentTranslate = 0;
+
+        window.addEventListener('scroll', () => {
+            targetScroll = window.pageYOffset;
+        }, { passive: true });
+
+        function updateKinetic() {
+            currentScroll += (targetScroll - currentScroll) * 0.1;
+            currentTranslate = (currentScroll * 0.15) % 500;
+            if (kineticTrack) {
+                kineticTrack.style.transform = `translateX(-${currentTranslate}px)`;
+            }
+            requestAnimationFrame(updateKinetic);
+        }
+        requestAnimationFrame(updateKinetic);
+    </script>
+</body>
+</html>
