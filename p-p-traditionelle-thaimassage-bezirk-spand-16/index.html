@@ -1,40 +1,30 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" class="scroll-smooth">
 <head>
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
   <meta name="description" content="P&amp;P Traditionelle Thaimassage - Bezirk Spandau in Berlin-Spandau. Bewertet mit 5★ (87 Google-Bewertungen). Direkt anrufen oder Route starten.">
-  <meta property="og:title" content="P&amp;P Traditionelle Thaimassage - Bezirk Spandau — Thai massage therapist in Berlin-Spandau">
+  <meta property="og:title" content="P&amp;P Traditionelle Thaimassage - Bezirk Spandau — Massage- &amp; Wellnessstudio in Berlin-Spandau">
   <meta property="og:description" content="P&amp;P Traditionelle Thaimassage - Bezirk Spandau in Berlin-Spandau. Bewertet mit 5★ (87 Google-Bewertungen). Direkt anrufen oder Route starten.">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EP%3C%2Ftext%3E%3C%2Fsvg%3E">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>P&P Traditionelle Thaimassage - Berlin-Spandau | Autonome Wellness-Architektur</title>
+    <title>P&P Traditionelle Thaimassage - Bezirk Spandau | Berlin-Spandau</title>
     <link rel="stylesheet" href="../fonts/fonts.css">
     <style>
         :root {
-            --canvas: #FAF6F2;
-            --surface: #F2EAE2;
-            --surface-alt: #E8DFD5;
-            --obsidian: #181413;
-            --ink: #1F1916;
-            --muted: #655953;
-            --hairline: rgba(31, 25, 22, 0.10);
-            --hairline-light: rgba(244, 242, 237, 0.15);
-            --accent: #B35C48;
-            --specular: rgba(179, 92, 72, 0.22);
-            --light-ink: #F4F2ED;
-            --light-muted: #B8B0A6;
-            --font-serif: "Cormorant Garamond", Georgia, serif;
-            --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
-            --radius-outer: 24px;
-            --radius-inner: 16px;
-            --radius-pill: 9999px;
-            --shadow-float: 0 30px 60px -12px rgba(31, 25, 22, 0.12), 0 18px 36px -18px rgba(31, 25, 22, 0.15);
-            --shadow-dark: 0 30px 60px -12px rgba(0, 0, 0, 0.4), 0 18px 36px -18px rgba(0, 0, 0, 0.5);
-            --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+            --obsidian: #141715;
+            --obsidian-surface: #1E2420;
+            --porcelain: #F6F7F4;
+            --porcelain-surface: #ECEEE9;
+            --accent: #DEC092;
+            --accent-hover: #C5A87B;
+            --text-dark: #19241E;
+            --text-light: #F5F3EE;
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(25, 36, 30, 0.12);
         }
 
         *, *::before, *::after {
@@ -43,24 +33,28 @@
             padding: 0;
         }
 
-        html {
-            scroll-behavior: smooth;
-            font-size: 16px;
-            background-color: var(--canvas);
-            color: var(--ink);
-            font-family: var(--font-sans);
+        body {
+            font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+            background-color: var(--obsidian);
+            color: var(--text-light);
+            overflow-x: hidden;
             -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
+            padding-bottom: 72px;
         }
 
-        body {
-            position: relative;
-            overflow-x: hidden;
-            padding-bottom: env(safe-area-inset-bottom);
+        @media (min-width: 769px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        h1, h2, h3, .font-serif {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-weight: 600;
         }
 
         /* Reading Progress Bar */
-        #progress-bar {
+        .progress-bar {
             position: fixed;
             top: 0;
             left: 0;
@@ -71,505 +65,329 @@
             transition: width 0.1s linear;
         }
 
-        /* Typography */
-        h1, h2, h3, h4 {
-            font-family: var(--font-serif);
-            font-weight: 600;
-            letter-spacing: -0.02em;
-            line-height: 1.05;
-        }
-
-        p {
-            line-height: 1.6;
-            max-width: 68ch;
-        }
-
-        .eyebrow {
-            display: inline-flex;
-            width: fit-content;
-            max-width: 100%;
-            align-items: center;
-            gap: 8px;
-            font-size: 0.75rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.12em;
-            color: var(--accent);
-            padding: 6px 14px;
-            background: var(--surface);
-            border-radius: var(--radius-pill);
-            border: 1px solid var(--hairline);
-            margin-bottom: 1.25rem;
-        }
-
-        .dark-band .eyebrow {
-            background: rgba(255, 255, 255, 0.05);
-            border-color: var(--hairline-light);
-            color: #E29587;
-        }
-
-        /* Sticky Navigation */
-        header.site-header {
+        /* Floating Navbar */
+        .nav-dock {
             position: fixed;
-            top: 2px;
-            left: 0;
-            right: 0;
-            z-index: 999;
-            padding: 1rem 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background: rgba(250, 246, 242, 0.85);
+            top: 1.25rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            background: rgba(20, 23, 21, 0.75);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--hairline);
-            transition: transform 0.4s var(--transition-smooth), padding 0.4s var(--transition-smooth);
-        }
-
-        header.site-header.scrolled {
-            padding: 0.75rem 2rem;
-            background: rgba(250, 246, 242, 0.92);
+            border: 1px solid var(--border-dark);
+            border-radius: 999px;
+            padding: 0.75rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            z-index: 900;
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
         }
 
         .brand-logo {
-            display: inline-flex;
+            display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 0.75rem;
             text-decoration: none;
-            color: var(--ink);
+            color: var(--text-light);
         }
 
         .brand-monogram {
             width: 36px;
             height: 36px;
-            border-radius: 8px;
-            background: var(--obsidian);
-            color: var(--light-ink);
+            border-radius: 50%;
+            background: rgba(222, 192, 146, 0.15);
+            border: 1px solid var(--accent);
             display: flex;
             align-items: center;
             justify-content: center;
-            font-family: var(--font-serif);
+            font-family: 'Cormorant Garamond', serif;
             font-size: 1.1rem;
-            font-weight: 700;
-            box-shadow: 0 4px 12px rgba(31,25,22,0.15);
+            color: var(--accent);
         }
 
-        .brand-name {
-            font-family: var(--font-serif);
-            font-size: 1.05rem;
-            font-weight: 600;
+        .brand-title {
+            font-size: 0.95rem;
+            font-weight: 500;
             letter-spacing: -0.01em;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 450px;
+        }
+
+        @media (max-width: 768px) {
+            .brand-title {
+                max-width: 200px;
+                font-size: 0.85rem;
+            }
+        }
+
+        .nav-cta {
+            background-color: var(--accent);
+            color: var(--obsidian);
+            padding: 0.5rem 1.25rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background-color 0.2s ease, transform 0.2s ease;
             white-space: nowrap;
         }
 
-        .nav-actions {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .btn {
-            display: inline-flex;
-            width: fit-content;
-            max-width: 100%;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            padding: 12px 24px;
-            border-radius: var(--radius-pill);
-            font-family: var(--font-sans);
-            font-size: 0.9rem;
-            font-weight: 600;
-            text-decoration: none;
-            cursor: pointer;
-            transition: all 0.3s var(--transition-smooth);
-            border: 1px solid transparent;
-            user-select: none;
-        }
-
-        .btn-primary {
-            background-color: var(--accent);
-            color: #FFF;
-            box-shadow: 0 8px 20px rgba(179, 92, 72, 0.25);
-        }
-
-        .btn-primary:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 12px 28px rgba(179, 92, 72, 0.35);
-            background-color: #A04E3C;
-        }
-
-        .btn-secondary {
-            background-color: var(--surface);
-            color: var(--ink);
-            border-color: var(--hairline);
-        }
-
-        .dark-band .btn-secondary {
-            background-color: rgba(255, 255, 255, 0.08);
-            color: var(--light-ink);
-            border-color: var(--hairline-light);
-        }
-
-        .btn-secondary:hover {
-            background-color: var(--surface-alt);
-            transform: translateY(-2px);
-        }
-
-        .dark-band .btn-secondary:hover {
-            background-color: rgba(255, 255, 255, 0.15);
-        }
-
-        .btn:active {
-            transform: scale(0.98);
-        }
-
-        /* Sections & Contrast Rhythm */
-        section {
-            padding: 7rem 2rem;
-            position: relative;
-        }
-
-        .light-band {
-            background-color: var(--canvas);
-            color: var(--ink);
-        }
-
-        .dark-band {
-            background-color: var(--obsidian);
-            color: var(--light-ink);
-        }
-
-        /* Contrast Lock Enforcement on Dark Bands */
-        .dark-band h1,
-        .dark-band h2,
-        .dark-band h3,
-        .dark-band h4 {
-            color: var(--light-ink) !important;
-        }
-
-        .dark-band p,
-        .dark-band li,
-        .dark-band span:not(.eyebrow):not(.accent-text) {
-            color: #D2CBC3;
-        }
-
-        /* Venuette Grid Backgrounds */
-        .vignette-grid {
-            position: absolute;
-            inset: 0;
-            background-image: 
-                linear-gradient(to right, var(--hairline) 1px, transparent 1px),
-                linear-gradient(to bottom, var(--hairline) 1px, transparent 1px);
-            background-size: 60px 60px;
-            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
-            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
-            pointer-events: none;
-            z-index: 1;
-        }
-
-        .dark-band .vignette-grid {
-            background-image: 
-                linear-gradient(to right, var(--hairline-light) 1px, transparent 1px),
-                linear-gradient(to bottom, var(--hairline-light) 1px, transparent 1px);
-        }
-
-        .section-content {
-            position: relative;
-            z-index: 2;
-            max-width: 1280px;
-            margin: 0 auto;
+        .nav-cta:hover {
+            background-color: var(--accent-hover);
+            transform: scale(1.02);
         }
 
         /* Hero Section */
         .hero-section {
-            padding: 10rem 2rem 6rem 2rem;
-            min-height: auto;
-        }
-
-        .hero-grid {
-            display: grid;
-            grid-template-columns: 1.1fr 0.9fr;
-            gap: 4rem;
-            align-items: center;
-        }
-
-        @media (max-width: 1024px) {
-            .hero-grid {
-                grid-template-columns: 1fr;
-                gap: 3rem;
-            }
-        }
-
-        .hero-text h1 {
-            font-size: clamp(2.8rem, 5.2vw, 4.6rem);
-            margin-bottom: 1.5rem;
-            color: var(--ink);
-        }
-
-        .hero-text p {
-            font-size: clamp(1.05rem, 1.4vw, 1.2rem);
-            color: var(--muted);
-            margin-bottom: 2.5rem;
-            max-width: 60ch;
-        }
-
-        .hero-cta-group {
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        /* True 3D Monolith Card */
-        .hero-3d-wrapper {
-            perspective: 1400px;
-            width: 100%;
-            display: flex;
-            justify-content: center;
-            padding: 2rem 0;
-            overflow: visible;
-        }
-
-        .hero-3d-card {
             position: relative;
-            width: 100%;
-            max-width: 440px;
-            background: linear-gradient(135deg, #FFF 0%, var(--surface) 100%);
-            border-radius: var(--radius-outer);
-            border: 1px solid var(--hairline);
-            padding: 2.5rem;
-            box-shadow: var(--shadow-float);
-            transform-style: preserve-3d;
-            transform: rotateY(-10deg) rotateX(5deg);
-            transition: transform 0.6s var(--transition-smooth), box-shadow 0.6s var(--transition-smooth);
-            overflow: visible;
+            min-height: 92vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 9rem 1rem 5rem 1rem;
+            background-color: var(--obsidian);
+            overflow: hidden;
         }
 
-        .hero-3d-card:hover {
-            box-shadow: 0 40px 80px -20px rgba(31, 25, 22, 0.2);
-        }
-
-        /* Anti-Clipping Sheen / Inner Background Wrapper */
-        .card-inner-bg {
+        [data-hero-bg="true"]::before {
+            content: '';
             position: absolute;
             inset: 0;
-            border-radius: var(--radius-outer);
-            overflow: hidden;
-            pointer-events: none;
+            background: radial-gradient(circle at center, rgba(20,23,21,0.4) 0%, rgba(20,23,21,0.85) 100%),
+                        linear-gradient(to bottom, rgba(20,23,21,0.6), rgba(20,23,21,0.95));
             z-index: 1;
         }
 
-        .card-inner-bg::after {
-            content: '';
-            position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), var(--specular) 0%, transparent 60%);
-            opacity: 0;
-            transition: opacity 0.3s ease;
-        }
-
-        .hero-3d-card:hover .card-inner-bg::after {
-            opacity: 1;
-        }
-
-        .card-content-layer {
+        .hero-content {
             position: relative;
             z-index: 2;
-            transform: translateZ(0);
-        }
-
-        /* Floating Corner Badge - Absolute Z-index 48px */
-        .floating-badge {
-            position: absolute;
-            top: -24px;
-            right: -24px;
-            background: var(--obsidian);
-            color: var(--light-ink);
-            padding: 12px 20px;
-            border-radius: var(--radius-pill);
-            font-size: 0.85rem;
-            font-weight: 600;
-            box-shadow: var(--shadow-dark);
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            z-index: 10;
-            transform: translateZ(48px);
-            border: 1px solid var(--hairline-light);
-            white-space: nowrap;
-        }
-
-        .floating-badge svg {
-            color: #E29587;
-            width: 16px;
-            height: 16px;
-        }
-
-        .proof-stack {
+            width: 100%;
+            max-width: 900px;
+            text-align: center;
             display: flex;
             flex-direction: column;
-            gap: 2rem;
-        }
-
-        .proof-block {
-            display: flex;
-            align-items: flex-start;
-            gap: 16px;
-            padding-bottom: 1.5rem;
-            border-bottom: 1px solid var(--hairline);
-        }
-
-        .proof-block:last-child {
-            padding-bottom: 0;
-            border-bottom: none;
-        }
-
-        .proof-icon {
-            width: 44px;
-            height: 44px;
-            border-radius: 12px;
-            background: var(--canvas);
-            border: 1px solid var(--hairline);
-            display: flex;
             align-items: center;
-            justify-content: center;
-            color: var(--accent);
-            flex-shrink: 0;
         }
 
-        .proof-data h4 {
-            font-family: var(--font-sans);
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: var(--muted);
-            margin-bottom: 4px;
-        }
-
-        .proof-data .main-value {
-            font-family: var(--font-serif);
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--ink);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .stars {
-            color: #D9822B;
+        .hero-trust-pill {
             display: inline-flex;
-            gap: 2px;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(245, 243, 238, 0.06);
+            border: 1px solid var(--border-dark);
+            padding: 0.4rem 1rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            transform: translateY(14px);
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
         }
 
-        .address-box {
-            font-size: 0.95rem;
-            color: var(--ink);
+        .hero-title {
+            font-size: clamp(2.5rem, 6vw, 4.75rem);
+            line-height: 1.08;
+            letter-spacing: -0.02em;
+            color: var(--text-light);
+            margin-bottom: 1.25rem;
+            opacity: 0;
+            transform: translateY(14px);
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.12s forwards;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 1.5vw, 1.2rem);
             line-height: 1.5;
-            margin-bottom: 8px;
+            color: rgba(245, 243, 238, 0.8);
+            max-width: 600px;
+            margin-bottom: 2.5rem;
+            opacity: 0;
+            transform: translateY(14px);
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.19s forwards;
         }
 
-        .card-actions {
+        .hero-buttons {
             display: flex;
-            gap: 10px;
-            margin-top: 12px;
+            gap: 1rem;
             flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 3.5rem;
+            opacity: 0;
+            transform: translateY(14px);
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.26s forwards;
         }
 
-        .action-chip {
+        .btn-primary {
+            background-color: var(--accent);
+            color: var(--obsidian);
+            padding: 0.85rem 2rem;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: all 0.2s ease;
             display: inline-flex;
             align-items: center;
-            gap: 6px;
-            padding: 6px 14px;
-            background: var(--canvas);
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-pill);
-            font-size: 0.8rem;
+            gap: 0.5rem;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(245, 243, 238, 0.08);
+            border: 1px solid rgba(245, 243, 238, 0.34);
+            color: var(--text-light);
+            padding: 0.85rem 2rem;
+            border-radius: 999px;
             font-weight: 600;
-            color: var(--ink);
-            cursor: pointer;
-            transition: all 0.2s ease;
+            font-size: 0.95rem;
             text-decoration: none;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
         }
 
-        .action-chip:hover {
-            background: var(--surface);
-            border-color: var(--accent);
+        .btn-secondary:hover {
+            background: rgba(245, 243, 238, 0.15);
+            transform: translateY(-2px);
+        }
+
+        /* 3D Showcase Dock */
+        .hero-dock-container {
+            position: relative;
+            z-index: 2;
+            width: min(100%, 1100px);
+            perspective: 1400px;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.33s forwards;
+        }
+
+        .hero-dock-card {
+            background: rgba(30, 36, 32, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--border-dark);
+            border-radius: 24px;
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 2rem;
+            align-items: center;
+            transform: rotateX(5deg);
+            transform-origin: center top;
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .hero-dock-card.flattened {
+            transform: rotateX(0deg);
+        }
+
+        @media (max-width: 900px) {
+            .hero-dock-card {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+                padding: 1.5rem;
+            }
+        }
+
+        .dock-info-col {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            text-align: left;
+        }
+
+        .dock-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
             color: var(--accent);
+            font-weight: 600;
         }
 
-        /* Toast Notification */
-        #toast {
+        .dock-address-text {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            line-height: 1.4;
+        }
+
+        .dock-actions {
+            display: flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+            margin-top: 0.5rem;
+        }
+
+        .micro-btn {
+            background: rgba(245, 243, 238, 0.08);
+            border: 1px solid rgba(245, 243, 238, 0.34);
+            color: var(--text-light);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: background 0.2s;
+            cursor: pointer;
+        }
+
+        .micro-btn:hover {
+            background: rgba(245, 243, 238, 0.18);
+        }
+
+        /* Toast notification */
+        .toast {
             position: fixed;
-            bottom: 30px;
+            bottom: 2rem;
             left: 50%;
             transform: translateX(-50%) translateY(100px);
-            background: var(--obsidian);
-            color: var(--light-ink);
-            padding: 12px 24px;
-            border-radius: var(--radius-pill);
+            background: var(--accent);
+            color: var(--obsidian);
+            padding: 0.75rem 1.5rem;
+            border-radius: 999px;
+            font-weight: 600;
             font-size: 0.9rem;
-            font-weight: 500;
-            box-shadow: var(--shadow-dark);
             z-index: 2000;
-            transition: transform 0.4s var(--transition-smooth);
-            border: 1px solid var(--hairline-light);
-            display: flex;
-            align-items: center;
-            gap: 10px;
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
         }
 
-        #toast.show {
+        .toast.show {
             transform: translateX(-50%) translateY(0);
         }
 
-        /* Kinetic Typography Band */
-        .kinetic-band {
-            background: var(--accent);
-            color: #FFF;
-            padding: 2.5rem 0;
-            overflow: hidden;
-            white-space: nowrap;
+        @keyframes heroStagger {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Sculpted Light Architecture Section 2 */
+        .light-architectural-section {
+            background-color: var(--porcelain);
+            color: var(--text-dark);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
             position: relative;
-            transform: skewY(-1deg);
-            z-index: 5;
-            box-shadow: 0 10px 30px rgba(179, 92, 72, 0.3);
+            z-index: 3;
+            margin-top: -24px;
+            padding: 6rem 1.5rem 5rem 1.5rem;
         }
 
-        .kinetic-track {
-            display: inline-block;
-            font-family: var(--font-serif);
-            font-size: clamp(2.2rem, 4.8vw, 4rem);
-            font-weight: 700;
-            text-transform: uppercase;
-            animation: marquee 35s linear infinite;
-            will-change: transform;
-        }
-
-        .kinetic-track span {
-            margin-right: 2rem;
-            display: inline-flex;
-            align-items: center;
-            gap: 2rem;
-        }
-
-        .kinetic-track .outline-word {
-            color: transparent;
-            -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.85);
-        }
-
-        @keyframes marquee {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
-        }
-
-        /* Services Section (Dark Band Contrast Flip) */
-        .services-section {
-            background-color: var(--obsidian);
-            color: var(--light-ink);
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
         }
 
         .section-header {
@@ -577,585 +395,672 @@
             margin-bottom: 4rem;
         }
 
-        .section-header h2 {
-            font-size: clamp(2.2rem, 4vw, 3.4rem);
+        .section-tag {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: #8C7355;
+            font-weight: 700;
             margin-bottom: 1rem;
-            color: var(--light-ink);
+            display: block;
         }
 
-        .section-header p {
-            color: var(--light-muted);
-            font-size: 1.1rem;
+        .section-title {
+            font-size: clamp(2.25rem, 4vw, 3.5rem);
+            line-height: 1.15;
+            letter-spacing: -0.01em;
+            color: var(--text-dark);
         }
 
-        .services-grid {
+        /* Interactive Service Switcher */
+        .service-switcher-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2rem;
-        }
-
-        .service-card {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid var(--hairline-light);
-            border-radius: var(--radius-outer);
-            padding: 2.5rem;
-            position: relative;
-            transition: transform 0.4s var(--transition-smooth), background 0.4s ease, border-color 0.4s ease;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-
-        .service-card:hover {
-            transform: translateY(-6px);
-            background: rgba(255, 255, 255, 0.06);
-            border-color: rgba(226, 149, 135, 0.4);
-        }
-
-        .service-number {
-            font-family: var(--font-serif);
-            font-size: 3rem;
-            font-weight: 600;
-            color: rgba(255, 255, 255, 0.1);
-            line-height: 1;
-            margin-bottom: 1.5rem;
-        }
-
-        .service-card h3 {
-            font-size: 1.5rem;
-            margin-bottom: 1rem;
-            color: var(--light-ink);
-        }
-
-        .service-card p {
-            color: #B8B0A6;
-            font-size: 0.95rem;
-            margin-bottom: 2rem;
-        }
-
-        .service-meta {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding-top: 1.5rem;
-            border-top: 1px solid var(--hairline-light);
-            font-size: 0.85rem;
-            color: #E29587;
-            font-weight: 600;
-        }
-
-        /* Philosophy / About Section (Light Band) */
-        .philosophy-section {
-            background-color: var(--canvas);
-            color: var(--ink);
-        }
-
-        .philosophy-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 5rem;
-            align-items: center;
+            grid-template-columns: 1fr 1.3fr;
+            gap: 3rem;
+            align-items: start;
         }
 
         @media (max-width: 900px) {
-            .philosophy-grid {
+            .service-switcher-grid {
                 grid-template-columns: 1fr;
-                gap: 3rem;
+                gap: 2rem;
             }
         }
 
-        .philosophy-content h2 {
-            font-size: clamp(2.2rem, 4vw, 3.4rem);
-            margin-bottom: 1.5rem;
-        }
-
-        .philosophy-content p {
-            color: var(--muted);
-            margin-bottom: 1.5rem;
-            font-size: 1.05rem;
-        }
-
-        .features-list {
-            display: flex;
-            flex-direction: column;
-            gap: 1.25rem;
-            margin-top: 2rem;
-        }
-
-        .feature-item {
-            display: flex;
-            align-items: flex-start;
-            gap: 16px;
-        }
-
-        .feature-icon-wrap {
-            width: 28px;
-            height: 28px;
-            border-radius: 50%;
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--accent);
-            flex-shrink: 0;
-            margin-top: 2px;
-        }
-
-        .feature-text h4 {
-            font-family: var(--font-sans);
-            font-size: 1rem;
-            font-weight: 600;
-            margin-bottom: 2px;
-            color: var(--ink);
-        }
-
-        .feature-text p {
-            font-size: 0.9rem;
-            color: var(--muted);
-            margin-bottom: 0;
-        }
-
-        /* Architectural Graphic Frame */
-        .architectural-frame {
-            position: relative;
-            background: var(--surface);
-            border-radius: var(--radius-outer);
-            border: 1px solid var(--hairline);
-            padding: 3rem;
-            box-shadow: var(--shadow-float);
-            overflow: hidden;
-        }
-
-        .architectural-frame::before {
-            content: '';
-            position: absolute;
-            inset: 20px;
-            border: 1px dashed rgba(31, 25, 22, 0.15);
-            border-radius: 16px;
-            pointer-events: none;
-        }
-
-        .frame-inner-content {
-            position: relative;
-            z-index: 2;
-            text-align: center;
-            padding: 2rem 0;
-        }
-
-        .frame-monogram {
-            font-family: var(--font-serif);
-            font-size: 5rem;
-            font-weight: 600;
-            color: var(--accent);
-            line-height: 1;
-            margin-bottom: 1rem;
-            opacity: 0.9;
-        }
-
-        .frame-title {
-            font-family: var(--font-serif);
-            font-size: 1.8rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .frame-subtitle {
-            font-size: 0.9rem;
-            color: var(--muted);
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-        }
-
-        /* Hours & Directions Section (Dark Band Contrast Flip) */
-        .hours-section {
-            background-color: var(--obsidian);
-            color: var(--light-ink);
-            text-align: center;
-        }
-
-        .hours-container {
-            max-width: 800px;
-            margin: 0 auto;
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid var(--hairline-light);
-            border-radius: var(--radius-outer);
-            padding: 4rem 3rem;
-            box-shadow: var(--shadow-dark);
-        }
-
-        .hours-container h2 {
-            font-size: clamp(2rem, 3.5vw, 3rem);
-            margin-bottom: 1rem;
-        }
-
-        .hours-container p {
-            color: #B8B0A6;
-            margin: 0 auto 2.5rem auto;
-            font-size: 1.1rem;
-        }
-
-        .hours-actions {
-            display: flex;
-            justify-content: center;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        /* Footer Section (Light Band Contrast Flip) */
-        .footer-section {
-            background-color: var(--canvas);
-            color: var(--ink);
-            padding: 5rem 2rem 3rem 2rem;
-            border-top: 1px solid var(--hairline);
-        }
-
-        .footer-grid {
-            display: grid;
-            grid-template-columns: 2fr 1fr 1fr;
-            gap: 4rem;
-            margin-bottom: 4rem;
-        }
-
-        @media (max-width: 768px) {
-            .footer-grid {
-                grid-template-columns: 1fr;
-                gap: 2.5rem;
-            }
-        }
-
-        .footer-col h4 {
-            font-family: var(--font-sans);
-            font-size: 0.85rem;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: var(--muted);
-            margin-bottom: 1.25rem;
-        }
-
-        .footer-col p {
-            color: var(--muted);
-            font-size: 0.95rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .footer-links {
-            list-style: none;
+        .service-tabs {
             display: flex;
             flex-direction: column;
             gap: 0.75rem;
         }
 
-        .footer-links a {
-            color: var(--ink);
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: color 0.2s ease;
+        .service-tab {
+            background: transparent;
+            border: none;
+            border-left: 2px solid var(--border-light);
+            padding: 1.25rem 1.5rem;
+            text-align: left;
+            font-size: 1.2rem;
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            color: #66706B;
+            cursor: pointer;
+            transition: all 0.3s ease;
         }
 
-        .footer-links a:hover {
+        .service-tab.active {
+            border-left-color: var(--text-dark);
+            color: var(--text-dark);
+            font-weight: 700;
+            background: var(--porcelain-surface);
+            border-radius: 0 12px 12px 0;
+        }
+
+        .service-panel-card {
+            background: #FFFFFF;
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 20px 40px rgba(25, 36, 30, 0.03);
+            min-height: 320px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .service-panel-content {
+            display: none;
+            animation: fadeIn 0.4s ease forwards;
+        }
+
+        .service-panel-content.active {
+            display: block;
+        }
+
+        .service-panel-title {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .service-panel-desc {
+            font-size: 1.05rem;
+            line-height: 1.6;
+            color: #4A5550;
+            margin-bottom: 2rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background-color: var(--obsidian);
+            color: var(--text-light);
+            padding: 4rem 0;
+            overflow: hidden;
+            position: relative;
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .marquee {
+            display: flex;
+            gap: 3rem;
+            white-space: nowrap;
+            animation: scrollMarquee 25s linear infinite;
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: clamp(2rem, 3.5vw, 3rem);
+            font-style: italic;
+            color: rgba(245, 243, 238, 0.85);
+        }
+
+        .marquee span {
+            display: inline-flex;
+            align-items: center;
+            gap: 3rem;
+        }
+
+        .marquee span::after {
+            content: '•';
             color: var(--accent);
+            font-size: 1.5rem;
         }
 
-        .footer-bottom {
-            padding-top: 2rem;
-            border-top: 1px solid var(--hairline);
+        @keyframes scrollMarquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Practical Info & FAQ Section */
+        .practical-section {
+            background-color: var(--porcelain);
+            color: var(--text-dark);
+            padding: 7rem 1.5rem;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        @media (max-width: 900px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .info-card {
+            background: #FFFFFF;
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            padding: 2.5rem;
+            box-shadow: 0 15px 35px rgba(25, 36, 30, 0.03);
+        }
+
+        .info-card h3 {
+            font-size: 1.75rem;
+            margin-bottom: 1.25rem;
+            color: var(--text-dark);
+        }
+
+        .info-card p {
+            font-size: 1.05rem;
+            line-height: 1.6;
+            color: #4A5550;
+            margin-bottom: 2rem;
+        }
+
+        /* FAQ Accordions */
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .faq-item {
+            background: #FFFFFF;
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            width: 100%;
+            background: none;
+            border: none;
+            padding: 1.25rem 1.5rem;
+            text-align: left;
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            cursor: pointer;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            flex-wrap: wrap;
+        }
+
+        .faq-answer {
+            padding: 0 1.5rem 1.25rem 1.5rem;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            color: #4A5550;
+            display: none;
+        }
+
+        .faq-item.open .faq-answer {
+            display: block;
+        }
+
+        /* Direct Contact & Google Maps Band */
+        .contact-band {
+            background-color: var(--obsidian);
+            color: var(--text-light);
+            padding: 7rem 1.5rem;
+            text-align: center;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .contact-card-box {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--obsidian-surface);
+            border: 1px solid var(--border-dark);
+            border-radius: 24px;
+            padding: 3.5rem 2rem;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.4);
+        }
+
+        .contact-card-box h2 {
+            font-size: clamp(2rem, 3.5vw, 3rem);
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        .contact-card-box p {
+            color: rgba(245, 243, 238, 0.8);
+            font-size: 1.1rem;
+            margin-bottom: 2.5rem;
+            max-width: 550px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .contact-action-buttons {
+            display: flex;
             gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* Footer */
+        .site-footer {
+            background-color: var(--obsidian);
+            color: rgba(245, 243, 238, 0.6);
+            padding: 3rem 1.5rem;
+            text-align: center;
+            border-top: 1px solid var(--border-dark);
             font-size: 0.85rem;
-            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
         }
 
         /* Mobile Bottom Action Bar */
         .mobile-action-bar {
-            display: none;
             position: fixed;
             bottom: 0;
             left: 0;
-            right: 0;
-            background: rgba(24, 20, 19, 0.95);
+            width: 100%;
+            background: rgba(20, 23, 21, 0.95);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            padding: 12px 16px;
-            z-index: 1000;
-            justify-content: space-around;
-            align-items: center;
-            box-shadow: 0 -10px 30px rgba(0,0,0,0.3);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.75rem 1rem;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.75rem;
+            z-index: 950;
         }
 
-        @media (max-width: 768px) {
+        @media (min-width: 769px) {
             .mobile-action-bar {
-                display: flex;
-            }
-            body {
-                padding-bottom: 80px;
-            }
-            header.site-header {
-                padding: 0.75rem 1rem;
-            }
-            .brand-name {
                 display: none;
             }
         }
 
-        .mobile-bar-btn {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 4px;
-            text-decoration: none;
-            color: var(--light-ink);
-            font-size: 0.7rem;
+        .m-action-btn {
+            background: rgba(245, 243, 238, 0.08);
+            border: 1px solid rgba(245, 243, 238, 0.2);
+            color: var(--text-light);
+            padding: 0.75rem 0.5rem;
+            border-radius: 10px;
+            font-size: 0.8rem;
             font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            min-width: 44px;
-            min-height: 44px;
+            text-decoration: none;
+            text-align: center;
+            display: flex;
+            align-items: center;
             justify-content: center;
+            min-height: 44px;
         }
 
-        .mobile-bar-btn svg {
-            width: 20px;
-            height: 20px;
-            color: #E29587;
-        }
-
-        /* Reduced Motion */
-        @media (prefers-reduced-motion: reduce) {
-            .kinetic-track {
-                animation: none;
-            }
-            .hero-3d-card {
-                transform: none !important;
-            }
-            html {
-                scroll-behavior: auto;
-            }
+        .m-action-btn.primary {
+            background-color: var(--accent);
+            color: var(--obsidian);
+            border-color: var(--accent);
         }
     </style>
 
-  <style id="v9-pixel-polish">
+  <style id="v10-crisp-polish">
     html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
     h1, h2, h3 { text-wrap: balance; }
     p { text-wrap: pretty; }
     [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
-    ::selection { background: #B35C48; color: #FAF9F6; }
+    ::selection { background: #DEC092; color: #141518; }
     .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    header, nav, main, section, footer { mask-image: none !important; -webkit-mask-image: none !important; }
+    .pulse-dot, .status-dot, [class*="pulse-dot"], [class*="ping-dot"] { display: none !important; }
+    
+    [data-hero-bg="true"] {
+      position: relative !important;
+      isolation: isolate !important;
+      background-color: #141715 !important;
+      overflow: clip !important;
+    }
+    [data-hero-bg="true"]::before {
+      content: "" !important;
+      position: absolute !important;
+      inset: 0 !important;
+      z-index: 0 !important;
+      pointer-events: none !important;
+      background-image: url("../assets/beauty-spa.webp") !important;
+      background-size: cover !important;
+      background-position: center center !important;
+      background-repeat: no-repeat !important;
+      opacity: 0.27 !important;
+      filter: saturate(0.76) contrast(1.06) !important;
+      transform: scale(1.03);
+    }
+    [data-hero-bg="true"]::after {
+      content: "" !important;
+      position: absolute !important;
+      inset: 0 !important;
+      z-index: 1 !important;
+      pointer-events: none !important;
+      background: linear-gradient(
+        180deg,
+        color-mix(in srgb, #141715 68%, transparent) 0%,
+        color-mix(in srgb, #141715 58%, transparent) 46%,
+        color-mix(in srgb, #141715 94%, transparent) 100%
+      ) !important;
+    }
+    [data-hero-bg="true"] > * {
+      position: relative !important;
+      z-index: 2 !important;
+    }
     body::after {
       content: "";
       position: fixed;
       inset: 0;
       pointer-events: none;
       z-index: 9998;
-      opacity: 0.028;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      opacity: 0.024;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
       background-repeat: repeat;
+    }
+    
+    .tv10-stage {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 0 0 16px 0;
+      margin: 0 0 18px 0;
+      border: 0;
+      border-bottom: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+      background: transparent;
+      transition: border-color 240ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .tv10-stage:hover {
+      border-bottom-color: #DEC092;
+    }
+    .tv10-svg-wrap {
+      width: 64px;
+      height: 64px;
+      flex: 0 0 64px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      background: color-mix(in srgb, #DEC092 14%, transparent);
+    }
+    .tv10-svg-wrap svg {
+      width: 52px;
+      height: 52px;
+      display: block;
+    }
+    .tv10-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      min-width: 0;
+    }
+    .tv10-kicker {
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1.25;
+      color: currentColor;
+    }
+    .tv10-sub {
+      font-size: 0.8rem;
+      line-height: 1.35;
+      opacity: 0.78;
+      color: currentColor;
+    }
+    .tv10-wheel-spin {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tv10Spin 10s linear infinite;
+    }
+    .tv10-stage:hover .tv10-wheel-spin {
+      animation-duration: 2.6s;
+    }
+    .tv10-sheen {
+      animation: tv10Sweep 3.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+    .tv10-snip-top {
+      transform-box: view-box;
+      transform-origin: 34.5px 32px;
+      animation: tv10SnipTop 3.2s ease-in-out infinite;
+    }
+    .tv10-snip-bot {
+      transform-box: view-box;
+      transform-origin: 34.5px 32px;
+      animation: tv10SnipBot 3.2s ease-in-out infinite;
+    }
+    .tv10-pole-scroll {
+      animation: tv10Pole 2.6s linear infinite;
+    }
+    .tv10-pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tv10Pulse 2.4s ease-in-out infinite;
+    }
+    .tv10-pulse-delay {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tv10Pulse 2.4s ease-in-out 1.2s infinite;
+    }
+    .tv10-ripple-1 {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tv10Breathe 4.2s ease-in-out infinite;
+    }
+    .tv10-ripple-2 {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tv10Breathe 4.2s ease-in-out 0.7s infinite;
+    }
+    .tv10-gauge-needle {
+      transform-box: view-box;
+      transform-origin: 32px 29px;
+      animation: tv10Swing 3.8s ease-in-out infinite;
+    }
+    .tv10-sway {
+      transform-box: view-box;
+      transform-origin: 32px 48px;
+      animation: tv10Sway 4.4s ease-in-out infinite;
+    }
+    .tv10-steam-1 { animation: tv10Steam 2.8s ease-in-out infinite; }
+    .tv10-steam-2 { animation: tv10Steam 2.8s ease-in-out 0.6s infinite; }
+    .tv10-steam-3 { animation: tv10Steam 2.8s ease-in-out 1.2s infinite; }
+    @keyframes tv10Spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes tv10Sweep { 0% { transform: translateX(-20px) skewX(-24deg); opacity: 0; } 35% { opacity: 1; } 70% { transform: translateX(84px) skewX(-24deg); opacity: 0; } 100% { transform: translateX(84px) skewX(-24deg); opacity: 0; } }
+    @keyframes tv10SnipTop { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-10deg); } }
+    @keyframes tv10SnipBot { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(10deg); } }
+    @keyframes tv10Pole { from { transform: translateY(0px); } to { transform: translateY(-24px); } }
+    @keyframes tv10Pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(0.76); opacity: 0.45; } }
+    @keyframes tv10Breathe { 0%, 100% { transform: scale(0.95); opacity: 0.35; } 50% { transform: scale(1.04); opacity: 0.85; } }
+    @keyframes tv10Swing { 0%, 100% { transform: rotate(-18deg); } 50% { transform: rotate(16deg); } }
+    @keyframes tv10Sway { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(5deg); } }
+    @keyframes tv10Steam { 0%, 100% { transform: translateY(2px); opacity: 0.25; } 50% { transform: translateY(-4px); opacity: 0.95; } }
+    @media (prefers-reduced-motion: reduce) {
+      .tv10-wheel-spin, .tv10-sheen, .tv10-snip-top, .tv10-snip-bot, .tv10-pole-scroll,
+      .tv10-pulse, .tv10-pulse-delay, .tv10-ripple-1, .tv10-ripple-2, .tv10-gauge-needle,
+      .tv10-sway, .tv10-steam-1, .tv10-steam-2, .tv10-steam-3 { animation: none !important; }
     }
     @media (max-width: 768px) {
       .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
         padding-bottom: max(12px, env(safe-area-inset-bottom));
       }
     }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
   </style>
 </head>
 <body>
 
-    <!-- Top Reading Progress Bar -->
-    <div id="progress-bar"></div>
+    <!-- Reading Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
 
-    <!-- Sticky Navigation Bar -->
-    <header class="site-header" id="site-header">
+    <!-- Floating Dock Navbar -->
+    <header class="nav-dock">
         <a href="#" class="brand-logo">
             <div class="brand-monogram">P</div>
-            <span class="brand-name">P&P Traditionelle Thaimassage - Berlin-Spandau</span>
+            <span class="brand-title">P&P Traditionelle Thaimassage - Bezirk Spandau</span>
         </a>
-        <div class="nav-actions">
-            <a href="tel:+491724177139" class="btn btn-primary">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                <span>Jetzt anrufen</span>
-            </a>
-        </div>
+        <a href="tel:+491724177139" class="nav-cta">Jetzt anrufen</a>
     </header>
 
-    <!-- Hero Section (Light Architectural Band) -->
-    <section class="hero-section light-band">
-        <div class="vignette-grid"></div>
-        <div class="section-content">
-            <div class="hero-grid">
-                <div class="hero-text">
-                    <div class="eyebrow">
-                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><circle cx="12" cy="12" r="10"/></svg>
-                        <span>Authentische Thaimassage in Berlin-Spandau</span>
-                    </div>
-                    <h1>Tiefe Entspannung & Regeneration.</h1>
-                    <p>Erleben Sie traditionelle Handwerkskunst und wohltuende Körperarbeit in ruhiger, achtsamer Atmosphäre. Speziell auf Ihre Bedürfnisse abgestimmt im Herzen von Berlin-Spandau.</p>
-                    <div class="hero-cta-group">
-                        <a href="tel:+491724177139" class="btn btn-primary">
-                            <span>Termin anfragen</span>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                        </a>
-                        <a href="https://wa.me/491724177139" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-                            <span>WhatsApp schreiben</span>
-                        </a>
-                    </div>
-                </div>
+    <!-- Hero Section -->
+    <section class="hero-section" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="hero-trust-pill">
+                <span>5,0 Google-Bewertung (87 Bewertungen) in Berlin-Spandau</span>
+            </div>
+            
+            <h1 class="hero-title">Traditionelle Entspannung in Berlin-Spandau</h1>
+            
+            <p class="hero-subtitle">
+                Erleben Sie wohltuende Thaimassage und fachkundige Hautpflege in einer ruhigen, achtsamen Atmosphäre. Gönnen Sie Ihrem Körper eine Auszeit vom Alltag.
+            </p>
+            
+            <div class="hero-buttons">
+                <a href="tel:+491724177139" class="btn-primary">
+                    <span>Jetzt anrufen</span>
+                </a>
+                <a href="https://wa.me/491724177139" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                    <span>Per WhatsApp schreiben</span>
+                </a>
+            </div>
+        </div>
 
-                <!-- True 3D Monolith Hero Proof Card -->
-                <div class="hero-3d-wrapper" id="hero-3d-container">
-                    <div class="hero-3d-card" id="hero-3d-card">
-                        <div class="card-inner-bg"></div>
-                        <div class="floating-badge">
-                            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                            <span>5.0 Google Bewertung</span>
-                        </div>
-                        <div class="card-content-layer">
-                            <div class="proof-stack">
-                                <!-- Proof Block 1: Rating -->
-                                <div class="proof-block">
-                                    <div class="proof-icon">
-                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                                    </div>
-                                    <div class="proof-data">
-                                        <h4>Verifizierte Qualität</h4>
-                                        <div class="main-value">
-                                            <span>5.0</span>
-                                            <div class="stars">
-                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                            </div>
-                                        </div>
-                                        <p style="font-size: 0.85rem; color: var(--muted); margin-top: 2px;">Basierend auf 87 echten Google-Rezensionen</p>
-                                    </div>
-                                </div>
-
-                                <!-- Proof Block 2: Address & Actions -->
-                                <div class="proof-block">
-                                    <div class="proof-icon">
-                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                                    </div>
-                                    <div class="proof-data" style="width: 100%;">
-                                        <h4>Standort Berlin-Spandau</h4>
-                                        <div class="address-box" id="full-address">P&P Traditionelle Thaimassage - Bezirk Spandau<br>Feldstraße 56, 13585 Berlin-Spandau</div>
-                                        <div class="card-actions">
-                                            <button class="action-chip" onclick="copyAddress()">
-                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                                <span>Adresse kopieren</span>
-                                            </button>
-                                            <a href="https://www.google.com/maps/search/?api=1&query=P%26P%20Traditionelle%20Thaimassage%20-%20Bezirk%20Spandau&query_place_id=ChIJT_W0lwdXqEcRZas-WsTPb3M" target="_blank" rel="noopener noreferrer" class="action-chip">
-                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
-                                                <span>Route planen</span>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+        <!-- 3D Perspective Showcase Dock -->
+        <div class="hero-dock-container">
+            <div class="hero-dock-card" id="dockCard">
+                <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Kosmetik &amp; Hautpflege">
+    <div class="tv10-svg-wrap">
+      <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.28" class="tv10-ripple-1"/>
+        <circle cx="32" cy="32" r="17" stroke="#DEC092" stroke-width="1.4" stroke-opacity="0.55" class="tv10-ripple-2"/>
+        <path d="M32 18 C39 24, 41 34, 32 45 C23 34, 25 24, 32 18 Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+        <line x1="32" y1="23" x2="32" y2="45" stroke="#DEC092" stroke-width="1.6" stroke-linecap="round"/>
+      </svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Kosmetik &amp; Hautpflege</span>
+      <span class="tv10-sub">Ruhe · Behandlung · Regeneration</span>
+    </div>
+  </div>
+                
+                <div class="dock-info-col">
+                    <span class="dock-label">Standort & Kontakt</span>
+                    <div class="dock-address-text" id="addressText">Feldstraße 56, 13585 Berlin-Spandau</div>
+                    
+                    <div class="dock-actions">
+                        <button class="micro-btn" id="copyBtn">Adresse kopieren</button>
+                        <a href="https://www.google.com/maps/search/?api=1&query=P%26P%20Traditionelle%20Thaimassage%20-%20Bezirk%20Spandau&query_place_id=ChIJT_W0lwdXqEcRZas-WsTPb3M" target="_blank" rel="noopener noreferrer" class="micro-btn">Route auf Google Maps</a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Oversized Kinetic Typography Band -->
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">Adresse in die Zwischenablage kopiert</div>
+
+    <!-- Sculpted Light Section 2: Services -->
+    <section class="light-architectural-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Fachbereich & Leistungen</span>
+                <h2 class="section-title">Ganzheitliches Wohlbefinden für Körper und Geist</h2>
+            </div>
+
+            <div class="service-switcher-grid">
+                <div class="service-tabs" role="tablist">
+                    <button class="service-tab active" role="tab" aria-selected="true" data-target="panel-1">Traditionelle Thaimassage</button>
+                    <button class="service-tab" role="tab" aria-selected="false" data-target="panel-2">Achtsame Hautpflege</button>
+                    <button class="service-tab" role="tab" aria-selected="false" data-target="panel-3">Entspannende Aromatherapie</button>
+                    <button class="service-tab" role="tab" aria-selected="false" data-target="panel-4">Regenerierende Fußpflege</button>
+                </div>
+
+                <div class="service-panel-card">
+                    <div class="service-panel-content active" id="panel-1" role="tabpanel">
+                        <h3 class="service-panel-title">Traditionelle Thaimassage</h3>
+                        <p class="service-panel-desc">Klassische Dehn- und Druckpunkttechniken lösen gezielt muskuläre Verspannungen, fördern die Blutzirkulation und bringen Ihre Energien in einen harmonischen Einklang.</p>
+                        <a href="tel:+491724177139" class="btn-primary" style="display:inline-flex; width:fit-content;">Termin anfragen</a>
+                    </div>
+
+                    <div class="service-panel-content" id="panel-2" role="tabpanel">
+                        <h3 class="service-panel-title">Achtsame Hautpflege</h3>
+                        <p class="service-panel-desc">Individuell abgestimmte Gesichts- und Hautpflegeanwendungen mit hochwertigen Essenzen nähren Ihre Haut und schenken Ihnen ein strahlendes, erfrischtes Aussehen.</p>
+                        <a href="tel:+491724177139" class="btn-primary" style="display:inline-flex; width:fit-content;">Termin anfragen</a>
+                    </div>
+
+                    <div class="service-panel-content" id="panel-3" role="tabpanel">
+                        <h3 class="service-panel-title">Entspannende Aromatherapie</h3>
+                        <p class="service-panel-desc">Sanfte Massagegriffe kombiniert mit naturreinen ätherischen Ölen beruhigen die Sinne, bauen Stress ab und sorgen für tiefe mentale Entspannung.</p>
+                        <a href="tel:+491724177139" class="btn-primary" style="display:inline-flex; width:fit-content;">Termin anfragen</a>
+                    </div>
+
+                    <div class="service-panel-content" id="panel-4" role="tabpanel">
+                        <h3 class="service-panel-title">Regenerierende Fußpflege</h3>
+                        <p class="service-panel-desc">Wohltuende Behandlungen für beanspruchte Füße, die beleben, die Durchfußung anregen und ein federleichtes Gehgefühl hinterlassen.</p>
+                        <a href="tel:+491724177139" class="btn-primary" style="display:inline-flex; width:fit-content;">Termin anfragen</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Typography Band -->
     <div class="kinetic-band">
-        <div class="kinetic-track">
-            <span>Traditionelle Thaimassage <span class="outline-word">Berlin-Spandau</span> 5 Sterne Qualität <span class="outline-word">Achtsame Berührung</span> Tiefenentspannung <span class="outline-word">Feldstraße 56</span></span>
-            <span>Traditionelle Thaimassage <span class="outline-word">Berlin-Spandau</span> 5 Sterne Qualität <span class="outline-word">Achtsame Berührung</span> Tiefenentspannung <span class="outline-word">Feldstraße 56</span></span>
+        <div class="marquee">
+            <span>P&P Traditionelle Thaimassage - Bezirk Spandau</span>
+            <span>Berlin-Spandau</span>
+            <span>Fachbereich Kosmetik & Hautpflege</span>
+            <span>5,0 Google-Bewertung</span>
+            <span>P&P Traditionelle Thaimassage - Bezirk Spandau</span>
+            <span>Berlin-Spandau</span>
+            <span>Fachbereich Kosmetik & Hautpflege</span>
+            <span>5,0 Google-Bewertung</span>
         </div>
     </div>
 
-    <!-- Services Section (Dark Architectural Band - Contrast Flip) -->
-    <section class="services-section dark-band">
-        <div class="vignette-grid"></div>
-        <div class="section-content">
-            <div class="section-header">
-                <div class="eyebrow">Unser Angebot</div>
-                <h2>Klassische Behandlungen für Körper & Geist</h2>
-                <p>Entdecken Sie unsere sorgfältig zusammengestellten Massagetechniken, die darauf ausgelegt sind, Verspannungen zu lösen und Ihre natürliche Energie wiederherzustellen.</p>
-            </div>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div>
-                        <div class="service-number">01</div>
-                        <h3>Traditionelle Thaimassage</h3>
-                        <p>Eine ganzheitliche, kräftige Druckpunktmassage, die Dehnungen aus dem Yoga mit Akupressur verbindet, um Energiebahnen zu harmonisieren.</p>
-                    </div>
-                    <div class="service-meta">
-                        <span>Ganzkörper & Vitalisierung</span>
-                        <span>Spandau</span>
-                    </div>
+    <!-- Practical Info & FAQ Section -->
+    <section class="practical-section">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Anfahrt & Öffnungszeiten</h3>
+                    <p>Unser Studio befindet sich zentral in der Feldstraße in Berlin-Spandau und ist bequem erreichbar. Informieren Sie sich flexibel über unsere aktuellen Öffnungszeiten oder planen Sie direkt Ihre Route zu uns.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=P%26P%20Traditionelle%20Thaimassage%20-%20Bezirk%20Spandau&query_place_id=ChIJT_W0lwdXqEcRZas-WsTPb3M" target="_blank" rel="noopener noreferrer" class="btn-primary" style="display:inline-flex; width:fit-content;">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
                 </div>
-                <div class="service-card">
-                    <div>
-                        <div class="service-number">02</div>
-                        <h3>Aroma-Ölmassage</h3>
-                        <p>Sanfte fließende Bewegungen kombiniert mit warmen, hochwertigen Ölen zur tiefen Entspannung des Nervensystems und Beruhigung des Geistes.</p>
-                    </div>
-                    <div class="service-meta">
-                        <span>Sanft & Pflegend</span>
-                        <span>Spandau</span>
-                    </div>
-                </div>
-                <div class="service-card">
-                    <div>
-                        <div class="service-number">03</div>
-                        <h3>Rücken- & Nackenmassage</h3>
-                        <p>Gezielte Fokusbehandlung für die durch langes Sitzen und Alltagsstress am meisten beanspruchten Muskelpartien im oberen Rückenbereich.</p>
-                    </div>
-                    <div class="service-meta">
-                        <span>Intensiv & Entlastend</span>
-                        <span>Spandau</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Philosophy & Approach Section (Light Architectural Band) -->
-    <section class="philosophy-section light-band">
-        <div class="vignette-grid"></div>
-        <div class="section-content">
-            <div class="philosophy-grid">
-                <div class="philosophy-content">
-                    <div class="eyebrow">Philosophie & Ort</div>
-                    <h2>Ruhepol im quirligen Berlin-Spandau</h2>
-                    <p>In unseren Räumlichkeiten in der Feldstraße erwartet Sie eine Oase der Ruhe, fernab des städtischen Trubels. Wir legen höchsten Wert auf Diskretion, Hygiene und eine respektvolle, persönliche Betreuung.</p>
-                    <p>Jede Behandlung wird individuell auf Ihre körperliche Verfassung abgestimmt, um ein Höchstmaß an Wohlbefinden zu garantieren.</p>
-                    <div class="features-list">
-                        <div class="feature-item">
-                            <div class="feature-icon-wrap">
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                            </div>
-                            <div class="feature-text">
-                               <h4>Erfahrene Therapeutinnen</h4>
-                               <p>Fachkundige Ausführung traditioneller Handgriffe.</p>
-                            </div>
+                <div class="info-card">
+                    <h3>Häufig gestellte Fragen</h3>
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <button class="faq-question">Wie kann ich einen Termin vereinbaren?</button>
+                            <div class="faq-answer">Sie können uns ganz einfach telefonisch unter +49 172 4177139 oder unkompliziert per WhatsApp kontaktieren, um Ihren persönlichen Wunschtermin abzustimmen.</div>
                         </div>
-                        <div class="feature-item">
-                            <div class="feature-icon-wrap">
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                            </div>
-                            <div class="feature-text">
-                               <h4>Zentrale Lage in Spandau</h4>
-                               <p>Gut erreichbar in der Feldstraße 56 gelegen.</p>
-                            </div>
+                        <div class="faq-item">
+                            <button class="faq-question">Was sollte ich zu meiner Behandlung mitbringen?</button>
+                            <div class="faq-answer">Sie müssen nichts Besonderes mitbringen. Handtücher und eine ruhige, entspannte Umgebung stehen selbstverständlich für Sie bereit.</div>
                         </div>
-                    </div>
-                </div>
-                <div>
-                    <div class="architectural-frame">
-                        <div class="frame-inner-content">
-                            <div class="frame-monogram">P&P</div>
-                            <div class="frame-title">Traditionelle Thaimassage</div>
-                            <div class="frame-subtitle">Berlin-Spandau • 5.0 ★★★★★</div>
+                        <div class="faq-item">
+                            <button class="faq-question">Wo befindet sich das Studio genau?</button>
+                            <div class="faq-answer">Wir befinden uns in der Feldstraße 56, 13585 Berlin-Spandau. Detaillierte Routeninformationen finden Sie direkt über Google Maps.</div>
                         </div>
                     </div>
                 </div>
@@ -1163,140 +1068,163 @@
         </div>
     </section>
 
-    <!-- Hours & Directions Section (Dark Architectural Band - Contrast Flip) -->
-    <section class="hours-section dark-band">
-        <div class="vignette-grid"></div>
-        <div class="section-content">
-            <div class="hours-container">
-                <div class="eyebrow">Besuch planen</div>
-                <h2>Öffnungszeiten & Anfahrt</h2>
-                <p>Besuchen Sie uns in der Feldstraße 56 in 13585 Berlin-Spandau. Bitte beachten Sie die tagesaktuellen Öffnungszeiten und Routenoptionen direkt auf Google Maps.</p>
-                <div class="hours-actions">
-                    <a href="https://www.google.com/maps/search/?api=1&query=P%26P%20Traditionelle%20Thaimassage%20-%20Bezirk%20Spandau&query_place_id=ChIJT_W0lwdXqEcRZas-WsTPb3M" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                        <span>Aktuelle Öffnungszeiten & Route auf Google Maps</span>
-                    </a>
+    <!-- Deep Dark Direct Contact Band -->
+    <section class="contact-band">
+        <div class="container">
+            <div class="contact-card-box">
+                <h2>Bereit für Ihre Auszeit?</h2>
+                <p>Erleben Sie Entspannung auf höchstem Niveau in Berlin-Spandau. Wir freuen uns auf Ihren Anruf oder Ihre Nachricht.</p>
+                <div class="contact-action-buttons">
+                    <a href="tel:+491724177139" class="btn-primary">Jetzt anrufen</a>
+                    <a href="https://wa.me/491724177139" target="_blank" rel="noopener noreferrer" class="btn-secondary">Per WhatsApp schreiben</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=P%26P%20Traditionelle%20Thaimassage%20-%20Bezirk%20Spandau&query_place_id=ChIJT_W0lwdXqEcRZas-WsTPb3M" target="_blank" rel="noopener noreferrer" class="btn-secondary">Route starten</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer Section (Light Architectural Band - Contrast Flip) -->
-    <footer class="footer-section light-band">
-        <div class="section-content">
-            <div class="footer-grid">
-                <div class="footer-col">
-                    <a href="#" class="brand-logo" style="margin-bottom: 1rem; display: inline-flex;">
-                        <div class="brand-monogram">P</div>
-                        <span class="brand-name">P&P Traditionelle Thaimassage - Berlin-Spandau</span>
-                    </a>
-                    <p>Ihr vertrauenswürdiger Ort für traditionelle Körperarbeit und Entspannung in Berlin-Spandau.</p>
-                    <p style="font-size: 0.85rem;">Feldstraße 56, 13585 Berlin-Spandau<br>Telefon: <a href="tel:+491724177139" style="color: inherit; text-decoration: underline;">+49 172 4177139</a></p>
-                </div>
-                <div class="footer-col">
-                    <h4>Direktkontakt</h4>
-                    <ul class="footer-links">
-                        <li><a href="tel:+491724177139">Anrufen (+49 172 4177139)</a></li>
-                        <li><a href="https://wa.me/491724177139" target="_blank" rel="noopener noreferrer">Per WhatsApp schreiben</a></li>
-                        <li><a href="https://www.google.com/maps/search/?api=1&query=P%26P%20Traditionelle%20Thaimassage%20-%20Bezirk%20Spandau&query_place_id=ChIJT_W0lwdXqEcRZas-WsTPb3M" target="_blank" rel="noopener noreferrer">Route auf Google Maps</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Studio Rechtliches</h4>
-                    <p style="font-size: 0.85rem;">Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <div>&copy; <span id="current-year"></span> P&P Traditionelle Thaimassage - Berlin-Spandau. Alle Rechte vorbehalten.</div>
-                <div>Awwwards 9.5/10 Studio Architecture</div>
-            </div>
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p><strong>P&P Traditionelle Thaimassage - Bezirk Spandau</strong><br>Feldstraße 56, 13585 Berlin-Spandau</p>
+            <p style="margin-top: 1rem;">Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
         </div>
     </footer>
 
     <!-- Mobile Bottom Action Bar -->
     <div class="mobile-action-bar">
-        <a href="tel:+491724177139" class="mobile-bar-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            <span>Anrufen</span>
-        </a>
-        <a href="https://wa.me/491724177139" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-            <span>WhatsApp</span>
-        </a>
-        <a href="https://www.google.com/maps/search/?api=1&query=P%26P%20Traditionelle%20Thaimassage%20-%20Bezirk%20Spandau&query_place_id=ChIJT_W0lwdXqEcRZas-WsTPb3M" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
-            <span>Route</span>
-        </a>
+        <a href="tel:+491724177139" class="m-action-btn primary">Anrufen</a>
+        <a href="https://wa.me/491724177139" target="_blank" rel="noopener noreferrer" class="m-action-btn">WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=P%26P%20Traditionelle%20Thaimassage%20-%20Bezirk%20Spandau&query_place_id=ChIJT_W0lwdXqEcRZas-WsTPb3M" target="_blank" rel="noopener noreferrer" class="m-action-btn">Route</a>
     </div>
 
-    <!-- Toast Notification Element -->
-    <div id="toast">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E29587" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        <span>Adresse in die Zwischenablage kopiert ✓</span>
-    </div>
-
-    <!-- Script Interactions -->
     <script>
-        // Copyright Year
-        document.getElementById('current-year').textContent = new Date().getFullYear();
-
-        // Reading Progress Bar & Header Shrink
+        // Reading Progress Bar
         window.addEventListener('scroll', () => {
-            const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+            const winScroll = document.documentElement.scrollTop;
             const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
             const scrolled = (winScroll / height) * 100;
-            document.getElementById('progress-bar').style.width = scrolled + '%';
+            document.getElementById('progressBar').style.width = scrolled + '%';
+        });
 
-            const header = document.getElementById('site-header');
-            if (winScroll > 50) {
-                header.classList.add('scrolled');
+        // Flatten 3D Dock Card on Scroll
+        window.addEventListener('scroll', () => {
+            const dockCard = document.getElementById('dockCard');
+            if (window.scrollY > 80) {
+                dockCard.classList.add('flattened');
             } else {
-                header.classList.remove('scrolled');
+                dockCard.classList.remove('flattened');
             }
         });
 
-        // 3D Card Specular & Tilt Interaction
-        const card = document.getElementById('hero-3d-card');
-        const container = document.getElementById('hero-3d-container');
+        // Copy Address Micro-Interaction
+        const copyBtn = document.getElementById('copyBtn');
+        const toast = document.getElementById('toast');
+        const addressText = document.getElementById('addressText').textContent;
 
-        if (card && container && window.matchMedia('(pointer: fine)').matches) {
-            container.addEventListener('mousemove', (e) => {
-                const rect = container.getBoundingClientRect();
-                const x = e.clientX - rect.left;
-                const y = e.clientY - rect.top;
-                
-                const centerX = rect.width / 2;
-                const centerY = rect.height / 2;
-                
-                const rotateX = ((y - centerY) / centerY) * -7 + 5;
-                const rotateY = ((x - centerX) / centerX) * 7 - 10;
-                
-                card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
-                
-                const percentX = (x / rect.width) * 100;
-                const percentY = (y / rect.height) * 100;
-                card.style.setProperty('--mx', `${percentX}%`);
-                card.style.setProperty('--my', `${percentY}%`);
-            });
-
-            container.addEventListener('mouseleave', () => {
-                card.style.transform = `rotateX(5deg) rotateY(-10deg)`;
-            });
-        }
-
-        // Copy Address Function with Toast
-        function copyAddress() {
-            const addressText = "P&P Traditionelle Thaimassage - Bezirk Spandau, Feldstraße 56, 13585 Berlin-Spandau";
+        copyBtn.addEventListener('click', () => {
             navigator.clipboard.writeText(addressText).then(() => {
-                const toast = document.getElementById('toast');
                 toast.classList.add('show');
                 setTimeout(() => {
                     toast.classList.remove('show');
-                }, 3000);
-            }).catch(err => {
-                console.error('Fehler beim Kopieren: ', err);
+                }, 2500);
             });
-        }
+        });
+
+        // Interactive Service Switcher
+        const tabs = document.querySelectorAll('.service-tab');
+        const panels = document.querySelectorAll('.service-panel-content');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => {
+                    t.classList.remove('active');
+                    t.setAttribute('aria-selected', 'false');
+                });
+                panels.forEach(p => p.classList.remove('active'));
+
+                tab.classList.add('active');
+                tab.setAttribute('aria-selected', 'true');
+                const targetId = tab.getAttribute('data-target');
+                document.getElementById(targetId).classList.add('active');
+            });
+        });
+
+        // FAQ Accordions
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                const isOpen = item.classList.contains('open');
+                faqItems.forEach(fi => fi.classList.remove('open'));
+                if (!isOpen) {
+                    item.classList.add('open');
+                }
+            });
+        });
     </script>
+<script id="v10-contrast-guard">
+(function(){
+  function parseRgb(str){
+    if(!str||str==='transparent') return null;
+    var m=str.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);
+    if(!m) return null;
+    var a=m[4]!==undefined?parseFloat(m[4]):1;
+    return {r:parseFloat(m[1]),g:parseFloat(m[2]),b:parseFloat(m[3]),a:a};
+  }
+  function lum(c){
+    var arr=[c.r,c.g,c.b].map(function(v){
+      v/=255;
+      return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);
+    });
+    return 0.2126*arr[0]+0.7152*arr[1]+0.0722*arr[2];
+  }
+  function ratio(c1,c2){
+    var l1=lum(c1),l2=lum(c2);
+    return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);
+  }
+  function effectiveBg(el){
+    var cur=el;
+    while(cur&&cur.nodeType===1){
+      var cs=getComputedStyle(cur);
+      var bg=parseRgb(cs.backgroundColor);
+      if(bg&&bg.a>=0.5) return bg;
+      cur=cur.parentElement;
+    }
+    return parseRgb(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};
+  }
+  function runContrastGuard(){
+    var white={r:245,g:243,b:238,a:1}, dark={r:20,g:23,b:31,a:1};
+    var sel='a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]';
+    var nodes=document.querySelectorAll(sel);
+    for(var i=0;i<nodes.length;i++){
+      var el=nodes[i];
+      if(el.closest&&el.closest('#trade-visual-v10')) continue;
+      var cs=getComputedStyle(el);
+      if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0)) continue;
+      var fg=parseRgb(cs.color);
+      if(!fg||fg.a<0.15) continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1) continue;
+      var bg=effectiveBg(el);
+      var cr=ratio(fg,bg);
+      var isBody=(el.tagName==='P'||el.tagName==='LI');
+      var minCr=isBody?4.0:3.4;
+      if(cr<minCr){
+        var useLight=ratio(white,bg)>=ratio(dark,bg);
+        el.style.setProperty('color',useLight?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ownBg=parseRgb(cs.backgroundColor);
+          if(!ownBg||ownBg.a<0.5){
+            el.style.setProperty('border-color',useLight?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',useLight?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',runContrastGuard);}
+  else{runContrastGuard();}
+})();
+</script>
 </body>
 </html>
