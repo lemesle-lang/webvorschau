@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" class="scroll-smooth">
 <head>
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
@@ -11,997 +11,847 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Araiza Kosmetikstudio — Stuttgart | Ästhetische Gesichtspflege & Wellness</title>
-    <meta name="description" content="Ihr exklusives Kosmetikstudio in Stuttgart (Mannspergerstraße 13A). Erstklassige Behandlungen, 5.0 Google-Bewertung. Vereinbaren Sie Ihren Termin telefonisch oder via WhatsApp.">
-    
-    <!-- DSGVO-konforme, selbst gehostete Schriften (Fallbacks: Georgia / system-ui) -->
+    <meta name="description" content="Araiza Kosmetikstudio in Stuttgart. Exklusive Gesichtsbehandlungen, professionelle Hautpflege und entspannende Beauty-Treatments.
+ Mannspergerstraße 13A, 70619 Stuttgart.">
     <link rel="stylesheet" href="../fonts/fonts.css">
-    
     <style>
-        /* ==========================================================================
-           1. DESIGN SYSTEM & TOKENS (Porcelain & Botanical Sage Palette)
-           ========================================================================== */
         :root {
-            --canvas: #F5F7F4;
-            --surface: #EAEFE8;
-            --surface-card: #FFFFFF;
-            --pine-band: #121C17;
-            --ink: #18231D;
-            --muted: #526259;
-            --hairline: rgba(24, 35, 29, 0.10);
-            --hairline-light: rgba(255, 255, 255, 0.12);
+            --bg-light: #F5F7F4;
+            --surface-light: #EAEFE8;
+            --pine-dark: #121C17;
+            --ink-dark: #18231D;
+            --muted-dark: #526259;
+            --hairline-light: rgba(24, 35, 29, 0.10);
+            --hairline-dark: rgba(244, 242, 237, 0.12);
             --accent: #366D55;
-            --accent-hover: #2b5743;
-            --specular: rgba(54, 109, 85, 0.22);
-            --shadow-subtle: 0 10px 30px -10px rgba(24, 35, 29, 0.06);
-            --shadow-elevated: 0 24px 60px -15px rgba(24, 35, 29, 0.12);
-            --radius-sm: 8px;
-            --radius-md: 16px;
-            --radius-lg: 24px;
-            --font-heading: "Fraunces", Georgia, serif;
-            --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
-            --transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            --accent-glow: rgba(54, 109, 85, 0.22);
+            --surface-dark: #1A2821;
+            --white: #FFFFFF;
         }
 
-        /* Dark Mode / Pine Band overrides */
-        .pine-theme {
-            background-color: var(--pine-band);
-            color: #F5F7F4;
-        }
-
-        /* ==========================================================================
-           2. RESET & BASE STYLES
-           ========================================================================== */
         *, *::before, *::after {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
         }
 
-        html {
-            scroll-behavior: smooth;
-            font-size: 16px;
-            -webkit-text-size-adjust: 100%;
-        }
-
         body {
-            background-color: var(--canvas);
-            color: var(--ink);
-            font-family: var(--font-body);
-            font-weight: 400;
+            font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+            background-color: var(--pine-dark);
+            color: var(--white);
             line-height: 1.6;
-            text-rendering: optimizeLegibility;
-            -webkit-font-smoothing: antialiased;
             overflow-x: hidden;
-            padding-bottom: 72px; /* Platz für mobile Action Bar */
+            -webkit-font-smoothing: antialiased;
         }
 
-        @media (min-width: 769px) {
-            body {
-                padding-bottom: 0;
-            }
-        }
-
-        h1, h2, h3, h4 {
-            font-family: var(--font-heading);
+        h1, h2, h3, h4, .serif-heading {
+            font-family: "Fraunces", Georgia, serif;
             font-weight: 600;
-            color: inherit;
             letter-spacing: -0.02em;
-            text-wrap: balance;
         }
 
-        p {
-            text-wrap: pretty;
-            color: var(--muted);
-        }
-
-        .pine-theme p {
-            color: rgba(245, 247, 244, 0.75);
-        }
-
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
-
-        /* Architektur-Raster Hintergrund mit radialem Vignettieren (Kein Kanten-Clipping) */
-        .architectural-grid {
-            position: relative;
-        }
-        .architectural-grid::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background-image: 
-                linear-gradient(to right, var(--hairline) 1px, transparent 1px),
-                linear-gradient(to bottom, var(--hairline) 1px, transparent 1px);
-            background-size: 60px 60px;
-            mask-image: radial-gradient(ellipse at center, black 35%, transparent 82%);
-            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 82%);
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        .pine-grid::before {
-            background-image: 
-                linear-gradient(to right, var(--hairline-light) 1px, transparent 1px),
-                linear-gradient(to bottom, var(--hairline-light) 1px, transparent 1px);
-            mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
-            -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
-        }
-
-        /* ==========================================================================
-           3. STICKY NAVIGATION (Millimeter-Präzision)
-           ========================================================================== */
-        header {
-            position: sticky;
+        /* Reading Progress Bar */
+        #reading-progress {
+            position: fixed;
             top: 0;
+            left: 0;
+            height: 2px;
+            background-color: var(--accent);
+            width: 0%;
             z-index: 1000;
-            background: rgba(245, 247, 244, 0.85);
+            transition: width 0.1s linear;
+        }
+
+        /* Sticky Navigation */
+        .site-nav {
+            position: fixed;
+            top: 2px;
+            left: 0;
+            width: 100%;
+            z-index: 900;
+            background: rgba(18, 28, 23, 0.85);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--hairline);
-            transition: var(--transition);
-        }
-
-        .nav-container {
-            max-width: 1280px;
-            margin: 0 auto;
-            padding: 0.85rem clamp(1.25rem, 3vw, 2.5rem);
+            border-bottom: 1px solid var(--hairline-dark);
+            padding: 0.9rem 2rem;
             display: flex;
-            align-items: center;
             justify-content: space-between;
+            align-items: center;
         }
 
-        .brand-logo {
+        .nav-brand {
             display: flex;
             align-items: center;
             gap: 0.75rem;
+            text-decoration: none;
+            color: var(--white);
         }
 
-        .monogram-badge {
-            width: 38px;
-            height: 38px;
-            background: var(--pine-band);
-            color: #F5F7F4;
+        .nav-logo-icon {
+            width: 32px;
+            height: 32px;
             border-radius: 50%;
+            background: var(--accent);
             display: flex;
             align-items: center;
             justify-content: center;
-            font-family: var(--font-heading);
-            font-weight: 700;
+            font-family: "Fraunces", Georgia, serif;
             font-size: 1rem;
-            letter-spacing: -0.01em;
-            box-shadow: var(--shadow-subtle);
+            font-weight: bold;
+            color: var(--white);
+            box-shadow: 0 0 12px var(--accent-glow);
         }
 
-        .brand-text {
-            display: flex;
-            flex-direction: column;
-        }
-
-        .brand-name {
-            font-family: var(--font-heading);
-            font-weight: 700;
+        .nav-title {
+            font-family: "Fraunces", Georgia, serif;
             font-size: 1.05rem;
-            color: var(--ink);
-            line-height: 1.1;
+            font-weight: 600;
+            letter-spacing: -0.01em;
         }
 
-        .brand-sub {
-            font-size: 0.75rem;
-            color: var(--muted);
-            font-weight: 500;
-        }
-
-        .nav-right {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .nav-links {
-            display: none;
-            gap: 2rem;
-            align-items: center;
-            font-size: 0.9rem;
-            font-weight: 500;
-            color: var(--muted);
-        }
-
-        @media (min-width: 900px) {
-            .nav-links {
-                display: flex;
-            }
-        }
-
-        .nav-links a:hover {
-            color: var(--ink);
-        }
-
-        .btn-pill {
+        .nav-cta {
             display: inline-flex;
+            align-items: center;
+            justify-content: center;
             width: fit-content;
             max-width: 100%;
-            align-items: center;
-            gap: 0.5rem;
             background: var(--accent);
-            color: #FFFFFF;
-            padding: 0.6rem 1.25rem;
+            color: var(--white);
+            padding: 0.6rem 1.4rem;
             border-radius: 50px;
-            font-size: 0.875rem;
-            font-weight: 600;
-            transition: var(--transition);
-            box-shadow: 0 4px 14px rgba(54, 109, 85, 0.25);
-            cursor: pointer;
-            border: none;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background 0.2s ease;
+            box-shadow: 0 4px 16px var(--accent-glow);
         }
 
-        .btn-pill:hover {
-            background: var(--accent-hover);
-            transform: translateY(-1px);
+        .nav-cta:hover {
+            transform: scale(1.03);
+            background: #2d5b46;
         }
 
-        .btn-pill:active {
+        .nav-cta:active {
             transform: scale(0.98);
         }
 
-        .btn-secondary-pill {
-            display: inline-flex;
-            width: fit-content;
-            max-width: 100%;
-            align-items: center;
-            gap: 0.5rem;
-            background: transparent;
-            color: var(--ink);
-            padding: 0.6rem 1.25rem;
-            border-radius: 50px;
-            font-size: 0.875rem;
-            font-weight: 600;
-            border: 1px solid var(--hairline);
-            transition: var(--transition);
-            cursor: pointer;
-        }
-
-        .btn-secondary-pill:hover {
-            background: var(--surface);
-            border-color: var(--muted);
-        }
-
-        /* ==========================================================================
-           4. HERO SECTION (Z-Layers, 3D Tilt, Proportional Discipline)
-           ========================================================================== */
-        .hero-section {
-            padding: clamp(3.5rem, 6vw, 5.5rem) clamp(1.25rem, 3vw, 2.5rem) clamp(2.5rem, 5vw, 4rem);
-            max-width: 1280px;
-            margin: 0 auto;
+        /* Hero Section with 3D Depth */
+        .hero {
             position: relative;
-            z-index: 1;
+            padding: 9rem 2rem 5rem 2rem;
+            min-height: auto;
+            background: radial-gradient(ellipse at center, rgba(26, 40, 33, 0.8) 0%, rgba(18, 28, 23, 1) 80%);
+            overflow: hidden;
         }
 
-        .hero-layout {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 3rem;
-            align-items: center;
-        }
-
-        @media (min-width: 992px) {
-            .hero-layout {
-                grid-template-columns: 1.1fr 0.9fr;
-                gap: 4rem;
-            }
-        }
-
-        .hero-content {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-        }
-
-        .status-pill {
-            display: inline-flex;
-            width: fit-content;
-            max-width: 100%;
-            align-items: center;
-            gap: 0.5rem;
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            padding: 0.35rem 0.85rem;
-            border-radius: 50px;
-            font-size: 0.8rem;
-            font-weight: 600;
-            color: var(--accent);
-        }
-
-        .status-dot {
-            width: 8px;
-            height: 8px;
-            background: var(--accent);
-            border-radius: 50%;
-            animation: pulse-dot 2s infinite;
-        }
-
-        @keyframes pulse-dot {
-            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(54, 109, 85, 0.4); }
-            70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(54, 109, 85, 0); }
-            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(54, 109, 85, 0); }
-        }
-
-        .hero-title {
-            font-size: clamp(2.5rem, 5.2vw, 4.2rem);
-            line-height: 1.06;
-            font-weight: 700;
-            color: var(--ink);
-        }
-
-        .hero-title span {
-            color: var(--accent);
-            font-style: italic;
-            font-weight: 600;
-        }
-
-        .hero-lead {
-            font-size: clamp(1rem, 1.2vw, 1.15rem);
-            line-height: 1.6;
-            color: var(--muted);
-            max-width: 62ch;
-        }
-
-        .hero-cta-group {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            margin-top: 0.5rem;
-        }
-
-        /* 3D CSS Stage & Isometric Depth Stack */
-        .hero-3d-wrapper {
-            perspective: 1200px;
-            width: 100%;
-            display: flex;
-            justify-content: center;
-            padding: 1.5rem 0;
-        }
-
-        .stage-3d {
-            position: relative;
-            width: 100%;
-            max-width: 440px;
-            aspect-ratio: 1 / 1.1;
-            transform-style: preserve-3d;
-            transition: transform 0.1s ease-out;
-        }
-
-        /* Layer 0: Base Monolith Plane */
-        .layer-base {
+        .hero-grid-bg {
             position: absolute;
             inset: 0;
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-lg);
-            transform: translateZ(0px);
-            box-shadow: var(--shadow-subtle);
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            justify-content: flex-end;
-            padding: 2.5rem;
-        }
-
-        .layer-base::after {
-            content: '';
-            position: absolute;
-            top: 0; right: 0; bottom: 0; left: 0;
-            background: radial-gradient(circle at top right, var(--specular), transparent 70%);
+            background-image: linear-gradient(var(--hairline-dark) 1px, transparent 1px),
+                              linear-gradient(90deg, var(--hairline-dark) 1px, transparent 1px);
+            background-size: 60px 60px;
+            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
             pointer-events: none;
+            opacity: 0.6;
         }
 
-        .abstract-sculpture {
-            position: absolute;
-            top: 20%;
-            right: 15%;
-            width: 180px;
-            height: 180px;
-            border: 1.5px dashed rgba(54, 109, 85, 0.3);
-            border-radius: 50%;
-            animation: rotate-slow 30s linear infinite;
-        }
-
-        .abstract-sculpture-inner {
-            position: absolute;
-            inset: 20px;
-            border: 1.5px solid rgba(54, 109, 85, 0.4);
-            border-radius: 50%;
-        }
-
-        @keyframes rotate-slow {
-            from { transform: rotate(0deg); }
-            to { transform: rotate(360deg); }
-        }
-
-        .base-brand-info {
+        .hero-container {
+            max-width: 1300px;
+            margin: 0 auto;
             position: relative;
             z-index: 2;
         }
 
-        .base-brand-info h4 {
-            font-size: 1.5rem;
-            color: var(--ink);
-            margin-bottom: 0.25rem;
-        }
-
-        .base-brand-info p {
-            font-size: 0.9rem;
-            color: var(--muted);
-        }
-
-        /* Layer 1: Elevated Monolith (Google Proof Card) */
-        .layer-elevated {
-            position: absolute;
-            top: 10%;
-            left: 8%;
-            right: 8%;
-            background: var(--surface-card);
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-md);
-            padding: 1.75rem;
-            transform: translateZ(28px);
-            box-shadow: var(--shadow-elevated);
-            display: flex;
-            flex-direction: column;
-            gap: 1.25rem;
-        }
-
-        .rating-header {
-            display: flex;
+        .badge-pill {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
             align-items: center;
-            justify-content: space-between;
-        }
-
-        .stars {
-            display: flex;
-            gap: 0.25rem;
-            color: #D97706; /* Warmer Gold for Stars */
-        }
-
-        .rating-score {
-            font-family: var(--font-heading);
-            font-weight: 700;
-            font-size: 1.25rem;
-            color: var(--ink);
-            font-variant-numeric: tabular-nums;
-        }
-
-        .review-count {
+            gap: 0.5rem;
+            background: rgba(54, 109, 85, 0.15);
+            border: 1px solid rgba(54, 109, 85, 0.3);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
             font-size: 0.85rem;
-            color: var(--muted);
             font-weight: 500;
-            font-variant-numeric: tabular-nums;
+            color: #7ab89b;
+            margin-bottom: 1.5rem;
         }
 
-        .quote-text {
-            font-size: 0.95rem;
-            color: var(--ink);
-            font-style: italic;
-            line-height: 1.5;
+        .hero-title {
+            font-size: clamp(2.5rem, 5.2vw, 4.5rem);
+            line-height: 1.05;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: var(--white);
+            max-width: 20ch;
         }
 
-        /* Layer 2: Floating Brand / Status Chip */
-        .layer-floating {
+        .hero-content-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 4rem;
+            align-items: center;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 968px) {
+            .hero-content-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .hero-left p {
+            font-size: 1.125rem;
+            color: #b0beb5;
+            margin-bottom: 2.5rem;
+            max-width: 54ch;
+            line-height: 1.6;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 0.75rem;
+            background: var(--accent);
+            color: var(--white);
+            padding: 0.9rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            box-shadow: 0 8px 24px var(--accent-glow);
+            transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            background: #2d5b46;
+        }
+
+        .btn-primary:active {
+            transform: scale(0.98);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 0.75rem;
+            background: transparent;
+            color: var(--white);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 0.9rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(255, 255, 255, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary:active {
+            transform: scale(0.98);
+        }
+
+        /* 3D Monolith Card Container */
+        .hero-3d-scene {
+            perspective: 1200px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            padding: 2rem 0;
+        }
+
+        .hero-3d-card-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 440px;
+            transform-style: preserve-3d;
+            transform: rotateY(-10deg) rotateX(5deg);
+            transition: transform 0.1s ease-out;
+        }
+
+        /* Layer 1: Recessed Back Wireframe Plane (translateZ(-24px)) */
+        .layer-back {
             position: absolute;
-            top: -15px;
-            right: -10px;
-            background: var(--pine-band);
-            color: #F5F7F4;
-            padding: 0.6rem 1.1rem;
+            inset: -12px;
+            border-radius: 28px;
+            background: linear-gradient(135deg, rgba(54, 109, 85, 0.2), rgba(26, 40, 33, 0.4));
+            border: 1px dashed rgba(54, 109, 85, 0.4);
+            transform: translateZ(-24px);
+            pointer-events: none;
+        }
+
+        /* Layer 2: Unified Elevated Surface (translateZ(0)) */
+        .layer-main {
+            position: relative;
+            background: var(--surface-dark);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 24px;
+            padding: 2.2rem;
+            transform: translateZ(0);
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            overflow: hidden;
+        }
+
+        .layer-main::before {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            background: conic-gradient(from 0deg at 50% 50%, transparent 0deg, var(--accent) 90deg, transparent 180deg, transparent 360deg);
+            border-radius: 26px;
+            z-index: -1;
+            opacity: 0.3;
+            animation: rotateBeam 10s linear infinite;
+        }
+
+        @keyframes rotateBeam {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Layer 3: Floating Corner Badge (translateZ(48px)) */
+        .layer-badge {
+            position: absolute;
+            top: -18px;
+            right: -18px;
+            background: var(--accent);
+            color: var(--white);
+            padding: 0.6rem 1.2rem;
             border-radius: 50px;
             font-size: 0.8rem;
             font-weight: 600;
-            transform: translateZ(50px);
-            box-shadow: 0 15px 30px rgba(18, 28, 23, 0.25);
+            letter-spacing: 0.02em;
+            transform: translateZ(48px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+            z-index: 10;
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+        }
+
+        /* Card Interior Elements */
+        .card-rating-row {
             display: flex;
             align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .stars {
+            color: #E5A93D;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+        }
+
+        .rating-num {
+            font-family: "Fraunces", Georgia, serif;
+            font-size: 1.25rem;
+            font-weight: bold;
+        }
+
+        .rating-count {
+            color: var(--muted-dark);
+            font-size: 0.85rem;
+        }
+
+        .card-divider {
+            height: 1px;
+            background: rgba(255, 255, 255, 0.08);
+            margin: 1.25rem 0;
+        }
+
+        .card-business-name {
+            font-family: "Fraunces", Georgia, serif;
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--white);
+        }
+
+        .card-address-box {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 1rem;
+            background: rgba(18, 28, 23, 0.6);
+            padding: 1rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            margin-bottom: 1.25rem;
+        }
+
+        .address-text {
+            font-size: 0.9rem;
+            color: #b0beb5;
+            line-height: 1.5;
+        }
+
+        .copy-btn {
+            background: rgba(54, 109, 85, 0.2);
+            border: 1px solid rgba(54, 109, 85, 0.4);
+            color: #7ab89b;
+            padding: 0.4rem 0.8rem;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            white-space: nowrap;
+        }
+
+        .copy-btn:hover {
+            background: var(--accent);
+            color: var(--white);
+        }
+
+        .card-map-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
             gap: 0.5rem;
-            border: 1px solid rgba(255,255,255,0.1);
+            width: 100%;
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--white);
+            text-decoration: none;
+            padding: 0.8rem;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: background 0.2s ease;
         }
 
-        .layer-floating svg {
-            color: #34D399;
+        .card-map-btn:hover {
+            background: rgba(255, 255, 255, 0.1);
         }
 
+        /* Toast Notification */
+        #toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--accent);
+            color: var(--white);
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 2000;
+            pointer-events: none;
+        }
 
-        /* ==========================================================================
-           5. KINETIC SCROLL STRIP (Marquee)
-           ========================================================================== */
-        .kinetic-strip {
-            background: var(--pine-band);
-            color: #F5F7F4;
-            padding: 1.25rem 0;
+        #toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background: #0e1713;
+            border-top: 1px solid var(--hairline-dark);
+            border-bottom: 1px solid var(--hairline-dark);
+            padding: 1.5rem 0;
             overflow: hidden;
             white-space: nowrap;
-            border-top: 1px solid var(--hairline-light);
-            border-bottom: 1px solid var(--hairline-light);
             position: relative;
         }
 
         .kinetic-track {
             display: inline-block;
-            animation: marquee 25s linear infinite;
-            font-family: var(--font-heading);
-            font-size: 1.1rem;
-            font-weight: 600;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-        }
-
-        .kinetic-item {
-            display: inline-flex;
-            align-items: center;
-            gap: 2rem;
-            margin-right: 2rem;
-            color: rgba(245, 247, 244, 0.85);
-        }
-
-        .kinetic-dot {
-            width: 6px;
-            height: 6px;
-            background: var(--accent);
-            border-radius: 50%;
-            display: inline-block;
-        }
-
-        @keyframes marquee {
-            0% { transform: translateX(0%); }
-            100% { transform: translateX(-50%); }
-        }
-
-
-        /* ==========================================================================
-           6. ASYMMETRIC EDITORIAL NUMBERED SHOWCASE (01–04)
-           ========================================================================== */
-        .showcase-section {
-            max-width: 1280px;
-            margin: 0 auto;
-            padding: clamp(5rem, 8vw, 8rem) clamp(1.25rem, 3vw, 2.5rem);
-        }
-
-        .section-header-block {
-            max-width: 640px;
-            margin-bottom: clamp(3rem, 5vw, 5rem);
-        }
-
-        .eyebrow {
-            font-size: 0.8rem;
+            font-family: "Fraunces", Georgia, serif;
+            font-size: clamp(2.2rem, 4.8vw, 4rem);
             font-weight: 700;
             text-transform: uppercase;
-            letter-spacing: 0.12em;
-            color: var(--accent);
-            margin-bottom: 0.75rem;
-            display: block;
+            will-change: transform;
         }
 
-        .section-title {
-            font-size: clamp(2rem, 3.8vw, 3rem);
-            color: var(--ink);
-            line-height: 1.15;
-            margin-bottom: 1rem;
+        .kinetic-word-solid {
+            color: var(--white);
+            margin-right: 1.5rem;
         }
 
-        .showcase-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            border-top: 1px solid var(--hairline);
+        .kinetic-word-outline {
+            color: transparent;
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.4);
+            margin-right: 1.5rem;
         }
 
-        @media (min-width: 768px) {
-            .showcase-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (min-width: 1024px) {
-            .showcase-grid {
-                grid-template-columns: repeat(4, 1fr);
-            }
-        }
-
-        .showcase-card {
-            padding: 2.5rem 1.75rem;
-            border-bottom: 1px solid var(--hairline);
-            border-right: 1px solid var(--hairline);
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            position: relative;
-            transition: var(--transition);
-            background: transparent;
-        }
-
-        .showcase-card:hover {
-            background: var(--surface);
-        }
-
-        .card-number {
-            font-family: var(--font-heading);
-            font-size: 0.9rem;
-            font-weight: 600;
-            color: var(--accent);
-            margin-bottom: 2rem;
-            display: block;
-        }
-
-        .card-content h3 {
-            font-size: 1.25rem;
-            color: var(--ink);
-            margin-bottom: 0.75rem;
-        }
-
-        .card-content p {
-            font-size: 0.95rem;
-            color: var(--muted);
-            line-height: 1.5;
-        }
-
-        .card-icon {
-            margin-top: 3rem;
-            color: var(--ink);
-        }
-
-
-        /* ==========================================================================
-           7. DRAMATIC FULL-CONTRAST DARK SHOWCASE BAND
-           ========================================================================== */
-        .dark-band-section {
-            background-color: var(--pine-band);
-            color: #F5F7F4;
-            padding: clamp(5rem, 8vw, 8rem) clamp(1.25rem, 3vw, 2.5rem);
+        /* SECTION 2: MANDATORY LIGHT CONTRAST FLIP (Porcelain & Botanical Sage) */
+        .contrast-section {
+            background-color: var(--bg-light);
+            color: var(--ink-dark);
+            padding: 7rem 2rem;
             position: relative;
             overflow: hidden;
         }
 
-        .dark-band-container {
-            max-width: 1280px;
+        .contrast-grid-bg {
+            position: absolute;
+            inset: 0;
+            background-image: linear-gradient(var(--hairline-light) 1px, transparent 1px),
+                              linear-gradient(90deg, var(--hairline-light) 1px, transparent 1px);
+            background-size: 60px 60px;
+            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            pointer-events: none;
+            opacity: 0.7;
+        }
+
+        .section-container {
+            max-width: 1300px;
             margin: 0 auto;
             position: relative;
-            z-index: 1;
+            z-index: 2;
         }
 
-        .dark-grid {
+        .section-header {
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2.2rem, 4vw, 3.5rem);
+            color: var(--ink-dark);
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: var(--muted-dark);
+            max-width: 60ch;
+        }
+
+        /* Asymmetric Editorial Numbered Showcase (01 - 04) */
+        .showcase-grid {
             display: grid;
-            grid-template-columns: 1fr;
-            gap: 4rem;
-            align-items: center;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
         }
 
-        @media (min-width: 992px) {
-            .dark-grid {
-                grid-template-columns: 1fr 1fr;
+        @media (max-width: 968px) {
+            .showcase-grid {
+                grid-template-columns: 1fr;
             }
         }
 
-        .dark-content .eyebrow {
-            color: #34D399;
+        .showcase-card {
+            background: var(--surface-light);
+            border: 1px solid var(--hairline-light);
+            border-radius: 20px;
+            padding: 3rem 2.5rem;
+            position: relative;
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
         }
 
-        .dark-content h2 {
-            font-size: clamp(2rem, 3.5vw, 3rem);
-            margin-bottom: 1.25rem;
-            color: #F5F7F4;
+        .showcase-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px rgba(24, 35, 29, 0.08);
         }
 
-        .dark-content p {
-            color: rgba(245, 247, 244, 0.75);
+        .showcase-card.featured-accent {
+            background: #121C17;
+            color: var(--white);
+            border-color: transparent;
+        }
+
+        .showcase-card.featured-accent .showcase-number {
+            color: rgba(255, 255, 255, 0.2);
+        }
+
+        .showcase-card.featured-accent h3 {
+            color: var(--white);
+        }
+
+        .showcase-card.featured-accent p {
+            color: #b0beb5;
+        }
+
+        .showcase-number {
+            font-family: "Fraunces", Georgia, serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: rgba(24, 35, 29, 0.15);
+            line-height: 1;
+            margin-bottom: 1.5rem;
+        }
+
+        .showcase-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+            color: var(--ink-dark);
+        }
+
+        .showcase-card p {
+            font-size: 1rem;
+            color: var(--muted-dark);
+            line-height: 1.6;
+        }
+
+        /* SECTION 3: Local Trust & Architectural Line Art (Dark Contrast Flip Back) */
+        .trust-section {
+            background-color: var(--pine-dark);
+            color: var(--white);
+            padding: 7rem 2rem;
+            position: relative;
+            overflow: hidden;
+            border-top: 1px solid var(--hairline-dark);
+        }
+
+        .trust-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        @media (max-width: 968px) {
+            .trust-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .trust-content h2 {
+            font-size: clamp(2.2rem, 4vw, 3.5rem);
+            margin-bottom: 1.5rem;
+        }
+
+        .trust-content p {
+            font-size: 1.1rem;
+            color: #b0beb5;
             margin-bottom: 2rem;
-            font-size: 1.05rem;
+            line-height: 1.7;
         }
 
-        .feature-list {
+        .features-list {
             display: flex;
             flex-direction: column;
             gap: 1.25rem;
-            margin-bottom: 2.5rem;
         }
 
         .feature-item {
             display: flex;
-            align-items: flex-start;
-            gap: 1rem;
-        }
-
-        .feature-check {
-            width: 22px;
-            height: 22px;
-            background: rgba(52, 211, 153, 0.15);
-            color: #34D399;
-            border-radius: 50%;
-            display: flex;
             align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-            margin-top: 0.15rem;
-        }
-
-        .feature-text h4 {
-            font-size: 1.05rem;
-            color: #F5F7F4;
-            margin-bottom: 0.2rem;
-        }
-
-        .feature-text p {
-            font-size: 0.9rem;
-            margin-bottom: 0;
-            color: rgba(245, 247, 244, 0.65);
-        }
-
-        /* Vibrant Accent Highlight Panel inside Dark Band */
-        .accent-tile {
-            background: linear-gradient(135deg, rgba(54, 109, 85, 0.4), rgba(18, 28, 23, 0.8));
-            border: 1px solid rgba(52, 211, 153, 0.25);
-            border-radius: var(--radius-lg);
-            padding: clamp(2rem, 4vw, 3.5rem);
-            position: relative;
-            box-shadow: 0 30px 60px rgba(0,0,0,0.4);
-        }
-
-        .accent-tile h3 {
-            font-size: 1.75rem;
-            margin-bottom: 1rem;
-            color: #F5F7F4;
-        }
-
-        .accent-tile p {
-            color: rgba(245, 247, 244, 0.8);
-            margin-bottom: 2rem;
-        }
-
-        .location-meta-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1.5rem;
-            margin-bottom: 2rem;
-            padding-top: 1.5rem;
-            border-top: 1px solid rgba(255,255,255,0.1);
-        }
-
-        .meta-label {
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: #34D399;
-            margin-bottom: 0.25rem;
-            display: block;
-            font-weight: 600;
-        }
-
-        .meta-value {
-            font-size: 0.95rem;
-            color: #F5F7F4;
+            gap: 1rem;
+            background: rgba(26, 40, 33, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            padding: 1rem 1.5rem;
+            border-radius: 12px;
             font-weight: 500;
         }
 
+        .feature-icon {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: rgba(54, 109, 85, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #7ab89b;
+            font-size: 0.85rem;
+            flex-shrink: 0;
+        }
 
-        /* ==========================================================================
-           8. CONTACT & GOOGLE MAPS DIRECTIONS CARD
-           ========================================================================== */
+        /* Architectural SVG Line Art Box */
+        .architectural-art-box {
+            background: var(--surface-dark);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 24px;
+            padding: 3rem 2rem;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+        }
+
+        .architectural-art-box svg {
+            width: 100%;
+            max-width: 280px;
+            height: auto;
+            margin-bottom: 2rem;
+            opacity: 0.85;
+        }
+
+        .art-box-title {
+            font-family: "Fraunces", Georgia, serif;
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .art-box-subtitle {
+            font-size: 0.95rem;
+            color: #b0beb5;
+            margin-bottom: 2rem;
+        }
+
+        /* SECTION 4: Contact & Location Card */
         .contact-section {
-            max-width: 1280px;
+            background-color: #0e1713;
+            padding: 7rem 2rem;
+            border-top: 1px solid var(--hairline-dark);
+            position: relative;
+        }
+
+        .contact-card {
+            background: var(--surface-dark);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 28px;
+            padding: 4rem;
+            max-width: 900px;
             margin: 0 auto;
-            padding: clamp(5rem, 8vw, 8rem) clamp(1.25rem, 3vw, 2.5rem);
+            text-align: center;
+            box-shadow: 0 40px 80px rgba(0,0,0,0.6);
         }
 
-        .contact-card-wrapper {
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-lg);
-            padding: clamp(2.5rem, 5vw, 5rem);
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 3rem;
-            box-shadow: var(--shadow-elevated);
-        }
-
-        @media (min-width: 992px) {
-            .contact-card-wrapper {
-                grid-template-columns: 1.1fr 0.9fr;
-                align-items: center;
+        @media (max-width: 768px) {
+            .contact-card {
+                padding: 2.5rem 1.5rem;
             }
         }
 
-        .contact-info h2 {
-            font-size: clamp(2rem, 3.5vw, 2.75rem);
+        .contact-card h2 {
+            font-size: clamp(2rem, 3.5vw, 3rem);
             margin-bottom: 1rem;
-            color: var(--ink);
         }
 
-        .contact-info p {
-            margin-bottom: 2rem;
-        }
-
-        .contact-details-list {
-            display: flex;
-            flex-direction: column;
-            gap: 1.25rem;
-            margin-bottom: 2.5rem;
-        }
-
-        .contact-detail-row {
-            display: flex;
-            align-items: flex-start;
-            gap: 1rem;
-        }
-
-        .contact-icon-box {
-            width: 40px;
-            height: 40px;
-            background: var(--surface-card);
-            border: 1px solid var(--hairline);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--accent);
-            flex-shrink: 0;
-        }
-
-        .contact-text-box h4 {
-            font-size: 0.9rem;
-            color: var(--muted);
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            margin-bottom: 0.15rem;
-        }
-
-        .contact-text-box p, .contact-text-box a {
-            font-size: 1.05rem;
-            color: var(--ink);
-            font-weight: 500;
-        }
-
-        .contact-text-box a:hover {
-            color: var(--accent);
-        }
-
-        .map-preview-box {
-            background: var(--surface-card);
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-md);
-            padding: 2.5rem;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            gap: 1.5rem;
-            box-shadow: var(--shadow-subtle);
-        }
-
-        .map-preview-icon {
-            width: 64px;
-            height: 64px;
-            background: rgba(54, 109, 85, 0.1);
-            color: var(--accent);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .map-preview-box h3 {
-            font-size: 1.35rem;
-            color: var(--ink);
-        }
-
-        .map-preview-box p {
-            font-size: 0.95rem;
-            color: var(--muted);
-        }
-
-
-        /* ==========================================================================
-           9. FOOTER & DISCLAIMER
-           ========================================================================== */
-        footer {
-            border-top: 1px solid var(--hairline);
-            background: var(--surface);
-            padding: 2.5rem clamp(1.25rem, 3vw, 2.5rem);
-            text-align: center;
-        }
-
-        .footer-content {
-            max-width: 800px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-        }
-
-        .footer-brand {
-            font-family: var(--font-heading);
-            font-weight: 700;
+        .contact-card p {
+            color: #b0beb5;
             font-size: 1.1rem;
-            color: var(--ink);
+            margin-bottom: 2.5rem;
+            max-width: 50ch;
+            margin-left: auto;
+            margin-right: auto;
         }
 
-        .footer-disclaimer {
-            font-size: 0.825rem;
-            color: var(--muted);
-            line-height: 1.5;
+        .contact-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 3rem;
         }
 
+        .btn-whatsapp {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 0.75rem;
+            background: #25D366;
+            color: #000;
+            padding: 0.9rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background 0.2s ease;
+            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.25);
+        }
 
-        /* ==========================================================================
-           10. MOBILE BOTTOM ACTION BAR (Glassmorphism, >= 44px targets)
-           ========================================================================== */
+        .btn-whatsapp:hover {
+            transform: translateY(-2px);
+            background: #22bf5b;
+        }
+
+        .btn-whatsapp:active {
+            transform: scale(0.98);
+        }
+
+        .hours-notice {
+            font-size: 0.9rem;
+            color: var(--muted-dark);
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding-top: 2rem;
+        }
+
+        /* Footer */
+        .site-footer {
+            background: #090e0b;
+            padding: 3rem 2rem;
+            text-align: center;
+            border-top: 1px solid var(--hairline-dark);
+            color: var(--muted-dark);
+            font-size: 0.85rem;
+            line-height: 1.6;
+        }
+
+        .site-footer p {
+            max-width: 70ch;
+            margin: 0 auto;
+        }
+
+        /* Mobile Bottom Action Bar */
         .mobile-action-bar {
+            display: none;
             position: fixed;
             bottom: 0;
             left: 0;
-            right: 0;
-            background: rgba(245, 247, 244, 0.92);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border-top: 1px solid var(--hairline);
+            width: 100%;
+            background: rgba(18, 28, 23, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--hairline-dark);
             padding: 0.75rem 1rem;
-            display: flex;
+            z-index: 999;
+            grid-template-columns: repeat(3, 1fr);
             gap: 0.75rem;
-            z-index: 1000;
-            box-shadow: 0 -10px 25px rgba(24, 35, 29, 0.08);
         }
 
-        @media (min-width: 769px) {
+        @media (max-width: 768px) {
             .mobile-action-bar {
-                display: none;
+                display: grid;
+            }
+            body {
+                padding-bottom: 72px;
             }
         }
 
-        .mob-btn {
-            flex: 1;
-            min-height: 48px;
-            display: inline-flex;
+        .m-action-btn {
+            display: flex;
             align-items: center;
             justify-content: center;
-            gap: 0.5rem;
-            border-radius: 50px;
-            font-size: 0.875rem;
+            gap: 0.4rem;
+            padding: 0.7rem;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 0.85rem;
             font-weight: 600;
-            cursor: pointer;
-            border: 1px solid var(--hairline);
-            transition: var(--transition);
+            min-height: 44px;
         }
 
-        .mob-btn-primary {
+        .m-btn-call {
             background: var(--accent);
-            color: #FFFFFF;
-            border-color: var(--accent);
+            color: var(--white);
         }
 
-        .mob-btn-whatsapp {
+        .m-btn-wa {
             background: #25D366;
-            color: #FFFFFF;
-            border-color: #25D366;
+            color: #000;
         }
 
-        .mob-btn-secondary {
-            background: var(--surface-card);
-            color: var(--ink);
-        }
-
-        .mob-btn:active {
-            transform: scale(0.97);
-        }
-
-
-        /* ==========================================================================
-           11. ACCESSIBILITY & REDUCED MOTION
-           ========================================================================== */
-        @media (prefers-reduced-motion: reduce) {
-            html {
-                scroll-behavior: auto;
-            }
-            .stage-3d, .kinetic-track, .status-dot, .abstract-sculpture {
-                animation: none !important;
-                transform: none !important;
-            }
+        .m-btn-map {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--white);
+            border: 1px solid rgba(255, 255, 255, 0.1);
         }
     </style>
 
@@ -1031,425 +881,294 @@
 </head>
 <body>
 
-    <!-- ==========================================================================
-       HEADER / STICKY NAVIGATION
-       ========================================================================== -->
-    <header>
-        <div class="nav-container">
-            <a href="#" class="brand-logo">
-                <div class="monogram-badge">A</div>
-                <div class="brand-text">
-                    <span class="brand-name">Araiza Kosmetikstudio</span>
-                    <span class="brand-sub">Stuttgart</span>
-                </div>
-            </a>
-            
-            <nav class="nav-links">
-                <a href="#leistungen">Leistungen</a>
-                <a href="#philosophie">Philosophie</a>
-                <a href="#kontakt">Kontakt & Anfahrt</a>
-            </nav>
+    <!-- 2px Fixed Reading Progress Bar -->
+    <div id="reading-progress"></div>
 
-            <div class="nav-right">
-                <a href="tel:+4915226483128" class="btn-pill" aria-label="Jetzt anrufen">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                    <span>+49 1522 6483128</span>
-                </a>
-            </div>
-        </div>
+    <!-- Sticky Navigation -->
+    <header class="site-nav">
+        <a href="#" class="nav-brand">
+            <div class="nav-logo-icon">A</div>
+            <span class="nav-title">Araiza Kosmetikstudio</span>
+        </a>
+        <a href="tel:+4915226483128" class="nav-cta">Jetzt anrufen</a>
     </header>
 
-    <!-- ==========================================================================
-       HERO SECTION (3D Stage & Editorial Split)
-       ========================================================================== -->
-    <main>
-        <section class="hero-section architectural-grid">
-            <div class="hero-layout">
-                
-                <!-- Links: Wertversprechen & CTAs -->
-                <div class="hero-content">
-                    <div class="status-pill">
-                        <span class="status-dot"></span>
-                        <span>Stuttgart · 5.0 Google Bewertung (10 Rezensionen)</span>
-                    </div>
+    <!-- Toast Notification -->
+    <div id="toast">Adresse erfolgreich kopiert ✓</div>
 
-                    <h1 class="hero-title">
-                        Ästhetische Perfektion & <span>Ruhe</span> in Stuttgart.
-                    </h1>
+    <!-- Hero Section with 3D Depth Stack -->
+    <section class="hero" id="hero">
+        <div class="hero-grid-bg"></div>
+        <div class="hero-container">
+            <div class="badge-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                Stuttgart · Mannspergerstraße 13A
+            </div>
 
-                    <p class="hero-lead">
-                        Willkommen im Araiza Kosmetikstudio in der Mannspergerstraße. Wir bieten Ihnen hochwirksame, maßgeschneiderte Gesichts- und Schönheitsbehandlungen in einem ruhigen, anspruchsvollen Ambiente.
-                    </p>
+            <h1 class="hero-title">Ästhetische Gesichtspflege & pure Entspannung in Stuttgart</h1>
 
-                    <div class="hero-cta-group">
-                        <a href="tel:+4915226483128" class="btn-pill">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                            Jetzt anrufen
+            <div class="hero-content-grid">
+                <div class="hero-left">
+                    <p>Erleben Sie maßgeschneiderte Kosmetikbehandlungen und hochentwickelte Hautpflege im Araiza Kosmetikstudio. Im Herzen von Stuttgart widmen wir uns Ihrer natürlichen Ausstrahlung mit höchster Präzision und Ruhe.</p>
+                    <div class="hero-actions">
+                        <a href="tel:+4915226483128" class="btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            Termin vereinbaren
                         </a>
-                        <a href="https://wa.me/4915226483128" target="_blank" rel="noopener noreferrer" class="btn-secondary-pill">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-                            Per WhatsApp schreiben
+                        <a href="https://wa.me/4915226483128" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                            WhatsApp Nachricht
                         </a>
                     </div>
                 </div>
 
-                <!-- Rechts: Echtes CSS 3D Depth Stack (3 Z-Ebenen) -->
-                <div class="hero-3d-wrapper">
-                    <div class="stage-3d" id="stage3d">
-                        
-                        <!-- Layer 0: Basis Plane -->
-                        <div class="layer-base">
-                            <div class="abstract-sculpture">
-                                <div class="abstract-sculpture-inner"></div>
-                            </div>
-                            <div class="base-brand-info">
-                                <h4>Araiza Kosmetik</h4>
-                                <p>Mannspergerstraße 13A, Stuttgart</p>
-                            </div>
-                        </div>
+                <!-- 3D Monolith Depth Stack Card (Right) -->
+                <div class="hero-3d-scene" id="scene-3d">
+                    <div class="hero-3d-card-wrapper" id="card-3d">
+                        <!-- Layer 1: Recessed Back Wireframe Plane -->
+                        <div class="layer-back"></div>
 
-                        <!-- Layer 1: Elevated Monolith (Google Proof Card mit Number Ticker) -->
-                        <div class="layer-elevated">
-                            <div class="rating-header">
-                                <div class="stars">
-                                    ★★★★★
-                                </div>
-                                <div class="rating-score"><span id="ratingTicker">5.0</span> / 5.0</div>
-                            </div>
-                            <p class="quote-text">
-                                „Absolute Exzellenz und fachliche Kompetenz. Eine Oase für Hautpflege und Wohlbefinden in Stuttgart.“
-                            </p>
-                            <div class="review-count">Basierend auf <span id="reviewTicker">10</span> verifizierten Google-Bewertungen</div>
-                        </div>
+                        <!-- Layer 2: Unified Elevated Surface -->
+                        <div class="layer-main">
+                            <!-- Layer 3: Floating Corner Badge -->
+                            <div class="layer-badge">Top Bewertung</div>
 
-                        <!-- Layer 2: Floating Brand Chip -->
-                        <div class="layer-floating">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                            <span>Top Verifiziert</span>
-                        </div>
-
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- ==========================================================================
-           KINETIC TRUST STRIP (Scroll-Linked Marquee)
-           ========================================================================== -->
-        <div class="kinetic-strip">
-            <div class="kinetic-track">
-                <span class="kinetic-item">Exklusive Gesichtsbehandlungen <span class="kinetic-dot"></span></span>
-                <span class="kinetic-item">Stuttgart-Hedelfingen / Sillenbuch <span class="kinetic-dot"></span></span>
-                <span class="kinetic-item">Individuelle Hautanalyse <span class="kinetic-dot"></span></span>
-                <span class="kinetic-item">Höchste Qualitätsstandards <span class="kinetic-dot"></span></span>
-                <!-- Wiederholung für nahtlose Schleife -->
-                <span class="kinetic-item">Exklusive Gesichtsbehandlungen <span class="kinetic-dot"></span></span>
-                <span class="kinetic-item">Stuttgart-Hedelfingen / Sillenbuch <span class="kinetic-dot"></span></span>
-                <span class="kinetic-item">Individuelle Hautanalyse <span class="kinetic-dot"></span></span>
-                <span class="kinetic-item">Höchste Qualitätsstandards <span class="kinetic-dot"></span></span>
-            </div>
-        </div>
-
-        <!-- ==========================================================================
-           ASYMMETRIC EDITORIAL NUMBERED SHOWCASE (01–04)
-           ========================================================================== -->
-        <section class="showcase-section" id="leistungen">
-            <div class="section-header-block">
-                <span class="eyebrow">Unsere Kernkompetenzen</span>
-                <h2 class="section-title">Gezielte Ästhetik & Entspannung für Ihre Haut.</h2>
-                <p>Jede Behandlung im Araiza Kosmetikstudio wird präzise auf die individuellen Bedürfnisse Ihres Hautbildes abgestimmt.</p>
-            </div>
-
-            <div class="showcase-grid">
-                
-                <div class="showcase-card">
-                    <div>
-                        <span class="card-number">01</span>
-                        <div class="card-content">
-                            <h3>Klassische Gesichtsbehandlung</h3>
-                            <p>Tiefenreinigung, schonendes Peeling, individuell abgestimmte Wirkstoffseren und eine beruhigende Maske für strahlende Frische.</p>
-                        </div>
-                    </div>
-                    <div class="card-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-                    </div>
-                </div>
-
-                <div class="showcase-card">
-                    <div>
-                        <span class="card-number">02</span>
-                        <div class="card-content">
-                            <h3>Apparative Kosmetik</h3>
-                            <p>Fortschrittliche Methoden zur Hautverfeinerung, Revitalisierung und zur Förderung der hauteigenen Kollagensynthese.</p>
-                        </div>
-                    </div>
-                    <div class="card-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 14.83 4.24 4.24"/><path d="M14.83 9.17l4.24-4.24"/><path d="m4.93 19.07 4.24-4.24"/></svg>
-                    </div>
-                </div>
-
-                <div class="showcase-card">
-                    <div>
-                        <span class="card-number">03</span>
-                        <div class="card-content">
-                            <h3>Anti-Aging & Regeneration</h3>
-                            <p>Hochkonzentrierte Wirkstoffpflege, die Linien mindert, Feuchtigkeitsdepots auffüllt und für ein elastischeres, gefestigtes Hautbild sorgt.</p>
-                        </div>
-                    </div>
-                    <div class="card-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
-                    </div>
-                </div>
-
-                <div class="showcase-card">
-                    <div>
-                        <span class="card-number">04</span>
-                        <div class="card-content">
-                            <h3>Individuelle Hautberatung</h3>
-                            <p>Fundierte Analyse Ihres Hautzustands mit maßgeschneiderten Pflegeempfehlungen für zu Hause und für langanhaltende Ergebnisse.</p>
-                        </div>
-                    </div>
-                    <div class="card-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- ==========================================================================
-           DRAMATIC FULL-CONTRAST DARK SHOWCASE BAND ("Why Locals Choose Us")
-           ========================================================================== -->
-        <section class="dark-band-section pine-grid" id="philosophie">
-            <div class="dark-band-container">
-                <div class="dark-grid">
-                    
-                    <div class="dark-content">
-                        <span class="eyebrow">Philosophie & Anspruch</span>
-                        <h2>Warum Kundinnen aus ganz Stuttgart uns vertrauen.</h2>
-                        <p>Im Araiza Kosmetikstudio steht Ihre natürliche Ausstrahlung im Mittelpunkt. Wir nehmen uns die Zeit, die exakten Bedürfnisse Ihrer Haut zu verstehen und behandeln Sie mit höchster fachlicher Sorgfalt in absoluter Privatsphäre.</p>
-
-                        <div class="feature-list">
-                            <div class="feature-item">
-                                <div class="feature-check">✓</div>
-                                <div class="feature-text">
-                                    <h4>Fünf-Sterne-Qualität</h4>
-                                    <p>Durchgehend mit 5.0 von 5 Sternen auf Google bewertet von zufriedenen Kunden.</p>
+                            <div class="card-rating-row">
+                                <div class="stars">★★★★★</div>
+                                <div>
+                                    <div class="rating-num">5.0 / 5</div>
+                                    <div class="rating-count">10 echte Google-Bewertungen</div>
                                 </div>
                             </div>
-                            <div class="feature-item">
-                                <div class="feature-check">✓</div>
-                                <div class="feature-text">
-                                    <h4>Ruhige Wohlfühlatmosphäre</h4>
-                                    <p>Keine hektischen Großraum-Studios, sondern ungestörte Entspannung für Körper und Geist.</p>
-                                </div>
-                            </div>
-                            <div class="feature-item">
-                                <div class="feature-check">✓</div>
-                                <div class="feature-text">
-                                    <h4>Direkte Erreichbarkeit</h4>
-                                    <p>Einfache Terminvereinbarung telefonisch oder ganz unkompliziert per WhatsApp.</p>
-                                </div>
-                            </div>
-                        </div>
 
-                        <a href="tel:+4915226483128" class="btn-pill">
-                            <span>Termin vereinbaren</span>
-                        </a>
-                    </div>
+                            <div class="card-divider"></div>
 
-                    <div>
-                        <div class="accent-tile">
-                            <h3>Ihr Studio in Stuttgart</h3>
-                            <p>Besuchen Sie uns in der Mannspergerstraße in Stuttgart für Ihre persönliche Auszeit. Wir freuen uns darauf, Sie begrüßen zu dürfen.</p>
+                            <div class="card-business-name">Araiza Kosmetikstudio</div>
                             
-                            <div class="location-meta-grid">
-                                <div>
-                                    <span class="meta-label">Standort</span>
-                                    <span class="meta-value">Stuttgart</span>
+                            <div class="card-address-box">
+                                <div class="address-text">
+                                    Mannspergerstraße 13A<br>
+                                    70619 Stuttgart, Germany
                                 </div>
-                                <div>
-                                    <span class="meta-label">Bewertung</span>
-                                    <span class="meta-value">5.0 ★ (10 Reviews)</span>
-                                </div>
+                                <button class="copy-btn" id="copy-address-btn" onclick="copyAddress()">Kopieren</button>
                             </div>
 
-                            <a href="https://www.google.com/maps/search/?api=1&query=Araiza%20Kosmetikstudio&query_place_id=ChIJO-MtXNTDmUcR1scYcYYNIek" target="_blank" rel="noopener noreferrer" class="btn-pill" style="width: 100%; justify-content: center;">
-                                Route auf Google Maps öffnen
+                            <a href="https://www.google.com/maps/search/?api=1&query=Araiza%20Kosmetikstudio&query_place_id=ChIJO-MtXNTDmUcR1scYcYYNIek" target="_blank" rel="noopener noreferrer" class="card-map-btn">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                Auf Google Maps öffnen
                             </a>
                         </div>
                     </div>
-
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- ==========================================================================
-           CONTACT & GOOGLE MAPS DIRECTIONS CARD
-           ========================================================================== -->
-        <section class="contact-section" id="kontakt">
-            <div class="contact-card-wrapper">
-                
-                <div class="contact-info">
-                    <span class="eyebrow">Kontakt & Standort</span>
-                    <h2>Wir sind für Sie da.</h2>
-                    <p>Haben Sie Fragen zu unseren Behandlungen oder möchten Sie direkt einen Termin vereinbaren? Rufen Sie uns an oder schreiben Sie uns per WhatsApp.</p>
+    <!-- Oversized Scroll-Linked Kinetic Typography Band -->
+    <div class="kinetic-band">
+        <div class="kinetic-track" id="kinetic-track">
+            <span class="kinetic-word-solid">Araiza Kosmetikstudio</span>
+            <span class="kinetic-word-outline">Stuttgart</span>
+            <span class="kinetic-word-solid">Hautpflege</span>
+            <span class="kinetic-word-outline">Wellness</span>
+            <span class="kinetic-word-solid">Schönheit</span>
+            <span class="kinetic-word-outline">Exzellenz</span>
+            <span class="kinetic-word-solid">Araiza Kosmetikstudio</span>
+            <span class="kinetic-word-outline">Stuttgart</span>
+            <span class="kinetic-word-solid">Hautpflege</span>
+            <span class="kinetic-word-outline">Wellness</span>
+        </div>
+    </div>
 
-                    <div class="contact-details-list">
-                        
-                        <div class="contact-detail-row">
-                            <div class="contact-icon-box">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                            </div>
-                            <div class="contact-text-box">
-                               <h4>Anschrift</h4>
-                               <p>Mannspergerstraße 13A, 70619 Stuttgart, Germany</p>
-                            </div>
+    <!-- SECTION 2: MANDATORY LIGHT CONTRAST FLIP (Porcelain & Botanical Sage) -->
+    <section class="contrast-section">
+        <div class="contrast-grid-bg"></div>
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Unsere Kernkompetenzen für Ihre Haut</h2>
+                <p>Jedes Treatment im Araiza Kosmetikstudio in Stuttgart ist präzise auf die individuellen Bedürfnisse Ihres Hautbildes abgestimmt.</p>
+            </div>
+
+            <!-- Asymmetric Editorial Numbered Showcase (01 - 04) -->
+            <div class="showcase-grid">
+                <div class="showcase-card">
+                    <div class="showcase-number">01</div>
+                    <h3>Intensive Gesichtsbehandlungen</h3>
+                    <p>Tiefenwirksame Gesichtsreinigungen, Feuchtigkeits-Booster und revitalisierende Pflegekonzepte für ein klares, strahlendes Hautbild in entspannter Atmosphäre.</p>
+                </div>
+
+                <div class="showcase-card featured-accent">
+                    <div class="showcase-number">02</div>
+                    <h3>Haupteffizienz & Anti-Aging</h3>
+                    <p>Moderne kosmetische Methoden zur gezielten Faltenglättung, Elastizitätsförderung und langanhaltenden Verjüngung Ihrer Gesichtshaut.</p>
+                </div>
+
+                <div class="showcase-card">
+                    <div class="showcase-number">03</div>
+                    <h3>Professionelle Hautreinigung</h3>
+                    <p>Sanfte, porentiefe Ausreinigung und Klärung von Unreinheiten mit hochwertigen dermatologischen Wirkstoffkosmetika.</p>
+                </div>
+
+                <div class="showcase-card">
+                    <div class="showcase-number">04</div>
+                    <h3>Individuelle Hautberatung</h3>
+                    <p>Fundierte Analyse Ihres Hautzustandes in Stuttgart mit maßgeschneiderten Empfehlungen für Ihre tägliche Pflege zu Hause.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: Local Trust & Architectural Line Art (Dark Contrast Flip Back) -->
+    <section class="trust-section">
+        <div class="section-container">
+            <div class="trust-grid">
+                <div class="trust-content">
+                    <h2>Warum Kunden aus Stuttgart uns vertrauen</h2>
+                    <p>Im Araiza Kosmetikstudio verbinden wir fachliche Kompetenz mit einem ruhigen Ambiente. Unsere Gäste schätzen die persönliche Betreuung und die kompromisslose Qualität bei jeder Behandlung.</p>
+                    
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <span>Ausgezeichnete 5-Sterne-Zufriedenheit bei Google</span>
                         </div>
-
-                        <div class="contact-detail-row">
-                            <div class="contact-icon-box">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                            </div>
-                            <div class="contact-text-box">
-                               <h4>Telefon</h4>
-                               <a href="tel:+4915226483128">+49 1522 6483128</a>
-                            </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <span>Zentral und ruhig gelegen in 70619 Stuttgart</span>
                         </div>
-
-                        <div class="contact-detail-row">
-                            <div class="contact-icon-box">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-                            </div>
-                            <div class="contact-text-box">
-                               <h4>WhatsApp</h4>
-                               <a href="https://wa.me/4915226483128" target="_blank" rel="noopener noreferrer">Direkt chatten</a>
-                            </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <span>Flexible Terminvereinbarung per Telefon oder WhatsApp</span>
                         </div>
-
                     </div>
                 </div>
 
-                <div class="map-preview-box">
-                    <div class="map-preview-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
-                    </div>
-                    <h3>Standort in Stuttgart</h3>
-                    <p>Planen Sie Ihre Anfahrt direkt über Google Maps für eine unkomplizierte Routenführung zu unserem Studio.</p>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Araiza%20Kosmetikstudio&query_place_id=ChIJO-MtXNTDmUcR1scYcYYNIek" target="_blank" rel="noopener noreferrer" class="btn-pill" style="width: 100%; justify-content: center;">
-                        Aktuelle Öffnungszeiten & Route auf Google Maps
+                <!-- Bespoke Architectural Line Art Box -->
+                <div class="architectural-art-box">
+                    <svg viewBox="0 0 200 200" fill="none" stroke="#7ab89b" stroke-width="1.2">
+                        <!-- Concentric geometric luxury skincare rings -->
+                        <circle cx="100" cy="100" r="80" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+                        <circle cx="100" cy="100" r="60"/>
+                        <circle cx="100" cy="100" r="40" stroke-opacity="0.6"/>
+                        <circle cx="100" cy="100" r="20"/>
+                        <path d="M100 20v160M20 100h160" stroke-opacity="0.2"/>
+                        <circle cx="100" cy="100" r="5" fill="#366D55"/>
+                    </svg>
+                    <div class="art-box-title">Ästhetik & Präzision</div>
+                    <div class="art-box-subtitle">Mannspergerstraße 13A, Stuttgart</div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Araiza%20Kosmetikstudio&query_place_id=ChIJO-MtXNTDmUcR1scYcYYNIek" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="width: 100%; justify-content: center;">
+                        Route auf Google Maps planen
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: Direct Contact & Location Card -->
+    <section class="contact-section" id="kontakt">
+        <div class="section-container">
+            <div class="contact-card">
+                <h2>Besuchen Sie uns in Stuttgart</h2>
+                <p>Möchten Sie einen Termin vereinbaren oder haben Sie Fragen zu unseren Behandlungen? Kontaktieren Sie uns direkt.</p>
+
+                <div class="contact-buttons">
+                    <a href="tel:+4915226483128" class="btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        +49 1522 6483128 anrufen
+                    </a>
+                    <a href="https://wa.me/4915226483128" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                        Per WhatsApp schreiben
                     </a>
                 </div>
 
+                <div class="hours-notice">
+                    <strong>Araiza Kosmetikstudio</strong> · Mannspergerstraße 13A, 70619 Stuttgart<br>
+                    Aktuelle Öffnungszeiten und Termine erhalten Sie direkt telefonisch oder via WhatsApp.
+                </div>
             </div>
-        </section>
-
-    </main>
-
-    <!-- ==========================================================================
-       FOOTER
-       ========================================================================== -->
-    <footer>
-        <div class="footer-content">
-            <div class="footer-brand">Araiza Kosmetikstudio</div>
-            <p class="footer-disclaimer">
-                Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
-            </p>
         </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
     </footer>
 
-    <!-- ==========================================================================
-       MOBILE BOTTOM ACTION BAR
-       ========================================================================== -->
+    <!-- Mobile Bottom Action Bar -->
     <div class="mobile-action-bar">
-        <a href="tel:+4915226483128" class="mob-btn mob-btn-primary" aria-label="Anrufen">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            <span>Anrufen</span>
+        <a href="tel:+4915226483128" class="m-action-btn m-btn-call">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Anrufen
         </a>
-        <a href="https://wa.me/4915226483128" target="_blank" rel="noopener noreferrer" class="mob-btn mob-btn-whatsapp" aria-label="WhatsApp">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-            <span>WhatsApp</span>
+        <a href="https://wa.me/4915226483128" target="_blank" rel="noopener noreferrer" class="m-action-btn m-btn-wa">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            WhatsApp
         </a>
-        <a href="https://www.google.com/maps/search/?api=1&query=Araiza%20Kosmetikstudio&query_place_id=ChIJO-MtXNTDmUcR1scYcYYNIek" target="_blank" rel="noopener noreferrer" class="mob-btn mob-btn-secondary" aria-label="Route">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
-            <span>Route</span>
+        <a href="https://www.google.com/maps/search/?api=1&query=Araiza%20Kosmetikstudio&query_place_id=ChIJO-MtXNTDmUcR1scYcYYNIek" target="_blank" rel="noopener noreferrer" class="m-action-btn m-btn-map">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Route
         </a>
     </div>
 
-    <!-- ==========================================================================
-       JAVASCRIPT: 3D TILT EFFECT & NUMBER TICKER
-       ========================================================================== -->
+    <!-- Micro-Interaction Scripts -->
     <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const stage = document.getElementById('stage3d');
-            
-            // Pointer reactive 3D tilt on desktop
-            if (stage && window.matchMedia('(min-width: 769px)').matches) {
-                const wrapper = stage.parentElement;
-                
-                wrapper.addEventListener('mousemove', (e) => {
-                    const rect = wrapper.getBoundingClientRect();
-                    const x = e.clientX - rect.left;
-                    const y = e.clientY - rect.top;
-                    
-                    const centerX = rect.width / 2;
-                    const centerY = rect.height / 2;
-                    
-                    const rotateX = -((y - centerY) / centerY) * 6; // Max ±6deg
-                    const rotateY = ((x - centerX) / centerX) * 6;
-                    
-                    stage.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
-                });
-                
-                wrapper.addEventListener('mouseleave', () => {
-                    stage.style.transform = 'rotateX(0deg) rotateY(0deg)';
-                    stage.style.transition = 'transform 0.5s cubic-bezier(0.16, 1, 0.3, 1)';
-                });
-                
-                wrapper.addEventListener('mouseenter', () => {
-                    stage.style.transition = 'none';
-                });
-            }
+        // Reading Progress Bar
+        window.addEventListener('scroll', () => {
+            const totalHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const progress = (window.scrollY / totalHeight) * 100;
+            document.getElementById('reading-progress').style.width = progress + '%';
+        }, { passive: true });
 
-            // Smooth Number Ticker animation for Google Rating & Reviews
-            const ratingTicker = document.getElementById('ratingTicker');
-            const reviewTicker = document.getElementById('reviewTicker');
-            
-            let animated = false;
-            
-            const runTicker = () => {
-                if (animated) return;
-                animated = true;
+        // Copy Address Function with Toast
+        function copyAddress() {
+            const addressText = "Mannspergerstraße 13A, 70619 Stuttgart, Germany";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            }).catch(err => {
+                console.error('Copy failed', err);
+            });
+        }
+
+        // Kinetic Typography Scroll Sync
+        const kineticTrack = document.getElementById('kinetic-track');
+        let lastScrollY = window.scrollY;
+        let kineticOffset = 0;
+
+        window.addEventListener('scroll', () => {
+            const currentScrollY = window.scrollY;
+            const delta = currentScrollY - lastScrollY;
+            lastScrollY = currentScrollY;
+            kineticOffset -= delta * 0.15;
+            if (kineticOffset < -1000) kineticOffset = 0;
+            if (kineticOffset > 0) kineticOffset = -1000;
+            kineticTrack.style.transform = `translateX(${kineticOffset}px)`;
+        }, { passive: true });
+
+        // Desktop Pointer 3D Tilt for Hero Card
+        const scene3d = document.getElementById('scene-3d');
+        const card3d = document.getElementById('card-3d');
+
+        if (window.matchMedia('(min-width: 968px)').matches) {
+            scene3d.addEventListener('mousemove', (e) => {
+                const rect = scene3d.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
                 
-                // Rating 5.0
-                let currentRating = 0.0;
-                const targetRating = 5.0;
-                const ratingInterval = setInterval(() => {
-                    currentRating += 0.2;
-                    if (currentRating >= targetRating) {
-                        currentRating = targetRating;
-                        clearInterval(ratingInterval);
-                    }
-                    ratingTicker.textContent = currentRating.toFixed(1);
-                }, 50);
+                const rotateX = -((y - centerY) / centerY) * 7 + 5;
+                const rotateY = ((x - centerX) / centerX) * 7 - 10;
 
-                // Reviews 10
-                let currentReviews = 0;
-                const targetReviews = 10;
-                const reviewInterval = setInterval(() => {
-                    currentReviews += 1;
-                    if (currentReviews >= targetReviews) {
-                        currentReviews = targetReviews;
-                        clearInterval(reviewInterval);
-                    }
-                    reviewTicker.textContent = currentReviews;
-                }, 80);
-            };
+                card3d.style.transform = `rotateY(${rotateY}deg) rotateX(${rotateX}deg)`;
+            });
 
-            // Trigger on load or intersection
-            setTimeout(runTicker, 300);
-        });
+            scene3d.addEventListener('mouseleave', () => {
+                card3d.style.transform = 'rotateY(-10deg) rotateX(5deg)';
+            });
+        }
     </script>
 </body>
 </html>
