@@ -1,128 +1,539 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
   <meta name="description" content="MiA Beauty &amp; Nails in Stuttgart. Bewertet mit 5★ (17 Google-Bewertungen). Direkt anrufen oder Route starten.">
   <meta property="og:title" content="MiA Beauty &amp; Nails — Nail salon in Stuttgart">
   <meta property="og:description" content="MiA Beauty &amp; Nails in Stuttgart. Bewertet mit 5★ (17 Google-Bewertungen). Direkt anrufen oder Route starten.">
   <meta property="og:type" content="website">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23111827%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F8FAFC%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MiA Beauty & Nails | Stuttgart</title>
-<style>
-:root {
-    --bg: #0C1410; --surface: rgba(244,247,242,0.05); --border: rgba(167,201,179,0.16);
-    --text: #F3F6F1; --muted: #A7B8AE; --accent: #7FD1AE;
-    --font-heading: 'Optima', 'Trebuchet MS', sans-serif;
-    --font-body: system-ui, -apple-system, sans-serif;
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body { background-color: var(--bg); color: var(--text); font-family: var(--font-body); line-height: 1.6; overflow-x: hidden; padding-bottom: 80px; }
-.glass { background: var(--surface); backdrop-filter: blur(14px); border: 1px solid var(--border); border-radius: 16px; }
-.hero-aurora { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; background: radial-gradient(circle at 80% 20%, #2D6A4F20, transparent 40%), radial-gradient(circle at 20% 80%, #7FD1AE10, transparent 40%); pointer-events: none; }
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiA Beauty & Nails Stuttgart | Nagelstudio & Beauty</title>
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --canvas: #FAF6F2;
+            --surface: #F2EAE2;
+            --obsidian: #181413;
+            --ink: #1F1916;
+            --muted: #655953;
+            --hairline: rgba(31, 25, 22, 0.10);
+            --accent: #B35C48;
+            --specular: rgba(179, 92, 72, 0.22);
+            
+            --font-heading: "Cormorant Garamond", Georgia, serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+        }
 
-header { position: sticky; top: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; padding: 1rem 5%; }
-.nav-pill { padding: 0.6rem 1.5rem; border-radius: 50px; font-size: 0.9rem; text-decoration: none; color: var(--text); background: var(--accent); color: var(--bg); font-weight: 600; }
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-.hero { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; padding: 4rem 5%; align-items: center; min-height: 80vh; }
-h1 { font-family: var(--font-heading); font-size: 4rem; line-height: 1.1; margin-bottom: 1.5rem; }
-.accent-text { color: var(--accent); }
-.trust-card { position: relative; padding: 2rem; width: 320px; text-align: center; overflow: hidden; }
-.border-beam { position: absolute; inset: 0; border-radius: 16px; padding: 2px; background: conic-gradient(from 0deg, var(--accent), transparent 60deg, transparent 300deg, var(--accent)); mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0); mask-composite: exclude; animation: spin 4s linear infinite; }
-@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+        body {
+            font-family: var(--font-body);
+            background-color: var(--canvas);
+            color: var(--ink);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
 
-.marquee { overflow: hidden; white-space: nowrap; padding: 2rem 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-.marquee-inner { display: inline-block; animation: scroll 20s linear infinite; }
-@keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
 
-.bento-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; padding: 4rem 5%; }
-.card { padding: 2rem; transition: transform 0.3s ease; }
-.card:hover { transform: translateY(-10px); }
+        /* Header & Navigation */
+        header {
+            position: sticky;
+            top: 0;
+            background-color: rgba(250, 246, 242, 0.95);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--hairline);
+            z-index: 100;
+        }
 
-.btn { display: inline-block; padding: 1rem 2rem; border-radius: 8px; text-decoration: none; font-weight: 600; cursor: pointer; border: 1px solid var(--accent); color: var(--accent); }
-.btn-primary { background: var(--accent); color: var(--bg); }
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
 
-.mobile-nav { display: none; position: fixed; bottom: 0; width: 100%; background: var(--bg); padding: 1rem; display: flex; gap: 10px; justify-content: space-between; border-top: 1px solid var(--border); z-index: 1000; }
-@media (max-width: 768px) { .hero { grid-template-columns: 1fr; text-align: center; } h1 { font-size: 2.5rem; } .bento-grid { grid-template-columns: 1fr; } .mobile-nav { display: flex; } }
-</style>
+        .brand-name {
+            font-family: var(--font-heading);
+            font-size: 1.35rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: var(--obsidian);
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 0.75rem;
+            align-items: center;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.6rem 1.25rem;
+            font-family: var(--font-body);
+            font-size: 0.9rem;
+            font-weight: 500;
+            border-radius: 4px;
+            transition: all 0.2s ease;
+            min-height: 44px;
+            cursor: pointer;
+            border: 1px solid transparent;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #fff;
+        }
+
+        .btn-primary:hover {
+            background-color: #9e4f3d;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border-color: var(--hairline);
+            color: var(--ink);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--ink);
+            background-color: var(--surface);
+        }
+
+        /* Hero Section */
+        .hero {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 1.5rem 3rem;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .hero {
+                grid-template-columns: 1.2fr 0.8fr;
+                align-items: center;
+                padding: 6rem 1.5rem 4rem;
+            }
+        }
+
+        .location-badge {
+            display: inline-flex;
+            align-items: center;
+            width: fit-content;
+            padding: 0.35rem 0.85rem;
+            background-color: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: 50px;
+            font-size: 0.85rem;
+            color: var(--muted);
+            margin-bottom: 1.5rem;
+            gap: 0.5rem;
+        }
+
+        .rating-stars {
+            color: #d4a373;
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+        }
+
+        h1 {
+            font-family: var(--font-heading);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 600;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            color: var(--obsidian);
+            margin-bottom: 1.25rem;
+        }
+
+        .hero-text {
+            font-size: 1.05rem;
+            color: var(--muted);
+            margin-bottom: 2rem;
+            max-width: 540px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        /* Visual Motif Card */
+        .hero-visual {
+            background-color: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: 12px;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            min-height: 280px;
+        }
+
+        .concentric-rings {
+            position: absolute;
+            right: -50px;
+            bottom: -50px;
+            width: 250px;
+            height: 250px;
+            border: 1px solid var(--specular);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            pointer-events: none;
+        }
+
+        .concentric-rings::before {
+            content: '';
+            width: 170px;
+            height: 170px;
+            border: 1px solid var(--specular);
+            border-radius: 50%;
+        }
+
+        .visual-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .visual-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .visual-title {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            color: var(--obsidian);
+            margin-bottom: 0.75rem;
+        }
+
+        .visual-desc {
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+
+        /* Treatments / Section */
+        .section-treatments {
+            background-color: var(--obsidian);
+            color: var(--canvas);
+            padding: 5rem 1.5rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            max-width: 600px;
+            margin-bottom: 3rem;
+        }
+
+        .section-tag {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            margin-bottom: 0.75rem;
+            display: block;
+            font-weight: 600;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2rem, 3vw, 2.75rem);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+        }
+
+        .treatment-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .treatment-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .treatment-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 8px;
+            padding: 2rem;
+        }
+
+        .treatment-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            margin-bottom: 0.75rem;
+            font-weight: 600;
+        }
+
+        .treatment-card p {
+            color: #b0a6a0;
+            font-size: 0.95rem;
+        }
+
+        /* Location & Hours Section */
+        .section-location {
+            padding: 5rem 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .location-grid {
+                grid-template-columns: 1fr 1fr;
+                align-items: center;
+            }
+        }
+
+        .location-card {
+            background-color: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: 12px;
+            padding: 2.5rem;
+        }
+
+        .info-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .info-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--muted);
+            margin-bottom: 0.35rem;
+            display: block;
+            font-weight: 600;
+        }
+
+        .info-value {
+            font-size: 1.1rem;
+            color: var(--obsidian);
+            font-weight: 500;
+        }
+
+        .hours-note {
+            font-size: 0.95rem;
+            color: var(--muted);
+            line-height: 1.5;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--hairline);
+            padding: 3rem 1.5rem;
+            background-color: var(--surface);
+            font-size: 0.85rem;
+            color: var(--muted);
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        /* Mobile Action Bar */
+        .mobile-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(250, 246, 242, 0.98);
+            border-top: 1px solid var(--hairline);
+            padding: 0.75rem 1rem;
+            display: flex;
+            gap: 0.75rem;
+            z-index: 99;
+            backdrop-filter: blur(8px);
+        }
+
+        @media (min-width: 768px) {
+            .mobile-bar {
+                display: none;
+            }
+        }
+
+        .mobile-bar .btn {
+            flex: 1;
+            padding: 0.5rem;
+            font-size: 0.85rem;
+        }
+    </style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #B35C48; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
 </head>
 <body>
-<div class="hero-aurora"></div>
 
-<header class="glass">
-    <div style="font-weight: 800; font-size: 1.2rem;">MiA Beauty & Nails</div>
-    <a href="https://wa.me/491736639153" class="nav-pill" target="_blank" rel="noopener noreferrer">Termin anfragen</a>
-</header>
-
-<main>
-    <section class="hero">
-        <div>
-            <div style="background: var(--surface); display: inline-block; padding: 0.4rem 1rem; border-radius: 20px; margin-bottom: 1rem; border: 1px solid var(--accent);">Exzellente Nagelpflege in Stuttgart</div>
-            <h1>Ästhetik & <span class="accent-text">Präzision</span> für Ihre Hände.</h1>
-            <p style="color: var(--muted); margin-bottom: 2rem; font-size: 1.2rem;">Erleben Sie erstklassiges Nail-Design im Herzen von Stuttgart-Zuffenhausen. Wir legen Wert auf Qualität, Hygiene und Ihr Wohlbefinden.</p>
-            <div style="display: flex; gap: 1rem;">
-                <a href="https://www.google.com/maps/search/?api=1&query=MiA%20Beauty%20%26%20Nails&query_place_id=ChIJlyKvHgDFmUcRIGAvWG0QjUo" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Standort finden</a>
+    <header>
+        <div class="nav-container">
+            <span class="brand-name">MiA Beauty & Nails</span>
+            <div class="nav-actions" style="display: none; @media (min-width: 768px) { display: flex; }">
+                <a href="tel:+491736639153" class="btn btn-outline">Anrufen</a>
+                <a href="https://wa.me/491736639153" target="_blank" rel="noopener noreferrer" class="btn btn-primary">WhatsApp</a>
             </div>
         </div>
-        <div class="glass trust-card" style="margin: 0 auto;">
-            <div class="border-beam"></div>
-            <div style="font-size: 3rem; font-weight: 800;" id="rating">5.0</div>
-            <div style="color: var(--accent);">Google Sterne</div>
-            <p style="margin-top: 1rem; font-size: 0.9rem;" id="reviews">17 begeisterte Bewertungen</p>
-        </div>
-    </section>
+    </header>
 
-    <div class="marquee">
-        <div class="marquee-inner">
-            <span>&bull; Professionelle Maniküre &bull; Fachgerechte Pediküre &bull; Modernes Nail-Design &bull; Top-Bewertet in Stuttgart &bull;</span>
-            <span>&bull; Professionelle Maniküre &bull; Fachgerechte Pediküre &bull; Modernes Nail-Design &bull; Top-Bewertet in Stuttgart &bull;</span>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div>
+                <div class="location-badge">
+                    <span class="rating-stars">★★★★★</span>
+                    <span>5.0 (17 Google-Bewertungen) &bull; Stuttgart</span>
+                </div>
+                <h1>Gepflegte Ästhetik & Professionelle Nagelpflege</h1>
+                <p class="hero-text">Willkommen bei MiA Beauty & Nails in Stuttgart. Genießen Sie professionelle Behandlungen in einer ruhigen, entspannten Atmosphäre im Herzen von Stuttgart-Zuffenhausen.</p>
+                <div class="hero-buttons">
+                    <a href="tel:+491736639153" class="btn btn-primary">Jetzt anrufen</a>
+                    <a href="https://wa.me/491736639153" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Per WhatsApp schreiben</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="concentric-rings"></div>
+                <div class="visual-content">
+                    <div class="visual-label">Boutique Studio</div>
+                    <h2 class="visual-title">MiA Beauty & Nails</h2>
+                    <p class="visual-desc">Präzision, Sorgfalt und Wohlbefinden stehen bei jeder Behandlung im Mittelpunkt unseres Studios.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Treatments Section -->
+        <section class="section-treatments">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Leistungsübersicht</span>
+                    <h2 class="section-title">Ästhetische Behandlungen für Hände und Fußpflege</h2>
+                    <p style="color: #b0a6a0;">Sorgfältige Ausführung, hochwertige Produkte und individuelle Betreuung in angenehmem Ambiente.</p>
+                </div>
+
+                <div class="treatment-grid">
+                    <div class="treatment-card">
+                        <h3>Nageldesign & Maniküre</h3>
+                        <p>Klassische und moderne Nagelpflege, professionelles Nageldesign sowie typgerechte Verschönerung Ihrer Hände mit höchster Präzision.</p>
+                    </div>
+                    <div class="treatment-card">
+                        <h3>Beauty & Spa Pflege</h3>
+                        <p>Entspannende Behandlungen und kosmetische Pflegeleistungen, die auf Ihre persönlichen Bedürfnisse abgestimmt sind.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location & Contact Section -->
+        <section class="section-location" id="kontakt">
+            <div class="location-grid">
+                <div>
+                    <span class="section-tag">Standort & Kontakt</span>
+                    <h2 class="section-title" style="font-size: 2.2rem; margin-bottom: 1.5rem;">Besuchen Sie uns in Stuttgart</h2>
+                    <p class="hours-note">Wir freuen uns darauf, Sie persönlich in unserem Studio begrüßen zu dürfen. Bitte beachten Sie unsere tagesaktuellen Öffnungszeiten direkt auf Google Maps oder vereinbaren Sie Ihren Termin ganz unkompliziert telefonisch oder per WhatsApp.</p>
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <a href="https://www.google.com/maps/search/?api=1&query=MiA%20Beauty%20%26%20Nails&query_place_id=ChIJlyKvHgDFmUcRIGAvWG0QjUo" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                    </div>
+                </div>
+
+                <div class="location-card">
+                    <div class="info-group">
+                        <span class="info-label">Anschrift</span>
+                        <div class="info-value">Moselstraße 67<br>70376 Stuttgart</div>
+                    </div>
+                    <div class="info-group">
+                        <span class="info-label">Telefon</span>
+                        <div class="info-value"><a href="tel:+491736639153">+49 173 6639153</a></div>
+                    </div>
+                    <div class="info-group" style="margin-bottom: 0;">
+                        <span class="info-label">Direktkontakt</span>
+                        <div class="info-value">
+                            <a href="https://wa.me/491736639153" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline;">Per WhatsApp anfragen</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p><strong>MiA Beauty & Nails</strong> &bull; Moselstraße 67, 70376 Stuttgart</p>
+            <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
         </div>
+    </footer>
+
+    <!-- Mobile Action Bar -->
+    <div class="mobile-bar">
+        <a href="tel:+491736639153" class="btn btn-primary">Anrufen</a>
+        <a href="https://wa.me/491736639153" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="background: var(--canvas);">WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=MiA%20Beauty%20%26%20Nails&query_place_id=ChIJlyKvHgDFmUcRIGAvWG0QjUo" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="background: var(--canvas);">Route</a>
     </div>
 
-    <section class="bento-grid">
-        <div class="glass card" style="grid-column: span 2;"><h3>Unsere Expertise</h3><p style="color:var(--muted)">Von klassisch elegant bis modern – wir bieten individuelle Nagelpflege auf höchstem Niveau in der Moselstraße 67.</p></div>
-        <div class="glass card"><h3>Hygiene</h3><p style="color:var(--muted)">Höchste Standards bei der Sterilisation.</p></div>
-        <div class="glass card"><h3>Service</h3><p style="color:var(--muted)">Individuelle Beratung für Ihr Wunschdesign.</p></div>
-    </section>
-</main>
-
-<footer style="padding: 4rem 5%; text-align: center; color: var(--muted); font-size: 0.8rem;">
-    <p>MiA Beauty & Nails &bull; Moselstraße 67, 70376 Stuttgart</p>
-    <p style="margin-top: 1rem;">Unverbindlicher Website-Entwurf – basierend auf öffentlichen Google-Maps-Daten. Impressum & Datenschutz gemäß DSGVO bei Live-Schaltung.</p>
-</footer>
-
-<div class="mobile-nav">
-    <a href="tel:+491736639153" class="btn" style="flex: 1;">Anrufen</a>
-    <a href="https://wa.me/491736639153" class="btn btn-primary" style="flex: 1;">WhatsApp</a>
-</div>
-
-<script>
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                animateNumber('rating', 5.0, 1);
-                animateNumber('reviews', 17, 0);
-            }
-        });
-    }, { threshold: 0.5 });
-    
-    function animateNumber(id, target, decimals) {
-        const el = document.getElementById(id);
-        let start = 0;
-        const duration = 1200;
-        const startTime = performance.now();
-        function update(currentTime) {
-            const elapsed = currentTime - startTime;
-            const progress = Math.min(elapsed / duration, 1);
-            el.innerText = (progress * target).toFixed(decimals);
-            if (progress < 1) requestAnimationFrame(update);
-        }
-        requestAnimationFrame(update);
-    }
-    observer.observe(document.querySelector('.trust-card'));
-</script>
 </body>
 </html>

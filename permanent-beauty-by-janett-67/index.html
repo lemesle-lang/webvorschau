@@ -1,125 +1,424 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
   <meta name="description" content="Permanent Beauty by Janett in Berlin. Bewertet mit 5★ (17 Google-Bewertungen). Direkt anrufen oder Route starten.">
   <meta property="og:title" content="Permanent Beauty by Janett — Beauty salon in Berlin">
   <meta property="og:description" content="Permanent Beauty by Janett in Berlin. Bewertet mit 5★ (17 Google-Bewertungen). Direkt anrufen oder Route starten.">
   <meta property="og:type" content="website">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23111827%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F8FAFC%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EP%3C%2Ftext%3E%3C%2Fsvg%3E">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Permanent Beauty by Janett | Berlin</title>
-<style>
-:root {
-    --bg: #F9FAFC; --card: #FFFFFF; --text: #0F172A; --muted: #475569;
-    --accent: #2563EB; --glow-1: #DBEAFE; --glow-2: #E0E7FF;
-    --font-heading: 'Baskerville', Georgia, serif;
-    --font-body: 'Avenir Next', 'Helvetica Neue', system-ui, sans-serif;
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body { background: var(--bg); color: var(--text); font-family: var(--font-body); line-height: 1.6; overflow-x: hidden; padding-bottom: 80px; }
-.aurora { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; background: radial-gradient(circle at 20% 30%, var(--glow-1), transparent), radial-gradient(circle at 80% 70%, var(--glow-2), transparent); filter: blur(60px); animation: drift 14s infinite alternate; }
-@keyframes drift { from { transform: translate(-5%, -5%); } to { transform: translate(5%, 5%); } }
-.grid { position: fixed; inset: 0; background-image: radial-gradient(#cbd5e1 0.5px, transparent 0.5px); background-size: 30px 30px; opacity: 0.2; z-index: -1; }
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EP%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Permanent Beauty by Janett | Berlin</title>
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --canvas: #F5F7F4;
+            --surface: #EAEFE8;
+            --deep-pine: #121C17;
+            --primary-ink: #18231D;
+            --muted: #526259;
+            --hairline: rgba(24, 35, 29, 0.10);
+            --accent: #366D55;
+            --specular: rgba(54, 109, 85, 0.22);
+            
+            --font-heading: "Fraunces", Georgia, serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+        }
 
-header { position: sticky; top: 0; z-index: 100; backdrop-filter: blur(14px); border-bottom: 1px solid rgba(0,0,0,0.05); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
-.logo { font-family: var(--font-heading); font-weight: bold; font-size: 1.25rem; }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-.hero { padding: 4rem 5%; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 4rem; min-height: 80vh; }
-.hero-content h1 { font-family: var(--font-heading); font-size: 3.5rem; line-height: 1.1; margin-bottom: 1.5rem; }
-.trust-card { position: relative; padding: 2px; border-radius: 24px; background: linear-gradient(45deg, var(--accent), #93c5fd); animation: spin 4s linear infinite; }
-@keyframes spin { 100% { transform: rotate(1turn); } }
-.card-inner { background: var(--card); padding: 2rem; border-radius: 22px; height: 100%; }
+        body {
+            background-color: var(--canvas);
+            color: var(--primary-ink);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
 
-.marquee { overflow: hidden; white-space: nowrap; padding: 2rem 0; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; background: #fff; }
-.marquee-inner { display: inline-block; animation: scroll 20s linear infinite; }
-@keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+        h1, h2, h3 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: var(--primary-ink);
+        }
 
-.service-grid { padding: 4rem 5%; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
-.service-item { padding: 2rem; background: var(--card); border-radius: 16px; border: 1px solid #e2e8f0; transition: transform 0.3s; }
-.num { font-family: var(--font-heading); font-size: 4rem; color: #e2e8f0; margin-bottom: 1rem; }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
 
-.cta-btn { display: inline-block; padding: 1rem 2rem; background: var(--text); color: #fff; text-decoration: none; border-radius: 50px; font-weight: 600; transition: transform 0.3s; }
-.cta-btn:hover { transform: translateY(-3px); }
+        /* Layout Container */
+        .container {
+            width: 100%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
 
-.mobile-nav { display: none; position: fixed; bottom: 0; width: 100%; background: #fff; padding: 1rem; display: flex; justify-content: space-around; box-shadow: 0 -5px 20px rgba(0,0,0,0.05); z-index: 100; }
-@media (max-width: 768px) { .hero { grid-template-columns: 1fr; text-align: center; } .hero-content h1 { font-size: 2.5rem; } .mobile-nav { display: flex; } }
-details { border-bottom: 1px solid #e2e8f0; padding: 1rem 0; }
-footer { padding: 2rem 5%; text-align: center; color: var(--muted); font-size: 0.8rem; }
-</style>
+        /* Header / Navigation */
+        site-header {
+            display: block;
+            position: sticky;
+            top: 0;
+            background-color: rgba(245, 247, 244, 0.9);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--hairline);
+            z-index: 100;
+        }
+
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+
+        .brand-name {
+            font-family: var(--font-heading);
+            font-size: 1.125rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 0.75rem;
+            align-items: center;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            min-height: 44px;
+            padding: 0.625rem 1.25rem;
+            border-radius: 9999px;
+            font-family: var(--font-body);
+            font-size: 0.9375rem;
+            font-weight: 500;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+            cursor: pointer;
+            border: 1px solid transparent;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #ffffff;
+        }
+
+        .btn-primary:hover {
+            background-color: #2b5643;
+        }
+
+        .btn-secondary {
+            background-color: var(--surface);
+            color: var(--primary-ink);
+            border-color: var(--hairline);
+        }
+
+        .btn-secondary:hover {
+            background-color: #dfe5dd;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 4rem 0 3rem 0;
+        }
+
+        .location-pill {
+            display: inline-flex;
+            width: fit-content;
+            align-items: center;
+            gap: 0.375rem;
+            background-color: var(--surface);
+            border: 1px solid var(--hairline);
+            padding: 0.375rem 0.875rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            color: var(--muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            line-height: 1.1;
+            margin-bottom: 1.25rem;
+            color: var(--primary-ink);
+            max-width: 800px;
+        }
+
+        .hero-lead {
+            font-size: 1.125rem;
+            color: var(--muted);
+            max-width: 600px;
+            margin-bottom: 2rem;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+
+        .rating-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: var(--surface);
+            border: 1px solid var(--hairline);
+            padding: 0.75rem 1.25rem;
+            border-radius: 12px;
+            font-size: 0.9375rem;
+            font-weight: 500;
+        }
+
+        .rating-badge .stars {
+            color: #d99b26;
+            letter-spacing: 0.1em;
+        }
+
+        /* Introduction & Treatments Section (Combined per architecture) */
+        .content-section {
+            padding: 4rem 0;
+            border-top: 1px solid var(--hairline);
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        @media (max-width: 768px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        .section-title {
+            font-size: clamp(1.75rem, 3vw, 2.25rem);
+            margin-bottom: 1rem;
+        }
+
+        .section-desc {
+            color: var(--muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .card-box {
+            background-color: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: 16px;
+            padding: 2rem;
+        }
+
+        .card-box h3 {
+            margin-bottom: 0.75rem;
+            font-size: 1.25rem;
+        }
+
+        .card-box p {
+            color: var(--muted);
+            font-size: 0.9375rem;
+        }
+
+        /* Deep Pine Showcase Band */
+        .showcase-band {
+            background-color: var(--deep-pine);
+            color: #F5F7F4;
+            padding: 5rem 0;
+            margin: 2rem 0;
+        }
+
+        .showcase-band h2 {
+            color: #F5F7F4;
+        }
+
+        .showcase-band .section-desc {
+            color: #a3b2aa;
+        }
+
+        .address-box {
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 2rem;
+        }
+
+        .address-box p {
+            color: #c2cfc7;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Calm Close Footer */
+        .footer {
+            padding: 3rem 0;
+            text-align: center;
+            font-size: 0.875rem;
+            color: var(--muted);
+            border-top: 1px solid var(--hairline);
+        }
+
+        .footer-note {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* SVG Motif */
+        .svg-motif {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+    </style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #366D55; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
 </head>
 <body>
-<div class="aurora"></div>
-<div class="grid"></div>
 
-<header>
-    <div class="logo">Permanent Beauty<br><small style="font-size: 0.6rem; letter-spacing: 2px;">BY JANETT</small></div>
-    <a href="https://wa.me/4916097549779" class="cta-btn" target="_blank" rel="noopener noreferrer">Kontakt aufnehmen</a>
-</header>
-
-<main>
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Ästhetik in Perfektion in Berlin.</h1>
-            <p>Ihr Spezialist für Permanent Make-up und exklusive Beauty-Behandlungen. Erleben Sie Präzision, die Ihre natürliche Ausstrahlung unterstreicht.</p>
-        </div>
-        <div class="trust-card">
-            <div class="card-inner">
-                <div style="font-size: 2rem; font-weight: bold;">5.0 <span style="color: #fbbf24;">★</span></div>
-                <p>Basierend auf 17 Google-Bewertungen</p>
-                <p style="margin: 1rem 0;">Von-Luck-Str. 29<br>14129 Berlin</p>
-                <a href="https://www.google.com/maps/search/?api=1&query=Permanent%20Beauty%20by%20Janett&query_place_id=ChIJX1feZO5ZqEcR9pyaCMtnPc4" target="_blank" rel="noopener noreferrer">Route auf Google Maps</a>
+    <!-- Schlanke Navigation -->
+    <site-header>
+        <div class="container nav-inner">
+            <span class="brand-name">Permanent Beauty by Janett</span>
+            <div class="nav-actions">
+                <a href="tel:+4916097549779" class="btn btn-primary">Jetzt anrufen</a>
             </div>
         </div>
-    </section>
+    </site-header>
 
-    <div class="marquee">
-        <div class="marquee-inner">
-            &bull; BERLIN &bull; 5 STERNE GOOGLE RATING &bull; PERMANENT MAKE-UP &bull; HÖCHSTE PRÄZISION &bull; BERLIN &bull; 5 STERNE GOOGLE RATING &bull; PERMANENT MAKE-UP &bull; HÖCHSTE PRÄZISION
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="location-pill">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    Von-Luck-Str. 29, 14129 Berlin
+                </div>
+                <h1>Professionelle Ästhetik & Permanent Beauty in Berlin</h1>
+                <p class="hero-lead">Erleben Sie erstklassige Behandlungen in einer ruhigen, entspannten Atmosphäre. Individuell auf Ihre natürliche Ausstrahlung abgestimmt.</p>
+                
+                <div class="hero-cta-group">
+                    <a href="tel:+4916097549779" class="btn btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        Jetzt anrufen
+                    </a>
+                    <a href="https://wa.me/4916097549779" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                        Per WhatsApp schreiben
+                    </a>
+                </div>
+
+                <div class="rating-badge">
+                    <span class="stars">★★★★★</span>
+                    <span>5.0 von 5 Sternen bei 17 Google-Bewertungen</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Short Introduction & Verified Treatments (Beauty Page Architecture) -->
+        <section class="content-section">
+            <div class="container">
+                <div class="grid-2">
+                    <div>
+                        <h2 class="section-title">Sorgfalt und Präzision für Ihr Wohlbefinden</h2>
+                        <p class="section-desc">Permanent Beauty by Janett steht für erstklassige Behandlungen im Bereich Beauty und Wellness in Berlin. Im Mittelpunkt stehen höchste Qualitätsansprüche, Gespür für Ästhetik und eine persönliche Betreuung in ruhigem Ambiente.</p>
+                        <div style="margin-top: 2rem;">
+                            <svg class="svg-motif" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="100" cy="100" r="80" stroke="var(--hairline)" stroke-width="1.5"/>
+                                <circle cx="100" cy="100" r="55" stroke="var(--accent)" stroke-width="1" stroke-dasharray="4 4"/>
+                                <circle cx="100" cy="100" r="30" stroke="var(--primary-ink)" stroke-width="1.5"/>
+                                <circle cx="100" cy="100" r="8" fill="var(--accent)"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="card-box">
+                            <h3>Fachkundige Behandlungen</h3>
+                            <p>Als spezialisierter Beauty-Salon in Berlin bieten wir Ihnen professionelle Dienstleistungen, die exakt auf Ihre persönlichen Bedürfnisse abgestimmt sind. Wir bitten um vorherige Kontaktaufnahme zur Terminvereinbarung, um jeder Kundin und jedem Kunden ungestörte Aufmerksamkeit schenken zu können.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Deep Pine Showcase Band: Practical Contact / Location Details -->
+        <section class="showcase-band">
+            <div class="container">
+                <div class="grid-2" style="align-items: center;">
+                    <div>
+                        <h2 class="section-title" style="color: #F5F7F4;">Besuchen Sie uns in Berlin</h2>
+                        <p class="section-desc">Der Salon befindet sich in ruhiger Lage und ist gut erreichbar. Gerne stehen wir Ihnen für persönliche Auskünfte und Terminabsprachen telefonisch oder via WhatsApp zur Verfügung.</p>
+                        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                            <a href="https://www.google.com/maps/search/?api=1&query=Permanent%20Beauty%20by%20Janett&query_place_id=ChIJX1feZO5ZqEcR9pyaCMtnPc4" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Route starten</a>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="address-box">
+                            <h3 style="color: #F5F7F4; margin-bottom: 0.75rem;">Standort & Zeiten</h3>
+                            <p><strong>Permanent Beauty by Janett</strong><br>Von-Luck-Str. 29<br>14129 Berlin</p>
+                            <p style="margin-bottom: 0;">Für tagesaktuelle Öffnungszeiten sowie Informationen zu unseren Sprech- und Behandlungszeiten orientieren Sie sich bitte direkt an unserem Google Maps Eintrag.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Calm Close Section -->
+        <section class="content-section" style="border-bottom: 1px solid var(--hairline);">
+            <div class="container" style="text-align: center; max-width: 700px;">
+                <h2 class="section-title">Bereit für Ihre Auszeit?</h2>
+                <p class="section-desc">Nehmen Sie unkompliziert Kontakt auf, um Ihr Anliegen zu besprechen oder einen passenden Termin zu vereinbaren.</p>
+                <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; margin-top: 2rem;">
+                    <a href="tel:+4916097549779" class="btn btn-primary">Jetzt anrufen</a>
+                    <a href="https://wa.me/4916097549779" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">WhatsApp Nachricht senden</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-note">Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
         </div>
-    </div>
+    </footer>
 
-    <section class="service-grid">
-        <div class="service-item">
-            <div class="num">01</div>
-            <h3>Permanent Make-up</h3>
-            <p>Langanhaltende Konturen für Augenbrauen, Lippen und Lidstrich – fachmännisch und ästhetisch umgesetzt.</p>
-        </div>
-        <div class="service-item">
-            <div class="num">02</div>
-            <h3>Individuelle Beratung</h3>
-            <p>Jede Behandlung beginnt mit einer Analyse Ihrer persönlichen Gesichtszüge für ein harmonisches Ergebnis.</p>
-        </div>
-        <div class="service-item">
-            <div class="num">03</div>
-            <h3>Hygiene & Qualität</h3>
-            <p>Modernste Standards und hochwertige Pigmente in exklusivem Ambiente in Berlin-Zehlendorf.</p>
-        </div>
-    </section>
-</main>
-
-<div class="mobile-nav">
-    <a href="tel:+4916097549779">Anrufen</a>
-    <a href="https://wa.me/4916097549779" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-    <a href="https://www.google.com/maps/search/?api=1&query=Permanent%20Beauty%20by%20Janett&query_place_id=ChIJX1feZO5ZqEcR9pyaCMtnPc4" target="_blank" rel="noopener noreferrer">Karte</a>
-</div>
-
-<footer>
-    Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
-</footer>
-
-<script>
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => { if (entry.isIntersecting) entry.target.style.opacity = 1; });
-    }, { threshold: 0.1 });
-    document.querySelectorAll('.service-item').forEach(el => {
-        el.style.opacity = 0;
-        el.style.transition = 'opacity 0.8s ease-out';
-        observer.observe(el);
-    });
-</script>
 </body>
 </html>
