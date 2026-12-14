@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="SW Dienstleistungen in München-Sendling-Westpark. Bewertet mit 5★ (48 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="SW Dienstleistungen — Waste management service in München-Sendling-Westpark">
+  <meta property="og:description" content="SW Dienstleistungen in München-Sendling-Westpark. Bewertet mit 5★ (48 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23111827%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F8FAFC%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ES%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SW Dienstleistungen | Waste Management Service München-Sendling-Westpark</title>
+    <style>
+        :root {
+            --bg: #090A0F;
+            --surface: rgba(255, 255, 255, 0.04);
+            --surface-hover: rgba(255, 255, 255, 0.07);
+            --border: rgba(255, 255, 255, 0.10);
+            --border-hover: rgba(226, 194, 133, 0.35);
+            --text-main: #F5F3EE;
+            --text-muted: #A3A09A;
+            --accent: #E2C285;
+            --accent-glow: rgba(226, 194, 133, 0.15);
+            --aurora-1: rgba(226, 194, 133, 0.08);
+            --aurora-2: rgba(74, 85, 104, 0.15);
+            --font-sans: "SF Pro Display", "Segoe UI", system-ui, -apple-system, sans-serif;
+            --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+            --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-main);
+            font-family: var(--font-sans);
+            font-weight: 400;
+            line-height: 1.6;
+            overflow-x: hidden;
+            padding-bottom: 90px;
+        }
+
+        @media (min-width: 769px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        /* Hintergrund Aurora Effekte */
+        .aurora-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+
+        .aurora-orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(100px);
+            opacity: 0.6;
+            animation: drift 14s infinite alternate ease-in-out;
+        }
+
+        .aurora-1 {
+            top: -10%;
+            left: -10%;
+            width: 50vw;
+            height: 50vw;
+            background: var(--aurora-1);
+        }
+
+        .aurora-2 {
+            bottom: -10%;
+            right: -10%;
+            width: 60vw;
+            height: 60vw;
+            background: var(--aurora-2);
+            animation-delay: -7s;
+        }
+
+        @keyframes drift {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(40px, 30px) scale(1.1); }
+        }
+
+        /* Gitter Overlay */
+        .grid-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+            background-size: 60px 60px;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* Layout Container */
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Navigation */
+        .nav-header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            background: rgba(9, 10, 15, 0.75);
+            border-bottom: 1px solid var(--border);
+            padding: 16px 0;
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--text-main);
+        }
+
+        .brand-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, var(--accent), #9A7B38);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--bg);
+            font-weight: 800;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 16px var(--accent-glow);
+        }
+
+        .brand-name {
+            font-size: 1.15rem;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+        }
+
+        .brand-sub {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .nav-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--text-main);
+            padding: 10px 18px;
+            border-radius: 99px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .nav-cta:hover {
+            background: var(--surface-hover);
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 80px 0 60px;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        @media (min-width: 992px) {
+            .hero-grid {
+                grid-template-columns: 1.1fr 0.9fr;
+                gap: 64px;
+            }
+        }
+
+        .hero-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 6px 14px;
+            border-radius: 99px;
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            color: var(--accent);
+            margin-bottom: 24px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-pill::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(226, 194, 133, 0.2), transparent);
+            animation: shimmer 3s infinite;
+        }
+
+        @keyframes shimmer {
+            0% { left: -100%; }
+            20% { left: 100%; }
+            100% { left: 100%; }
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero-title span {
+            background: linear-gradient(135deg, var(--text-main) 30%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-desc {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 32px;
+            max-width: 540px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--accent);
+            color: var(--bg);
+            padding: 14px 28px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: var(--transition);
+            box-shadow: 0 8px 24px var(--accent-glow);
+            position: relative;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.05);
+        }
+
+        .btn-outline {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--text-main);
+            padding: 14px 28px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .btn-outline:hover {
+            background: var(--surface-hover);
+            border-color: var(--text-muted);
+        }
+
+        /* Trust Showcase Card (Right Hero) */
+        .trust-card-wrapper {
+            position: relative;
+        }
+
+        .trust-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 36px;
+            position: relative;
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            overflow: hidden;
+        }
+
+        /* Border Beam Animation */
+        .trust-card::before {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            border-radius: 26px;
+            background: conic-gradient(from 0deg at 50% 50%, transparent 0deg, var(--accent) 60deg, transparent 120deg);
+            z-index: -1;
+            animation: spinBeam 6s linear infinite;
+        }
+
+        @keyframes spinBeam {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .trust-card-inner {
+            background: #0D0F17;
+            border-radius: 22px;
+            padding: 28px;
+        }
+
+        .rating-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 24px;
+        }
+
+        .google-badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        .stars {
+            display: flex;
+            gap: 4px;
+            color: #F59E0B;
+        }
+
+        .rating-numbers {
+            font-size: 3rem;
+            font-weight: 800;
+            line-height: 1;
+            letter-spacing: -0.03em;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+        }
+
+        .rating-numbers span {
+            font-size: 1rem;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        .review-count-text {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 24px;
+        }
+
+        .location-chip-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: rgba(255,255,255,0.03);
+            border: 1px solid var(--border);
+            padding: 14px 18px;
+            border-radius: 12px;
+        }
+
+        .location-chip-box svg {
+            color: var(--accent);
+            flex-shrink: 0;
+        }
+
+        .location-text h4 {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        .location-text p {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        /* Marquee Ribbon */
+        .marquee-container {
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            background: rgba(255,255,255,0.01);
+            padding: 18px 0;
+            overflow: hidden;
+            position: relative;
+            margin: 40px 0 80px;
+        }
+
+        .marquee-container::before, .marquee-container::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            width: 100px;
+            height: 100%;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .marquee-container::before {
+            left: 0;
+            background: linear-gradient(90deg, var(--bg), transparent);
+        }
+
+        .marquee-container::after {
+            right: 0;
+            background: linear-gradient(-90deg, var(--bg), transparent);
+        }
+
+        .marquee-track {
+            display: flex;
+            gap: 40px;
+            width: max-content;
+            animation: scrollMarquee 30s linear infinite;
+        }
+
+        .marquee-track:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes scrollMarquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .marquee-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            white-space: nowrap;
+        }
+
+        .marquee-item span.dot {
+            width: 4px;
+            height: 4px;
+            background: var(--accent);
+            border-radius: 50%;
+        }
+
+        /* Section Headers */
+        .section-header {
+            text-align: center;
+            max-width: 680px;
+            margin: 0 auto 60px;
+        }
+
+        .section-tag {
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 12px;
+            display: inline-block;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 3.5vw, 2.75rem);
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            margin-bottom: 16px;
+        }
+
+        .section-desc {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        /* Bento Grid Services */
+        .bento-section {
+            padding: 40px 0 80px;
+        }
+
+        .bento-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+        }
+
+        @media (min-width: 992px) {
+            .bento-grid {
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: auto auto;
+            }
+        }
+
+        .bento-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 36px;
+            position: relative;
+            overflow: hidden;
+            transition: border-color 0.3s ease, transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .bento-card:hover {
+            border-color: var(--border-hover);
+        }
+
+        @media (min-width: 992px) {
+            .bento-wide {
+                grid-column: span 2;
+            }
+        }
+
+        /* Spotlights Effekt per JS */
+        .spotlight-layer {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background: radial-gradient(600px circle at var(--mouse-x, 0) var(--mouse-y, 0), rgba(226, 194, 133, 0.06), transparent 40%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .bento-card:hover .spotlight-layer {
+            opacity: 1;
+        }
+
+        .bento-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: rgba(226, 194, 133, 0.1);
+            border: 1px solid rgba(226, 194, 133, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            margin-bottom: 24px;
+        }
+
+        .bento-card h3 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 12px;
+        }
+
+        .bento-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 24px;
+        }
+
+        .bento-taglist {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .bento-tag {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            background: rgba(255,255,255,0.03);
+            border: 1px solid var(--border);
+            padding: 4px 10px;
+            border-radius: 6px;
+            color: var(--text-muted);
+        }
+
+        /* Timeline / How it works */
+        .timeline-section {
+            padding: 60px 0 100px;
+        }
+
+        .timeline-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+            position: relative;
+        }
+
+        @media (min-width: 992px) {
+            .timeline-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .timeline-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 32px;
+            position: relative;
+        }
+
+        .timeline-number {
+            font-family: var(--font-mono);
+            font-size: 0.85rem;
+            color: var(--accent);
+            margin-bottom: 16px;
+            display: block;
+        }
+
+        .timeline-card h3 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .timeline-card p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Conversion Banner */
+        .conversion-banner {
+            padding: 40px 0 100px;
+        }
+
+        .banner-box {
+            background: linear-gradient(135deg, #131622, #0D0F17);
+            border: 1px solid var(--border-hover);
+            border-radius: 32px;
+            padding: 60px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+        }
+
+        .banner-box::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            height: 200px;
+            background: radial-gradient(ellipse, rgba(226, 194, 133, 0.15), transparent 70%);
+            pointer-events: none;
+        }
+
+        .banner-title {
+            font-size: clamp(2rem, 3vw, 2.5rem);
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            margin-bottom: 16px;
+        }
+
+        .banner-desc {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            max-width: 560px;
+            margin: 0 auto 36px;
+        }
+
+        .banner-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 16px;
+        }
+
+        /* Footer */
+        .footer {
+            border-top: 1px solid var(--border);
+            padding: 60px 0 40px;
+            background: rgba(5, 6, 9, 0.9);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        @media (min-width: 768px) {
+            .footer-grid {
+                grid-template-columns: 2fr 1fr 1fr;
+            }
+        }
+
+        .footer-col h4 {
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-main);
+            margin-bottom: 16px;
+        }
+
+        .footer-col p, .footer-col a {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+            transition: var(--transition);
+        }
+
+        .footer-col a:hover {
+            color: var(--accent);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding-top: 30px;
+            text-align: center;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-action-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(9, 10, 15, 0.95);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-top: 1px solid var(--border);
+            display: flex;
+            justify-content: space-around;
+            padding: 12px 16px;
+            z-index: 1000;
+        }
+
+        @media (min-width: 769px) {
+            .mobile-action-bar {
+                display: none;
+            }
+        }
+
+        .mobile-action-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            text-decoration: none;
+            color: var(--text-main);
+            font-size: 0.7rem;
+            font-weight: 600;
+            font-family: var(--font-mono);
+        }
+
+        .mobile-action-btn svg {
+            color: var(--accent);
+        }
+
+        /* Scroll Reveal Animation Classes */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .reveal {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+            .aurora-orb, .trust-card::before, .hero-pill::after, .marquee-track {
+                animation: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Atmosphäre Hintergrund -->
+    <div class="aurora-bg">
+        <div class="aurora-orb aurora-1"></div>
+        <div class="aurora-orb aurora-2"></div>
+    </div>
+    <div class="grid-overlay"></div>
+
+    <!-- Floating Glass Navbar -->
+    <header class="nav-header">
+        <div class="container nav-container">
+            <a href="#" class="brand-logo">
+                <div class="brand-icon">SW</div>
+                <div>
+                    <div class="brand-name">SW Dienstleistungen</div>
+                    <div class="brand-sub">München-Sendling-Westpark</div>
+                </div>
+            </a>
+            <a href="tel:+491713366340" class="nav-cta">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Jetzt anrufen
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div>
+                    <div class="hero-pill">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        Zertifizierter Entsorgungs- &amp; Abholdienst
+                    </div>
+                    <h1 class="hero-title">Professionelles <span>Waste Management</span> in München</h1>
+                    <p class="hero-desc">Zuverlässige, fachgerechte und saubere Entsorgungsdienstleistungen für Gewerbe und Privatkunden im Raum Sendling-Westpark. Höchste Kundenzufriedenheit direkt vor Ort.</p>
+                    <div class="hero-actions">
+                        <a href="tel:+491713366340" class="btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            Direkt anrufen
+                        </a>
+                        <a href="https://wa.me/491713366340" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            WhatsApp anfragen
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Trust Showcase Card -->
+                <div class="trust-card-wrapper">
+                    <div class="trust-card">
+                        <div class="trust-card-inner">
+                            <div class="rating-header">
+                                <div class="google-badge">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                                    Google Verified
+                                </div>
+                                <div class="stars">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                </div>
+                            </div>
+                            <div class="rating-numbers" id="counter-box">
+                                <span class="ticker-rating">5.0</span> <span>/ 5.0</span>
+                            </div>
+                            <div class="review-count-text">Basierend auf <strong class="ticker-reviews" style="color: var(--text-main);">48</strong> echten Kundenbewertungen auf Google Maps</div>
+                            
+                            <div class="location-chip-box">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                <div class="location-text">
+                                    <h4>Hinterbärenbadstraße 81</h4>
+                                    <p>81373 München-Sendling-Westpark</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Infinite Marquee Ribbon -->
+    <div class="marquee-container">
+        <div class="marquee-track">
+            <div class="marquee-item"><span class="dot"></span> München-Sendling-Westpark</div>
+            <div class="marquee-item"><span class="dot"></span> 5.0 Sterne Google Rating</div>
+            <div class="marquee-item"><span class="dot"></span> Fachgerechte Abfallentsorgung</div>
+            <div class="marquee-item"><span class="dot"></span> Gewerbe &amp; Privat</div>
+            <div class="marquee-item"><span class="dot"></span> Pünktlich &amp; Zuverlässig</div>
+            <div class="marquee-item"><span class="dot"></span> München-Sendling-Westpark</div>
+            <div class="marquee-item"><span class="dot"></span> 5.0 Sterne Google Rating</div>
+            <div class="marquee-item"><span class="dot"></span> Fachgerechte Abfallentsorgung</div>
+            <div class="marquee-item"><span class="dot"></span> Gewerbe &amp; Privat</div>
+            <div class="marquee-item"><span class="dot"></span> Pünktlich &amp; Zuverlässig</div>
+        </div>
+    </div>
+
+    <!-- Bento Grid Services Section -->
+    <section class="bento-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Leistungsspektrum</span>
+                <h2 class="section-title">Professionelles Waste Management</h2>
+                <p class="section-desc">Wir bieten maßgeschneiderte Entsorgungslösungen mit höchsten Standards an Sauberkeit, Umweltschutz und Zuverlässigkeit.</p>
+            </div>
+
+            <div class="bento-grid">
+                <!-- Bento Card 1 (Wide) -->
+                <div class="bento-card bento-wide reveal">
+                    <div class="spotlight-layer"></div>
+                    <div>
+                        <div class="bento-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                        </div>
+                        <h3>Gewerbliche &amp; Private Entsorgung</h3>
+                        <p>Fachgerechte Übernahme und umweltfreundliche Entsorgung unterschiedlichster Materialien. Wir unterstützen Haushalte und Unternehmen im Großraum München bei der sauberen Mülltrennung und Räumung.</p>
+                    </div>
+                    <div class="bento-taglist">
+                        <span class="bento-tag">Gewerbeabfall</span>
+                        <span class="bento-tag">Haushaltsauflösung</span>
+                        <span class="bento-tag">Containerdienst</span>
+                    </div>
+                </div>
+
+                <!-- Bento Card 2 -->
+                <div class="bento-card reveal">
+                    <div class="spotlight-layer"></div>
+                    <div>
+                        <div class="bento-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        </div>
+                        <h3>Schnelle Termine</h3>
+                        <p>Kurzfristige Verfügbarkeit und pünktliche Ausführung aller vereinbarten Entsorgungsarbeiten.</p>
+                    </div>
+                    <div class="bento-taglist">
+                        <span class="bento-tag">Termingenau</span>
+                    </div>
+                </div>
+
+                <!-- Bento Card 3 -->
+                <div class="bento-card reveal">
+                    <div class="spotlight-layer"></div>
+                    <div>
+                        <div class="bento-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                        </div>
+                        <h3>Fachgerechtes Recycling</h3>
+                        <p>Umweltschonende Wertstofftrennung nach aktuellen gesetzlichen Umweltrichtlinien.</p>
+                    </div>
+                    <div class="bento-taglist">
+                        <span class="bento-tag">Nachhaltig</span>
+                    </div>
+                </div>
+
+                <!-- Bento Card 4 (Highlight Metric) -->
+                <div class="bento-card bento-wide reveal">
+                    <div class="spotlight-layer"></div>
+                    <div>
+                        <div class="bento-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <h3>Höchste Kundenzufriedenheit in Sendling</h3>
+                        <p>Mit der vollen Punktzahl von 5,0 Sternen bei 48 Bewertungen auf Google Maps beweisen wir tagtäglich unseren Anspruch an exzellenten Service und absolute Verlässlichkeit.</p>
+                    </div>
+                    <div class="bento-taglist">
+                        <span class="bento-tag">Top-Bewertet</span>
+                        <span class="bento-tag">München-Sendling-Westpark</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3-Step Timeline Section -->
+    <section class="timeline-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Ablauf</span>
+                <h2 class="section-title">So einfach funktioniert Ihr Auftrag</h2>
+                <p class="section-desc">Transparenter Ablauf von der ersten Kontaktaufnahme bis zur besenreinen Übergabe.</p>
+            </div>
+
+            <div class="timeline-grid">
+                <div class="timeline-card reveal">
+                    <span class="timeline-number">SCHRITT 01</span>
+                    <h3>Kontakt &amp; Beratung</h3>
+                    <p>Rufen Sie uns an oder schreiben Sie uns per WhatsApp. Wir besprechen Ihr Anliegen unkompliziert und direkt.</p>
+                </div>
+                <div class="timeline-card reveal">
+                    <span class="timeline-number">SCHRITT 02</span>
+                    <h3>Termin &amp; Durchführung</h3>
+                    <p>Wir vereinbaren einen zeitnahen Termin und führen die Entsorgungsarbeiten sauber und fachgerecht aus.</p>
+                </div>
+                <div class="timeline-card reveal">
+                    <span class="timeline-number">SCHRITT 03</span>
+                    <h3>Saubere Übergabe</h3>
+                    <p>Sie erhalten ein ordnungsgemäßes Ergebnis inklusive fachgerechter Zuführung zum Recyclingkreislauf.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conversion Banner -->
+    <section class="conversion-banner">
+        <div class="container">
+            <div class="banner-box reveal">
+                <h2 class="banner-title">Bereit für eine saubere Lösung?</h2>
+                <p class="banner-desc">Kontaktieren Sie SW Dienstleistungen in München-Sendling-Westpark für eine schnelle, kompetente und verbindliche Beratung.</p>
+                <div class="banner-actions">
+                    <a href="tel:+491713366340" class="btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Jetzt anrufen: +49 171 3366340
+                    </a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=SW%20Dienstleistungen&query_place_id=ChIJQ8d86ufZnUcRHMBIX2JCCLw" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        Aktuelle Öffnungszeiten &amp; Route auf Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="brand-logo" style="margin-bottom: 16px;">
+                        <div class="brand-icon">SW</div>
+                        <div>
+                            <div class="brand-name">SW Dienstleistungen</div>
+                            <div class="brand-sub">Waste Management Service</div>
+                        </div>
+                    </div>
+                    <p>Ihr kompetenter Partner für professionelle Entsorgung und Waste Management Services in München-Sendling-Westpark.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Direktkontakt</h4>
+                    <p>Telefon: <a href="tel:+491713366340">+49 171 3366340</a></p>
+                    <p>WhatsApp: <a href="https://wa.me/491713366340" target="_blank" rel="noopener noreferrer">Chat starten</a></p>
+                    <p><a href="https://www.google.com/maps/search/?api=1&query=SW%20Dienstleistungen&query_place_id=ChIJQ8d86ufZnUcRHMBIX2JCCLw" target="_blank" rel="noopener noreferrer">Google Maps Route</a></p>
+                </div>
+                <div class="footer-col">
+                    <h4>Standort</h4>
+                    <p>Hinterbärenbadstraße 81<br>81373 München-Sendling-Westpark<br>Deutschland</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum &amp; Datenschutz werden bei Live-Schaltung ergänzt.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-action-bar">
+        <a href="tel:+491713366340" class="mobile-action-btn">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Anrufen
+        </a>
+        <a href="https://wa.me/491713366340" target="_blank" rel="noopener noreferrer" class="mobile-action-btn">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            WhatsApp
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=SW%20Dienstleistungen&query_place_id=ChIJQ8d86ufZnUcRHMBIX2JCCLw" target="_blank" rel="noopener noreferrer" class="mobile-action-btn">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Route
+        </a>
+    </div>
+
+    <!-- Inline Script (Zero External Dependencies) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Spotlight Cursor Effect for Bento Cards
+            const cards = document.querySelectorAll('.bento-card');
+            cards.forEach(card => {
+                card.addEventListener('pointermove', e => {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    card.style.setProperty('--mouse-x', `${x}px`);
+                    card.style.setProperty('--mouse-y', `${y}px`);
+                });
+            });
+
+            // 2. Intersection Observer for Scroll Reveals
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            });
+
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // 3. Animated Number Ticker for Rating & Review Count
+            const counterBox = document.getElementById('counter-box');
+            let hasAnimated = false;
+
+            const tickerObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting && !hasAnimated) {
+                        hasAnimated = true;
+                        
+                        // Rating Ticker (0.0 -> 5.0)
+                        const ratingEl = counterBox.querySelector('.ticker-rating');
+                        let startRating = 0.0;
+                        const targetRating = 5.0;
+                        const duration = 1200;
+                        const startTime = performance.now();
+
+                        function updateRating(currentTime) {
+                            const elapsed = currentTime - startTime;
+                            const progress = Math.min(elapsed / duration, 1);
+                            // Ease out quad
+                            const current = progress * (targetRating - startRating) + startRating;
+                            ratingEl.textContent = current.toFixed(1);
+                            if (progress < 1) {
+                                requestAnimationFrame(updateRating);
+                            }
+                        }
+                        requestAnimationFrame(updateRating);
+
+                        // Review Count Ticker (0 -> 48)
+                        const reviewEl = document.querySelector('.ticker-reviews');
+                        let startReviews = 0;
+                        const targetReviews = 48;
+                        const startReviewTime = performance.now();
+
+                        function updateReviews(currentTime) {
+                            const elapsed = currentTime - startReviewTime;
+                            const progress = Math.min(elapsed / duration, 1);
+                            const current = Math.floor(progress * (targetReviews - startReviews) + startReviews);
+                            reviewEl.textContent = current;
+                            if (progress < 1) {
+                                requestAnimationFrame(updateReviews);
+                            } else {
+                                reviewEl.textContent = targetReviews;
+                            }
+                        }
+                        requestAnimationFrame(updateReviews);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            if (counterBox) {
+                tickerObserver.observe(counterBox);
+            }
+        });
+    </script>
+</body>
+</html>

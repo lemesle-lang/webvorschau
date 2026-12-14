@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Schmetterling Kosmetik — Facial spa in Berlin-Bezirk Pankow">
+  <meta property="og:description" content="Schmetterling Kosmetik in Berlin-Bezirk Pankow. Bewertet mit 5★ (44 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23111827%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F8FAFC%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ES%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schmetterling Kosmetik | Exklusive Gesichtsbehandlungen in Berlin Pankow</title>
+    <meta name="description" content="Ihr exklusives Facial Spa in Berlin-Pankow. Erstklassige Gesichtsbehandlungen für strahlende Haut. 5.0 Sterne bei Google. Heinersdorfer Str. 25, 13086 Berlin.">
+    <style>
+        :root {
+            --bg: #F9FAFC;
+            --card: #FFFFFF;
+            --dark: #0F172A;
+            --text: #0F172A;
+            --muted: #475569;
+            --accent: #2563EB;
+            --accent-hover: #1D4ED8;
+            --aurora-1: rgba(219, 234, 254, 0.6);
+            --aurora-2: rgba(224, 231, 255, 0.4);
+            --border: rgba(15, 23, 42, 0.08);
+            --radius: 16px;
+            --shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.05);
+            --shadow-hover: 0 20px 40px -10px rgba(37, 99, 235, 0.12);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: "Avenir Next", "Helvetica Neue", system-ui, sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+
+        h1, h2, h3, h4, .serif {
+            font-family: "Baskerville", Georgia, serif;
+            letter-spacing: -0.02em;
+        }
+
+        /* --- ATMOSPHERIC AURORA & GRID --- */
+        .aurora-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 0;
+        }
+        .aurora-orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            animation: drift 14s infinite alternate ease-in-out;
+        }
+        .orb-1 {
+            top: -10%;
+            left: 10%;
+            width: 50vw;
+            height: 50vw;
+            background: var(--aurora-1);
+        }
+        .orb-2 {
+            top: 20%;
+            right: -10%;
+            width: 40vw;
+            height: 40vw;
+            background: var(--aurora-2);
+            animation-delay: -7s;
+        }
+        .grid-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background-image: radial-gradient(rgba(15, 23, 42, 0.06) 1px, transparent 1px);
+            background-size: 32px 32px;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        @keyframes drift {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(30px, 40px) scale(1.08); }
+        }
+
+        /* --- FLOATING GLASS NAVBAR --- */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(249, 250, 252, 0.8);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--border);
+            transition: all 0.3s ease;
+        }
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--dark);
+        }
+        .brand-icon {
+            width: 38px;
+            height: 38px;
+            background: var(--dark);
+            color: white;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        .brand-name {
+            font-weight: 600;
+            font-size: 1.1rem;
+            letter-spacing: -0.01em;
+        }
+        .nav-cta {
+            background: var(--accent);
+            color: white;
+            padding: 0.6rem 1.25rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: background 0.2s, transform 0.2s;
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+        }
+        .nav-cta:hover {
+            background: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            position: relative;
+            z-index: 1;
+            padding: 10rem 1.5rem 5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            min-height: 90vh;
+        }
+        @media (max-width: 968px) {
+            .hero {
+                grid-template-columns: 1fr;
+                padding-top: 8rem;
+                gap: 3rem;
+                min-height: auto;
+            }
+        }
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .category-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(37, 99, 235, 0.08);
+            color: var(--accent);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(37, 99, 235, 0.15);
+            position: relative;
+            overflow: hidden;
+        }
+        .category-pill::after {
+            content: '';
+            position: absolute;
+            top: 0; left: -100%;
+            width: 50%; height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.6), transparent);
+            animation: shimmer 3s infinite;
+        }
+        @keyframes shimmer {
+            0% { left: -100%; }
+            20% { left: 200%; }
+            100% { left: 200%; }
+        }
+        .hero h1 {
+            font-size: clamp(2.5rem, 4vw, 4rem);
+            line-height: 1.1;
+            color: var(--dark);
+            margin-bottom: 1.25rem;
+        }
+        .hero h1 span {
+            color: var(--accent);
+            background: linear-gradient(135deg, var(--accent), #1E40AF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-desc {
+            font-size: 1.1rem;
+            color: var(--muted);
+            margin-bottom: 2rem;
+            max-width: 500px;
+        }
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            width: 100%;
+        }
+        .btn-primary {
+            background: var(--dark);
+            color: white;
+            padding: 0.85rem 1.75rem;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: transform 0.2s, background 0.2s;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.15);
+        }
+        .btn-primary:hover {
+            background: #1E293B;
+            transform: translateY(-2px);
+        }
+        .btn-outline {
+            background: transparent;
+            color: var(--dark);
+            padding: 0.85rem 1.75rem;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 500;
+            border: 1px solid var(--border);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: background 0.2s, border-color 0.2s;
+        }
+        .btn-outline:hover {
+            background: rgba(15, 23, 42, 0.03);
+            border-color: rgba(15, 23, 42, 0.2);
+        }
+
+        /* --- HERO TRUST SHOWCASE CARD (ANIMATED BORDER BEAM) --- */
+        .trust-showcase-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 440px;
+            margin: 0 auto;
+        }
+        .trust-card {
+            background: var(--card);
+            border-radius: var(--radius);
+            padding: 2rem;
+            box-shadow: var(--shadow);
+            position: relative;
+            z-index: 2;
+            border: 1px solid var(--border);
+        }
+        /* Border Beam Container */
+        .border-beam {
+            position: absolute;
+            inset: -2px;
+            border-radius: calc(var(--radius) + 2px);
+            padding: 2px;
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .border-beam::before {
+            content: '';
+            position: absolute;
+            top: 50%; left: 50%;
+            width: 200%; height: 200%;
+            background: conic-gradient(from 0deg at 50% 50%, transparent 0deg, var(--accent) 60deg, transparent 120deg);
+            animation: spin 6s linear infinite;
+            transform-origin: 0 0;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .rating-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 1.5rem;
+        }
+        .stars {
+            display: flex;
+            gap: 4px;
+            color: #F59E0B;
+        }
+        .google-badge {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--muted);
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+        .rating-big {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--dark);
+            line-height: 1;
+            margin-bottom: 0.5rem;
+            font-family: "Baskerville", Georgia, serif;
+        }
+        .rating-sub {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+        .location-chip {
+            background: var(--bg);
+            padding: 0.85rem 1rem;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            border: 1px solid var(--border);
+            font-size: 0.9rem;
+            color: var(--dark);
+        }
+
+        /* --- INFINITE MARQUEE --- */
+        .marquee-section {
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            background: white;
+            padding: 1.25rem 0;
+            overflow: hidden;
+            position: relative;
+            z-index: 2;
+        }
+        .marquee-track {
+            display: flex;
+            width: max-content;
+            animation: marquee 30s linear infinite;
+        }
+        .marquee-track:hover {
+            animation-play-state: paused;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .marquee-item {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            padding: 0 2rem;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--muted);
+            white-space: nowrap;
+        }
+        .marquee-item span {
+            color: var(--accent);
+        }
+
+        /* --- SECTION BASE & BENTO GRID --- */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 6rem 1.5rem;
+        }
+        .section-header {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 4rem;
+        }
+        .section-header h2 {
+            font-size: clamp(2rem, 3vw, 2.75rem);
+            color: var(--dark);
+            margin-bottom: 1rem;
+        }
+        .section-header p {
+            color: var(--muted);
+            font-size: 1.05rem;
+        }
+
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1.5rem;
+        }
+        .bento-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 2.5rem;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s;
+        }
+        .bento-card:hover {
+            box-shadow: var(--shadow-hover);
+        }
+        /* Spotlight Effect */
+        .bento-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(800px circle at var(--mx, 0) var(--my, 0), rgba(37, 99, 235, 0.04), transparent 40%);
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        .bento-card:hover::before {
+            opacity: 1;
+        }
+
+        .card-main {
+            grid-column: span 7;
+        }
+        .card-side {
+            grid-column: span 5;
+        }
+        .card-small-1 {
+            grid-column: span 6;
+        }
+        .card-small-2 {
+            grid-column: span 6;
+        }
+        @media (max-width: 968px) {
+            .card-main, .card-side, .card-small-1, .card-small-2 {
+                grid-column: span 12;
+            }
+        }
+
+        .bento-icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(37, 99, 235, 0.08);
+            color: var(--accent);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+        }
+        .bento-card h3 {
+            font-size: 1.5rem;
+            color: var(--dark);
+            margin-bottom: 0.75rem;
+        }
+        .bento-card p {
+            color: var(--muted);
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        /* --- TIMELINE (HOW IT WORKS) --- */
+        .timeline {
+
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            position: relative;
+        }
+        @media (max-width: 768px) {
+            .timeline {
+                grid-template-columns: 1fr;
+            }
+        }
+        .timeline-step {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 2rem;
+            position: relative;
+            box-shadow: var(--shadow);
+        }
+        .step-number {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .timeline-step h3 {
+            font-size: 1.25rem;
+            color: var(--dark);
+            margin-bottom: 0.5rem;
+        }
+        .timeline-step p {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        /* --- DARK CONVERSION BANNER --- */
+        .cta-banner {
+            background: var(--dark);
+            color: white;
+            border-radius: 24px;
+            padding: 5rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            margin: 0 1.5rem 6rem;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .cta-banner::before {
+            content: '';
+            position: absolute;
+            top: -50%; left: -50%; width: 200%; height: 200%;
+            background: radial-gradient(circle, rgba(37, 99, 235, 0.2) 0%, transparent 60%);
+            pointer-events: none;
+        }
+        .cta-banner h2 {
+            font-size: clamp(2rem, 3.5vw, 3rem);
+            margin-bottom: 1.25rem;
+            position: relative;
+            z-index: 1;
+        }
+        .cta-banner p {
+            color: #94A3B8;
+            max-width: 550px;
+            margin: 0 auto 2.5rem;
+            font-size: 1.1rem;
+            position: relative;
+            z-index: 1;
+        }
+        .cta-banner-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            position: relative;
+            z-index: 1;
+        }
+        .btn-white {
+            background: white;
+            color: var(--dark);
+            padding: 0.85rem 1.75rem;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: transform 0.2s, background 0.2s;
+        }
+        .btn-white:hover {
+            background: #F1F5F9;
+            transform: translateY(-2px);
+        }
+        .btn-trans {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            padding: 0.85rem 1.75rem;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: background 0.2s;
+        }
+        .btn-trans:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 3rem 1.5rem;
+            background: white;
+            color: var(--muted);
+            font-size: 0.9rem;
+            text-align: center;
+        }
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            align-items: center;
+        }
+        .footer-note {
+            max-width: 700px;
+            line-height: 1.5;
+            font-size: 0.85rem;
+        }
+
+        /* --- MOBILE BOTTOM ACTION BAR --- */
+        .mobile-action-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-top: 1px solid var(--border);
+            padding: 0.75rem 1rem;
+            z-index: 1001;
+            box-shadow: 0 -4px 20px rgba(0,0,0,0.05);
+            gap: 0.75rem;
+        }
+        @media (max-width: 768px) {
+            body {
+                padding-bottom: 90px;
+            }
+            .mobile-action-bar {
+                display: flex;
+            }
+        }
+        .mob-btn {
+            flex: 1;
+            padding: 0.75rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            text-align: center;
+        }
+        .mob-call {
+            background: var(--dark);
+            color: white;
+        }
+        .mob-wa {
+            background: #25D366;
+            color: white;
+        }
+        .mob-map {
+            background: rgba(37, 99, 235, 0.1);
+            color: var(--accent);
+        }
+
+        /* --- SCROLL REVEAL UTILITIES --- */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .reveal, .aurora-orb, .border-beam::before, .marquee-track {
+                animation: none !important;
+                opacity: 1 !important;
+                transform: none !important;
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ATMOSPHERIC BACKGROUND -->
+    <div class="aurora-bg">
+        <div class="aurora-orb orb-1"></div>
+        <div class="aurora-orb orb-2"></div>
+    </div>
+    <div class="grid-overlay"></div>
+
+    <!-- FLOATING NAVBAR -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand">
+                <div class="brand-icon">S</div>
+                <span class="brand-name">Schmetterling Kosmetik</span>
+            </a>
+            <a href="https://wa.me/491794658524" target="_blank" rel="noopener noreferrer" class="nav-cta">Termin anfragen</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="category-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                Facial Spa &middot; Berlin Pankow
+            </div>
+            <h1>Zeitlose Eleganz & <span>strahlende Haut</span> in Pankow</h1>
+            <p class="hero-desc">Erleben Sie professionelle Gesichtsbehandlungen auf höchstem Niveau. Maßgeschneiderte Pflege für Ihre natürliche Schönheit im Herzen von Berlin.</p>
+            <div class="hero-actions">
+                <a href="tel:+491794658524" class="btn-primary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    Jetzt anrufen
+                </a>
+                <a href="https://wa.me/491794658524" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                    Per WhatsApp
+                </a>
+            </div>
+        </div>
+
+        <!-- TRUST SHOWCASE CARD WITH BORDER BEAM -->
+        <div class="trust-showcase-wrapper">
+            <div class="border-beam"></div>
+            <div class="trust-card">
+                <div class="rating-header">
+                    <div class="stars">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <div class="google-badge">
+                        <span>Google Verified</span>
+                    </div>
+                </div>
+                <div class="rating-big"><span id="rating-number">0.0</span></div>
+                <div class="rating-sub">Basierend auf <span id="review-count">0</span> echten Google-Bewertungen</div>
+                <div class="location-chip">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <div>
+                        <div style="font-weight: 600;">Heinersdorfer Str. 25</div>
+                        <div style="font-size: 0.8rem; color: var(--muted);">13086 Berlin-Pankow</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INFINITE MARQUEE TRUST RIBBON -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-item"><span>★ 5.0 Rating</span> Google Bewertungen</div>
+            <div class="marquee-item"><span>&bull;</span> Individuelle Hautanalyse</div>
+            <div class="marquee-item"><span>&bull;</span> Anti-Aging & Tiefenreinigung</div>
+            <div class="marquee-item"><span>&bull;</span> Berlin-Pankow</div>
+            <div class="marquee-item"><span>★ 5.0 Rating</span> Google Bewertungen</div>
+            <div class="marquee-item"><span>&bull;</span> Individuelle Hautanalyse</div>
+            <div class="marquee-item"><span>&bull;</span> Anti-Aging & Tiefenreinigung</div>
+            <div class="marquee-item"><span>&bull;</span> Berlin-Pankow</div>
+        </div>
+    </div>
+
+    <!-- SERVICES BENTO GRID SECTION -->
+    <section class="container">
+        <div class="section-header reveal">
+            <h2>Unsere Expertise für Ihre Haut</h2>
+            <p>Jede Haut ist einzigartig. Wir bieten Ihnen maßgeschneiderte Gesichtsbehandlungen, die exakt auf Ihre Bedürfnisse abgestimmt sind.</p>
+        </div>
+
+        <div class="bento-grid">
+            <!-- Card 1: Main Featured -->
+            <div class="bento-card card-main reveal" data-tilt>
+                <div class="bento-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <h3>Intensive Tiefenreinigung & Pflege</h3>
+                <p>Befreien Sie Ihre Haut porentief von Unreinheiten und Umweltbelastungen. Unsere spezialisierten Behandlungen bringen Ihren Teint zum Strahlen und stärken die natürliche Hautbarriere für ein langanhaltend frisches Gefühl.</p>
+            </div>
+
+            <!-- Card 2: Side -->
+            <div class="bento-card card-side reveal" data-tilt>
+                <div class="bento-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                </div>
+                <h3>Anti-Aging & Regeneration</h3>
+                <p>Gezielte Wirkstoffe und hochentwickelte Techniken stimulieren die Kollagenbildung, glätten feine Linien und schenken Ihnen jugendliche Elastizität.</p>
+            </div>
+
+            <!-- Card 3: Small 1 -->
+            <div class="bento-card card-small-1 reveal" data-tilt>
+                <div class="bento-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.24 12.24a6 6 0 0 0-8.48-8.48L5 10.5V19h8.5zM16 8L2 22"/></svg>
+                </div>
+                <h3>Hautanalyse & Beratung</h3>
+                <p>Wir bestimmen Ihren genauen Hauttyp und erstellen einen individuellen Pflegeplan für spürbare und sichtbare Langzeitergebnisse.</p>
+            </div>
+
+            <!-- Card 4: Small 2 -->
+            <div class="bento-card card-small-2 reveal" data-tilt>
+                <div class="bento-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/></svg>
+                </div>
+                <h3>Entspannung & Wohlbefinden</h3>
+                <p>Genießen Sie eine Auszeit vom hektischen Berliner Alltag in ruhiger, gediegener Atmosphäre. Lassen Sie Seele und Haut verwöhnen.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS TIMELINE -->
+    <section class="container" style="padding-top: 0;">
+        <div class="section-header reveal">
+            <h2>Ihr Weg zu strahlender Haut</h2>
+            <p>In drei einfachen Schritten zu Ihrer persönlichen Wunschbehandlung.</p>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-step reveal">
+                <span class="step-number">01 / Kontakt</span>
+                <h3>Termin anfragen</h3>
+                <p>Kontaktieren Sie uns unkompliziert per Telefon oder WhatsApp, um Ihren Wunschtermin zu vereinbaren.</p>
+            </div>
+            <div class="timeline-step reveal">
+                <span class="step-number">02 / Analyse</span>
+                <h3>Individuelle Beratung</h3>
+                <p>Vor Ort in Pankow analysieren wir präzise den Zustand Ihrer Haut für optimale Resultate.</p>
+            </div>
+            <div class="timeline-step reveal">
+                <span class="step-number">03 / Genuss</span>
+                <h3>Behandlung & Entspannung</h3>
+                <p>Lehnen Sie sich zurück und genießen Sie professionelle Kosmetik in entspannter, exklusiver Atmosphäre.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- HIGH-CONTRAST CONVERSION BANNER -->
+    <div class="cta-banner reveal">
+        <h2>Bereit für Ihre Hautauszeit in Pankow?</h2>
+        <p>Vereinbaren Sie jetzt Ihren Termin bei Schmetterling Kosmetik und überzeugen Sie sich von erstklassiger Qualität mit 5-Sterne-Bewertung.</p>
+        <div class="cta-banner-actions">
+            <a href="https://wa.me/491794658524" target="_blank" rel="noopener noreferrer" class="btn-white">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                Per WhatsApp anfragen
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Schmetterling%20Kosmetik&query_place_id=ChIJFx78XUVNqEcRVXdR4EaoZ8M" target="_blank" rel="noopener noreferrer" class="btn-trans">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Google Maps & Route
+            </a>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div style="font-weight: 600; color: var(--dark); font-size: 1.05rem;">Schmetterling Kosmetik</div>
+            <div>Heinersdorfer Str. 25, 13086 Berlin-Bezirk Pankow</div>
+            <div style="display: flex; gap: 1.5rem; justify-content: center; margin: 0.5rem 0;">
+                <a href="tel:+491794658524" style="color: var(--accent); text-decoration: none; font-weight: 500;">+49 179 4658524</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Schmetterling%20Kosmetik&query_place_id=ChIJFx78XUVNqEcRVXdR4EaoZ8M" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none; font-weight: 500;">Standort auf Google Maps</a>
+            </div>
+            <div class="footer-note">
+                Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+            </div>
+        </div>
+    </footer>
+
+    <!-- MOBILE BOTTOM ACTION BAR -->
+    <div class="mobile-action-bar">
+        <a href="tel:+491794658524" class="mob-btn mob-call">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Anrufen
+        </a>
+        <a href="https://wa.me/491794658524" target="_blank" rel="noopener noreferrer" class="mob-btn mob-wa">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            WhatsApp
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Schmetterling%20Kosmetik&query_place_id=ChIJFx78XUVNqEcRVXdR4EaoZ8M" target="_blank" rel="noopener noreferrer" class="mob-btn mob-map">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Route
+        </a>
+    </div>
+
+    <!-- TINY VANILLA JS MICRO-INTERACTIONS -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // 1. Animated Number Ticker for Rating & Reviews
+            const ratingElem = document.getElementById("rating-number");
+            const reviewElem = document.getElementById("review-count");
+            
+            let animated = false;
+            const targetRating = 5.0;
+            const targetReviews = 44;
+
+            const runTicker = () => {
+                if (animated) return;
+                animated = true;
+                
+                let startTime = null;
+                const duration = 1200;
+
+                const step = (timestamp) => {
+                    if (!startTime) startTime = timestamp;
+                    const progress = Math.min((timestamp - startTime) / duration, 1);
+                    
+                    // Ease out expo
+                    const easeProgress = progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress);
+
+                    ratingElem.textContent = (easeProgress * targetRating).toFixed(1);
+                    reviewElem.textContent = Math.floor(easeProgress * targetReviews);
+
+                    if (progress < 1) {
+                        requestAnimationFrame(step);
+                    } else {
+                        ratingElem.textContent = targetRating.toFixed(1);
+                        reviewElem.textContent = targetReviews;
+                    }
+                };
+                requestAnimationFrame(step);
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        runTicker();
+                    }
+                });
+            }, { threshold: 0.3 });
+
+            if (ratingElem) observer.observe(ratingElem);
+
+            // 2. Bento Card Spotlight & Tilt
+            const cards = document.querySelectorAll(".bento-card");
+            const isTouch = window.matchMedia("(hover: none)").matches;
+
+            cards.forEach(card => {
+                card.addEventListener("pointermove", (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    card.style.setProperty("--mx", `${x}px`);
+                    card.style.setProperty("--my", `${y}px`);
+
+                    if (!isTouch) {
+                        const xc = rect.width / 2;
+                        const yc = rect.height / 2;
+                        const dx = (e.clientX - (rect.left + xc)) / xc;
+                        const dy = (e.clientY - (rect.top + yc)) / yc;
+                        card.style.transform = `perspective(1000px) rotateY(${dx * 3}deg) rotateX(${-dy * 3}deg) translateY(-4px)`;
+                    }
+                });
+
+                card.addEventListener("pointerleave", () => {
+                    card.style.transform = "perspective(1000px) rotateY(0deg) rotateX(0deg) translateY(0)";
+                });
+            });
+
+            // 3. Staggered Scroll Reveal
+            const reveals = document.querySelectorAll(".reveal");
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach((entry, index) => {
+                    if (entry.isIntersecting) {
+                        setTimeout(() => {
+                            entry.target.classList.add("active");
+                        }, index * 80);
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
+
+            reveals.forEach(el => revealObserver.observe(el));
+        });
+    </script>
+</body>
+</html>

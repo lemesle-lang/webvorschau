@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Salon Nour in Berlin. Bewertet mit 5★ (65 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="Salon Nour — Hair salon in Berlin">
+  <meta property="og:description" content="Salon Nour in Berlin. Bewertet mit 5★ (65 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23111827%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F8FAFC%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ES%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salon Nour Berlin | Exklusiver Friseursalon</title>
+    <style>
+        :root {
+            --bg: #0D1117;
+            --card-bg: #151B24;
+            --card-border: #242E3D;
+            --text-main: #F0F4F8;
+            --text-muted: #94A3B8;
+            --accent: #F59E0B;
+            --accent-glow: rgba(245, 158, 11, 0.15);
+            --aurora-1: rgba(245, 158, 11, 0.07);
+            --aurora-2: rgba(30, 58, 95, 0.2);
+            --font-display: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+            --font-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+            --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--bg);
+            color: var(--text-main);
+            font-family: var(--font-sans);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+            padding-bottom: 90px;
+        }
+
+        @media (min-width: 769px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        /* Atmospheric Aurora Background */
+        .aurora-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+            opacity: 0.8;
+        }
+
+        .aurora-orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            animation: drift 14s infinite alternate ease-in-out;
+        }
+
+        .aurora-orb-1 {
+            top: -10%;
+            left: 20%;
+            width: 50vw;
+            height: 50vw;
+            background: var(--aurora-1);
+        }
+
+        .aurora-orb-2 {
+            bottom: 10%;
+            right: -10%;
+            width: 45vw;
+            height: 45vw;
+            background: var(--aurora-2);
+            animation-delay: -5s;
+        }
+
+        @keyframes drift {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(30px, 40px) scale(1.1); }
+        }
+
+        /* Grid Mask Overlay */
+        .grid-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: radial-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+            background-size: 32px 32px;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 100;
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            background: rgba(13, 17, 23, 0.8);
+            border-bottom: 1px solid var(--card-border);
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0.85rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--text-main);
+        }
+
+        .brand-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, var(--card-border), var(--card-bg));
+            border: 1px solid var(--card-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            font-family: var(--font-display);
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .brand-name {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            letter-spacing: -0.02em;
+            font-weight: 600;
+        }
+
+        .nav-cta {
+            background: var(--accent);
+            color: #0D1117;
+            padding: 0.5rem 1.25rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            text-decoration: none;
+            transition: var(--transition);
+            box-shadow: 0 4px 14px rgba(245, 158, 11, 0.25);
+        }
+
+        .nav-cta:hover {
+            transform: translateY(-1px);
+            filter: brightness(1.08);
+        }
+
+        /* Main Wrapper */
+        main {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 8rem 1.5rem 4rem;
+            text-align: center;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .pill-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.4rem 1rem;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 50px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 1.75rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pill-badge::after {
+            content: '';
+            position: absolute;
+            top: 0; left: -100%;
+            width: 100%; height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.08), transparent);
+            animation: shimmer 3s infinite;
+        }
+
+        @keyframes shimmer {
+            0% { left: -100%; }
+            20% { left: 100%; }
+            100% { left: 100%; }
+        }
+
+        .pill-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--accent);
+            border-radius: 50%;
+            box-shadow: 0 0 8px var(--accent);
+        }
+
+        h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            letter-spacing: -0.03em;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        h1 span {
+            color: var(--accent);
+            font-style: italic;
+        }
+
+        .hero-desc {
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            color: var(--text-muted);
+            max-width: 650px;
+            margin-bottom: 2.5rem;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 4rem;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: #0D1117;
+            padding: 0.85rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            box-shadow: 0 6px 20px rgba(245, 158, 11, 0.3);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.08);
+        }
+
+        .btn-secondary {
+            background: var(--card-bg);
+            color: var(--text-main);
+            padding: 0.85rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: 1px solid var(--card-border);
+        }
+
+        .btn-secondary:hover {
+            background: var(--card-border);
+            transform: translateY(-2px);
+        }
+
+        /* Animated Border Beam Showcase Dock */
+        .showcase-dock {
+            width: 100%;
+            max-width: 900px;
+            position: relative;
+            border-radius: 20px;
+            padding: 2
+px;
+            background: linear-gradient(135deg, var(--accent), var(--card-border), var(--accent));
+            background-size: 200% 200%;
+            animation: borderBeam 6s linear infinite;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        @keyframes borderBeam {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .dock-inner {
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 1.5rem 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            text-align: left;
+        }
+
+        .dock-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+
+        .dock-label {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .dock-value {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .stars {
+            color: var(--accent);
+            letter-spacing: 2px;
+            font-size: 1.1rem;
+        }
+
+        /* Marquee Ribbon */
+        .marquee-section {
+            width: 100%;
+            overflow: hidden;
+            background: var(--card-bg);
+            border-top: 1px solid var(--card-border);
+            border-bottom: 1px solid var(--card-border);
+            padding: 1rem 0;
+            margin-bottom: 4rem;
+        }
+
+        .marquee-track {
+            display: flex;
+            width: max-content;
+            animation: scroll 25s linear infinite;
+        }
+
+        .marquee-track:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes scroll {
+            to { transform: translateX(-50%); }
+        }
+
+        .marquee-item {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            padding: 0 2rem;
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            white-space: nowrap;
+        }
+
+        .marquee-item span {
+            color: var(--accent);
+        }
+
+        /* Section Containers */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 1.5rem;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 3.5rem;
+        }
+
+        .section-header h2 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 3.5vw, 3rem);
+            margin-bottom: 1rem;
+            letter-spacing: -0.02em;
+            font-weight: 500;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        /* Bento Grid Services */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .bento-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 2.5rem 2rem;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s;
+            transform-style: preserve-3d;
+        }
+
+        .bento-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(800px circle at var(--mx, 50%) var(--my, 50%), rgba(245, 158, 11, 0.06), transparent 40%);
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .bento-card:hover::before {
+            opacity: 1;
+        }
+
+        .bento-card:hover {
+            border-color: rgba(245, 158, 11, 0.4);
+        }
+
+        .bento-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: rgba(245, 158, 11, 0.1);
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            font-size: 1.25rem;
+        }
+
+        .bento-card h3 {
+            font-family: var(--font-display);
+            font-size: 1.35rem;
+            margin-bottom: 0.75rem;
+            font-weight: 500;
+        }
+
+        .bento-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Contact & Map Architecture */
+        .contact-section {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 24px;
+            padding: 3rem 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-info h3 {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        .info-group {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .info-icon {
+            color: var(--accent);
+            font-size: 1.25rem;
+            margin-top: 0.2rem;
+        }
+
+        .info-text h4 {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 0.2rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .info-text p, .info-text a {
+            color: var(--text-main);
+            font-size: 1.1rem;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .info-text a:hover {
+            color: var(--accent);
+        }
+
+        .contact-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .map-wrapper {
+            width: 100%;
+            height: 380px;
+            background: #090D12;
+            border-radius: 16px;
+            border: 1px solid var(--card-border);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+            position: relative;
+        }
+
+        .map-wrapper p {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 3rem 1.5rem 6rem;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--card-border);
+            margin-top: 4rem;
+        }
+
+        @media (min-width: 769px) {
+            footer {
+                padding-bottom: 3rem;
+            }
+        }
+
+        /* Mobile Bottom Bar */
+        .mobile-bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(13, 17, 23, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--card-border);
+            display: flex;
+            padding: 0.75rem 1rem;
+            gap: 0.75rem;
+            z-index: 1000;
+        }
+
+        @media (min-width: 769px) {
+            .mobile-bottom-bar {
+                display: none;
+            }
+        }
+
+        .m-bar-btn {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            padding: 0.7rem;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .m-bar-call {
+            background: var(--card-bg);
+            color: var(--text-main);
+            border: 1px solid var(--card-border);
+        }
+
+        .m-bar-wa {
+            background: #25D366;
+            color: #FFFFFF;
+        }
+
+        .m-bar-map {
+            background: var(--accent);
+            color: #0D1117;
+        }
+
+        /* Scroll Reveal Utility */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Atmospheric Aurora & Grid -->
+    <div class="aurora-bg">
+        <div class="aurora-orb aurora-orb-1"></div>
+        <div class="aurora-orb aurora-orb-2"></div>
+    </div>
+    <div class="grid-overlay"></div>
+
+    <!-- Sticky Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand">
+                <div class="brand-icon">N</div>
+                <span class="brand-name">Salon Nour</span>
+            </a>
+            <a href="https://wa.me/491729598951" class="nav-cta" target="_blank" rel="noopener noreferrer">Termin via WhatsApp</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="pill-badge">
+                <div class="pill-dot"></div>
+                <span>Ihr exklusiver Friseursalon in Berlin-Wedding</span>
+            </div>
+            
+            <h1>Meisterhafte Haarkunst & <span>exklusive Eleganz</span></h1>
+            
+            <p class="hero-desc">
+                Willkommen im Salon Nour. Erleben Sie erstklassiges Friseurhandwerk, individuelle Typberatung und perfekte Schnitte in modernem, entspanntem Ambiente an der Prinzenallee.
+            </p>
+
+            <div class="hero-actions">
+                <a href="https://wa.me/491729598951" class="btn-primary" target="_blank" rel="noopener noreferrer">
+                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                    Per WhatsApp anfragen
+                </a>
+                <a href="#kontakt" class="btn-secondary">
+                    Standort & Infos
+                </a>
+            </div>
+
+            <!-- Showcase Dock with Border Beam -->
+            <div class="showcase-dock reveal">
+                <div class="dock-inner">
+                    <div class="dock-item">
+                        <span class="dock-label">Google Bewertung</span>
+                        <div class="dock-value">
+                            <span id="rating-number">0.0</span>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <div class="dock-item">
+                        <span class="dock-label">Verifizierte Stimmen</span>
+                        <div class="dock-value">
+                            <span id="reviews-number">0</span>+ Zufriedene Kunden
+                        </div>
+                    </div>
+                    <div class="dock-item">
+                        <span class="dock-label">Standort Berlin</span>
+                        <div class="dock-value">
+                            Prinzenallee 29, Wedding
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Infinite Trust Marquee -->
+        <div class="marquee-section">
+            <div class="marquee-track">
+                <div class="marquee-item"><span>★</span> 5.0 Google Rating</div>
+                <div class="marquee-item"><span>•</span> Präzise Haarschnitte</div>
+                <div class="marquee-item"><span>•</span> Edle Colorationen & Balayage</div>
+                <div class="marquee-item"><span>•</span> Individuelle Bart- & Haarpflege</div>
+                <div class="marquee-item"><span>•</span> Berlin Wedding</div>
+                <!-- Duplicate for seamless loop -->
+                <div class="marquee-item"><span>★</span> 5.0 Google Rating</div>
+                <div class="marquee-item"><span>•</span> Präzise Haarschnitte</div>
+                <div class="marquee-item"><span>•</span> Edle Colorationen & Balayage</div>
+                <div class="marquee-item"><span>•</span> Individuelle Bart- & Haarpflege</div>
+                <div class="marquee-item"><span>•</span> Berlin Wedding</div>
+            </div>
+        </div>
+
+        <!-- Services Section -->
+        <section class="container" id="leistungen">
+            <div class="section-header reveal">
+                <h2>Unsere Expertise</h2>
+                <p>Handwerkskunst trifft auf modernen Stil – maßgeschneidert auf Ihre Persönlichkeit.</p>
+            </div>
+
+            <div class="bento-grid">
+                <div class="bento-card reveal">
+                    <div class="bento-icon">✂</div>
+                    <h3>Haarschnitt & Styling</h3>
+                    <p>Ob klassischer Herrenschnitt, präzise Fade Cuts oder stilvolle Damenfrisuren – wir kreieren Looks, die perfekt zu Ihrem Typ passen und im Alltag überzeugen.</p>
+                </div>
+                <div class="bento-card reveal">
+                    <div class="bento-icon">✨</div>
+                    <h3>Coloration & Balayage</h3>
+                    <p>Von sanften Reflexen bis hin zu ausdruckstarken Farbtrends. Wir arbeiten mit hochwertigen Produkten für strahlenden Glanz und gesundes Haar.</p>
+                </div>
+                <div class="bento-card reveal">
+                    <div class="bento-icon">🧔</div>
+                    <h3>Bartpflege & Grooming</h3>
+                    <p>Traditionelle Bartrasur, präzise Konturen und professionelle Bartpflege für ein gepflegtes und maskulines Erscheinungsbild.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Maps Section -->
+        <section class="container" id="kontakt">
+            <div class="section-header reveal">
+                <h2>Besuchen Sie uns</h2>
+                <p>Wir freuen uns darauf, Sie in unserem Salon im Herzen von Berlin begrüßen zu dürfen.</p>
+            </div>
+
+            <div class="contact-section reveal">
+                <div class="contact-info">
+                    <h3>Salon Nour</h3>
+                    
+                    <div class="info-group">
+                        <div class="info-icon">📍</div>
+                        <div class="info-text">
+                            <h4>Adresse</h4>
+                            <p>Prinzenallee 29<br>13359 Berlin, Deutschland</p>
+                        </div>
+                    </div>
+
+                    <div class="info-group">
+                        <div class="info-icon">📞</div>
+                        <div class="info-text">
+                            <h4>Telefon</h4>
+                            <a href="tel:+491729598951">+49 172 9598951</a>
+                        </div>
+                    </div>
+
+                    <div class="info-group">
+                        <div class="info-icon">💬</div>
+                        <div class="info-text">
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/491729598951" target="_blank" rel="noopener noreferrer">Direkt chatten</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-actions">
+                        <a href="tel:+491729598951" class="btn-primary" style="justify-content: center;">
+                            Jetzt anrufen
+                        </a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Salon%20Nour&query_place_id=ChIJZVnAsgBTqEcRpNLAKHOm72s" class="btn-secondary" target="_blank" rel="noopener noreferrer" style="justify-content: center;">
+                            Auf Google Maps öffnen
+                        </a>
+                    </div>
+                </div>
+
+                <div class="map-wrapper">
+                    <p>Möchten Sie Ihren Weg direkt planen oder tagesaktuelle Öffnungszeiten einsehen?</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Salon%20Nour&query_place_id=ChIJZVnAsgBTqEcRpNLAKHOm72s" class="btn-primary" target="_blank" rel="noopener noreferrer">
+                        Aktuelle Öffnungszeiten & Route auf Google Maps
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; Salon Nour Berlin. Alle Rechte vorbehalten.</p>
+        <p style="margin-top: 0.5rem; opacity: 0.7;">Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+    </footer>
+
+    <!-- Mobile Bottom Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+491729598951" class="m-bar-btn m-bar-call">Anrufen</a>
+        <a href="https://wa.me/491729598951" class="m-bar-btn m-bar-wa" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Salon%20Nour&query_place_id=ChIJZVnAsgBTqEcRpNLAKHOm72s" class="m-bar-btn m-bar-map" target="_blank" rel="noopener noreferrer">Route</a>
+    </div>
+
+    <!-- Inline Vanilla Script -->
+    <script>
+        // 3D Tilt & Spotlight effect for Bento cards
+        const cards = document.querySelectorAll('.bento-card');
+        cards.forEach(card => {
+            card.addEventListener('pointermove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mx', `${x}px`);
+                card.style.setProperty('--my', `${y}px`);
+
+                if (window.innerWidth > 768) {
+                    const xc = rect.width / 2;
+                    const yc = rect.height / 2;
+                    const dx = (x - xc) / xc;
+                    const dy = (y - yc) / yc;
+                    card.style.transform = `perspective(1000px) rotateY(${dx * 3}deg) rotateX(${-dy * 3}deg) translateY(-4px)`;
+                }
+            });
+
+            card.addEventListener('pointerleave', () => {
+                card.style.transform = 'perspective(1000px) rotateY(0deg) rotateX(0deg) translateY(0)';
+            });
+        });
+
+        // Intersection Observer for Scroll Reveals
+        const revealElements = document.querySelectorAll('.reveal');
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // Animated Number Ticker for Google Rating & Reviews
+        const ratingEl = document.getElementById('rating-number');
+        const reviewsEl = document.getElementById('reviews-number');
+        let hasAnimated = false;
+
+        const statsDock = document.querySelector('.showcase-dock');
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !hasAnimated) {
+                    hasAnimated = true;
+                    animateValue(ratingEl, 0, 5.0, 1200, 1);
+                    animateValue(reviewsEl, 0, 65, 1200, 0);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        if (statsDock) {
+            statsObserver.observe(statsDock);
+        }
+
+        function animateValue(obj, start, end, duration, decimals) {
+            let startTimestamp = null;
+            const step = (timestamp) => {
+                if (!startTimestamp) startTimestamp = timestamp;
+                const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                const current = progress * (end - start) + start;
+                obj.innerHTML = current.toFixed(decimals);
+                if (progress < 1) {
+                    window.requestAnimationFrame(step);
+                } else {
+                    obj.innerHTML = end.toFixed(decimals);
+                }
+            };
+            window.requestAnimationFrame(step);
+        }
+    </script>
+</body>
+</html>

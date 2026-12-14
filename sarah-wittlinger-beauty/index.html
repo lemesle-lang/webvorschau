@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Sarah Wittlinger - Beauty in Stuttgart-West. Bewertet mit 5★ (44 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="Sarah Wittlinger - Beauty — Beauty salon in Stuttgart-West">
+  <meta property="og:description" content="Sarah Wittlinger - Beauty in Stuttgart-West. Bewertet mit 5★ (44 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23111827%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F8FAFC%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ES%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Sarah Wittlinger - Beauty | Stuttgart-West</title>
+    <style>
+        :root {
+            --bg: #0C1410;
+            --surface: rgba(244, 247, 242, 0.05);
+            --surface-hover: rgba(244, 247, 242, 0.08);
+            --border: rgba(167, 201, 179, 0.16);
+            --border-hover: rgba(127, 209, 174, 0.4);
+            --text-main: #F3F6F1;
+            --text-muted: #A7B8AE;
+            --accent: #7FD1AE;
+            --accent-glow: rgba(127, 209, 174, 0.2);
+            --aurora-1: #2D6A4F;
+            --aurora-2: #7FD1AE;
+            --font-display: "Optima", "Trebuchet MS", sans-serif;
+            --font-body: system-ui, -apple-system, sans-serif;
+            --transition: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--bg);
+            color: var(--text-main);
+            font-family: var(--font-body);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+            padding-bottom: 90px;
+        }
+
+        @media (min-width: 769px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        /* Ambient Aurora Background */
+        .aurora-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+            z-index: -1;
+            pointer-events: none;
+            opacity: 0.4;
+        }
+
+        .aurora-orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            animation: drift 14s infinite alternate ease-in-out;
+        }
+
+        .aurora-orb-1 {
+            top: -10%;
+            left: 20%;
+            width: 50vw;
+            height: 50vw;
+            background: var(--aurora-1);
+        }
+
+        .aurora-orb-2 {
+            bottom: 10%;
+            right: 10%;
+            width: 40vw;
+            height: 40vw;
+            background: var(--aurora-2);
+            animation-delay: -7s;
+        }
+
+        @keyframes drift {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(40px, 30px) scale(1.1); }
+        }
+
+        /* Glass Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 100;
+            background: rgba(12, 20, 16, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--border);
+            padding: 0.9rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--text-main);
+        }
+
+        .nav-logo {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            color: var(--accent);
+        }
+
+        .nav-title {
+            font-family: var(--font-display);
+            font-size: 1.05rem;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+        }
+
+        .nav-cta {
+            background: var(--accent);
+            color: var(--bg);
+            padding: 0.5rem 1.1rem;
+            border-radius: 50px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: transform 0.2s var(--transition), box-shadow 0.2s var(--transition);
+            box-shadow: 0 4px 20px var(--accent-glow);
+        }
+
+        .nav-cta:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 8rem 1.5rem 4rem 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .pill-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            backdrop-filter: blur(8px);
+        }
+
+        .pill-badge span {
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .hero h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 6vw, 4.8rem);
+            font-weight: 400;
+            line-height: 1.15;
+            letter-spacing: -0.01em;
+            margin-bottom: 1.25rem;
+            max-width: 900px;
+        }
+
+        .hero h1 em {
+            font-style: normal;
+            color: var(--accent);
+        }
+
+        .hero p {
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            color: var(--text-muted);
+            max-width: 600px;
+            margin-bottom: 2.5rem;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 3.5rem;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--bg);
+            padding: 0.9rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            transition: transform 0.2s var(--transition), box-shadow 0.2s var(--transition);
+            box-shadow: 0 10px 30px var(--accent-glow);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+        }
+
+        .btn-secondary {
+            background: var(--surface);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 0.9rem 2rem;
+            border-radius: 50px;
+            font-weight: 500;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            backdrop-filter: blur(10px);
+            transition: background 0.2s, border-color 0.2s;
+        }
+
+        .btn-secondary:hover {
+            background: var(--surface-hover);
+            border-color: var(--border-hover);
+        }
+
+        /* Trust Showcase Dock with Border Beam */
+        .trust-dock {
+            position: relative;
+            width: 100%;
+            max-width: 850px;
+            border-radius: 24px;
+            padding: 1.5rem;
+            background: rgba(12, 20, 16, 0.85);
+            backdrop-filter: blur(20px);
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            text-align: left;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        }
+
+        /* Animated Border Beam */
+        .trust-dock::before {
+            content: '';
+            position: absolute;
+            inset: -1.5px;
+            border-radius: 25px;
+            background: conic-gradient(from 0deg at 50% 50%, transparent 60%, var(--accent) 90%, transparent 100%);
+            z-index: -1;
+            animation: beamSpin 6s linear infinite;
+        }
+
+        @keyframes beamSpin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .trust-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+            padding: 0.5rem 1rem;
+            border-left: 1px solid var(--border);
+        }
+
+        .trust-item:first-child {
+            border-left: none;
+        }
+
+        .trust-value {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .trust-value svg {
+            width: 20px;
+            height: 20px;
+            fill: #f59e0b;
+        }
+
+        .trust-label {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* Infinite Marquee */
+        .marquee-section {
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            background: rgba(244, 247, 242, 0.02);
+            padding: 1.25rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+        }
+
+        .marquee-track {
+            display: inline-flex;
+            gap: 3rem;
+            animation: marquee 25s linear infinite;
+        }
+
+        .marquee-track:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .marquee-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .marquee-dot {
+            width: 6px;
+            height: 6px;
+            background: var(--accent);
+            border-radius: 50%;
+        }
+
+        /* Section Layouts */
+        .section {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 6rem 1.5rem;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 400;
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            max-width: 550px;
+            margin: 0 auto;
+            font-size: 1.05rem;
+        }
+
+        /* Bento / Services Grid with Tilt & Spotlight */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .bento-card {
+            position: relative;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 2.5rem 2rem;
+            overflow: hidden;
+            transition: border-color 0.3s, transform 0.3s var(--transition);
+            backdrop-filter: blur(10px);
+            transform-style: preserve-3d;
+            will-change: transform;
+        }
+
+        .bento-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(800px circle at var(--mx, 50%) var(--my, 50%), rgba(127, 209, 174, 0.08), transparent 40%);
+            opacity: 0;
+            transition: opacity 0.3s;
+            pointer-events: none;
+        }
+
+        .bento-card:hover::before {
+            opacity: 1;
+        }
+
+        .bento-card:hover {
+            border-color: var(--border-hover);
+        }
+
+        .bento-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: rgba(127, 209, 174, 0.1);
+            border: 1px solid rgba(127, 209, 174, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+        }
+
+        .bento-card h3 {
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            font-weight: 500;
+            margin-bottom: 0.75rem;
+        }
+
+        .bento-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        /* Reputation Strip */
+        .reputation-strip {
+            background: rgba(244, 247, 242, 0.03);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            padding: 4rem 1.5rem;
+            text-align: center;
+        }
+
+        .reputation-box {
+            max-width: 700px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .stars {
+            display: flex;
+            gap: 0.3rem;
+        }
+
+        .stars svg {
+            width: 24px;
+            height: 24px;
+            fill: #f59e0b;
+        }
+
+        .reputation-box blockquote {
+            font-family: var(--font-display);
+            font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+            font-style: italic;
+            line-height: 1.4;
+            color: var(--text-main);
+        }
+
+        /* Contact & Location Section */
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            align-items: stretch;
+        }
+
+        .contact-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 3rem 2.5rem;
+            backdrop-filter: blur(12px);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .contact-info-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .contact-info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .contact-info-item svg {
+            width: 22px;
+            height: 22px;
+            color: var(--accent);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .contact-info-item strong {
+            color: var(--text-main);
+            display: block;
+            margin-bottom: 0.1rem;
+        }
+
+        .map-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 2.5rem;
+            backdrop-filter: blur(12px);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            text-align: center;
+            gap: 2rem;
+        }
+
+        .map-badge-group {
+            display: inline-flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 3rem 1.5rem;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(12, 20, 16, 0.95);
+            backdrop-filter: blur(16px);
+            border-top: 1px solid var(--border);
+            padding: 0.75rem 1rem;
+            display: flex;
+            gap: 0.75rem;
+            z-index: 1000;
+        }
+
+        @media (min-width: 769px) {
+            .mobile-bottom-bar {
+                display: none;
+            }
+        }
+
+        .mobile-bar-btn {
+            flex: 1;
+            padding: 0.75rem;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-align: center;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+        }
+
+        .mobile-bar-btn.call {
+            background: var(--surface);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+        }
+
+        .mobile-bar-btn.whatsapp {
+            background: #25d366;
+            color: #fff;
+        }
+
+        .mobile-bar-btn.route {
+            background: var(--accent);
+            color: var(--bg);
+        }
+
+        /* Scroll Reveal Utility */
+        .reveal {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.8s var(--transition), transform 0.8s var(--transition);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Ambient Aurora Mesh -->
+    <div class="aurora-container">
+        <div class="aurora-orb aurora-orb-1"></div>
+        <div class="aurora-orb aurora-orb-2"></div>
+    </div>
+
+    <!-- Floating Glass Navbar -->
+    <header class="navbar">
+        <a href="#" class="nav-brand">
+            <div class="nav-logo">SW</div>
+            <span class="nav-title">Sarah Wittlinger</span>
+        </a>
+        <a href="https://wa.me/4917664933640" target="_blank" rel="noopener noreferrer" class="nav-cta">Termin anfragen</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="pill-badge">
+            <span>UNIQUE by Basler Beauty</span> • Stuttgart-West
+        </div>
+        
+        <h1>Ästhetische Schönheit & <em>exklusive Pflege</em> in Stuttgart-West</h1>
+        <p>Erleben Sie maßgeschneiderte Beauty-Treatments in privater, luxuriöser Atmosphäre im Herzen von Stuttgart.</p>
+        
+        <div class="hero-actions">
+            <a href="tel:+4917664933640" class="btn-primary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                Jetzt anrufen
+            </a>
+            <a href="https://wa.me/4917664933640" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                Per WhatsApp anfragen
+            </a>
+        </div>
+
+        <!-- Trust Showcase Dock -->
+        <div class="trust-dock">
+            <div class="trust-item">
+                <div class="trust-value">
+                    <span id="rating-number">0.0</span>
+                    <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+                <span class="trust-label">Google Bewertung</span>
+            </div>
+            <div class="trust-item">
+                <div class="trust-value">
+                    <span id="reviews-number">0</span>+
+                </div>
+                <span class="trust-label">Verifizierte Kundenstimmen</span>
+            </div>
+            <div class="trust-item">
+                <div class="trust-value" style="font-size: 1.25rem; align-self: center; margin-top: 2px;">Stuttgart-West</div>
+                <span class="trust-label">Exklusiver Standort</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Infinite Marquee Ribbon -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-item"><div class="marquee-dot"></div>Premium Beauty Salon Stuttgart-West</div>
+            <div class="marquee-item"><div class="marquee-dot"></div>5.0 Sterne Google Rating</div>
+            <div class="marquee-item"><div class="marquee-dot"></div>Individuelle Hautpflege & Ästhetik</div>
+            <div class="marquee-item"><div class="marquee-dot"></div>UNIQUE by Basler Beauty</div>
+            <!-- Duplicated for seamless loop -->
+            <div class="marquee-item"><div class="marquee-dot"></div>Premium Beauty Salon Stuttgart-West</div>
+            <div class="marquee-item"><div class="marquee-dot"></div>5.0 Sterne Google Rating</div>
+            <div class="marquee-item"><div class="marquee-dot"></div>Individuelle Hautpflege & Ästhetik</div>
+            <div class="marquee-item"><div class="marquee-dot"></div>UNIQUE by Basler Beauty</div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section class="section">
+        <div class="section-header reveal">
+            <h2>Exklusive Behandlungen</h2>
+            <p>Präzision, hochwertige Wirkstoffe und modernste Methoden für Ihre natürliche Ausstrahlung.</p>
+        </div>
+
+        <div class="bento-grid">
+            <div class="bento-card reveal">
+                <div class="bento-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                </div>
+                <h3>Facial Treatments</h3>
+                <p>Maßgeschneiderte Gesichtsbehandlungen, abgestimmt auf Ihren individuellen Hauttyp für einen strahlenden, reinen Teint.</p>
+            </div>
+
+            <div class="bento-card reveal">
+                <div class="bento-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+                </div>
+                <h3>Hautbildanalyse</h3>
+                <p>Fundierte Beratung und professionelle Analyse als Basis für nachhaltige Pflegeerfolge und Regeneration.</p>
+            </div>
+
+            <div class="bento-card reveal">
+                <div class="bento-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </div>
+                <h3>Ästhetische Pflege</h3>
+                <p>Fein abgestimmte Behandlungen für Augenbrauen, Wimpern und dauerhafte Wohlfühlmomente im Alltag.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reputation Strip -->
+    <section class="reputation-strip reveal">
+        <div class="reputation-box">
+            <div class="stars">
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <blockquote>„Absolute Perfektion und professionelle Expertise. Man fühlt sich sofort wohl und bestens aufgehoben.“</blockquote>
+            <span style="font-size: 0.9rem; color: var(--text-muted);">- Ausgezeichnet mit 5.0 von 5 Sternen bei Google</span>
+        </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section class="section">
+        <div class="section-header reveal">
+            <h2>Besuchen Sie uns</h2>
+            <p>Wir freuen uns darauf, Sie in unserem Studio in Stuttgart-West willkommen zu heißen.</p>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-card reveal">
+                <div>
+                    <h3 style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 0.5rem;">Sarah Wittlinger - Beauty</h3>
+                    <p style="color: var(--text-muted); font-size: 0.95rem;">Exklusive Kosmetik & Behandlungen</p>
+                    
+                    <ul class="contact-info-list">
+                        <li class="contact-info-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <div>
+                                <strong>Standort</strong>
+                                im Hause UNIQUE by Basler Beauty<br>
+                                Wernlinstraße 2<br>
+                                70193 Stuttgart-West
+                            </div>
+                        </li>
+                        <li class="contact-info-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            <div>
+                                <strong>Telefon & WhatsApp</strong>
+                                +49 176 64933640
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div style="display: flex; gap: 1rem; flex-direction: column;">
+                    <a href="tel:+4917664933640" class="btn-primary" style="justify-content: center;">Direkt anrufen</a>
+                    <a href="https://wa.me/4917664933640" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="justify-content: center;">Per WhatsApp schreiben</a>
+                </div>
+            </div>
+
+            <div class="map-card reveal">
+                <div class="map-badge-group">
+                    <div class="bento-icon" style="margin-bottom: 0.5rem;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <h3 style="font-family: var(--font-display); font-size: 1.4rem;">Öffnungszeiten & Route</h3>
+                    <p style="color: var(--text-muted); font-size: 0.95rem; max-width: 320px;">
+                        Aktuelle Öffnungszeiten sowie direkte Anfahrtshinweise finden Sie bequem direkt über Google Maps.
+                    </p>
+                </div>
+
+                <a href="https://www.google.com/maps/search/?api=1&query=Sarah%20Wittlinger%20-%20Beauty&query_place_id=ChIJq2UYLenTmUcRuoIXHB9AZuw" target="_blank" rel="noopener noreferrer" class="btn-primary" style="justify-content: center; width: 100%;">
+                    Aktuelle Öffnungszeiten & Route auf Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+4917664933640" class="mobile-bar-btn call">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Anrufen
+        </a>
+        <a href="https://wa.me/4917664933640" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn whatsapp">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            WhatsApp
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Sarah%20Wittlinger%20-%20Beauty&query_place_id=ChIJq2UYLenTmUcRuoIXHB9AZuw" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn route">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Route
+        </a>
+    </div>
+
+    <!-- Inline Script for Interactions & Animations -->
+    <script>
+        // 3D Tilt & Spotlight on Bento Cards
+        const cards = document.querySelectorAll('.bento-card');
+        
+        cards.forEach(card => {
+            card.addEventListener('pointermove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                card.style.setProperty('--mx', `${x}px`);
+                card.style.setProperty('--my', `${y}px`);
+
+                if (window.innerWidth > 768) {
+                    const centerX = rect.width / 2;
+                    const centerY = rect.height / 2;
+                    const rotateX = ((y - centerY) / centerY) * -4;
+                    const rotateY = ((x - centerX) / centerX) * 4;
+                    
+                    card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-4px)`;
+                }
+            });
+
+            card.addEventListener('pointerleave', () => {
+                card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0)';
+            });
+        });
+
+        // Scroll Reveal Observer
+        const revealElements = document.querySelectorAll('.reveal');
+        
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.15
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // Animated Number Tickers for Google Rating & Reviews
+        const ratingEl = document.getElementById('rating-number');
+        const reviewsEl = document.getElementById('reviews-number');
+        let animated = false;
+
+        const runTicker = () => {
+            if (animated) return;
+            animated = true;
+
+            // Rating Ticker (0.0 -> 5.0)
+            let startRating = 0.0;
+            const targetRating = 5.0;
+            const duration = 1200;
+            let startTime = null;
+
+            const stepRating = (timestamp) => {
+                if (!startTime) startTime = timestamp;
+                const progress = Math.min((timestamp - startTime) / duration, 1);
+                const current = progress * targetRating;
+                ratingEl.textContent = current.toFixed(1);
+                if (progress < 1) {
+                    requestAnimationFrame(stepRating);
+                }
+            };
+            requestAnimationFrame(stepRating);
+
+            // Reviews Ticker (0 -> 44)
+            let startReviews = 0;
+            const targetReviews = 44;
+            let startTimeReviews = null;
+
+            const stepReviews = (timestamp) => {
+                if (!startTimeReviews) startTimeReviews = timestamp;
+                const progress = Math.min((timestamp - startTimeReviews) / duration, 1);
+                const current = Math.floor(progress * targetReviews);
+                reviewsEl.textContent = current;
+                if (progress < 1) {
+                    requestAnimationFrame(stepReviews);
+                } else {
+                    reviewsEl.textContent = targetReviews;
+                }
+            };
+            requestAnimationFrame(stepReviews);
+        };
+
+        const dockElement = document.querySelector('.trust-dock');
+        const tickerObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    runTicker();
+                    tickerObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        if (dockElement) {
+            tickerObserver.observe(dockElement);
+        }
+    </script>
+</body>
+</html>

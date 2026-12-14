@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Mint Nails - Kosmetik and More — Nail salon in Berlin">
+  <meta property="og:description" content="Mint Nails - Kosmetik and More in Berlin. Bewertet mit 5★ (55 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23111827%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F8FAFC%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mint Nails - Kosmetik and More | Nagelstudio Berlin</title>
+  <meta name="description" content="Exklusives Nagelstudio & Kosmetik in Berlin-Pankow. Erstklassige Behandlungen, 5-Sterne-Qualität und individuelle Pflege. Vereinbaren Sie Ihren Termin.">
+  
+  <style>
+    /* Design-System: Espresso Noir & Rose Gold */
+    :root {
+      --bg-primary: #141010;
+      --bg-surface: rgba(255, 248, 246, 0.04);
+      --bg-surface-hover: rgba(255, 248, 246, 0.07);
+      --border-color: rgba(255, 248, 246, 0.1);
+      --border-hover: rgba(226, 163, 168, 0.3);
+      --text-main: #FAF4F2;
+      --text-muted: #BFAEA9;
+      --accent: #E2A3A8;
+      --accent-glow: rgba(226, 163, 168, 0.15);
+      --aurora-1: #6B323A;
+      --aurora-2: #E2A3A8;
+      --font-serif: "Baskerville", Georgia, serif;
+      --font-sans: "Avenir Next", "Helvetica Neue", system-ui, -apple-system, sans-serif;
+      --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    /* Atmospheric Depth: Aurora & Grid */
+    .aurora-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: -1;
+      overflow: hidden;
+      opacity: 0.6;
+    }
+
+    .aurora-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      mix-blend-mode: screen;
+      animation: drift 14s infinite alternate ease-in-out;
+    }
+
+    .orb-1 {
+      top: -10%;
+      left: -10%;
+      width: 50vw;
+      height: 50vw;
+      background: var(--aurora-1);
+    }
+
+    .orb-2 {
+      bottom: -10%;
+      right: -10%;
+      width: 60vw;
+      height: 60vw;
+      background: var(--aurora-2);
+      animation-delay: -7s;
+      opacity: 0.3;
+    }
+
+    @keyframes drift {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(40px, 30px) scale(1.1); }
+    }
+
+    .grid-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: 
+        linear-gradient(to right, rgba(255,248,246,0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,248,246,0.02) 1px, transparent 1px);
+      background-size: 60px 60px;
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    /* Floating Glass Navbar */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 5vw;
+      background: rgba(20, 16, 16, 0.75);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-color);
+      transition: var(--transition-smooth);
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+
+    .nav-logo-icon {
+      width: 32px;
+      height: 32px;
+      border: 1px solid var(--accent);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      font-family: var(--font-serif);
+      font-size: 0.9rem;
+    }
+
+    .nav-title {
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      letter-spacing: 0.05em;
+    }
+
+    .pill-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.6rem 1.25rem;
+      background: var(--text-main);
+      color: var(--bg-primary);
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition-smooth);
+      position: relative;
+      overflow: hidden;
+      border: none;
+      cursor: pointer;
+    }
+
+    .pill-cta::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+      animation: shimmer 3s infinite;
+    }
+
+    @keyframes shimmer {
+      0% { left: -100%; }
+      20% { left: 100%; }
+      100% { left: 100%; }
+    }
+
+    .pill-cta:hover {
+      background: var(--accent);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(226, 163, 168, 0.25);
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 8rem 5vw 4rem 5vw;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      max-width: 1400px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    @media (max-width: 968px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        text-align: center;
+      }
+      .hero-left {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+
+    .badge-sub {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.9rem;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 50px;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.5rem;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.5rem, 5vw, 4.5rem);
+      line-height: 1.1;
+      font-weight: 400;
+      margin-bottom: 1.5rem;
+      letter-spacing: -0.01em;
+    }
+
+    h1 span {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .hero-desc {
+      color: var(--text-muted);
+      font-size: clamp(1rem, 1.5vw, 1.15rem);
+      max-width: 500px;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 968px) {
+      .hero-actions {
+        justify-content: center;
+      }
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.6rem 1.25rem;
+      background: transparent;
+      color: var(--text-main);
+      border: 1px solid var(--border-color);
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: var(--transition-smooth);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      background: var(--bg-surface-hover);
+      transform: translateY(-2px);
+    }
+
+    /* Animated Border-Beam Card */
+    .beam-card-wrapper {
+      position: relative;
+      border-radius: 24px;
+      padding: 2px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    }
+
+    .beam-card-wrapper::before {
+      content: '';
+      position: absolute;
+      inset: -100%;
+      background: conic-gradient(from 0deg at 50% 50%, transparent 0deg, var(--accent) 60deg, transparent 120deg);
+      animation: spin 6s linear infinite;
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .beam-card-inner {
+      background: #191313;
+      border-radius: 22px;
+      padding: 2.5rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .rating-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 2rem;
+    }
+
+    .stars {
+      color: #E5A942;
+      letter-spacing: 2px;
+      font-size: 1.2rem;
+    }
+
+    .google-badge {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      background: rgba(255,255,255,0.05);
+      padding: 0.25rem 0.6rem;
+      border-radius: 4px;
+    }
+
+    .stats-display {
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .stat-number {
+      font-family: var(--font-serif);
+      font-size: 3.5rem;
+      line-height: 1;
+      color: var(--text-main);
+    }
+
+    .stat-label {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .location-info {
+      border-top: 1px solid var(--border-color);
+      padding-top: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .location-address {
+      font-size: 0.95rem;
+      color: var(--text-main);
+    }
+
+    .location-city {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Infinite Marquee */
+    .marquee-container {
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+      padding: 1rem 0;
+      background: rgba(0,0,0,0.2);
+      overflow: hidden;
+      white-space: nowrap;
+      position: relative;
+    }
+
+    .marquee-container::before,
+    .marquee-container::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      width: 100px;
+      height: 100%;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .marquee-container::before {
+      left: 0;
+      background: linear-gradient(to right, var(--bg-primary), transparent);
+    }
+
+    .marquee-container::after {
+      right: 0;
+      background: linear-gradient(to left, var(--bg-primary), transparent);
+    }
+
+    .marquee-track {
+      display: inline-flex;
+      gap: 3rem;
+      animation: marquee 25s linear infinite;
+    }
+
+    .marquee-container:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .marquee-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .marquee-item span {
+      color: var(--accent);
+    }
+
+    /* Section Commons */
+    section {
+      padding: 7rem 5vw;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      margin-bottom: 4rem;
+    }
+
+    .section-tag {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--accent);
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+
+    /* Editorial Showcase (01, 02, 03, 04) */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .service-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: 2.5rem 2rem;
+      position: relative;
+      overflow: hidden;
+      transition: var(--transition-smooth);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 320px;
+    }
+
+    .service-card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-5px);
+      background: var(--bg-surface-hover);
+    }
+
+    .service-number {
+      font-family: var(--font-serif);
+      font-size: 3.5rem;
+      color: rgba(255, 248, 246, 0.06);
+      line-height: 1;
+      margin-bottom: 1.5rem;
+      font-weight: 700;
+    }
+
+    .service-content h3 {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      margin-bottom: 0.75rem;
+      font-weight: 400;
+    }
+
+    .service-content p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .service-footer {
+      margin-top: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.85rem;
+      color: var(--accent);
+    }
+
+    /* Split Card & Accordion FAQ */
+    .split-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    @media (max-width: 968px) {
+      .split-section {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+    }
+
+    .split-content h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 3vw, 2.75rem);
+      margin-bottom: 1.5rem;
+      font-weight: 400;
+    }
+
+    .split-content p {
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+    }
+
+    .feature-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .feature-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: rgba(226, 163, 168, 0.1);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.8rem;
+    }
+
+    .feature-text h4 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+    }
+
+    .feature-text p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    /* Accordion */
+    .faq-accordion {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    details {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: var(--transition-smooth);
+    }
+
+    details[open] {
+      border-color: var(--border-hover);
+      background: var(--bg-surface-hover);
+    }
+
+    summary {
+      padding: 1.25rem 1.5rem;
+      font-size: 1rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: '+';
+      font-size: 1.25rem;
+      color: var(--accent);
+      transition: transform 0.3s ease;
+    }
+
+    details[open] summary::after {
+      transform: rotate(45deg);
+    }
+
+    .faq-body {
+      padding: 0 1.5rem 1.25rem 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* High-contrast Conversion Card */
+    .conversion-banner {
+      background: linear-gradient(135deg, #1f1617 0%, #141010 100%);
+      border: 1px solid var(--border-hover);
+      border-radius: 30px;
+      padding: 5rem 3rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+    }
+
+    .conversion-banner::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, var(--accent-glow) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .conversion-content {
+      position: relative;
+      z-index: 1;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .conversion-content h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      margin-bottom: 1.25rem;
+      font-weight: 400;
+    }
+
+    .conversion-content p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .conversion-buttons {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-color);
+      padding: 4rem 5vw 6rem 5vw;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      background: rgba(0,0,0,0.3);
+    }
+
+    .footer-content {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .footer-brand {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      color: var(--text-main);
+    }
+
+    /* Mobile Bottom Action Bar */
+    .mobile-bottom-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(20, 16, 16, 0.95);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border-color);
+      padding: 0.75rem 1rem;
+      z-index: 1000;
+      gap: 0.75rem;
+    }
+
+    @media (max-width: 768px) {
+      .mobile-bottom-bar {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+      }
+      body {
+        padding-bottom: 80px;
+      }
+    }
+
+    .mobile-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.2rem;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 0.5rem;
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.7rem;
+      font-weight: 500;
+    }
+
+    .mobile-btn svg {
+      width: 18px;
+      height: 18px;
+      stroke: var(--accent);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    /* Scroll Reveal Initial States */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Atmospheric Background -->
+  <div class="aurora-bg">
+    <div class="aurora-orb orb-1"></div>
+    <div class="aurora-orb orb-2"></div>
+  </div>
+  <div class="grid-overlay"></div>
+
+  <!-- Floating Glass Navbar -->
+  <header class="navbar">
+    <a href="#" class="nav-brand">
+      <div class="nav-logo-icon">M</div>
+      <span class="nav-title">Mint Nails</span>
+    </a>
+    <a href="https://wa.me/4917655415974" target="_blank" rel="noopener noreferrer" class="pill-cta">
+      <span>Termin per WhatsApp</span>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-left">
+        <div class="badge-sub">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          Nail Salon & Kosmetik in Berlin
+        </div>
+        <h1>Makellose Ästhetik & <span>perfekte Pflege</span></h1>
+        <p class="hero-desc">Willkommen bei Mint Nails - Kosmetik and More in Berlin. Erleben Sie professionelle Nagelpflege, Gesichtsbehandlungen und erstklassigen Service in einer entspannten, edlen Atmosphäre.</p>
+        <div class="hero-actions">
+          <a href="https://wa.me/4917655415974" target="_blank" rel="noopener noreferrer" class="pill-cta">Direkt anfragen</a>
+          <a href="tel:+4917655415974" class="btn-outline">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            +49 176 55415974
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="beam-card-wrapper">
+          <div class="beam-card-inner">
+            <div class="rating-header">
+              <div class="stars">★★★★★</div>
+              <span class="google-badge">Google Bewertung</span>
+            </div>
+            <div class="stats-display">
+              <span class="stat-number" id="rating-number">5.0</span>
+              <span class="stat-label">aus <strong id="reviews-number" style="color:var(--text-main);">55</strong> Bewertungen</span>
+            </div>
+            <div class="location-info">
+              <div class="location-address">Hermann-Hesse-Straße 11</div>
+              <div class="location-city">13156 Berlin, Deutschland</div>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Mint%20Nails%20-%20Kosmetik%20and%20More&query_place_id=ChIJv9OhJOtTqEcRgwMDzXmnc6g" target="_blank" rel="noopener noreferrer" class="btn-outline" style="width: 100%; justify-content: center;">
+              Route planen & Google Maps öffnen
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Infinite Marquee -->
+  <div class="marquee-container">
+    <div class="marquee-track">
+      <div class="marquee-item"><span>✦</span> Nageldesign & Modellage</div>
+      <div class="marquee-item"><span>✦</span> Professionelle Maniküre</div>
+      <div class="marquee-item"><span>✦</span> Pediküre & Fußpflege</div>
+      <div class="marquee-item"><span>✦</span> Kosmetik & More</div>
+      <div class="marquee-item"><span>✦</span> 5 Sterne in Berlin</div>
+      <div class="marquee-item"><span>✦</span> Nageldesign & Modellage</div>
+      <div class="marquee-item"><span>✦</span> Professionelle Maniküre</div>
+      <div class="marquee-item"><span>✦</span> Pediküre & Fußpflege</div>
+      <div class="marquee-item"><span>✦</span> Kosmetik & More</div>
+      <div class="marquee-item"><span>✦</span> 5 Sterne in Berlin</div>
+    </div>
+  </div>
+
+  <!-- Editorial Showcase -->
+  <section class="reveal">
+    <div class="section-header">
+      <span class="section-tag">Unsere Leistungen</span>
+      <h2 class="section-title">Präzision in Perfektion</h2>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div>
+          <div class="service-number">01</div>
+          <div class="service-content">
+            <h3>Maniküre & Pflege</h3>
+            <p>Sanfte Pflege für Ihre Hände, präzises Kürzen, Feilen und Nagelbettpflege für einen natürlichen, gepflegten Look.</p>
+          </div>
+        </div>
+        <div class="service-footer">
+          <span>Individuelle Beratung</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div>
+          <div class="service-number">02</div>
+          <div class="service-content">
+            <h3>Nageldesign & Modellage</h3>
+            <p>Langanhaltende Ergebnisse mit Gel, Acryl oder Schellack – kreativ, makellos und genau nach Ihren Wünschen.</p>
+          </div>
+        </div>
+        <div class="service-footer">
+          <span>Hochwertige Materialien</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div>
+          <div class="service-number">03</div>
+          <div class="service-content">
+            <h3>Pediküre</h3>
+            <p>Wohltuende Fußpflege für geschmeidige Haut und perfekt gestaltete Zehennägel. Gesundheit trifft auf Ästhetik.</p>
+          </div>
+        </div>
+        <div class="service-footer">
+          <span>Entspannende Atmosphäre</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div>
+          <div class="service-number">04</div>
+          <div class="service-content">
+            <h3>Kosmetik & More</h3>
+            <p>Ergänzende kosmetische Anwendungen für eine strahlende Ausstrahlung und ein rundum gepflegtes Wohlbefinden.</p>
+          </div>
+        </div>
+        <div class="service-footer">
+          <span>Ganzheitliche Pflege</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Split Section & FAQ -->
+  <section class="reveal">
+    <div class="split-section">
+      <div class="split-content">
+        <span class="section-tag">Warum Berlin uns vertraut</span>
+        <h2>Exzellenz, die man sieht und spürt</h2>
+        <p>Bei Mint Nails - Kosmetik and More steht Ihre Zufriedenheit an erster Stelle. Wir legen größten Wert auf höchste Hygienestandards, erstklassige Produkte und eine persönliche, entspannte Atmosphäre.</p>
+        
+        <div class="feature-list">
+          <div class="feature-item">
+            <div class="feature-icon">✓</div>
+            <div class="feature-text">
+              <h4>Hygienestandards auf höchstem Niveau</h4>
+              <p>Sterilisierte Werkzeuge und saubere Arbeitsbereiche sind für uns selbstverständlich.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">✓</div>
+            <div class="feature-text">
+              <h4>Individuelle Beratung</h4>
+              <p>Wir nehmen uns Zeit für Ihre Wünsche und finden den perfekten Stil für Sie.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">✓</div>
+            <div class="feature-text">
+              <h4>Durchgehend 5-Sterne-Bewertungen</h4>
+              <p>Zufriedene Kundinnen und Kunden schätzen unsere Detailgenauigkeit und Herzlichkeit.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-accordion">
+        <span class="section-tag" style="margin-bottom: 0;">Häufige Fragen</span>
+        
+        <details>
+          <summary>Wie vereinbare ich am besten einen Termin?</summary>
+          <div class="faq-body">
+            Sie können uns ganz unkompliziert per Telefon unter +49 176 55415974 oder direkt über WhatsApp kontaktieren, um Ihren Wunschtermin abzustimmen.
+          </div>
+        </details>
+
+        <details>
+          <summary>Wo befindet sich das Studio genau?</summary>
+          <div class="faq-body">
+            Sie finden uns in der Hermann-Hesse-Straße 11, 13156 Berlin. Über den Google-Maps-Link auf unserer Website können Sie sich direkt die Route anzeigen lassen.
+          </div>
+        </details>
+
+        <details>
+          <summary>Welche Zahlungsmöglichkeiten gibt es?</summary>
+          <div class="faq-body">
+            Gerne informieren wir Sie bei der Terminbuchung über die vor Ort verfügbaren Zahlungsmodalitäten.
+          </div>
+        </details>
+
+        <details>
+          <summary>Gibt es Parkmöglichkeiten vor Ort?</summary>
+          <div class="faq-body">
+            In der Umgebung der Hermann-Hesse-Straße in Berlin-Pankow gibt es in der Regel Parkmöglichkeiten für Ihren Besuch bei uns.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- High-contrast Conversion Card -->
+  <section class="reveal">
+    <div class="conversion-banner">
+      <div class="conversion-content">
+        <span class="section-tag">Bereit für neue Lieblingsnägel?</span>
+        <h2>Besuchen Sie uns in Berlin</h2>
+        <p>Gönnen Sie sich eine Auszeit und erstklassige Pflege bei Mint Nails - Kosmetik and More. Kontaktieren Sie uns jetzt für Ihren persönlichen Termin.</p>
+        <div class="conversion-buttons">
+          <a href="https://wa.me/4917655415974" target="_blank" rel="noopener noreferrer" class="pill-cta">Per WhatsApp anfragen</a>
+          <a href="tel:+4917655415974" class="btn-outline">Jetzt anrufen</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">Mint Nails - Kosmetik and More</div>
+      <div>Hermann-Hesse-Straße 11, 13156 Berlin, Deutschland | Tel: +49 176 55415974</div>
+      <div style="font-size: 0.8rem; opacity: 0.7; margin-top: 1rem;">
+        Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Action Bar -->
+  <div class="mobile-bottom-bar">
+    <a href="tel:+4917655415974" class="mobile-btn">
+      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Anrufen
+    </a>
+    <a href="https://wa.me/4917655415974" target="_blank" rel="noopener noreferrer" class="mobile-btn">
+      <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      WhatsApp
+    </a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Mint%20Nails%20-%20Kosmetik%20and%20More&query_place_id=ChIJv9OhJOtTqEcRgwMDzXmnc6g" target="_blank" rel="noopener noreferrer" class="mobile-btn">
+      <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Route
+    </a>
+  </div>
+
+  <!-- Tiny Inline Script: Intersection Observer & Number Ticker -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      // Staggered Scroll Reveal
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -50px 0px"
+      };
+
+      const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll(".reveal").forEach(el => {
+        observer.observe(el);
+      });
+
+      // Animated Number Ticker for Rating & Reviews
+      const ratingEl = document.getElementById("rating-number");
+      const reviewsEl = document.getElementById("reviews-number");
+      let counted = false;
+
+      const statsSection = document.querySelector(".beam-card-wrapper");
+      if (statsSection) {
+        const statsObserver = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting && !counted) {
+              counted = true;
+              
+              // Animate Rating 0.0 -> 5.0
+              let startRating = 0.0;
+              const targetRating = 5.0;
+              const durationRating = 1200;
+              let startTimeRating = null;
+
+              function stepRating(timestamp) {
+                if (!startTimeRating) startTimeRating = timestamp;
+                let progress = timestamp - startTimeRating;
+                let current = Math.min(targetRating, (progress / durationRating) * targetRating);
+                ratingEl.textContent = current.toFixed(1);
+                if (progress < durationRating) {
+                  requestAnimationFrame(stepRating);
+                } else {
+                  ratingEl.textContent = "5.0";
+                }
+              }
+              requestAnimationFrame(stepRating);
+
+              // Animate Reviews 0 -> 55
+              let startReviews = 0;
+              const targetReviews = 55;
+              const durationReviews = 1200;
+              let startTimeReviews = null;
+
+              function stepReviews(timestamp) {
+                if (!startTimeReviews) startTimeReviews = timestamp;
+                let progress = timestamp - startTimeReviews;
+                let current = Math.floor(Math.min(targetReviews, (progress / durationReviews) * targetReviews));
+                reviewsEl.textContent = current;
+                if (progress < durationReviews) {
+                  requestAnimationFrame(stepReviews);
+                } else {
+                  reviewsEl.textContent = "55";
+                }
+              }
+              requestAnimationFrame(stepReviews);
+            }
+          });
+        }, { threshold: 0.5 });
+
+        statsObserver.observe(statsSection);
+      }
+    });
+  </script>
+</body>
+</html>
