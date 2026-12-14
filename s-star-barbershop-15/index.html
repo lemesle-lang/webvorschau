@@ -1,36 +1,32 @@
 <!DOCTYPE html>
-<html lang="de" class="no-js">
+<html lang="de">
 <head>
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="S Star Barbershop in Berlin. Bewertet mit 5★ (115 Google-Bewertungen). Direkt anrufen oder Route starten.">
   <meta property="og:title" content="S Star Barbershop — Friseursalon in Berlin">
   <meta property="og:description" content="S Star Barbershop in Berlin. Bewertet mit 5★ (115 Google-Bewertungen). Direkt anrufen oder Route starten.">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ES%3C%2Ftext%3E%3C%2Fsvg%3E">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>S Star Barbershop — Friseursalon in Berlin</title>
-    <meta name="description" content="Professionelle Haarschnitte, präzise Bartpflege und zeitlose Styling-Konzepte direkt in Berlin. Besuchen Sie den S Star Barbershop.">
+    <title>S Star Barbershop — Friseursalon & Herrenschnitt in Berlin</title>
     <link rel="stylesheet" href="../fonts/fonts.css">
     <style>
         :root {
-            --bg-dark: #111815;
-            --surface-dark: #1A2420;
+            --bg-dark: #101714;
+            --surface-dark: #19231F;
+            --text-dark: #F5F2EB;
             --bg-light: #F6F3EC;
-            --surface-light: #FFFFFF;
-            --ink-dark: #161E1A;
-            --ink-light: #F4F1EA;
-            --muted-dark: #A1AEA7;
-            --muted-light: #535E58;
-            --accent: #9E4B2E;
-            --accent-glow: rgba(158, 75, 46, 0.12);
-            --border-dark: rgba(244, 245, 248, 0.22);
+            --surface-light: #ECE7DC;
+            --text-light: #161E1A;
+            --accent: #D08B5B;
+            --accent-hover: #bc7949;
+            --border-dark: rgba(245, 243, 238, 0.12);
             --border-light: rgba(22, 30, 26, 0.12);
             --font-heading: "Space Grotesk", system-ui, sans-serif;
             --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
-            --radius-card: 24px;
-            --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
         }
 
         *, *::before, *::after {
@@ -41,16 +37,17 @@
 
         html {
             scroll-behavior: smooth;
-            font-size: 16px;
+            background-color: var(--bg-dark);
+            color: var(--text-dark);
         }
 
         body {
             font-family: var(--font-body);
-            background-color: var(--bg-dark);
-            color: var(--ink-light);
+            font-size: 1rem;
             line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-dark);
             overflow-x: hidden;
-            -webkit-font-smoothing: antialiased;
             padding-bottom: env(safe-area-inset-bottom);
         }
 
@@ -73,701 +70,297 @@
             letter-spacing: -0.03em;
         }
 
-        /* Navbar */
-        .navbar {
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+            border: none;
+            background: none;
+        }
+
+        /* Floating Navbar */
+        .nav-container {
             position: fixed;
-            top: 2px;
-            left: 0;
-            width: 100%;
-            z-index: 999;
-            background: rgba(17, 24, 21, 0.85);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border-bottom: 1px solid var(--border-dark);
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            z-index: 900;
+            background: rgba(16, 23, 20, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 999px;
+            padding: 0.75rem 1.5rem;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            padding: 0.85rem 5vw;
-            transition: transform 0.3s var(--transition-smooth);
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
         }
 
-        .nav-brand {
+        .brand-monogram {
             display: flex;
             align-items: center;
             gap: 0.75rem;
-            text-decoration: none;
-            color: var(--ink-light);
-        }
-
-        .nav-monogram {
-            width: 36px;
-            height: 36px;
-            background: var(--accent);
-            color: #fff;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 8px;
-            font-family: var(--font-heading);
-            font-weight: 700;
-            font-size: 1.1rem;
-        }
-
-        .nav-title {
             font-family: var(--font-heading);
             font-weight: 700;
             font-size: 1.05rem;
             letter-spacing: -0.02em;
+            color: #F5F3EE;
         }
 
-        .btn-primary {
-            display: inline-flex;
+        .monogram-badge {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: var(--accent);
+            color: #F5F3EE;
+            display: flex;
             align-items: center;
             justify-content: center;
-            gap: 0.5rem;
-            background-color: var(--accent);
-            color: #FFFFFF;
-            font-family: var(--font-heading);
+            font-size: 0.85rem;
             font-weight: 700;
-            font-size: 0.95rem;
-            padding: 0.7rem 1.4rem;
-            border-radius: 50px;
-            text-decoration: none;
-            border: none;
-            cursor: pointer;
-            transition: transform 0.2s var(--transition-smooth), background-color 0.2s;
-            box-shadow: 0 4px 20px rgba(158, 75, 46, 0.3);
         }
 
-        .btn-primary:hover {
-            transform: translateY(-2px);
-            background-color: #b35534;
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
         }
 
-        .btn-primary:active {
-            transform: scale(0.98);
+        .nav-links a {
+            font-size: 0.9rem;
+            color: rgba(245, 243, 238, 0.75);
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: #F5F3EE;
+        }
+
+        .nav-cta {
+            background-color: var(--accent);
+            color: #F5F3EE;
+            padding: 0.6rem 1.25rem;
+            border-radius: 999px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            .nav-container {
+                top: 1rem;
+                padding: 0.6rem 1rem;
+            }
         }
 
         /* Hero Section */
         .hero {
             position: relative;
-            padding: clamp(6rem, 9vw, 8rem) 5vw clamp(4rem, 6vw, 6rem);
-            background: linear-gradient(180deg, rgba(158, 75, 46, 0.05) 0%, rgba(17, 24, 21, 0) 100%);
-            display: grid;
-            grid-template-columns: 1.1fr 0.9fr;
-            gap: 4rem;
-            align-items: center;
-            max-width: 1440px;
-            margin: 0 auto;
+            padding: clamp(6.5rem, 10vw, 9rem) 1rem clamp(3rem, 5vw, 4.5rem);
             min-height: auto;
-        }
-
-        @media (max-width: 1024px) {
-            .hero {
-                grid-template-columns: 1fr;
-                gap: 3rem;
-                padding-top: 7rem;
-            }
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
         }
 
         .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
             display: flex;
             flex-direction: column;
+            align-items: center;
             gap: 1.5rem;
         }
 
-        .location-badge {
+        .hero-pill-row {
             display: inline-flex;
-            width: fit-content;
-            max-width: 100%;
             align-items: center;
-            gap: 0.5rem;
-            background: var(--surface-dark);
+            gap: 0.75rem;
+            background: rgba(245, 243, 238, 0.06);
             border: 1px solid var(--border-dark);
-            padding: 0.4rem 0.9rem;
-            border-radius: 50px;
+            padding: 0.4rem 1rem;
+            border-radius: 999px;
             font-size: 0.85rem;
-            font-weight: 500;
-            color: var(--muted-dark);
+            color: #F5F3EE;
+            opacity: 0;
+            transform: translateY(14px);
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            animation-delay: 0ms;
         }
 
         .hero h1 {
-            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            font-size: clamp(2.5rem, 6vw, 5rem);
             line-height: 1.05;
-            color: var(--ink-light);
+            color: #F5F3EE;
             opacity: 0;
             transform: translateY(14px);
-            animation: heroStagger 0.8s var(--transition-smooth) forwards;
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            animation-delay: 120ms;
         }
 
         .hero p {
-            font-size: clamp(1.05rem, 1.5vw, 1.25rem);
-            color: var(--muted-dark);
-            max-width: 58ch;
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            color: rgba(245, 243, 238, 0.8);
+            max-width: 600px;
             opacity: 0;
             transform: translateY(14px);
-            animation: heroStagger 0.8s var(--transition-smooth) 0.12s forwards;
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            animation-delay: 190ms;
         }
 
         .hero-actions {
             display: flex;
-            flex-wrap: wrap;
             gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
             margin-top: 0.5rem;
             opacity: 0;
             transform: translateY(14px);
-            animation: heroStagger 0.8s var(--transition-smooth) 0.19s forwards;
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            animation-delay: 260ms;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #F5F3EE;
+            padding: 0.875rem 2rem;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
         }
 
         .btn-secondary-dark {
+            background: rgba(245, 243, 238, 0.08);
+            border: 1px solid rgba(245, 243, 238, 0.34);
+            color: #F5F3EE;
+            padding: 0.875rem 2rem;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
             display: inline-flex;
             align-items: center;
             justify-content: center;
             gap: 0.5rem;
-            background: transparent;
-            color: #F4F5F8;
-            font-family: var(--font-heading);
-            font-weight: 700;
-            font-size: 0.95rem;
-            padding: 0.7rem 1.4rem;
-            border-radius: 50px;
-            text-decoration: none;
-            border: 1px solid rgba(244, 245, 248, 0.38);
-            cursor: pointer;
-            transition: all 0.2s var(--transition-smooth);
         }
 
         .btn-secondary-dark:hover {
-            background: rgba(244, 245, 248, 0.08);
-            border-color: #F4F5F8;
+            background: rgba(245, 243, 238, 0.15);
+            transform: translateY(-2px);
         }
 
-        /* 3D Hero Monolith */
-        .hero-visual-wrapper {
-            perspective: 1200px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
+        /* Hero Dock */
+        .hero-dock {
+            width: min(100%, 1100px);
+            margin: 4rem auto 0;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            background: rgba(16, 23, 20, 0.6);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 20px;
+            padding: 1.5rem;
+            text-align: left;
             opacity: 0;
             transform: translateY(14px);
-            animation: heroStagger 0.8s var(--transition-smooth) 0.26s forwards;
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            animation-delay: 330ms;
         }
 
-        .hero-card {
-            width: 100%;
-            max-width: 440px;
-            background: var(--surface-dark);
-            border: 1px solid var(--border-dark);
-            border-radius: var(--radius-card);
-            padding: 2.2rem;
-            transform-style: preserve-3d;
-            transform: rotateY(-10deg) rotateX(5deg);
-            transition: transform 0.5s ease-out;
-            position: relative;
-            box-shadow: 0 24px 60px rgba(0,0,0,0.4);
-            overflow: visible;
-        }
-
-        .hero-card:hover {
-            transform: rotateY(0deg) rotateX(0deg);
-        }
-
-        .floating-badge {
-            position: absolute;
-            top: -16px;
-            right: 24px;
-            background: var(--accent);
-            color: #fff;
-            padding: 0.4rem 1rem;
-            border-radius: 50px;
-            font-size: 0.8rem;
-            font-weight: 700;
-            transform: translateZ(48px);
-            box-shadow: 0 8px 20px rgba(158, 75, 46, 0.4);
-            letter-spacing: 0.02em;
-        }
-
-        .trade-visual-slot {
-            margin-bottom: 1.5rem;
-            padding-bottom: 1.5rem;
-            border-bottom: 1px solid var(--border-dark);
-        }
-
-        .rating-box {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            margin-bottom: 1.25rem;
-        }
-
-        .stars {
-            color: #E69538;
-            font-size: 1.1rem;
-            letter-spacing: 2px;
-        }
-
-        .rating-text {
-            font-weight: 700;
-            font-size: 1.1rem;
-            color: var(--ink-light);
-        }
-
-        .address-box {
-            background: rgba(0,0,0,0.2);
-            padding: 1rem 1.25rem;
-            border-radius: 14px;
-            margin-bottom: 1.25rem;
-            border: 1px solid rgba(244,245,248,0.06);
+        .dock-col {
             display: flex;
             flex-direction: column;
-            gap: 0.5rem;
+            justify-content: center;
+            gap: 0.35rem;
+            padding: 0.5rem 1rem;
+            border-right: 1px solid var(--border-dark);
         }
 
-        .address-text {
+        .dock-col:last-child {
+            border-right: none;
+        }
+
+        .dock-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: rgba(245, 243, 238, 0.5);
+            font-weight: 600;
+        }
+
+        .dock-value {
             font-size: 0.95rem;
-            color: var(--muted-dark);
+            font-weight: 600;
+            color: #F5F3EE;
         }
 
-        .copy-row {
+        .address-row {
             display: flex;
             align-items: center;
             justify-content: space-between;
+            gap: 0.5rem;
         }
 
         .copy-btn {
-            background: none;
+            background: rgba(245, 243, 238, 0.1);
+            color: #F5F3EE;
             border: none;
-            color: var(--ink-light);
-            font-size: 0.85rem;
-            font-weight: 600;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.35rem;
-            padding: 0.25rem 0.5rem;
+            padding: 0.25rem 0.6rem;
             border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            cursor: pointer;
             transition: background 0.2s;
         }
 
         .copy-btn:hover {
-            background: rgba(255,255,255,0.08);
-        }
-
-        /* Toast notification */
-        .toast {
-            position: fixed;
-            bottom: 2rem;
-            left: 50%;
-            transform: translateX(-50%) translateY(100px);
-            background: var(--ink-light);
-            color: var(--ink-dark);
-            padding: 0.75rem 1.5rem;
-            border-radius: 50px;
-            font-weight: 600;
-            font-size: 0.9rem;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-            z-index: 2000;
-            transition: transform 0.3s var(--transition-smooth);
-            pointer-events: none;
-        }
-
-        .toast.show {
-            transform: translateX(-50%) translateY(0);
-        }
-
-        /* Kinetic Marquee */
-        .marquee-section {
-            background: var(--accent);
-            color: #FFFFFF;
-            padding: 1.2rem 0;
-            overflow: hidden;
-            white-space: nowrap;
-            position: relative;
-            z-index: 3;
-            transform: rotate(-0.5deg) scale(1.01);
-            margin: 2rem 0;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-        }
-
-        .marquee-track {
-            display: inline-block;
-            animation: marquee 28s linear infinite;
-            font-family: var(--font-heading);
-            font-size: clamp(1.8rem, 3.5vw, 3rem);
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: -0.02em;
-        }
-
-        .marquee-item {
-            display: inline-block;
-            margin-right: 2rem;
-        }
-
-        .marquee-item.outline {
-            color: transparent;
-            -webkit-text-stroke: 1.5px rgba(255,255,255,0.8);
-        }
-
-        @keyframes marquee {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
-        }
-
-        /* Contrast Flip Section (Section 2) */
-        .contrast-section {
-            background-color: var(--bg-light);
-            color: var(--ink-dark);
-            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
-            position: relative;
-            z-index: 2;
-            box-shadow: 0 -18px 48px rgba(0,0,0,0.12);
-            padding: clamp(5rem, 8vw, 8rem) 5vw;
-        }
-
-        .section-header {
-            max-width: 700px;
-            margin-bottom: 4rem;
-        }
-
-        .section-header .tag {
-            display: inline-block;
-            font-size: 0.85rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: var(--accent);
-            margin-bottom: 1rem;
-        }
-
-        .section-header h2 {
-            font-size: clamp(2.2rem, 4vw, 3.5rem);
-            line-height: 1.1;
-            color: var(--ink-dark);
-            margin-bottom: 1rem;
-        }
-
-        .section-header p {
-            font-size: 1.1rem;
-            color: var(--muted-light);
-        }
-
-        /* Services Grid */
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2rem;
-            max-width: 1440px;
-            margin: 0 auto;
-        }
-
-        .service-card {
-            background: var(--surface-light);
-            border: 1px solid var(--border-light);
-            border-radius: 20px;
-            padding: 2.5rem 2rem;
-            display: flex;
-            flex-direction: column;
-            gap: 1.25rem;
-            transition: transform 0.3s var(--transition-smooth), box-shadow 0.3s;
-            position: relative;
-        }
-
-        .service-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 16px 40px rgba(22, 30, 26, 0.08);
-        }
-
-        .service-card.featured {
-            background: var(--ink-dark);
-            color: var(--ink-light);
-            border: none;
-        }
-
-        .service-card.featured .service-desc {
-            color: var(--muted-dark);
-        }
-
-        .service-num {
-            font-family: var(--font-heading);
-            font-size: 0.9rem;
-            font-weight: 700;
-            color: var(--accent);
-            letter-spacing: 0.05em;
-        }
-
-        .service-card.featured .service-num {
-            color: #E28463;
-        }
-
-        .service-title {
-            font-size: 1.5rem;
-            font-weight: 700;
-        }
-
-        .service-desc {
-            font-size: 1rem;
-            color: var(--muted-light);
-            line-height: 1.5;
-        }
-
-        /* Process & FAQ Section (Dark background for contrast) */
-        .dark-chapter {
-            background-color: var(--bg-dark);
-            color: var(--ink-light);
-            padding: clamp(5rem, 8vw, 8rem) 5vw;
-        }
-
-        .process-faq-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 5rem;
-            max-width: 1440px;
-            margin: 0 auto;
-        }
-
-        @media (max-width: 1024px) {
-            .process-faq-grid {
-                grid-template-columns: 1fr;
-                gap: 3rem;
-            }
-        }
-
-        .column-title {
-            font-size: 2rem;
-            margin-bottom: 2.5rem;
-            color: var(--ink-light);
-        }
-
-        .process-list {
-            display: flex;
-            flex-direction: column;
-            gap: 2rem;
-        }
-
-        .process-item {
-            display: flex;
-            gap: 1.5rem;
-            align-items: flex-start;
-        }
-
-        .process-step-num {
-            font-family: var(--font-heading);
-            font-size: 1.25rem;
-            font-weight: 700;
-            color: var(--accent);
-            background: var(--surface-dark);
-            border: 1px solid var(--border-dark);
-            width: 48px;
-            height: 48px;
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-        }
-
-        .process-step-content h3 {
-            font-size: 1.2rem;
-            margin-bottom: 0.35rem;
-            color: #F4F5F8;
-        }
-
-        .process-step-content p {
-            color: var(--muted-dark);
-            font-size: 0.95rem;
-        }
-
-        /* FAQ Accordion */
-        .faq-list {
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-        }
-
-        details.faq-item {
-            background: var(--surface-dark);
-            border: 1px solid var(--border-dark);
-            border-radius: 14px;
-            overflow: hidden;
-            transition: border-color 0.2s;
-        }
-
-        details.faq-item[open] {
-            border-color: var(--accent);
-        }
-
-        summary.faq-question {
-            padding: 1.25rem 1.5rem;
-            font-family: var(--font-heading);
-            font-weight: 700;
-            font-size: 1.05rem;
-            color: #F4F5F8;
-            cursor: pointer;
-            list-style: none;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        summary.faq-question::-webkit-details-marker {
-            display: none;
-        }
-
-        summary.faq-question::after {
-            content: "+";
-            font-size: 1.4rem;
-            font-weight: 400;
-            color: var(--accent);
-            transition: transform 0.2s;
-        }
-
-        details.faq-item[open] summary.faq-question::after {
-            transform: rotate(45deg);
-        }
-
-        .faq-answer {
-            padding: 0 1.5rem 1.25rem 1.5rem;
-            color: var(--muted-dark);
-            font-size: 0.95rem;
-            line-height: 1.6;
-        }
-
-        /* Closing Contact & Location Band */
-        .closing-section {
-            background-color: var(--bg-light);
-            color: var(--ink-dark);
-            padding: clamp(5rem, 8vw, 8rem) 5vw;
-            text-align: center;
-        }
-
-        .closing-container {
-            max-width: 800px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 2rem;
-        }
-
-        .closing-container h2 {
-            font-size: clamp(2.5rem, 4.5vw, 4rem);
-            line-height: 1.1;
-            color: var(--ink-dark);
-        }
-
-        .closing-container p {
-            font-size: 1.15rem;
-            color: var(--muted-light);
-            max-width: 55ch;
-        }
-
-        .closing-actions {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 1rem;
-            margin-top: 1rem;
-        }
-
-        .btn-secondary-light {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.5rem;
-            background: transparent;
-            color: var(--ink-dark);
-            font-family: var(--font-heading);
-            font-weight: 700;
-            font-size: 0.95rem;
-            padding: 0.7rem 1.4rem;
-            border-radius: 50px;
-            text-decoration: none;
-            border: 1px solid var(--border-light);
-            cursor: pointer;
-            transition: all 0.2s var(--transition-smooth);
-        }
-
-        .btn-secondary-light:hover {
-            background: rgba(22, 30, 26, 0.05);
-            border-color: var(--ink-dark);
-        }
-
-        /* Footer */
-        .footer {
-            background-color: #0b110e;
-            color: var(--muted-dark);
-            padding: 3rem 5vw;
-            border-top: 1px solid var(--border-dark);
-            font-size: 0.85rem;
-            text-align: center;
-        }
-
-        .footer-content {
-            max-width: 800px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-        }
-
-        /* Mobile Action Bar */
-        .mobile-action-bar {
-            display: none;
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            background: rgba(26, 36, 32, 0.95);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border-top: 1px solid var(--border-dark);
-            padding: 0.75rem 1rem;
-            z-index: 998;
-            gap: 0.75rem;
+            background: rgba(245, 243, 238, 0.2);
         }
 
         @media (max-width: 768px) {
-            .mobile-action-bar {
-                display: grid;
-                grid-template-columns: 1fr 1fr 1fr;
+            .hero-dock {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
             }
-            body {
-                padding-bottom: 76px;
+            .dock-col {
+                border-right: none;
+                border-bottom: 1px solid var(--border-dark);
+                padding-bottom: 1rem;
+            }
+            .dock-col:last-child {
+                border-bottom: none;
+                padding-bottom: 0;
             }
         }
 
-        .mob-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.35rem;
-            padding: 0.7rem 0.5rem;
-            border-radius: 12px;
-            font-family: var(--font-heading);
-            font-size: 0.85rem;
-            font-weight: 700;
-            text-decoration: none;
-            min-height: 44px;
-        }
-
-        .mob-btn.call {
-            background: var(--accent);
-            color: #fff;
-        }
-
-        .mob-btn.wa {
-            background: #25D366;
-            color: #fff;
-        }
-
-        .mob-btn.map {
-            background: var(--surface-dark);
-            color: #fff;
-            border: 1px solid var(--border-dark);
-        }
-
-        /* Animations */
         @keyframes heroStagger {
             to {
                 opacity: 1;
@@ -775,13 +368,414 @@
             }
         }
 
-        @media (prefers-reduced-motion: reduce) {
-            *, ::before, ::after {
-                animation-duration: 0.01ms !important;
-                animation-iteration-count: 1 !important;
-                transition-duration: 0.01ms !important;
-                scroll-behavior: auto !important;
+        /* Sculpted Light Section 2 */
+        .section-light {
+            background-color: var(--bg-light);
+            color: var(--text-light);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            box-shadow: 0 -20px 52px rgba(0,0,0,0.28);
+            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+        }
+
+        .wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            margin-bottom: 4rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .section-tag {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            line-height: 1.15;
+            color: var(--text-light);
+        }
+
+        /* Asymmetric Editorial Service Showcase */
+        .services-grid {
+            display: flex;
+            flex-direction: column;
+            border-top: 1px solid var(--border-light);
+        }
+
+        .service-item {
+            display: grid;
+            grid-template-columns: 80px 1fr 1.5fr auto;
+            gap: 2rem;
+            align-items: center;
+            padding: 2.5rem 0;
+            border-bottom: 1px solid var(--border-light);
+            transition: background-color 0.2s ease;
+        }
+
+        .service-item:hover {
+            background-color: rgba(22, 30, 26, 0.02);
+            padding-left: 1rem;
+            padding-right: 1rem;
+            border-radius: 12px;
+        }
+
+        .service-num {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .service-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-light);
+        }
+
+        .service-desc {
+            font-size: 1rem;
+            color: rgba(22, 30, 26, 0.7);
+            line-height: 1.5;
+        }
+
+        .service-badge {
+            background: var(--surface-light);
+            padding: 0.5rem 1rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-light);
+        }
+
+        .service-highlight-tile {
+            background: var(--text-light);
+            color: #F5F3EE;
+            border-radius: 20px;
+            padding: 3rem;
+            margin-top: 4rem;
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .service-highlight-tile h3 {
+            font-size: clamp(1.5rem, 3vw, 2.25rem);
+            margin-bottom: 0.75rem;
+            color: #F5F3EE;
+        }
+
+        .service-highlight-tile p {
+            color: rgba(245, 243, 238, 0.75);
+            max-width: 600px;
+        }
+
+        @media (max-width: 900px) {
+            .service-item {
+                grid-template-columns: 1fr;
+                gap: 0.75rem;
+                padding: 2rem 0;
             }
+            .service-highlight-tile {
+                grid-template-columns: 1fr;
+                padding: 2rem;
+            }
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background-color: var(--bg-dark);
+            color: #F5F3EE;
+            padding: 2rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: scrollTicker 25s linear infinite;
+            font-family: var(--font-heading);
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .kinetic-item {
+            display: inline-block;
+            padding-right: 3rem;
+        }
+
+        .kinetic-item.outline {
+            -webkit-text-stroke: 1px rgba(245, 243, 238, 0.4);
+            color: transparent;
+        }
+
+        @keyframes scrollTicker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Practical Info & Interactive FAQ */
+        .info-faq-section {
+            background-color: var(--bg-light);
+            color: var(--text-light);
+            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+        }
+
+        .info-faq-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.25fr;
+            gap: 4rem;
+        }
+
+        .info-card {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            height: fit-content;
+        }
+
+        .info-card h3 {
+            font-size: 1.5rem;
+        }
+
+        .info-card p {
+            color: rgba(22, 30, 26, 0.75);
+        }
+
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .faq-item {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 14px;
+            overflow: hidden;
+            transition: border-color 0.2s;
+        }
+
+        .faq-item[open] {
+            border-color: var(--accent);
+        }
+
+        .faq-summary {
+            padding: 1.25rem 1.5rem;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.05rem;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq-summary::after {
+            content: "+";
+            font-size: 1.25rem;
+            color: var(--accent);
+            transition: transform 0.2s;
+        }
+
+        .faq-item[open] .faq-summary::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-content {
+            padding: 0 1.5rem 1.5rem;
+            color: rgba(22, 30, 26, 0.75);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 900px) {
+            .info-faq-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+        }
+
+        /* Deep Dark Closing Contact & Footer */
+        .footer-dark {
+            background-color: var(--bg-dark);
+            color: #F5F3EE;
+            padding: clamp(5rem, 8vw, 8rem) 1.5rem 3rem;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 4rem;
+            align-items: center;
+        }
+
+        .footer-cta-box h2 {
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            margin-bottom: 1rem;
+            color: #F5F3EE;
+        }
+
+        .footer-cta-box p {
+            color: rgba(245, 243, 238, 0.75);
+            margin-bottom: 2rem;
+            max-width: 500px;
+        }
+
+        .footer-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-info-col {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            background: rgba(25, 35, 31, 0.5);
+            border: 1px solid var(--border-dark);
+            border-radius: 20px;
+            padding: 2.5rem;
+        }
+
+        .footer-info-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+
+        .footer-info-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: rgba(245, 243, 238, 0.5);
+            font-weight: 600;
+        }
+
+        .footer-info-val {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #F5F3EE;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid var(--border-dark);
+            padding-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            color: rgba(245, 243, 238, 0.5);
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        @media (max-width: 900px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(16, 23, 20, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.75rem 1rem;
+            z-index: 950;
+            gap: 0.75rem;
+            box-shadow: 0 -10px 30px rgba(0,0,0,0.5);
+        }
+
+        .mobile-bottom-bar a {
+            flex: 1;
+            min-height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+
+        .mob-btn-call {
+            background-color: var(--accent);
+            color: #F5F3EE;
+        }
+
+        .mob-btn-wa {
+            background: rgba(245, 243, 238, 0.1);
+            color: #F5F3EE;
+            border: 1px solid rgba(245, 243, 238, 0.2);
+        }
+
+        .mob-btn-dir {
+            background: rgba(245, 243, 238, 0.1);
+            color: #F5F3EE;
+            border: 1px solid rgba(245, 243, 238, 0.2);
+        }
+
+        @media (max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 76px;
+            }
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: #F5F3EE;
+            color: var(--text-light);
+            padding: 0.75rem 1.5rem;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            z-index: 2000;
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            pointer-events: none;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
         }
     </style>
 
@@ -790,10 +784,48 @@
     h1, h2, h3 { text-wrap: balance; }
     p { text-wrap: pretty; }
     [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
-    ::selection { background: #9E4B2E; color: #FAF9F6; }
+    ::selection { background: #D08B5B; color: #141518; }
     .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
     header, nav, main, section, footer { mask-image: none !important; -webkit-mask-image: none !important; }
     .pulse-dot, .status-dot, [class*="pulse-dot"], [class*="ping-dot"] { display: none !important; }
+    
+    [data-hero-bg="true"] {
+      position: relative !important;
+      isolation: isolate !important;
+      background-color: #101714 !important;
+      overflow: clip !important;
+    }
+    [data-hero-bg="true"]::before {
+      content: "" !important;
+      position: absolute !important;
+      inset: 0 !important;
+      z-index: 0 !important;
+      pointer-events: none !important;
+      background-image: url("../assets/barbershop.jpg") !important;
+      background-size: cover !important;
+      background-position: center center !important;
+      background-repeat: no-repeat !important;
+      opacity: 0.27 !important;
+      filter: saturate(0.76) contrast(1.06) !important;
+      transform: scale(1.03);
+    }
+    [data-hero-bg="true"]::after {
+      content: "" !important;
+      position: absolute !important;
+      inset: 0 !important;
+      z-index: 1 !important;
+      pointer-events: none !important;
+      background: linear-gradient(
+        180deg,
+        color-mix(in srgb, #101714 68%, transparent) 0%,
+        color-mix(in srgb, #101714 58%, transparent) 46%,
+        color-mix(in srgb, #101714 94%, transparent) 100%
+      ) !important;
+    }
+    [data-hero-bg="true"] > * {
+      position: relative !important;
+      z-index: 2 !important;
+    }
     body::after {
       content: "";
       position: fixed;
@@ -812,25 +844,25 @@
       padding: 0 0 16px 0;
       margin: 0 0 18px 0;
       border: 0;
-      border-bottom: 1px solid color-mix(in srgb, currentColor 13%, transparent);
+      border-bottom: 1px solid color-mix(in srgb, currentColor 15%, transparent);
       background: transparent;
       transition: border-color 240ms cubic-bezier(0.16, 1, 0.3, 1);
     }
     .tv10-stage:hover {
-      border-bottom-color: #9E4B2E;
+      border-bottom-color: #D08B5B;
     }
     .tv10-svg-wrap {
-      width: 66px;
-      height: 66px;
-      flex: 0 0 66px;
+      width: 64px;
+      height: 64px;
+      flex: 0 0 64px;
       display: grid;
       place-items: center;
       border-radius: 14px;
-      background: color-mix(in srgb, #9E4B2E 11%, transparent);
+      background: color-mix(in srgb, #D08B5B 14%, transparent);
     }
     .tv10-svg-wrap svg {
-      width: 54px;
-      height: 54px;
+      width: 52px;
+      height: 52px;
       display: block;
     }
     .tv10-meta {
@@ -849,7 +881,7 @@
     .tv10-sub {
       font-size: 0.8rem;
       line-height: 1.35;
-      opacity: 0.76;
+      opacity: 0.78;
       color: currentColor;
     }
     .tv10-wheel-spin {
@@ -940,49 +972,42 @@
 </head>
 <body>
 
-    <!-- Reading Progress Bar -->
     <div class="progress-bar" id="progressBar"></div>
 
-    <!-- Toast Notification -->
-    <div class="toast" id="toast">Adresse kopiert ✓</div>
-
-    <!-- Navbar -->
-    <nav class="navbar">
-        <a href="#" class="nav-brand">
-            <div class="nav-monogram">S</div>
-            <span class="nav-title">S Star Barbershop</span>
-        </a>
-        <a href="tel:+4915737645693" class="btn-primary">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-            Jetzt anrufen
-        </a>
+    <!-- Floating Navbar -->
+    <nav class="nav-container">
+        <div class="brand-monogram">
+            <div class="monogram-badge">S</div>
+            <span>S Star Barbershop</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#leistungen">Leistungen</a></li>
+            <li><a href="#anfahrt">Anfahrt</a></li>
+            <li><a href="#fragen">Fragen</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+        <a href="tel:+4915737645693" class="nav-cta">Jetzt anrufen</a>
     </nav>
 
     <!-- Hero Section -->
-    <section class="hero">
+    <section class="hero" data-hero-bg="true">
         <div class="hero-content">
-            <div class="location-badge">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Langhansstraße 117, 13086 Berlin
+            <div class="hero-pill-row">
+                <span>★ 5,0 Google-Bewertung (115 Bewertungen)</span>
             </div>
-            <h1>Präzise Schnitte & traditionelle Bartpflege in Berlin.</h1>
-            <p>Willkommen beim S Star Barbershop. Wir verbinden handwerkliche Perfektion mit zeitlosem Stil für Ihren perfekten Auftritt.</p>
+            <h1>Präzise Schnitte & klassische Handwerkskunst in Berlin</h1>
+            <p>Willkommen beim S Star Barbershop. Erleben Sie erstklassige Haarschnitte, traditionelle Bartpflege und makellose Konturen in entspannter Atmosphäre.</p>
             <div class="hero-actions">
-                <a href="tel:+4915737645693" class="btn-primary">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                    Telefonisch anfragen
-                </a>
-                <a href="https://wa.me/4915737645693" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">
-                    Per WhatsApp schreiben
-                </a>
+                <a href="tel:+4915737645693" class="btn-primary">Jetzt anrufen</a>
+                <a href="https://wa.me/4915737645693" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">Per WhatsApp schreiben</a>
             </div>
         </div>
 
-        <div class="hero-visual-wrapper">
-            <div class="hero-card">
-                <div class="floating-badge">Top-Bewertet (5.0 ★)</div>
-                
-                <!-- Mandatory Trade Visual Slot -->
+        <!-- Hero Dock -->
+        <div class="hero-dock">
+            <div class="dock-col">
+                <span class="dock-label">Handwerkskunst</span>
+                <span class="dock-value">Tradition & Moderne</span>
                 <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Barbershop &amp; Herrenschnitt">
     <div class="tv10-svg-wrap">
       <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
@@ -991,17 +1016,17 @@
             <rect x="23" y="15" width="18" height="34" rx="3"/>
           </clipPath>
         </defs>
-        <circle cx="32" cy="10" r="3.5" stroke="#9E4B2E" stroke-width="1.8"/>
+        <circle cx="32" cy="10" r="3.5" stroke="#D08B5B" stroke-width="1.8"/>
         <line x1="20" y1="15" x2="44" y2="15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
         <line x1="20" y1="49" x2="44" y2="49" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-        <circle cx="32" cy="54" r="3.5" stroke="#9E4B2E" stroke-width="1.8"/>
+        <circle cx="32" cy="54" r="3.5" stroke="#D08B5B" stroke-width="1.8"/>
         <g clip-path="url(#tv10-pole-clip)">
           <g class="tv10-pole-scroll">
-            <line x1="16" y1="14" x2="48" y2="2" stroke="#9E4B2E" stroke-width="4.2"/>
+            <line x1="16" y1="14" x2="48" y2="2" stroke="#D08B5B" stroke-width="4.2"/>
             <line x1="16" y1="26" x2="48" y2="14" stroke="currentColor" stroke-width="3.2" stroke-opacity="0.55"/>
-            <line x1="16" y1="38" x2="48" y2="26" stroke="#9E4B2E" stroke-width="4.2"/>
+            <line x1="16" y1="38" x2="48" y2="26" stroke="#D08B5B" stroke-width="4.2"/>
             <line x1="16" y1="50" x2="48" y2="38" stroke="currentColor" stroke-width="3.2" stroke-opacity="0.55"/>
-            <line x1="16" y1="62" x2="48" y2="50" stroke="#9E4B2E" stroke-width="4.2"/>
+            <line x1="16" y1="62" x2="48" y2="50" stroke="#D08B5B" stroke-width="4.2"/>
             <line x1="16" y1="74" x2="48" y2="62" stroke="currentColor" stroke-width="3.2" stroke-opacity="0.55"/>
           </g>
         </g>
@@ -1012,161 +1037,180 @@
       <span class="tv10-sub">Fade · Bartpflege · Kontur</span>
     </div>
   </div>
-
-                <div class="rating-box">
-                    <div class="stars">★★★★★</div>
-                    <div class="rating-text">5,0 / 5,0 (115 Bewertungen)</div>
+            </div>
+            <div class="dock-col">
+                <span class="dock-label">Standort Berlin</span>
+                <div class="address-row">
+                    <span class="dock-value">Langhansstraße 117, 13086 Berlin</span>
+                    <button class="copy-btn" onclick="copyAddress()">Adresse kopieren</button>
                 </div>
-
-                <div class="address-box">
-                    <div class="address-text">Langhansstraße 117<br>13086 Berlin</div>
-                    <div class="copy-row">
-                        <button class="copy-btn" onclick="copyAddress()">
-                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-                            Adresse kopieren
-                        </button>
-                    </div>
-                </div>
-
-                <a href="https://www.google.com/maps/search/?api=1&query=S%20Star%20Barbershop&query_place_id=ChIJm0vgOytNqEcR4NpLUJjG6v4" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark" style="width: 100%; text-align: center;">
-                    Route auf Google Maps öffnen
-                </a>
+            </div>
+            <div class="dock-col">
+                <span class="dock-label">Direktkontakt</span>
+                <a href="https://www.google.com/maps/search/?api=1&query=S%20Star%20Barbershop&query_place_id=ChIJm0vgOytNqEcR4NpLUJjG6v4" target="_blank" rel="noopener noreferrer" class="dock-value" style="text-decoration: underline; text-underline-offset: 4px;">Route auf Google Maps</a>
+                <span class="dock-value" style="font-weight: 400; font-size: 0.85rem; color: rgba(245,243,238,0.7);">115 positive Google-Bewertungen</span>
             </div>
         </div>
     </section>
 
-    <!-- Kinetic Typography Marquee -->
-    <div class="marquee-section">
-        <div class="marquee-track">
-            <span class="marquee-item">Klassischer Haarschnitt</span>
-            <span class="marquee-item outline">Bartpflege</span>
-            <span class="marquee-item">Konturenschnitt</span>
-            <span class="marquee-item outline">Berlin</span>
-            <span class="marquee-item">Präzision</span>
-            <span class="marquee-item outline">S Star Barbershop</span>
-            <span class="marquee-item">Klassischer Haarschnitt</span>
-            <span class="marquee-item outline">Bartpflege</span>
-            <span class="marquee-item">Konturenschnitt</span>
-            <span class="marquee-item outline">Berlin</span>
-            <span class="marquee-item">Präzision</span>
-            <span class="marquee-item outline">S Star Barbershop</span>
+    <!-- Sculpted Light Section 2: Leistungen -->
+    <section class="section-light" id="leistungen">
+        <div class="wrapper">
+            <div class="section-header">
+                <span class="section-tag">Fachbereich & Leistungen</span>
+                <h2>Exzellente Pflege für Ihren perfekten Auftritt</h2>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-item">
+                    <span class="service-num">01</span>
+                    <h3 class="service-title">Herrenschnitt & Fade</h3>
+                    <p class="service-desc">Maßgeschneiderte Haarschnitte mit exakten Übergängen, modernem Styling und professioneller Beratung passend zu Ihrem Typ.</p>
+                    <span class="service-badge">Präzision</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-num">02</span>
+                    <h3 class="service-title">Traditionelle Bartpflege</h3>
+                    <p class="service-desc">Klassische Nassrasur, exakte Konturen, präzises Trimmen sowie pflegende Öle für einen gesunden und gepflegten Bart.</p>
+                    <span class="service-badge">Handwerk</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-num">03</span>
+                    <h3 class="service-title">Kombination (Haar & Bart)</h3>
+                    <p class="service-desc">Das Rundum-Paket für den gepflegten Mann: Perf abgestimmter Haarschnitt in Kombination mit professioneller Bartgestaltung.</p>
+                    <span class="service-badge">Komplett</span>
+                </div>
+                <div class="service-item">
+                    <span class="service-num">04</span>
+                    <h3 class="service-title">Konturen & Styling</h3>
+                    <p class="service-desc">Schnelles Nachziehen der Konturen, saubere Nackenrasur und hochwertiges Finish für den perfekten Zwischendurch-Look.</p>
+                    <span class="service-badge">Express</span>
+                </div>
+            </div>
+
+            <div class="service-highlight-tile">
+                <div>
+                    <h3>Besuchen Sie unseren Salon in Berlin-Weißensee</h3>
+                    <p>Genießen Sie erstklassigen Service in angenehmem Ambiente. Ohne lange Wartezeiten, mit persönlicher Betreuung und echtem Sinn für Details.</p>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=S%20Star%20Barbershop&query_place_id=ChIJm0vgOytNqEcR4NpLUJjG6v4" target="_blank" rel="noopener noreferrer" class="btn-primary">Route auf Google Maps</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Typography Band -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            <div class="kinetic-item">S Star Barbershop</div>
+            <div class="kinetic-item outline">Herrenschnitt</div>
+            <div class="kinetic-item">Berlin Weißensee</div>
+            <div class="kinetic-item outline">Bartpflege</div>
+            <div class="kinetic-item">Nassrasur</div>
+            <div class="kinetic-item outline">Präzision</div>
+            <div class="kinetic-item">S Star Barbershop</div>
+            <div class="kinetic-item outline">Herrenschnitt</div>
+            <div class="kinetic-item">Berlin Weißensee</div>
+            <div class="kinetic-item outline">Bartpflege</div>
+            <div class="kinetic-item">Nassrasur</div>
+            <div class="kinetic-item outline">Präzision</div>
         </div>
     </div>
 
-    <!-- Contrast-Flip Section: Services -->
-    <section class="contrast-section">
-        <div class="section-header">
-            <span class="tag">Leistungen</span>
-            <h2>Handwerkliche Exzellenz für Ihr Haar und Ihren Bart.</h2>
-            <p>Jeder Schnitt wird individuell auf Ihren Typ abgestimmt. Entdecken Sie unser professionelles Pflegeangebot im Herzen von Berlin.</p>
-        </div>
+    <!-- Practical Info & Interactive FAQ -->
+    <section class="info-faq-section" id="fragen">
+        <div class="wrapper">
+            <div class="section-header">
+                <span class="section-tag">Informationen & FAQ</span>
+                <h2>Häufig gestellte Fragen</h2>
+            </div>
 
-        <div class="services-grid">
-            <div class="service-card featured">
-                <span class="service-num">01</span>
-                <h3 class="service-title">Herrenschnitt & Styling</h3>
-                <p class="service-desc">Maßgeschneiderte Haarschnitte von klassisch bis modern, inklusive Beratung, Waschen und perfektem Finish.</p>
-            </div>
-            <div class="service-card">
-                <span class="service-num">02</span>
-                <h3 class="service-title">Bartpflege & Rasur</h3>
-                <p class="service-desc">Traditionelle Bartrasur mit heißen Kompressen, präzisen Konturen und pflegenden Ölen für ein gesundes Erscheinungsbild.</p>
-            </div>
-            <div class="service-card">
-                <span class="service-num">03</span>
-                <h3 class="service-title">Kombination & Konturen</h3>
-                <p class="service-desc">Das Komplettpaket: Exakter Haarschnitt kombiniert mit professioneller Bartkorrektur für einen makellosen Look.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Opposite Contrast Chapter: Process & FAQ -->
-    <section class="dark-chapter">
-        <div class="process-faq-grid">
-            <div>
-                <h2 class="column-title">Unser Ablauf</h2>
-                <div class="process-list">
-                    <div class="process-item">
-                        <div class="process-step-num">01</div>
-                        <div class="process-step-content">
-                            <h3>Beratung vor Ort</h3>
-                            <p>Wir besprechen Ihre Wünsche und finden den Haarschnitt oder Bartstil, der optimal zu Ihrem Typ passt.</p>
-                        </div>
-                    </div>
-                    <div class="process-item">
-                        <div class="process-step-num">02</div>
-                        <div class="process-step-content">
-                            <h3>Präzise Umsetzung</h3>
-                            <p>Mit geübter Hand, professionellen Werkzeugen und viel Augenmerk fürs Detail führen wir die Behandlung aus.</p>
-                        </div>
-                    </div>
-                    <div class="process-item">
-                        <div class="process-step-num">03</div>
-                        <div class="process-step-content">
-                            <h3>Pflege & Styling</h3>
-                            <p>Hochwertige Produkte runden das Ergebnis ab und sorgen für langanhaltenden Halt und Frische.</p>
-                        </div>
-                    </div>
+            <div class="info-faq-grid">
+                <div class="info-card" id="anfahrt">
+                    <h3>Anfahrt & Öffnungszeiten</h3>
+                    <p>Sie finden den S Star Barbershop zentral gelegen in der Langhansstraße 117 in 13086 Berlin.</p>
+                    <p>Unsere tagesaktuellen Öffnungszeiten sowie aktuelle Hinweise entnehmen Sie bitte direkt unserem Google-Eintrag, um Ihren Besuch optimal zu planen.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=S%20Star%20Barbershop&query_place_id=ChIJm0vgOytNqEcR4NpLUJjG6v4" target="_blank" rel="noopener noreferrer" class="btn-primary" style="margin-top: 1rem;">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
                 </div>
-            </div>
 
-            <div>
-                <h2 class="column-title">Häufige Fragen</h2>
                 <div class="faq-list">
                     <details class="faq-item">
-                        <summary class="faq-question">Muss ich im Voraus einen Termin vereinbaren?</summary>
-                        <div class="faq-answer">Sie können uns jederzeit telefonisch kontaktieren oder über WhatsApp schreiben, um unkompliziert Ihren Wunschtermin abzustimmen.</div>
+                        <summary class="faq-summary">Muss ich vorab einen Termin vereinbaren?</summary>
+                        <div class="faq-content">
+                            Sie können sowohl kurzfristig vorbeischauen als auch bequem per Telefon oder WhatsApp einen Termin vereinbaren, um unnötige Wartezeiten zu vermeiden.
+                        </div>
                     </details>
                     <details class="faq-item">
-                        <summary class="faq-question">Welche Zahlungsarten werden akzeptiert?</summary>
-                        <div class="faq-answer">Vor Ort im Salon richten wir uns ganz nach Ihren bevorzugten gängigen Zahlungsmethoden.</div>
+                        <summary class="faq-summary">Welche Zahlungsarten werden akzeptiert?</summary>
+                        <div class="faq-content">
+                            Vor Ort im Salon können Sie unkompliziert bar oder mit den gängigen digitalen Zahlungsmethoden bezahlen.
+                        </div>
                     </details>
                     <details class="faq-item">
-                        <summary class="faq-question">Wo befindet sich der Salon genau?</summary>
-                        <div class="faq-answer">Der S Star Barbershop liegt zentral in der Langhansstraße 117, 13086 Berlin und ist hervorragend zu erreichen.</div>
+                        <summary class="faq-summary">Bieten Sie auch spezielle Bartpflege an?</summary>
+                        <div class="faq-content">
+                            Ja, von der klassischen Konturrasur bis zur intensiven Bartpflege mit hochwertigen Ölen und warmen Kompressen sind Sie bei uns bestens aufgehoben.
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-summary">Wo befindet sich der Salon genau?</summary>
+                        <div class="faq-content">
+                            Der S Star Barbershop befindet sich in der Langhansstraße 117, 13086 Berlin. Nutzen Sie gerne den Routenplaner auf Google Maps für eine unkomplizierte Anfahrt.
+                        </div>
                     </details>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Closing Contact & Google Maps Band -->
-    <section class="closing-section">
-        <div class="closing-container">
-            <span class="section-header" style="margin-bottom: 0;">
-                <span class="tag">Besuchen Sie uns</span>
-            </span>
-            <h2>Bereit für Ihren neuen Look?</h2>
-            <p>Erleben Sie erstklassigen Service im S Star Barbershop in Berlin. Rufen Sie uns an, schreiben Sie uns per WhatsApp oder kommen Sie direkt vorbei.</p>
-            <div class="closing-actions">
-                <a href="tel:+4915737645693" class="btn-primary">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                    Jetzt anrufen
-                </a>
-                <a href="https://wa.me/4915737645693" target="_blank" rel="noopener noreferrer" class="btn-secondary-light">
-                    Per WhatsApp schreiben
-                </a>
-                <a href="https://www.google.com/maps/search/?api=1&query=S%20Star%20Barbershop&query_place_id=ChIJm0vgOytNqEcR4NpLUJjG6v4" target="_blank" rel="noopener noreferrer" class="btn-secondary-light">
-                    Route auf Google Maps
-                </a>
-            </div>
-        </div>
-    </section>
+    <!-- Deep Dark Closing Contact & Footer -->
+    <footer class="footer-dark" id="kontakt">
+        <div class="wrapper">
+            <div class="footer-grid">
+                <div class="footer-cta-box">
+                    <h2>Bereit für Ihren neuen Look?</h2>
+                    <p>Besuchen Sie uns direkt in Berlin oder kontaktieren Sie uns telefonisch bzw. via WhatsApp für Ihr persönliches Anliegen.</p>
+                    <div class="footer-actions">
+                        <a href="tel:+4915737645693" class="btn-primary">Jetzt anrufen</a>
+                        <a href="https://wa.me/4915737645693" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">Per WhatsApp schreiben</a>
+                    </div>
+                </div>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-content">
-            <p>&copy; S Star Barbershop &bull; Langhansstraße 117, 13086 Berlin</p>
-            <p>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+                <div class="footer-info-col">
+                    <div class="footer-info-item">
+                        <span class="footer-info-label">Unternehmen</span>
+                        <span class="footer-info-val">S Star Barbershop</span>
+                    </div>
+                    <div class="footer-info-item">
+                        <span class="footer-info-label">Adresse</span>
+                        <span class="footer-info-val">Langhansstraße 117, 13086 Berlin</span>
+                    </div>
+                    <div class="footer-info-item">
+                        <span class="footer-info-label">Telefon & Mobil</span>
+                        <span class="footer-info-val">+49 1573 7645693</span>
+                    </div>
+                    <div class="footer-info-item">
+                        <span class="footer-info-label">Google Bewertung</span>
+                        <span class="footer-info-val">5,0 von 5 Sternen (115 Bewertungen)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© S Star Barbershop. Alle Rechte vorbehalten.</span>
+                <span>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</span>
+            </div>
         </div>
     </footer>
 
-    <!-- Mobile Action Bar -->
-    <div class="mobile-action-bar">
-        <a href="tel:+4915737645693" class="mob-btn call">Anrufen</a>
-        <a href="https://wa.me/4915737645693" target="_blank" rel="noopener noreferrer" class="mob-btn wa">WhatsApp</a>
-        <a href="https://www.google.com/maps/search/?api=1&query=S%20Star%20Barbershop&query_place_id=ChIJm0vgOytNqEcR4NpLUJjG6v4" target="_blank" rel="noopener noreferrer" class="mob-btn map">Route</a>
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+4915737645693" class="mob-btn-call">Anrufen</a>
+        <a href="https://wa.me/4915737645693" target="_blank" rel="noopener noreferrer" class="mob-btn-wa">WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=S%20Star%20Barbershop&query_place_id=ChIJm0vgOytNqEcR4NpLUJjG6v4" target="_blank" rel="noopener noreferrer" class="mob-btn-dir">Route</a>
     </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">Adresse in die Zwischenablage kopiert!</div>
 
     <script>
         // Reading Progress Bar
@@ -1177,9 +1221,9 @@
             document.getElementById('progressBar').style.width = scrolled + '%';
         });
 
-        // Copy Address Function with Toast
+        // Copy Address Functionality
         function copyAddress() {
-            const addressText = "Langhansstraße 117, 13086 Berlin";
+            const addressText = 'Langhansstraße 117, 13086 Berlin';
             navigator.clipboard.writeText(addressText).then(() => {
                 const toast = document.getElementById('toast');
                 toast.classList.add('show');
@@ -1190,30 +1234,6 @@
                 console.error('Fehler beim Kopieren: ', err);
             });
         }
-
-        // Automatic Trade Visual Injection into data-trade-visual slot
-        document.addEventListener('DOMContentLoaded', () => {
-            const visualSlot = document.querySelector('[data-trade-visual="true"]');
-            if (visualSlot) {
-                visualSlot.innerHTML = `
-                    <svg viewBox="0 0 320 120" width="100%" height="auto" style="display:block; overflow:visible;">
-                        <defs>
-                            <linearGradient id="tradeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                                <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.25"/>
-                                <stop offset="100%" stop-color="var(--accent)" stop-opacity="0.05"/>
-                            </linearGradient>
-                        </defs>
-                        <rect x="0" y="0" width="320" height="120" rx="16" fill="url(#tradeGrad)" stroke="var(--border-dark)" stroke-width="1"/>
-                        <path d="M40 85 C 60 40, 100 40, 120 85" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/>
-                        <circle cx="80" cy="55" r="18" fill="var(--surface-dark)" stroke="var(--accent)" stroke-width="2.5"/>
-                        <path d="M72 55 L88 55 M80 47 L80 63" stroke="var(--ink-light)" stroke-width="2" stroke-linecap="round"/>
-                        <text x="150" y="55" fill="var(--ink-light)" font-family="var(--font-heading)" font-size="16" font-weight="700">S Star Barbershop</text>
-                        <text x="150" y="78" fill="var(--muted-dark)" font-family="var(--font-body)" font-size="13" font-weight="500">Meisterhafte Schnitte & Bartpflege</text>
-                        <circle cx="280" cy="35" r="6" fill="#25D366"/>
-                    </svg>
-                `;
-            }
-        });
     </script>
 <script id="v10-contrast-guard">
 (function(){
@@ -1243,10 +1263,10 @@
       if(bg&&bg.a>=0.5) return bg;
       cur=cur.parentElement;
     }
-    return parseRgb(getComputedStyle(document.body).backgroundColor)||{r:245,g:245,b:245,a:1};
+    return parseRgb(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};
   }
   function runContrastGuard(){
-    var white={r:244,g:245,b:248,a:1}, dark={r:20,g:23,b:31,a:1};
+    var white={r:245,g:243,b:238,a:1}, dark={r:20,g:23,b:31,a:1};
     var sel='a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]';
     var nodes=document.querySelectorAll(sel);
     for(var i=0;i<nodes.length;i++){
@@ -1263,12 +1283,12 @@
       var minCr=isBody?4.0:3.4;
       if(cr<minCr){
         var useLight=ratio(white,bg)>=ratio(dark,bg);
-        el.style.setProperty('color',useLight?'#F4F5F8':'#14171F','important');
+        el.style.setProperty('color',useLight?'#F5F3EE':'#14171F','important');
         if(el.tagName==='A'||el.tagName==='BUTTON'){
           var ownBg=parseRgb(cs.backgroundColor);
           if(!ownBg||ownBg.a<0.5){
-            el.style.setProperty('border-color',useLight?'rgba(244,245,248,0.42)':'rgba(20,23,31,0.32)','important');
-            el.style.setProperty('background-color',useLight?'rgba(244,245,248,0.08)':'rgba(20,23,31,0.04)','important');
+            el.style.setProperty('border-color',useLight?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',useLight?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
           }
         }
       }
