@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATS - Auto Trade Services GmbH | Ihr Autohändler in Spandau</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-fond: #F2F5F0;
+            --bg-card: #FFFFFF;
+            --text-main: #1B2A22;
+            --accent: #3D6351;
+            --accent-hover: #315142;
+            --border-color: #dce3da;
+            --star-color: #e5a93e;
+            --font-serif: 'Playfair Display', serif;
+            --font-sans: 'Inter', sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-fond);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding-bottom: 70px; /* Platz für mobile Bottom Bar */
+        }
+
+        @media (min-width: 769px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        header {
+            background-color: var(--bg-card);
+            border-bottom: 1px solid var(--border-color);
+            padding: 1.25rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .header-contact {
+            display: none;
+        }
+
+        @media (min-width: 769px) {
+            .header-contact {
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+                font-size: 0.95rem;
+                font-weight: 500;
+            }
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            background-color: var(--accent);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: background-color 0.2s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--accent);
+            border: 1px solid var(--accent);
+        }
+
+        .btn-outline:hover {
+            background-color: rgba(61, 99, 81, 0.05);
+        }
+
+        /* Hero Section */
+        .hero {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 2rem 1.5rem;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        @media (min-width: 900px) {
+            .hero {
+                grid-template-columns: 1.2fr 0.8fr;
+                padding: 3rem 1.5rem;
+            }
+        }
+
+        .hero-content h1 {
+            font-family: var(--font-serif);
+            font-size: clamp(2.2rem, 4vw, 3.2rem);
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            color: var(--text-main);
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            color: #4a5c53;
+            margin-bottom: 2rem;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .hero-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 4px 20px rgba(27, 42, 34, 0.04);
+        }
+
+        .rating-box {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .stars {
+            display: flex;
+            gap: 2px;
+            color: var(--star-color);
+        }
+
+        .rating-score {
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .hero-card p {
+            font-size: 0.95rem;
+            color: #556b60;
+            margin-bottom: 1.5rem;
+        }
+
+        .address-snippet {
+            font-size: 0.95rem;
+            border-top: 1px solid var(--border-color);
+            padding-top: 1rem;
+        }
+
+        .address-snippet strong {
+            display: block;
+            margin-bottom: 0.25rem;
+            color: var(--text-main);
+        }
+
+        /* Container & Sections */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 1.5rem;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(1.8rem, 3vw, 2.4rem);
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #556b60;
+            max-width: 600px;
+            margin: 0 auto 3rem auto;
+        }
+
+        /* Services Cards */
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .service-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 2rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(27, 42, 34, 0.05);
+        }
+
+        .service-icon {
+            width: 48px;
+            height: 48px;
+            background-color: rgba(61, 99, 81, 0.1);
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.25rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .service-card p {
+            font-size: 0.95rem;
+            color: #556b60;
+        }
+
+        /* Info & FAQ Section */
+        .info-section {
+            background-color: var(--bg-card);
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+
+        @media (min-width: 900px) {
+            .info-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 4rem;
+            }
+        }
+
+        .info-block h3 {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .info-block p {
+            color: #556b60;
+            margin-bottom: 1.5rem;
+        }
+
+        /* FAQ Accordion */
+        .faq-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details {
+            background-color: var(--bg-fond);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 1.25rem;
+            transition: background-color 0.2s ease;
+        }
+
+        details[open] {
+            background-color: white;
+        }
+
+        summary {
+            font-weight: 600;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: "+";
+            font-size: 1.2rem;
+            color: var(--accent);
+        }
+
+        details[open] summary::after {
+            content: "-";
+        }
+
+        details p {
+            margin-top: 1rem;
+            color: #556b60;
+            font-size: 0.95rem;
+            margin-bottom: 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #16221c;
+            color: #a8b8b0;
+            padding: 3rem 1.5rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .footer-logo {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            color: white;
+            font-weight: 700;
+        }
+
+        .preview-notice {
+            font-size: 0.8rem;
+            opacity: 0.7;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-bar {
+            display: flex;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: white;
+            border-top: 1px solid var(--border-color);
+            z-index: 1000;
+            box-shadow: 0 -4px 10px rgba(0,0,0,0.05);
+        }
+
+        .mobile-bar a {
+            flex: 1;
+            padding: 0.85rem;
+            text-align: center;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .mobile-bar .call-btn {
+            background-color: var(--accent);
+            color: white;
+        }
+
+        .mobile-bar .map-btn {
+            background-color: white;
+            color: var(--accent);
+            border-left: 1px solid var(--border-color);
+        }
+
+        @media (min-width: 769px) {
+            .mobile-bar {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">ATS Spandau</a>
+        <div class="header-contact">
+            <span>Scharfe Lanke 109-131, Bezirk Spandau</span>
+            <a href="tel:+4930692014098" class="btn">+49 30 692014098</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Ihr vertrauenswürdiger Autohändler in Bezirk Spandau</h1>
+            <p>Willkommen bei der ATS - Auto Trade Services GmbH. Wir bieten Ihnen professionellen Service und erstklassige Beratung rund um Ihr Fahrzeug direkt an der Scharfen Lanke.</p>
+            <div class="hero-buttons">
+                <a href="tel:+4930692014098" class="btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    Jetzt anrufen
+                </a>
+                <a href="https://www.google.com/maps/search/?api=1&query=ATS%20-%20Auto%20Trade%20Services%20GmbH&query_place_id=ChIJ1apdsyV1KWIRUfqwobk7rPc" target="_blank" rel="noopener" class="btn btn-outline">
+                    Route auf Google Maps
+                </a>
+            </div>
+        </div>
+        
+        <div class="hero-card">
+            <div class="rating-box">
+                <div class="stars">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <span class="rating-score">5.0 / 5.0</span>
+            </div>
+            <p>Basierend auf <strong>20 echten Google-Bewertungen</strong> schätzen unsere Kundinnen und Kunden unsere Zuverlässigkeit und Kompetenz.</p>
+            <div class="address-snippet">
+                <strong>ATS - Auto Trade Services GmbH</strong>
+                Scharfe Lanke 109-131<br>
+                13595 Bezirk Spandau, Germany
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <section class="container">
+            <h2 class="section-title">Unsere Leistungsbereiche</h2>
+            <p class="section-subtitle">Als etablierter Fahrzeugpartner im Bezirk Spandau bieten wir Ihnen professionelle Dienstleistungen rund um den Autohandel.</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14v2H5zm0-8h14v6H5zm2-4h10v2H7z"/></svg>
+                    </div>
+                    <h3>Fahrzeughandel</h3>
+                    <p>Entdecken Sie unser handverlesenes Angebot an Gebrauchtwagen und finden Sie das passende Modell für Ihre Ansprüche im Raum Spandau.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <h3>Kompetente Beratung</h3>
+                    <p>Wir beraten Sie individuell, transparent und fachkundig beim Autokauf oder bei allen Fragen rund um Ihr nächstes Fahrzeug.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <h3>Service & Abwicklung</h3>
+                    <p>Wir begleiten Sie zuverlässig durch den gesamten Prozess und sorgen für eine unkomplizierte und reibungslose Abwicklung vor Ort.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <div class="container">
+                <div class="info-grid">
+                    <div class="info-block">
+                        <h3>Besuchen Sie uns in Spandau</h3>
+                        <p>Unser Standort an der Scharfen Lanke bietet Ihnen eine hervorragende Erreichbarkeit. Kommen Sie vorbei oder kontaktieren Sie uns telefonisch für ein persönliches Gespräch.</p>
+                        <p><strong>Adresse:</strong><br>Scharfe Lanke 109-131<br>13595 Bezirk Spandau</p>
+                        <p>Für aktuelle Öffnungszeiten und eine direkte Routenplanung empfehlen wir einen Blick auf unser Google Maps Profil.</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=ATS%20-%20Auto%20Trade%20Services%20GmbH&query_place_id=ChIJ1apdsyV1KWIRUfqwobk7rPc" target="_blank" rel="noopener" class="btn">
+                            Aktuelle Öffnungszeiten & Route auf Google Maps
+                        </a>
+                    </div>
+                    
+                    <div class="info-block">
+                        <h3>Häufig gestellte Fragen</h3>
+                        <div class="faq-container">
+                            <details>
+                                <summary>Wie erreiche ich ATS - Auto Trade Services GmbH am besten?</summary>
+                                <p>Sie erreichen uns am schnellsten telefonisch unter der Nummer +49 30 692014098 oder direkt vor Ort an unserem Standort in der Scharfen Lanke in Spandau.</p>
+                            </details>
+                            <details>
+                                <summary>Wo befindet sich der Standort genau?</summary>
+                                <p>Unser Autohandel befindet sich in der Scharfe Lanke 109-131, 13595 Bezirk Spandau. Den genauen Standort inklusive Routenplaner finden Sie über unseren Google-Maps-Link.</p>
+                            </details>
+                            <details>
+                                <summary>Wie sind die aktuellen Öffnungszeiten?</summary>
+                                <p>Da sich Zeiten kurzfristig ändern können, bitten wir Sie, die aktuell gültigen Öffnungszeiten direkt über unseren Google-Maps-Eintrag einzusehen.</p>
+                            </details>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">ATS - Auto Trade Services GmbH</div>
+            <p>Scharfe Lanke 109-131, 13595 Bezirk Spandau | Tel: +49 30 692014098</p>
+            <div class="preview-notice">
+                Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bar">
+        <a href="tel:+4930692014098" class="call-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Anrufen
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=ATS%20-%20Auto%20Trade%20Services%20GmbH&query_place_id=ChIJ1apdsyV1KWIRUfqwobk7rPc" target="_blank" rel="noopener" class="map-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+            Route
+        </a>
+    </div>
+
+</body>
+</html>

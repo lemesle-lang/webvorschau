@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayfer Hair&Beauty | Ihr Friseursalon in Berlin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #F2F5F0;
+            --card-bg: #FFFFFF;
+            --text-color: #1B2A22;
+            --accent-color: #3D6351;
+            --accent-hover: #315142;
+            --border-color: #D5DCD2;
+            --muted-text: #5A6B62;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding-bottom: 70px; /* Platz für Mobile Bottom Bar */
+        }
+
+        @media (min-width: 769px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        h1, h2, h3, .serif-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Header / Nav */
+        header {
+            background-color: var(--card-bg);
+            border-bottom: 1px solid var(--border-color);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--text-color);
+            text-decoration: none;
+            letter-spacing: -0.01em;
+        }
+
+        .logo span {
+            color: var(--accent-color);
+            font-weight: 400;
+            font-style: italic;
+        }
+
+        .nav-cta {
+            display: none;
+        }
+
+        @media (min-width: 769px) {
+            .nav-cta {
+                display: inline-flex;
+                align-items: center;
+                gap: 0.5rem;
+                background-color: var(--accent-color);
+                color: white;
+                padding: 0.6rem 1.2rem;
+                border-radius: 4px;
+                text-decoration: none;
+                font-weight: 500;
+                font-size: 0.9rem;
+                transition: background-color 0.2s;
+            }
+            .nav-cta:hover {
+                background-color: var(--accent-hover);
+            }
+        }
+
+        /* Hero Asymétrique */
+        .hero {
+            padding: 3.5rem 0 3rem 0;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        @media (min-width: 769px) {
+            .hero-grid {
+                grid-template-columns: 1.2fr 0.8fr;
+                gap: 3rem;
+            }
+        }
+
+        .hero-left h1 {
+            font-size: clamp(2.2rem, 4vw, 3.2rem);
+            line-height: 1.15;
+            margin-bottom: 1rem;
+            color: var(--text-color);
+        }
+
+        .hero-left p {
+            font-size: 1.1rem;
+            color: var(--muted-text);
+            margin-bottom: 2rem;
+            max-width: 500px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.5rem;
+            border-radius: 4px;
+            font-weight: 500;
+            text-decoration: none;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: all 0.2s;
+            border: 1px solid transparent;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-color);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border-color: var(--border-color);
+            color: var(--text-color);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+
+        /* Hero Summary Card */
+        .summary-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 4px 20px rgba(27, 42, 34, 0.04);
+        }
+
+        .rating-badge {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .stars {
+            display: flex;
+            gap: 2px;
+            color: #f59e0b;
+        }
+
+        .rating-score {
+            font-weight: 600;
+            font-size: 1.05rem;
+        }
+
+        .rating-count {
+            color: var(--muted-text);
+            font-size: 0.9rem;
+        }
+
+        .summary-address {
+            margin-bottom: 1.5rem;
+            font-style: normal;
+            color: var(--muted-text);
+            font-size: 0.95rem;
+            display: flex;
+            gap: 0.5rem;
+            align-items: flex-start;
+        }
+
+        .summary-address svg {
+            flex-shrink: 0;
+            margin-top: 3px;
+            stroke: var(--accent-color);
+        }
+
+        .summary-note {
+            font-size: 0.85rem;
+            color: var(--muted-text);
+            border-top: 1px solid var(--border-color);
+            padding-top: 1rem;
+        }
+
+        /* Services Section (3 Cartes Épurées) */
+        .section {
+            padding: 4rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: clamp(1.8rem, 3vw, 2.4rem);
+            margin-bottom: 0.5rem;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--muted-text);
+            margin-bottom: 3rem;
+            font-size: 1.05rem;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 769px) {
+            .cards-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .feature-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 2rem 1.5rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(27, 42, 34, 0.05);
+        }
+
+        .icon-box {
+            width: 48px;
+            height: 48px;
+            border-radius: 6px;
+            background-color: var(--bg-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.25rem;
+            color: var(--accent-color);
+        }
+
+        .feature-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .feature-card p {
+            color: var(--muted-text);
+            font-size: 0.95rem;
+        }
+
+        /* Infos / Map & Hours Box */
+        .info-box-wrapper {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 2.5rem;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 769px) {
+            .info-box-wrapper {
+                grid-template-columns: 1fr 1fr;
+                align-items: center;
+            }
+        }
+
+        .info-content h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .info-content p {
+            color: var(--muted-text);
+            margin-bottom: 1.5rem;
+        }
+
+        /* FAQ Accordéon */
+        .faq-section {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        details {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+            transition: border-color 0.2s;
+        }
+
+        details[open] {
+            border-color: var(--accent-color);
+        }
+
+        summary {
+            padding: 1.25rem;
+            font-weight: 500;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            list-style: none;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: "+";
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            font-weight: 400;
+        }
+
+        details[open] summary::after {
+            content: "−";
+        }
+
+        .faq-content {
+            padding: 0 1.25rem 1.25rem 1.25rem;
+            color: var(--muted-text);
+            font-size: 0.95rem;
+            border-top: 1px solid var(--bg-color);
+            padding-top: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--card-bg);
+            border-top: 1px solid var(--border-color);
+            padding: 2.5rem 0;
+            text-align: center;
+            color: var(--muted-text);
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+
+        .preview-notice {
+            font-size: 0.8rem;
+            color: #8c9a92;
+            margin-top: 1rem;
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-bottom-bar {
+            display: flex;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--card-bg);
+            border-top: 1px solid var(--border-color);
+            padding: 0.75rem 1rem;
+            z-index: 1000;
+            box-shadow: 0 -4px 10px rgba(0,0,0,0.03);
+            gap: 0.75rem;
+        }
+
+        .mobile-bottom-bar a {
+            flex: 1;
+            padding: 0.7rem;
+            border-radius: 4px;
+            text-align: center;
+            font-weight: 500;
+            font-size: 0.9rem;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+        }
+
+        .mobile-tel {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            border: 1px solid var(--border-color);
+        }
+
+        .mobile-map {
+            background-color: var(--accent-color);
+            color: white;
+        }
+
+        @media (min-width: 769px) {
+            .mobile-bottom-bar {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-content">
+            <a href="#" class="logo">Ayfer <span>Hair&Beauty</span></a>
+            <a href="tel:+493040059108" class="nav-cta">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                +49 30 40059108
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Asymétrique -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-left">
+                    <h1>Ihr Friseursalon für Stil & Schönheit in Berlin</h1>
+                    <p>Willkommen bei Ayfer Hair&Beauty in der Müllerstraße. Genießen Sie professionelle Haarpflege und erstklassigen Service in entspannter Atmosphäre.</p>
+                    <div class="hero-buttons">
+                        <a href="tel:+493040059108" class="btn btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            Jetzt anrufen
+                        </a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Ayfer%20Hair%26Beauty&query_place_id=ChIJ19yNBNdTqEcRfYAGBh_9aZA" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Route auf Google Maps
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <div class="summary-card">
+                        <div class="rating-badge">
+                            <div class="stars">
+                                <!-- 4 Sterne gefüllt, 1 Stern leer -->
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </div>
+                            <span class="rating-score">4.0</span>
+                            <span class="rating-count">(131 Bewertungen)</span>
+                        </div>
+                        <address class="summary-address">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <span>Müllerstraße 51<br>13349 Berlin, Germany</span>
+                        </address>
+                        <p class="summary-note">Besuchen Sie uns direkt vor Ort oder vereinbaren Sie telefonisch Ihren Wunschtermin.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Leistungsbereiche (3 Cartes Épurées) -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Unsere Leistungen</h2>
+            <p class="section-subtitle">Professionelle Haarpflege und Beauty-Dienstleistungen in Berlin</p>
+            
+            <div class="cards-grid">
+                <div class="feature-card">
+                    <div class="icon-box">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><line x1="20" y1="4" x2="8.12" y2="15.88"></line><line x1="14.47" y1="14.48" x2="20" y2="20"></line><line x1="8.12" y1="8.12" x2="12" y2="12"></line></svg>
+                    </div>
+                    <h3>Haarschnitt & Styling</h3>
+                    <p>Individuelle Haarschnitte, typgerechte Beratung und modernes Styling für Damen und Herren – exakt auf Ihre Wünsche abgestimmt.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon-box">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+                    </div>
+                    <h3>Coloration & Farbe</h3>
+                    <p>Brilliante Farbtechniken, Ansatzfärbung, Strähnen und professionelle Tönungen für gesunden Glanz und lebendige Reflexe.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon-box">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"></path><line x1="16" y1="8" x2="2" y2="22"></line><line x1="17.5" y1="15" x2="9" y2="15"></line></svg>
+                    </div>
+                    <h3>Pflege & Beauty</h3>
+                    <p>Intensive Haarpflege-Anwendungen zur Regeneration strapazierter Haare sowie ergänzende Beauty-Treatments für Ihr Wohlbefinden.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Standort & Öffnungszeiten Hinweis -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="info-box-wrapper">
+                <div class="info-content">
+                    <h2>Besuchen Sie uns in Berlin</h2>
+                    <p>Sie finden Ayfer Hair&Beauty zentral gelegen in der Müllerstraße 51 in 13349 Berlin. Für aktuelle Öffnungszeiten und eine exakte Routenplanung empfehlen wir einen kurzen Blick auf Google Maps.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Ayfer%20Hair%26Beauty&query_place_id=ChIJ19yNBNdTqEcRfYAGBh_9aZA" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                        Aktuelle Öffnungszeiten & Route auf Google Maps
+                    </a>
+                </div>
+                <div>
+                    <div class="summary-card" style="box-shadow: none; background-color: var(--bg-color);">
+                        <h3 style="font-size: 1.15rem; margin-bottom: 0.75rem;">Direkter Kontakt</h3>
+                        <p style="color: var(--muted-text); font-size: 0.95rem; margin-bottom: 1.25rem;">Haben Sie Fragen oder möchten Sie direkt einen Termin vereinbaren? Rufen Sie uns ganz unkompliziert an.</p>
+                        <a href="tel:+493040059108" class="btn btn-outline" style="background-color: white; width: 100%;">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            +49 30 40059108
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mini FAQ -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <h2 class="section-title" style="font-size: 1.8rem; margin-bottom: 2rem;">Häufig gestellte Fragen</h2>
+            <div class="faq-section">
+                <details>
+                    <summary>Muss ich im Voraus einen Termin vereinbaren?</summary>
+                    <div class="faq-content">
+                        Um Wartezeiten zu vermeiden und Ihnen den bestmöglichen Service zu bieten, empfehlen wir Ihnen, vorab telefonisch unter +49 30 40059108 einen Termin zu vereinbaren.
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Wo befindet sich der Salon genau?</summary>
+                    <div class="faq-content">
+                        Ayfer Hair&Beauty befindet sich in der Müllerstraße 51, 13349 Berlin. Der Salon ist gut erreichbar. Die genaue Routenführung finden Sie über unseren Google-Maps-Link.
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Wie kann ich das Team am besten erreichen?</summary>
+                    <div class="faq-content">
+                        Sie erreichen uns telefonisch direkt über unsere Festnetznummer +49 30 40059108 für Terminabsprachen und Fragen zu unseren Leistungen.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p><strong>Ayfer Hair&Beauty</strong> • Müllerstraße 51, 13349 Berlin</p>
+            <p>Telefon: <a href="tel:+493040059108" style="color: var(--accent-color); text-decoration: none;">+49 30 40059108</a></p>
+            <p class="preview-notice">Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+493040059108" class="mobile-tel">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Anrufen
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Ayfer%20Hair%26Beauty&query_place_id=ChIJ19yNBNdTqEcRfYAGBh_9aZA" target="_blank" rel="noopener noreferrer" class="mobile-map">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            Route / Maps
+        </a>
+    </div>
+
+</body>
+</html>

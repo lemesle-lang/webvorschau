@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New York Nails | Nagelstudio in Berlin Spandau</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0C0C0F;
+            --card-bg: #16161C;
+            --card-hover: #1E1E26;
+            --text-main: #F4F2ED;
+            --text-muted: #A09FA6;
+            --accent: #DEC292;
+            --accent-glow: rgba(222, 194, 146, 0.15);
+            --border-color: rgba(222, 194, 146, 0.2);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding-bottom: 80px; /* Platz für die mobile Bottom-Bar */
+        }
+
+        @media (min-width: 769px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        h1, h2, h3, .brand-font {
+            font-family: 'Fraunces', serif;
+            font-weight: 500;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            padding: 24px 0;
+            border-bottom: 1px solid var(--border-color);
+            background: rgba(12, 12, 15, 0.9);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            color: var(--accent);
+            text-decoration: none;
+            letter-spacing: 0.05em;
+        }
+
+        .header-contact {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 24px;
+            border-radius: 4px;
+            font-weight: 500;
+            text-decoration: none;
+            transition: var(--transition);
+            cursor: pointer;
+            font-size: 0.95rem;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: var(--bg-color);
+            border: 1px solid var(--accent);
+        }
+
+        .btn-primary:hover {
+            background-color: transparent;
+            color: var(--accent);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--text-main);
+            border: 1px solid var(--border-color);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 60px 0 40px;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        @media (min-width: 769px) {
+            .hero-grid {
+                grid-template-columns: 1.2fr 0.8fr;
+                gap: 60px;
+            }
+            .hero {
+                padding: 80px 0;
+            }
+        }
+
+        .hero-left h1 {
+            font-size.size: 2.8rem;
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero-left h1 span {
+            color: var(--accent);
+            font-style: italic;
+        }
+
+        .hero-left p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            max-width: 540px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        /* Summary Card (Right Column) */
+        .summary-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .summary-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent), transparent);
+        }
+
+        .rating-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .stars {
+            display: flex;
+            gap: 4px;
+            color: var(--accent);
+        }
+
+        .rating-score {
+            font-size: 1.5rem;
+            font-weight: 600;
+            font-family: 'Fraunces', serif;
+        }
+
+        .rating-text {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        .info-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .info-item svg {
+            flex-shrink: 0;
+            margin-top: 3px;
+            color: var(--accent);
+        }
+
+        .info-item strong {
+            color: var(--text-main);
+        }
+
+        /* Services Tabs Section */
+        .services-section {
+            padding: 60px 0;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        .section-header h2 {
+            font-size: 2.2rem;
+            margin-bottom: 12px;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+        }
+
+        /* Tabs UI */
+        .tabs-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .tabs-nav {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            color: var(--text-muted);
+            padding: 10px 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+
+        .tab-btn.active, .tab-btn:hover {
+            background-color: var(--accent);
+            color: var(--bg-color);
+            border-color: var(--accent);
+            font-weight: 500;
+        }
+
+        .tab-content {
+            display: none;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 30px;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        @media (min-width: 600px) {
+            .service-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .service-card {
+            background-color: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .service-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+            color: var(--text-main);
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Map & Location Banner */
+        .location-banner {
+            padding: 60px 0;
+            background: linear-gradient(180deg, var(--bg-color) 0%, var(--card-bg) 100%);
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+        }
+
+        .location-card {
+            max-width: 700px;
+            margin: 0 auto;
+            background-color: var(--bg-color);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 40px 30px;
+        }
+
+        .location-card h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .location-card p {
+            color: var(--text-muted);
+            margin-bottom: 25px;
+        }
+
+        /* Footer */
+        footer {
+            padding: 40px 0;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .footer-disclaimer {
+            margin-top: 10px;
+            font-style: italic;
+            opacity: 0.7;
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-bottom-bar {
+            display: flex;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--card-bg);
+            border-top: 1px solid var(--border-color);
+            z-index: 999;
+            padding: 10px 16px;
+            gap: 10px;
+            backdrop-filter: blur(10px);
+        }
+
+        .mobile-bottom-bar a {
+            flex: 1;
+            padding: 12px;
+            border-radius: 6px;
+            text-align: center;
+            font-weight: 500;
+            text-decoration: none;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        .mobile-btn-call {
+            background-color: var(--accent);
+            color: var(--bg-color);
+        }
+
+        .mobile-btn-map {
+            background-color: transparent;
+            color: var(--text-main);
+            border: 1px solid var(--border-color);
+        }
+
+        @media (min-width: 769px) {
+            .mobile-bottom-bar {
+                display: none;
+            }
+        }
+
+        .hidden-desktop {
+            display: inline-flex;
+        }
+
+        @media (min-width: 769px) {
+            .hidden-desktop {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <a href="#" class="logo brand-font">New York Nails</a>
+            <div class="header-contact">
+                <a href="tel:+493035135023" class="btn btn-outline hidden-desktop" style="padding: 8px 12px;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </a>
+                <a href="https://www.google.com/maps/search/?api=1&query=New%20York%20Nails&query_place_id=ChIJ89QRJMxXqEcRuPI-VnBcxrc" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="display: none;">Route</a>
+                <a href="tel:+493035135023" class="btn btn-primary" style="display: none;">Anrufen</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-left">
+                <h1>Professionelle Nagelpflege in <span>Spandau</span></h1>
+                <p>Willkommen bei New York Nails in der Klosterstraße. Wir bieten Ihnen erstklassige Ästhetik, präzise Handwerkskunst und entspannende Pflege für Ihre Hände und Füße.</p>
+                <div class="hero-actions">
+                    <a href="tel:+493035135023" class="btn btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        Jetzt anrufen
+                    </a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=New%20York%20Nails&query_place_id=ChIJ89QRJMxXqEcRuPI-VnBcxrc" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        Auf Google Maps öffnen
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="summary-card">
+                    <div class="rating-box">
+                        <div class="rating-score">4.0</div>
+                        <div>
+                            <div class="stars">
+                                <!-- 4 von 5 Sternen -->
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </div>
+                            <div class="rating-text">Basierend auf 152 Google-Bewertungen</div>
+                        </div>
+                    </div>
+
+                    <div class="info-list">
+                        <div class="info-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <div><strong>Adresse:</strong><br>Klosterstraße 3, 13581 Bezirk Spandau</div>
+                        </div>
+                        <div class="info-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            <div><strong>Telefon:</strong><br><a href="tel:+493035135023" style="color: var(--accent); text-decoration: none;">+49 30 35135023</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Leistungsbereiche Section (Tabs) -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Unsere Leistungen</h2>
+                <p>Entdecken Sie unser professionelles Angebot für gepflegte Hände, langanhaltende Nagelkunst und wohltuende Behandlungen in Spandau.</p>
+            </div>
+
+            <div class="tabs-container">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" onclick="switchTab(event, 'tab-manikuer')">Maniküre & Pflege</button>
+                    <button class="tab-btn" onclick="switchTab(event, 'tab-modellage')">Nagelmodellage</button>
+                    <button class="tab-btn" onclick="switchTab(event, 'tab-pedikuer')">Pediküre</button>
+                    <button class="tab-btn" onclick="switchTab(event, 'tab-design')">Nail Art & Design</button>
+                </div>
+
+                <!-- Tab 1 -->
+                <div id="tab-manikuer" class="tab-content active">
+                    <div class="service-grid">
+                        <div class="service-card">
+                            <h3>Klassische Maniküre</h3>
+                            <p>Professionelles Kürzen, Feilen und formgerechtes Instandsetzen der Fingernägel inklusive Nagelbettpflege.</p>
+                        </div>
+                        <div class="service-card">
+                            <h3>Pflegende Handbehandlung</h3>
+                            <p>Intensive Feuchtigkeitspflege für geschmeidige Haut und gesunde, kräftige Naturnägel.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 2 -->
+                <div id="tab-modellage" class="tab-content">
+                    <div class="service-grid">
+                        <div class="service-card">
+                            <h3>Gel-Modellage</h3>
+                            <p>Stabile und ästhetische Nagelverlängerung oder -verstärkung mit hochwertigen Gelen für einen makellosen Look.</p>
+                        </div>
+                        <div class="service-card">
+                            <h3>Auffüllen & Refill</h3>
+                            <p>Fachgerechtes Auffüllen Ihrer herausgewachsenen Modellage für dauerhaft schöne Hände.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 3 -->
+                <div id="tab-pedikuer" class="tab-content">
+                    <div class="service-grid">
+                        <div class="service-card">
+                            <h3>Ästhetische Pediküre</h3>
+                            <p>Entspannende und gründliche Fußpflege für gesunde, gepflegte Füße und sauber gearbeitete Fußnägel.</p>
+                        </div>
+                        <div class="service-card">
+                            <h3>Lackierung & Farbe</h3>
+                            <p>Langanhaltende Lackierungen oder trendiger Shellac für Ihre Fußnägel.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 4 -->
+                <div id="tab-design" class="tab-content">
+                    <div class="service-grid">
+                        <div class="service-card">
+                            <h3>Individuelle Nail Art</h3>
+                            <p>Kreative Muster, French Nails, Strassapplikationen und moderne Designs nach Ihren Wünschen.</p>
+                        </div>
+                        <div class="service-card">
+                            <h3>Farbberatung</h3>
+                            <p>Große Auswahl an aktuellen Trendfarben und klassischen Nuancen für jeden Anlass.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Google Maps Banner -->
+    <section class="location-banner">
+        <div class="container">
+            <div class="location-card">
+                <h2>Besuchen Sie uns in Spandau</h2>
+                <p>Unser Nagelstudio befindet sich zentral in der Klosterstraße 3 in 13581 Berlin Spandau. Planen Sie Ihren Weg oder informieren Sie sich direkt über aktuelle Öffnungszeiten auf Google Maps.</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=New%20York%20Nails&query_place_id=ChIJ89QRJMxXqEcRuPI-VnBcxrc" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    Aktuelle Öffnungszeiten & Route auf Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> New York Nails &bull; Klosterstraße 3, 13581 Bezirk Spandau</p>
+            <p class="footer-disclaimer">Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+493035135023" class="mobile-btn-call">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Anrufen
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=New%20York%20Nails&query_place_id=ChIJ89QRJMxXqEcRuPI-VnBcxrc" target="_blank" rel="noopener noreferrer" class="mobile-btn-map">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            Route / Maps
+        </a>
+    </div>
+
+    <!-- Script -->
+    <script>
+        // Aktuelles Jahr im Footer setzen
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Tabs Funktionalität
+        function switchTab(evt, tabId) {
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+
+            document.getElementById(tabId).classList.add('active');
+            evt.currentTarget.classList.add('active');
+        }
+    </script>
+</body>
+</html>

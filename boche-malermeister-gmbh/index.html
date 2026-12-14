@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boche Malermeister GmbH – Ihr Malerbetrieb in Berlin-Pankow</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0C0C0F;
+            --card-bg: #16161C;
+            --card-bg-hover: #1E1E26;
+            --text-main: #F4F2ED;
+            --text-muted: #ABA79E;
+            --accent: #DEC292;
+            --accent-glow: rgba(222, 194, 146, 0.15);
+            --border-color: rgba(222, 194, 146, 0.15);
+            --border-color-hover: rgba(222, 194, 146, 0.4);
+            --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Outfit', sans-serif;
+            line-height: 1.6;
+            padding-bottom: 90px; /* Space for mobile sticky bottom bar */
+        }
+
+        @media (min-width: 769px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Fraunces', serif;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Header */
+        header {
+            padding: 1.5rem 0;
+            border-bottom: 1px solid var(--border-color);
+            background: rgba(12, 12, 15, 0.85);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Fraunces', serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-main);
+            letter-spacing: -0.01em;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .header-contact {
+            display: none;
+        }
+
+        @media (min-width: 768px) {
+            .header-contact {
+                display: inline-flex;
+                align-items: center;
+                gap: 0.5rem;
+                font-size: 0.95rem;
+                font-weight: 500;
+                color: var(--accent);
+                border: 1px solid var(--border-color);
+                padding: 0.5rem 1rem;
+                border-radius: 50px;
+                transition: var(--transition);
+            }
+            .header-contact:hover {
+                background: var(--accent-glow);
+                border-color: var(--accent);
+            }
+        }
+
+        /* Hero Section (Asymmetric 2-column) */
+        .hero {
+            padding: 4rem 0 3rem 0;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        @media (min-width: 992px) {
+            .hero-grid {
+                grid-template-columns: 1.2fr 0.8fr;
+                gap: 4rem;
+            }
+        }
+
+        .hero-content h1 {
+            font-size.clamp;
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            line-height: 1.1;
+            margin-bottom: 1.25rem;
+            letter-spacing: -0.02em;
+        }
+
+        .hero-content h1 span {
+            color: var(--accent);
+            font-style: italic;
+        }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            max-width: 540px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.6rem;
+            padding: 0.85rem 1.75rem;
+            border-radius: 50px;
+            font-weight: 500;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 1px solid transparent;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: var(--bg-color);
+        }
+
+        .btn-primary:hover {
+            background-color: #e5d1ae;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border-color: var(--border-color);
+            color: var(--text-main);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--accent);
+            background: var(--accent-glow);
+            transform: translateY(-2px);
+        }
+
+        /* Right Summary Card */
+        .hero-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .hero-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent), transparent);
+        }
+
+        .rating-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(222, 194, 146, 0.1);
+            padding: 0.4rem 0.9rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--accent);
+            margin-bottom: 1.25rem;
+            border: 1px solid var(--border-color);
+        }
+
+        .stars {
+            display: flex;
+            gap: 2px;
+            color: var(--accent);
+        }
+
+        .stars svg {
+            width: 16px;
+            height: 16px;
+            fill: currentColor;
+        }
+
+        .card-info-item {
+            margin-bottom: 1.25rem;
+        }
+
+        .card-info-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .card-label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            margin-bottom: 0.25srem;
+        }
+
+        .card-value {
+            font-size: 1.05rem;
+            font-weight: 500;
+        }
+
+        /* Services Tabs Section */
+        .section {
+            padding: 5rem 0;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 3rem auto;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 3vw, 2.75rem);
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+        }
+
+        /* Tabs UI */
+        .tabs-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .tabs-nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1rem;
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            font-family: 'Outfit', sans-serif;
+            font-size: 1rem;
+            font-weight: 500;
+            padding: 0.75rem 1.25rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .tab-btn:hover {
+            color: var(--text-main);
+            background: var(--card-bg);
+        }
+
+        .tab-btn.active {
+            color: var(--bg-color);
+            background: var(--accent);
+            font-weight: 600;
+        }
+
+        .tab-content {
+            display: none;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2.5rem;
+            animation: fadeIn 0.4s ease forwards;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .tab-pane-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .tab-pane-grid {
+                grid-template-columns: 1fr auto;
+                align-items: center;
+            }
+        }
+
+        .tab-pane-text h3 {
+            font-size: 1.75rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .tab-pane-text p {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .features-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0.75rem;
+        }
+
+        @media (min-width: 576px) {
+            .features-list {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .features-list li {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.95rem;
+        }
+
+        .features-list li svg {
+            color: var(--accent);
+            flex-shrink: 0;
+            width: 18px;
+            height: 18px;
+        }
+
+        /* Map & Hours Section */
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 992px) {
+            .info-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .info-box {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .info-box h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .info-box p {
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+        }
+
+        .map-banner {
+            background: linear-gradient(135deg, rgba(22,22,28,1) 0%, rgba(30,30,38,1) 100%);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 3rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .map-banner::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at center, var(--accent-glow) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .map-banner h3 {
+            margin-bottom: 0.75rem;
+        }
+
+        .map-banner p {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--card-bg);
+            border-top: 1px solid var(--border-color);
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .footer-logo {
+            font-family: 'Fraunces', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .footer-logo span {
+            color: var(--accent);
+        }
+
+        .footer-text {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .preview-notice {
+            font-size: 0.8rem;
+            color: #6b6863;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding-top: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        /* Mobile Sticky Bottom Bar */
+        .mobile-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(12, 12, 15, 0.95);
+            backdrop-filter: blur(12px);
+            border-top: 1px solid var(--border-color);
+            padding: 0.75rem 1rem;
+            display: flex;
+            gap: 0.75rem;
+            z-index: 1000;
+        }
+
+        @media (min-width: 769px) {
+            .mobile-bar {
+                display: none;
+            }
+        }
+
+        .mobile-bar-btn {
+            flex: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.75rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .mobile-bar-call {
+            background: var(--accent);
+            color: var(--bg-color);
+        }
+
+        .mobile-bar-route {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            color: var(--text-main);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">Boche Malermeister <span>GmbH</span></a>
+            <a href="tel:+493074772880" class="header-contact">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                +49 30 74772880
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <!-- Left Column -->
+                <div class="hero-content">
+                    <div class="rating-badge">
+                        <div class="stars">
+                            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        </div>
+                        <span>5.0 von 5 Sternen (20 Google-Bewertungen)</span>
+                    </div>
+                    <h1>Meisterhafte Handwerkskunst in Berlin-Pankow.</h1>
+                    <p class="hero-subtitle">Ihr zuverlässiger Partner für professionelle Maler- und Lackierarbeiten, kreative Wandgestaltung und fachgerechte Renovierungen direkt aus Berlin.</p>
+                    <div class="hero-buttons">
+                        <a href="tel:+493074772880" class="btn btn-primary">
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            Jetzt anrufen
+                        </a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Boche%20Malermeister%20GmbH&query_place_id=ChIJlcs7YZlNqEcRSvvpvSjZLzA" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            Route auf Google Maps
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column (Summary Card) -->
+                <div class="hero-card">
+                    <div class="card-info-item">
+                        <div class="card-label">Unternehmen</div>
+                        <div class="card-value">Boche Malermeister GmbH</div>
+                    </div>
+                    <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 1rem 0;">
+                    <div class="card-info-item">
+                        <div class="card-label">Standort</div>
+                        <div class="card-value">Grimselweg 101<br>13089 Berlin-Bezirk Pankow</div>
+                    </div>
+                    <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 1rem 0;">
+                    <div class="card-info-item">
+                        <div class="card-label">Telefon</div>
+                        <div class="card-value">+49 30 74772880</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section (Interactive Tabs) -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Unsere Leistungen</h2>
+                <p>Präzises Handwerk, hochwertige Materialien und individuelle Beratung für Ihr Projekt in Berlin und Umgebung.</p>
+            </div>
+
+            <div class="tabs-container">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" onclick="switchTab(event, 'tab-1')">Maler & Lackierer</button>
+                    <button class="tab-btn" onclick="switchTab(event, 'tab-2')">Wandgestaltung</button>
+                    <button class="tab-btn" onclick="switchTab(event, 'tab-3')">Renovierung</button>
+                    <button class="tab-btn" onclick="switchTab(event, 'tab-4')">Fassadenschutz</button>
+                </div>
+
+                <!-- Tab 1 -->
+                <div id="tab-1" class="tab-content active">
+                    <div class="tab-pane-text">
+                        <h3>Klassische Maler- und Lackierarbeiten</h3>
+                        <p>Wir sorgen für makellose Oberflächen an Wänden, Decken, Türen und Fenstern. Mit fachkundigem Blick und erstklassigen Farben verleihen wir Ihren Räumen neuen Glanz.</p>
+                        <ul class="features-list">
+                            <li>
+                                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                Innendienst & Anstriche
+                            </li>
+                            <li>
+                                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                Lackierungen aller Art
+                            </li>
+                            <li>
+                                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                Tapezierarbeiten
+                            </li>
+                            <li>
+                                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                Saubere Ausführung
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tab 2 -->
+                <div id="tab-2" class="tab-content">
+                    <div class="tab-pane-text">
+                        <h3>Kreative Wandgestaltung</h3>
+                        <p>Setzen Sie individuelle Akzente in Ihrem Zuhause oder gewerblichen Objekt. Von modernen Spachteltechniken bis hin zu exklusiven Farbkonzepten.</p>
+                        <ul class="features-list">
+                            <li>
+                                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                Effekt- und Spachteltechniken
+                            </li>
+                            <li>
+                                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                Individuelle Farbberatung
+                            </li>
+                            <li>
+                                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                Akzentwände
+                            </li>
+                            <li>
+                                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                Harmonische Raumkonzepte
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tab 3 -->
+                <div id="tab-3" class="tab-content">
+                    <div class="tab-pane-text">
+                        <h3>Renovierung & Instandsetzung</h3>
+                        <p>Wir bereiten Ihre Räumlichkeiten umfassend auf. Von der Untergrundvorbehandlung bis zur schlüsselfertigen Übergabe arbeiten wir zuverlässig und termingerecht.</p>
+                        <ul class="features-list">
+                            <li>
+                                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                Untergrundvorbereitung
+                            </li>
+                            <li>
+                                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                Ausbesserungsarbeiten
+                            </li>
+                            <li>
+                                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                Altbausanierung
+                            </li>
+                            <li>
+                                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                Zuverlässige Koordination
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tab 4 -->
+                <div id="tab-4" class="tab-content">
+                    <div class="tab-pane-text">
+                        <h3>Fassadenanstrich & Schutz</h3>
+                        <p>Die Visitenkarte Ihres Gebäudes: Wir schützen und verschönern Außenfassaden nachhaltig gegen Witterungseinflüsse aller Art.</p>
+                        <ul class="features-list">
+                            <li>
+                                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                Wetterbeständige Anstriche
+                            </li>
+                            <li>
+                                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                Fassadensanierung
+                            </li>
+                            <li>
+                                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                Werterhalt Ihrer Immobilie
+                            </li>
+                            <li>
+                                <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                                Schutz vor Umwelteinflüssen
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Standort & Kontakt</h2>
+                <p>Besuchen Sie uns in Berlin-Pankow oder nehmen Sie direkt telefonisch Kontakt mit uns auf.</p>
+            </div>
+
+            <div class="info-grid">
+                <!-- Info Box -->
+                <div class="info-box">
+                    <div>
+                        <h3>Boche Malermeister GmbH</h3>
+                        <p>Ihr Meisterbetrieb für Berlin-Bezirk Pankow und Umgebung. Sprechen Sie uns an für Ihr nächstes Projekt.</p>
+                        <div class="card-info-item" style="margin-bottom: 1rem;">
+                            <div class="card-label">Anschrift</div>
+                            <div class="card-value">Grimselweg 101, 13089 Berlin-Bezirk Pankow</div>
+                        </div>
+                        <div class="card-info-item">
+                            <div class="card-label">Telefon</div>
+                            <div class="card-value">+49 30 74772880</div>
+                        </div>
+                    </div>
+                    <div style="margin-top: 2rem;">
+                        <a href="tel:+493074772880" class="btn btn-primary" style="width: 100%;">
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            Jetzt direkt anrufen
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Map Banner Box -->
+                <div class="map-banner">
+                    <h3>Anfahrt & Routenplanung</h3>
+                    <p>Planen Sie Ihren Weg zu uns oder prüfen Sie aktuelle Informationen direkt auf Google Maps.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Boche%20Malermeister%20GmbH&query_place_id=ChIJlcs7YZlNqEcRSvvpvSjZLzA" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Aktuelle Öffnungszeiten & Route auf Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Boche Malermeister <span>GmbH</span></div>
+                <p class="footer-text">Grimselweg 101, 13089 Berlin-Bezirk Pankow • Tel: +49 30 74772880</p>
+                <div class="preview-notice">
+                    Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bar">
+        <a href="tel:+493074772880" class="mobile-bar-btn mobile-bar-call">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            Anrufen
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Boche%20Malermeister%20GmbH&query_place_id=ChIJlcs7YZlNqEcRSvvpvSjZLzA" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn mobile-bar-route">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            Route
+        </a>
+    </div>
+
+    <!-- Script for Tabs -->
+    <script>
+        function switchTab(evt, tabId) {
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+
+            document.getElementById(tabId).classList.add('active');
+            evt.currentTarget.classList.add('active');
+        }
+    </script>
+</body>
+</html>

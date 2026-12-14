@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Kosmetik - Jennifer Bektas | Berlin-Pankow</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --fond: #F7F4EF;
+            --cartes: #FFFFFF;
+            --texte: #1E1C1A;
+            --accent: #B85D3B;
+            --accent-hover: #9E4E30;
+            --muted: #6B6560;
+            --border: #E5E0D8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--fond);
+            color: var(--texte);
+            line-height: 1.6;
+            padding-bottom: 70px; /* Platz für mobile Bottom Bar */
+        }
+
+        @media (min-width: 769px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        h1, h2, h3, .serif-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Header */
+        header {
+            padding: 1.5rem 0;
+            border-bottom: 1px solid var(--border);
+            background-color: var(--fond);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.25rem;
+            font-weight: 700;
+            font-family: 'Playfair Display', serif;
+            letter-spacing: -0.01em;
+        }
+
+        .header-contact {
+            display: none;
+        }
+
+        @media (min-width: 768px) {
+            .header-contact {
+                display: inline-flex;
+                align-items: center;
+                gap: 0.5rem;
+                font-size: 0.95rem;
+                font-weight: 500;
+                color: var(--texte);
+                background: var(--cartes);
+                padding: 0.5rem 1rem;
+                border-radius: 50px;
+                border: 1px solid var(--border);
+                transition: border-color 0.2s;
+            }
+            .header-contact:hover {
+                border-color: var(--accent);
+            }
+        }
+
+        /* Hero Asymétrique 2 colonnes */
+        .hero {
+            padding: 3rem 0 4rem 0;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        @media (min-width: 900px) {
+            .hero-grid {
+                grid-template-columns: 1.2fr 0.8fr;
+                gap: 4rem;
+            }
+        }
+
+        .hero-left h1 {
+            font-size: clamp(2.5rem, 4vw, 3.75rem);
+            line-height: 1.15;
+            margin-bottom: 1.25rem;
+            font-weight: 600;
+        }
+
+        .hero-left h1 span {
+            font-style: italic;
+            color: var(--accent);
+        }
+
+        .hero-subtitle {
+            font-size: 1.125rem;
+            color: var(--muted);
+            margin-bottom: 2rem;
+            max-width: 540px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.875rem 1.75rem;
+            border-radius: 4px;
+            font-weight: 500;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.2s, transform 0.1s;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #FFFFFF;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--texte);
+            border: 1px solid var(--border);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--texte);
+        }
+
+        /* Carte résumé élégante à droite */
+        .hero-card {
+            background-color: var(--cartes);
+            border-radius: 12px;
+            padding: 2.5rem;
+            border: 1px solid var(--border);
+            box-shadow: 0 10px 30px rgba(30, 28, 26, 0.03);
+        }
+
+        .rating-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.375rem;
+            background: #FFF8F5;
+            color: var(--accent);
+            padding: 0.375rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(184, 93, 59, 0.15);
+        }
+
+        .stars {
+            display: inline-flex;
+            gap: 2px;
+            color: #E5A93B;
+        }
+
+        .hero-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .hero-card p {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .card-meta-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.875rem;
+            font-size: 0.95rem;
+            border-top: 1px solid var(--border);
+            padding-top: 1.5rem;
+        }
+
+        .card-meta-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            color: var(--muted);
+        }
+
+        .card-meta-item strong {
+            color: var(--texte);
+        }
+
+        /* Bento Grid Services */
+        .services-section {
+            padding: 4rem 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 3rem auto;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 3vw, 2.5rem);
+            margin-bottom: 0.75rem;
+        }
+
+        .section-header p {
+            color: var(--muted);
+        }
+
+        .bento-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .bento-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .bento-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .bento-card {
+            background-color: var(--cartes);
+            border-radius: 12px;
+            padding: 2.5rem 2rem;
+            border: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .bento-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(30, 28, 26, 0.04);
+        }
+
+        .bento-card.featured {
+            background: linear-gradient(135deg, #FFFFFF 0%, #FAF6F0 100%);
+            border-color: rgba(184, 93, 59, 0.3);
+        }
+
+        @media (min-width: 1024px) {
+            .bento-card.featured {
+                grid-column: span 2;
+            }
+        }
+
+        .bento-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 8px;
+            background-color: var(--fond);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--border);
+        }
+
+        .bento-card h3 {
+            font-size: 1.35rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .bento-card p {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        /* Contact & Anfahrt Bloc contrasté */
+        .contact-section {
+            padding: 5rem 0;
+            background-color: #1E1C1A;
+            color: #FFFFFF;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+
+        @media (min-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr 1fr;
+                align-items: center;
+            }
+        }
+
+        .contact-info h2 {
+            font-size: clamp(2rem, 3vw, 2.5rem);
+            margin-bottom: 1rem;
+        }
+
+        .contact-info p {
+            color: #B3ADA6;
+            margin-bottom: 2rem;
+            font-size: 1.05rem;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            color: #D6D0C7;
+        }
+
+        .contact-item svg {
+            color: var(--accent);
+            flex-shrink: 0;
+            margin-top: 3px;
+        }
+
+        .contact-box {
+            background-color: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 2.5rem;
+        }
+
+        .contact-box h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-box p {
+            color: #B3ADA6;
+            font-size: 0.95rem;
+            margin-bottom: 2rem;
+        }
+
+        .btn-light {
+            background-color: #FFFFFF;
+            color: #1E1C1A;
+            width: 100%;
+            margin-bottom: 1rem;
+        }
+
+        .btn-light:hover {
+            background-color: #F0EDE6;
+        }
+
+        .btn-outline-light {
+            background-color: transparent;
+            color: #FFFFFF;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            width: 100%;
+        }
+
+        .btn-outline-light:hover {
+            border-color: #FFFFFF;
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+
+        /* Footer */
+        footer {
+            padding: 2.5rem 0;
+            background-color: var(--fond);
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 0.875rem;
+            color: var(--muted);
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .preview-notice {
+            font-style: italic;
+            opacity: 0.8;
+            font-size: 0.8rem;
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-bottom-bar {
+            display: flex;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: var(--cartes);
+            border-top: 1px solid var(--border);
+            padding: 0.75rem 1rem;
+            z-index: 1000;
+            gap: 0.75rem;
+            box-shadow: 0 -4px 10px rgba(0,0,0,0.05);
+        }
+
+        .mobile-bottom-bar a {
+            flex: 1;
+            padding: 0.75rem;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .m-btn-call {
+            background-color: var(--fond);
+            color: var(--texte);
+            border: 1px solid var(--border);
+        }
+
+        .m-btn-route {
+            background-color: var(--accent);
+            color: #FFFFFF;
+        }
+
+        @media (min-width: 769px) {
+            .mobile-bottom-bar {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">Medical Kosmetik<span style="color: var(--accent);">.</span></div>
+            <a href="tel:+493054039121" class="header-contact">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                +49 30 54039121
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Asymétrique 2 colonnes -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-left">
+                    <h1>Professionelle Hautpflege & <span>Medical Kosmetik</span> in Pankow</h1>
+                    <p class="hero-subtitle">Erleben Sie hochwirksame Gesichtsbehandlungen, modernste apparative Kosmetik und individuelle Hautanalyse in ruhiger, exklusiver Atmosphäre.</p>
+                    <div class="hero-actions">
+                        <a href="tel:+493054039121" class="btn btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            Jetzt anrufen
+                        </a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Medical%20Kosmetik%20-%20Jennifer%20Bektas&query_place_id=ChIJ3zYzFORNqEcR7FNmjoFBKlM" target="_blank" rel="noopener" class="btn btn-secondary">
+                            Route auf Google Maps
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Karte résumé -->
+                <div class="hero-card">
+                    <div class="rating-badge">
+                        <span>5.0</span>
+                        <div class="stars">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        </div>
+                        <span>(13 Google-Bewertungen)</span>
+                    </div>
+                    <h3>Medical Kosmetik - Jennifer Bektas</h3>
+                    <p>Ihr Fachinstitut für Gesichtsbehandlungen im Herzen von Berlin-Pankow.</p>
+                    <ul class="card-meta-list">
+                        <li class="card-meta-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <div><strong>Adresse:</strong><br>Mandelstraße 1<br>10409 Berlin-Pankow</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bento Grid Services -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Individuelle Hautpflege & Fachkompetenz</h2>
+                <p>Jede Haut ist einzigartig. Wir bieten maßgeschneiderte Behandlungen, die exakt auf die Bedürfnisse Ihres Hautbildes abgestimmt sind.</p>
+            </div>
+            
+            <div class="bento-grid">
+                <div class="bento-card featured">
+                    <div class="bento-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    </div>
+                    <div>
+                        <h3>Medical Facial Treatments</h3>
+                        <p>Fortschrittliche Gesichtsbehandlungen zur intensiven Regeneration, Tiefenreinigung und nachhaltigen Verbesserung der Hautstruktur – abgestimmt auf anspruchsvolle Hautbilder.</p>
+                    </div>
+                </div>
+
+                <div class="bento-card">
+                    <div class="bento-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+                    </div>
+                    <div>
+                        <h3>Professionelle Hautanalyse</h3>
+                        <p>Fundierte Bestimmung Ihres aktuellen Hautzustands als Basis für gezielte Pflege- und Behandlungskonzepte.</p>
+                    </div>
+                </div>
+
+                <div class="bento-card">
+                    <div class="bento-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"></path><line x1="16" y1="8" x2="2" y2="22"></line><line x1="17.5" y1="15" x2="9" y2="15"></line></svg>
+                    </div>
+                    <div>
+                        <h3>Apparative Kosmetik</h3>
+                        <p>Modernste Technologien zur Verfeinerung des Hautbildes, für einen frischen Teint und straffes Aussehen.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Anfahrt Bloc contrasté -->
+    <section class="contact-section" id="kontakt">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Besuchen Sie uns in Pankow</h2>
+                    <p>Wir freuen uns darauf, Sie persönlich in unserem Studio in der Mandelstraße begrüßen zu dürfen. Kontaktieren Sie uns direkt für eine Terminabsprache.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <div>
+                                <strong style="color: #FFFFFF;">Anschrift:</strong><br>
+                                Medical Kosmetik - Jennifer Bektas<br>
+                                Mandelstraße 1<br>
+                                10409 Berlin-Bezirk Pankow
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            <div>
+                                <strong style="color: #FFFFFF;">Telefon:</strong><br>
+                                +49 30 54039121
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-box">
+                    <h3>Termin & Öffnungszeiten</h3>
+                    <p>Für individuelle Beratung und Terminvereinbarungen erreichen Sie uns telefonisch. Aktuelle Öffnungszeiten sowie den genauen Anfahrtsweg finden Sie direkt bei Google Maps.</p>
+                    
+                    <a href="tel:+493054039121" class="btn btn-light">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        Anrufen: +49 30 54039121
+                    </a>
+                    
+                    <a href="https://www.google.com/maps/search/?api=1&query=Medical%20Kosmetik%20-%20Jennifer%20Bektas&query_place_id=ChIJ3zYzFORNqEcR7FNmjoFBKlM" target="_blank" rel="noopener" class="btn btn-outline-light">
+                        Aktuelle Öffnungszeiten & Route auf Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; <span id="current-year"></span> Medical Kosmetik - Jennifer Bektas. Alle Rechte vorbehalten.</p>
+            <p class="preview-notice">Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+493054039121" class="m-btn-call">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Anrufen
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Medical%20Kosmetik%20-%20Jennifer%20Bektas&query_place_id=ChIJ3zYzFORNqEcR7FNmjoFBKlM" target="_blank" rel="noopener" class="m-btn-route">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+            Route / Maps
+        </a>
+    </div>
+
+    <script>
+        // Aktuelles Jahr automatisch im Footer setzen
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
