@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Bia Barbosa Wellness in Stuttgart. Bewertet mit 5★ (10 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="Bia Barbosa Wellness — Massage spa in Stuttgart">
+  <meta property="og:description" content="Bia Barbosa Wellness in Stuttgart. Bewertet mit 5★ (10 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bia Barbosa Wellness – Stuttgart</title>
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-primary: #f9f6f0;
+            --bg-secondary: #f0ebe1;
+            --bg-card: #ffffff;
+            --text-main: #2c2925;
+            --text-muted: #6e675f;
+            --accent: #8c6d53;
+            --accent-hover: #735741;
+            --accent-light: #f5efe8;
+            --border-color: #e3dcd0;
+            --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* Layout & Navigation */
+        header {
+            position: sticky;
+            top: 0;
+            background-color: rgba(249, 246, 240, 0.95);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--border-color);
+            z-index: 100;
+            padding: 1rem 1.5rem;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand-name {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        /* Buttons & CTAs */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 1px solid transparent;
+            min-height: 44px;
+            min-width: 44px;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #ffffff;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--accent-light);
+        }
+
+        /* Hero Section */
+        .hero {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 1.5rem 3rem;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        @media (max-width: 900px) {
+            .hero {
+                grid-template-columns: 1fr;
+                padding: 2.5rem 1.5rem 2rem;
+                gap: 2rem;
+            }
+        }
+
+        .location-pill {
+            display: inline-flex;
+            width: fit-content;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: var(--bg-secondary);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--border-color);
+        }
+
+        .hero h1 {
+            font-size: clamp(2.75rem, 5vw, 4.5rem);
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            color: var(--text-main);
+        }
+
+        .hero p {
+            font-size: 1.125rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            max-width: 38rem;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        /* Hero Graphic Element (Spa & Wellness motif via CSS/SVG) */
+        .hero-graphic {
+            background-color: var(--bg-secondary);
+            border-radius: 24px;
+            padding: 3rem 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            border: 1px solid var(--border-color);
+            min-height: 360px;
+            overflow: hidden;
+        }
+
+        .wellness-badge {
+            background-color: var(--bg-card);
+            padding: 1.5rem;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(44, 41, 37, 0.05);
+            text-align: center;
+            width: 100%;
+            max-width: 300px;
+            z-index: 2;
+            border: 1px solid var(--border-color);
+        }
+
+        .rating-stars {
+            color: #d4a373;
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: 2px;
+        }
+
+        .rating-text {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .organic-shape {
+            position: absolute;
+            width: 240px;
+            height: 240px;
+            background: linear-gradient(135deg, #e3dcd0, #f0ebe1);
+            border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+            z-index: 1;
+            opacity: 0.7;
+        }
+
+        /* Sections General */
+        section {
+            padding: 5rem 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        
+}
+
+        .section-header {
+            text-align: center;
+            max-width: 38rem;
+            margin: 0 auto 3.5rem;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 3vw, 2.75rem);
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2.5rem 2rem;
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(44, 41, 37, 0.04);
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Atmosphere / Material Showcase */
+        .showcase {
+            background-color: var(--bg-secondary);
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+            padding: 6rem 1.5rem;
+        }
+
+        .showcase-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .showcase-inner {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+        }
+
+        .showcase-content h2 {
+            font-size: clamp(2rem, 3vw, 2.75rem);
+            margin-bottom: 1.5rem;
+        }
+
+        .showcase-content p {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        .swatches-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+        }
+
+        .swatch {
+            aspect-ratio: 1;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .swatch-1 { background-color: #d4a373; }
+        .swatch-2 { background-color: #8c6d53; }
+        .swatch-3 { background-color: #f0ebe1; }
+
+        /* Location & Hours Section */
+        .location-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .location-section {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+        }
+
+        .location-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 3rem 2.5rem;
+        }
+
+        .location-card h3 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .address-block {
+            margin-bottom: 2rem;
+            font-style: normal;
+        }
+
+        .address-block p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+
+        .hours-notice {
+            background-color: var(--accent-light);
+            border-left: 3px solid var(--accent);
+            padding: 1.25rem;
+            border-radius: 0 12px 12px 0;
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+            color: var(--text-main);
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--border-color);
+            background-color: var(--bg-secondary);
+            padding: 3rem 1.5rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            line-height: 1.6;
+        }
+
+        .footer-content p + p {
+            margin-top: 0.5rem;
+        }
+
+        /* Mobile Action Bar */
+        .mobile-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: var(--bg-card);
+            border-top: 1px solid var(--border-color);
+            padding: 0.75rem 1rem;
+            z-index: 99;
+            box-shadow: 0 -4px 20px rgba(44, 41, 37, 0.05);
+        }
+
+        @media (max-width: 768px) {
+            .mobile-bar {
+                display: flex;
+                gap: 0.75rem;
+            }
+            body {
+                padding-bottom: 70px;
+            }
+        }
+
+        .mobile-btn {
+            flex: 1;
+            padding: 0.75rem;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 500;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+        }
+
+        .mobile-btn-call {
+            background-color: var(--accent-light);
+            color: var(--accent);
+        }
+
+        .mobile-btn-wa {
+            background-color: var(--accent);
+            color: #ffffff;
+        }
+    </style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #B35C48; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <span class="brand-name">Bia Barbosa Wellness</span>
+            <div class="nav-actions">
+                <a href="tel:+4917621963826" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Anrufen</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" style="padding-top: 2rem; padding-bottom: 3rem;">
+            <div>
+                <div class="location-pill">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    Stuttgart
+                </div>
+                <h1>Ruhe und Entspannung in Stuttgart</h1>
+                <p>Erleben Sie professionelle Wellness-Behandlungen in einer ruhigen, geschützten Atmosphäre im Herzen von Stuttgart.</p>
+                <div class="hero-cta-group">
+                    <a href="tel:+4917621963826" class="btn btn-primary">Jetzt anrufen</a>
+                    <a href="https://wa.me/4917621963826" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Per WhatsApp schreiben</a>
+                </div>
+            </div>
+            <div class="hero-graphic">
+                <div class="organic-shape"></div>
+                <div class="wellness-badge">
+                    <div class="rating-stars">★★★★★</div>
+                    <div class="rating-text">5.0 von 5 Sternen</div>
+                    <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Basierend auf 10 Google-Bewertungen</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section (Strictly adhering to supplied facts: Massage spa) -->
+        <section style="background-color: var(--bg-secondary); max-width: 100%;">
+            <div style="max-width: 1200px; margin: 0 auto;">
+                <div class="section-header">
+                    <h2>Ganzheitliche Behandlungen</h2>
+                    <p>Sorgfältig abgestimmte Wellness- und Massageanwendungen für Ihr Wohlbefinden.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>Wellness-Massagen</h3>
+                        <p>Individuell angepasste Massageanwendungen zur Lösung von Verspannungen und zur tiefen Entspannung von Körper und Geist.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Entspannungsrituale</h3>
+                        <p>Achtsame Behandlungen in ruhiger Umgebung, die Ihnen helfen, dem Alltagsstress in Stuttgart zu entfliehen.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Individuelle Betreuung</h3>
+                        <p>Persönliche und professionelle Begleitung in entspannter Atmosphäre – ganz auf Ihre individuellen Bedürfnisse abgestimmt.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Atmosphere / Color & Material Showcase -->
+        <div class="showcase">
+            <div class="showcase-inner">
+                <div class="showcase-content">
+                    <h2>Eine Oase der Ruhe</h2>
+                    <p>Bei Bia Barbosa Wellness erwartet Sie eine sorgfältig gestaltete Umgebung, die auf sanfte Erholung und absolute Entspannung ausgelegt ist.</p>
+                    <p>Besuchen Sie uns in Stuttgart und erleben Sie eine Auszeit, die alle Sinne anspricht.</p>
+                </div>
+                <div class="swatches-grid">
+                    <div class="swatch swatch-1"></div>
+                    <div class="swatch swatch-2"></div>
+                    <div class="swatch swatch-3"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Location & Contact Section -->
+        <section>
+            <div class="location-section">
+                <div>
+                    <div class="section-header" style="text-align: left; margin: 0 0 2rem 0;">
+                        <h2>Ihr Weg zu uns</h2>
+                        <p>Wir freuen uns darauf, Sie persönlich in Stuttgart begrüßen zu dürfen.</p>
+                    </div>
+                    <div class="hours-notice">
+                        Bitte beachten Sie die tagesaktuellen Öffnungszeiten auf Google Maps, bevor Sie uns besuchen.
+                    </div>
+                    <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Bia%20Barbosa%20Wellness&query_place_id=ChIJOYDJafLFmUcRRC6v_BSndic" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="location-card">
+                        <h3>Standort</h3>
+                        <address class="address-block">
+                            <p><strong>Bia Barbosa Wellness</strong></p>
+                            <p>Eingang durch Cryopoin</p>
+                            <p>Olgastraße 43</p>
+                            <p>70182 Stuttgart</p>
+                        </address>
+                        <div style="display: flex; flex-direction: column; gap: 1rem;">
+                            <a href="tel:+4917621963826" class="btn btn-outline" style="justify-content: center;">+49 176 21963826 anrufen</a>
+                            <a href="https://wa.me/4917621963826" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="justify-content: center;">Via WhatsApp kontaktieren</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p><strong>Bia Barbosa Wellness</strong> &bull; Eingang durch Cryopoin, Olgastraße 43, 70182 Stuttgart</p>
+            <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky Action Bar -->
+    <div class="mobile-bar">
+        <a href="tel:+4917621963826" class="mobile-btn mobile-btn-call">Anrufen</a>
+        <a href="https://wa.me/4917621963826" target="_blank" rel="noopener noreferrer" class="mobile-btn mobile-btn-wa">WhatsApp</a>
+    </div>
+
+</body>
+</html>
