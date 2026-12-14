@@ -1,121 +1,528 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
   <meta name="description" content="Folien Spezial - Autofolierung - Scheibentönung in Berlin. Bewertet mit 5★ (15 Google-Bewertungen). Direkt anrufen oder Route starten.">
   <meta property="og:title" content="Folien Spezial - Autofolierung - Scheibentönung — Window tinting service in Berlin">
   <meta property="og:description" content="Folien Spezial - Autofolierung - Scheibentönung in Berlin. Bewertet mit 5★ (15 Google-Bewertungen). Direkt anrufen oder Route starten.">
   <meta property="og:type" content="website">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23111827%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F8FAFC%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EF%3C%2Ftext%3E%3C%2Fsvg%3E">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Folien Spezial | Autofolierung & Scheibentönung Berlin</title>
-<style>
-:root {
-    --bg: #F6F5F2; --card: #FFFFFF; --text: #1A1C1E; --muted: #5C6066;
-    --accent: #C84B31; --glow-1: #F2CFC6; --glow-2: #E2E0DA;
-    --font: system-ui, -apple-system, sans-serif;
-    --heading: "Optima", "Trebuchet MS", sans-serif;
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body { background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.6; overflow-x: hidden; padding-bottom: 80px; }
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EF%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Folien Spezial - Autofolierung - Scheibentönung in Berlin</title>
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-canvas: #F4F6F9;
+            --surface: #E8ECF2;
+            --carbon: #10141D;
+            --ink: #121722;
+            --muted: #4F596B;
+            --hairline: rgba(18, 23, 34, 0.10);
+            --accent: #1F51B0;
+            --accent-glow: rgba(31, 81, 176, 0.24);
+            --white: #FFFFFF;
+        }
 
-/* Aurora Background */
-.aurora { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; overflow: hidden; background: var(--bg); }
-.aurora::before, .aurora::after { content: ''; position: absolute; width: 600px; height: 600px; border-radius: 50%; filter: blur(120px); opacity: 0.6; animation: drift 14s infinite alternate; }
-.aurora::before { background: var(--glow-1); top: -100px; left: -100px; }
-.aurora::after { background: var(--glow-2); bottom: -100px; right: -100px; animation-delay: -7s; }
-@keyframes drift { from { transform: translate(-50px, -50px); } to { transform: translate(50px, 50px); } }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-/* Navbar */
-nav { position: sticky; top: 0; z-index: 100; backdrop-filter: blur(14px); background: rgba(246, 245, 242, 0.8); border-bottom: 1px solid rgba(0,0,0,0.05); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
-.logo { font-family: var(--heading); font-weight: 700; font-size: 1.2rem; }
+        body {
+            font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+            background-color: var(--bg-canvas);
+            color: var(--ink);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
 
-/* Hero */
-.hero { padding: 80px 5% 40px; text-align: center; }
-.pill { display: inline-block; padding: 6px 16px; border-radius: 50px; background: #fff; border: 1px solid #eee; font-size: 0.8rem; margin-bottom: 20px; }
-h1 { font-family: var(--heading); font-size: clamp(2.5rem, 8vw, 4rem); line-height: 1.1; margin-bottom: 2rem; }
+        h1, h2, h3, h4 {
+            font-family: "Space Grotesk", system-ui, sans-serif;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            color: var(--carbon);
+        }
 
-/* Marquee */
-.marquee-container { overflow: hidden; white-space: nowrap; padding: 20px 0; border-top: 1px solid #ddd; border-bottom: 1px solid #ddd; background: #fff; }
-.marquee { display: inline-block; animation: scroll 20s linear infinite; }
-@keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
 
-/* Cards */
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; padding: 40px 5%; }
-.card { background: var(--card); padding: 2rem; border-radius: 20px; border: 1px solid #eee; transition: 0.3s; perspective: 1000px; }
-.card h3 { font-family: var(--heading); margin-bottom: 1rem; }
+        /* Top Bar & Navigation */
+        .header-bar {
+            background-color: var(--carbon);
+            color: var(--white);
+            padding: 0.75rem 1.5rem;
+            font-size: 0.9rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
 
-/* Contact */
-.contact-section { padding: 40px 5%; text-align: center; }
-.btn { display: inline-block; padding: 1rem 2rem; background: var(--text); color: #fff; text-decoration: none; border-radius: 12px; font-weight: 600; margin: 10px; transition: transform 0.2s; }
+        .header-contact-links {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+        }
 
-/* Mobile Bar */
-.mobile-bar { position: fixed; bottom: 0; left: 0; width: 100%; display: flex; background: #fff; border-top: 1px solid #eee; padding: 10px; z-index: 1000; }
-.mobile-bar a { flex: 1; text-align: center; padding: 10px; font-size: 0.8rem; text-decoration: none; color: var(--text); }
-@media (min-width: 769px) { .mobile-bar { display: none; } }
+        .header-contact-links a {
+            color: var(--white);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-weight: 500;
+            transition: opacity 0.2s;
+        }
 
-footer { padding: 40px 5%; font-size: 0.8rem; color: var(--muted); text-align: center; }
-</style>
+        .header-contact-links a:hover {
+            opacity: 0.8;
+        }
+
+        nav {
+            background-color: var(--white);
+            border-bottom: 1px solid var(--hairline);
+            padding: 1.2rem 1.5rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand-title {
+            font-family: "Space Grotesk", system-ui, sans-serif;
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--carbon);
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.25rem;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            min-height: 44px;
+            transition: background-color 0.2s, transform 0.1s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: #184294;
+        }
+
+        .btn-secondary {
+            background-color: var(--surface);
+            color: var(--carbon);
+            border: 1px solid var(--hairline);
+        }
+
+        .btn-secondary:hover {
+            background-color: #dce2ed;
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: var(--white);
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #20ba5a;
+        }
+
+        /* Hero Section */
+        .hero {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+            display: grid;
+            grid-template-columns: 1fr 400px;
+            gap: 2.5rem;
+            align-items: start;
+        }
+
+        @media (max-width: 900px) {
+            .hero {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .location-pill {
+            display: inline-flex;
+            width: fit-content;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: var(--surface);
+            padding: 0.4rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--muted);
+            border: 1px solid var(--hairline);
+        }
+
+        .hero h1 {
+            font-size: clamp(2.2rem, 4vw, 3.2rem);
+            line-height: 1.15;
+            color: var(--carbon);
+        }
+
+        .hero-lead {
+            font-size: 1.15rem;
+            color: var(--muted);
+            max-width: 600px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+
+        /* Trust & Info Card */
+        .info-card {
+            background-color: var(--white);
+            border: 1px solid var(--hairline);
+            border-radius: 12px;
+            padding: 1.75rem;
+            box-shadow: 0 10px 30px rgba(18, 23, 34, 0.04);
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .rating-badge {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--hairline);
+        }
+
+        .stars {
+            color: #f59e0b;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+        }
+
+        .rating-score {
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .rating-count {
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+
+        .info-block {
+            display: flex;
+            flex-direction: column;
+            gap: 0.3rem;
+        }
+
+        .info-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--muted);
+            font-weight: 600;
+        }
+
+        .info-value {
+            font-weight: 600;
+            color: var(--carbon);
+        }
+
+        /* Services Section */
+        .section-container {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .section-header {
+            margin-bottom: 2rem;
+        }
+
+        .section-header h2 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-header p {
+            color: var(--muted);
+            font-size: 1.05rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .service-card {
+            background-color: var(--white);
+            border: 1px solid var(--hairline);
+            border-radius: 8px;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            box-shadow: 0 4px 20px rgba(18, 23, 34, 0.02);
+        }
+
+        .service-card h3 {
+            font-size: 1.25rem;
+        }
+
+        .service-card p {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        /* Hours & Location Section */
+        .location-section {
+            background-color: var(--carbon);
+            color: var(--white);
+            padding: 4rem 1.5rem;
+            margin-top: 4rem;
+        }
+
+        .location-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .location-inner {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .location-text h2 {
+            color: var(--white);
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .location-text p {
+            color: #94a3b8;
+            margin-bottom: 2rem;
+            font-size: 1.05rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0b0d14;
+            color: #64748b;
+            padding: 2rem 1.5rem;
+            text-align: center;
+            font-size: 0.85rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        footer p {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* SVG Icons */
+        .icon {
+            width: 18px;
+            height: 18px;
+            fill: currentColor;
+            flex-shrink: 0;
+        }
+    </style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #1F51B0; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
 </head>
 <body>
-<div class="aurora"></div>
 
-<nav>
-    <div class="logo">Folien Spezial</div>
-    <a href="tel:+4915901418749" class="pill">Jetzt anrufen</a>
-</nav>
-
-<section class="hero">
-    <div class="pill">Ihr Experte in Berlin-Reinickendorf</div>
-    <h1>Präzision in Folie & Design.</h1>
-    <p>Professionelle Autofolierung und Scheibentönung mit höchstem Qualitätsanspruch.</p>
-</section>
-
-<div class="marquee-container">
-    <div class="marquee">
-        &bull; 5.0 Sterne Google Bewertung &bull; 15+ zufriedene Kunden &bull; Residenzstraße 69, Berlin &bull; Premium Materialien &bull; Erstklassiger Service &bull;
+    <!-- Top Bar -->
+    <div class="header-bar">
+        <span>Präzise Autofolierung & Scheibentönung in Berlin</span>
+        <div class="header-contact-links">
+            <a href="tel:+4915901418749">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                +49 1590 1418749
+            </a>
+            <a href="https://wa.me/4915901418749" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01C17.18 3.03 14.69 2 12.04 2zM12.04 20.1c-1.46 0-2.89-.39-4.13-1.13l-.3-.18-3.12.82.83-3.04-.2-.31c-.82-1.3-1.25-2.8-1.25-4.34 0-4.52 3.68-8.2 8.2-8.2 2.19 0 4.24.85 5.78 2.39 1.55 1.55 2.4 3.6 2.4 5.79 0 4.52-3.68 8.2-8.21 8.2zm4.5-6.14c-.25-.13-1.47-.72-1.7-.8s-.39-.13-.56.13-.64.8-.78.97-.28.18-.53.06c-.25-.13-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.28.38-.42.13-.14.17-.23.25-.38.08-.14.04-.27-.02-.38s-.56-1.34-.77-1.84c-.2-.49-.41-.42-.56-.43h-.48c-.16 0-.42.06-.64.3s-.84.82-.84 2c0 1.18.86 2.32.98 2.48.13.16 1.7 2.59 4.12 3.63.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
+                WhatsApp
+            </a>
+        </div>
     </div>
-</div>
 
-<section class="grid">
-    <div class="card"><h3>Autofolierung</h3><p>Verleihen Sie Ihrem Fahrzeug einen neuen Look mit hochwertigen Folien und präziser Verarbeitung.</p></div>
-    <div class="card"><h3>Scheibentönung</h3><p>Effektiver UV-Schutz und Sichtschutz für mehr Komfort und Ästhetik in Ihrem Innenraum.</p></div>
-    <div class="card"><h3>Qualitätsversprechen</h3><p>Wir arbeiten ausschließlich mit langlebigen Materialien für ein makelloses Ergebnis.</p></div>
-</section>
+    <!-- Navigation -->
+    <nav>
+        <div class="brand-title">Folien Spezial</div>
+        <div class="nav-actions">
+            <a href="tel:+4915901418749" class="btn btn-primary">Jetzt anrufen</a>
+        </div>
+    </nav>
 
-<section class="contact-section">
-    <h2>Kontaktieren Sie uns</h2>
-    <p>Wir freuen uns auf Ihre Anfrage für Ihr Projekt.</p>
-    <div style="margin-top: 2rem;">
-        <a href="tel:+4915901418749" class="btn">Anrufen</a>
-        <a href="https://wa.me/4915901418749" class="btn" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-        <a href="https://www.google.com/maps/search/?api=1&query=Folien%20Spezial%20-%20Autofolierung%20-%20Scheibent%C3%B6nung&query_place_id=ChIJqT72aVpTqEcR0JMnM65Mu8Y" class="btn" target="_blank" rel="noopener noreferrer">Route auf Google Maps</a>
-    </div>
-</section>
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="location-pill">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                Residenzstraße 69, 13409 Berlin
+            </div>
+            
+            <h1>Professionelle Autofolierung & Scheibentönung in Berlin</h1>
+            
+            <p class="hero-lead">
+                Präzise Handwerksarbeit für Ihr Fahrzeug. Spezialisiert auf hochwertige Autofolierung und passgenaue Scheibentönung directly vor Ort in Berlin.
+            </p>
+            
+            <div class="hero-buttons">
+                <a href="tel:+4915901418749" class="btn btn-primary">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    Jetzt anrufen
+                </a>
+                <a href="https://wa.me/4915901418749" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01C17.18 3.03 14.69 2 12.04 2zM12.04 20.1c-1.46 0-2.89-.39-4.13-1.13l-.3-.18-3.12.82.83-3.04-.2-.31c-.82-1.3-1.25-2.8-1.25-4.34 0-4.52 3.68-8.2 8.2-8.2 2.19 0 4.24.85 5.78 2.39 1.55 1.55 2.4 3.6 2.4 5.79 0 4.52-3.68 8.2-8.21 8.2zm4.5-6.14c-.25-.13-1.47-.72-1.7-.8s-.39-.13-.56.13-.64.8-.78.97-.28.18-.53.06c-.25-.13-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.28.38-.42.13-.14.17-.23.25-.38.08-.14.04-.27-.02-.38s-.56-1.34-.77-1.84c-.2-.49-.41-.42-.56-.43h-.48c-.16 0-.42.06-.64.3s-.84.82-.84 2c0 1.18.86 2.32.98 2.48.13.16 1.7 2.59 4.12 3.63.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
+                    Per WhatsApp schreiben
+                </a>
+            </div>
+        </div>
 
-<footer>
-    <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen.<br>Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
-</footer>
+        <div class="info-card">
+            <div class="rating-badge">
+                <div class="stars">★★★★★</div>
+                <div>
+                    <div class="rating-score">5.0 / 5</div>
+                    <div class="rating-count">Basierend auf 15 Google-Bewertungen</div>
+                </div>
+            </div>
 
-<div class="mobile-bar">
-    <a href="tel:+4915901418749">Anrufen</a>
-    <a href="https://wa.me/4915901418749">WhatsApp</a>
-    <a href="https://www.google.com/maps/search/?api=1&query=Folien%20Spezial%20-%20Autofolierung%20-%20Scheibent%C3%B6nung&query_place_id=ChIJqT72aVpTqEcR0JMnM65Mu8Y">Route</a>
-</div>
+            <div class="info-block">
+                <span class="info-label">Standort Berlin</span>
+                <span class="info-value">Residenzstraße 69, 13409 Berlin</span>
+            </div>
 
-<script>
-    // Interaction: Staggered Fade-in
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(e => { if(e.isIntersecting) e.target.style.opacity = 1; });
-    });
-    document.querySelectorAll('.card').forEach(card => {
-        card.style.opacity = 0;
-        card.style.transition = 'opacity 1s ease';
-        observer.observe(card);
-    });
-</script>
+            <div class="info-block">
+                <span class="info-label">Direkter Kontakt</span>
+                <span class="info-value">+49 1590 1418749</span>
+            </div>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Folien%20Spezial%20-%20Autofolierung%20-%20Scheibent%C3%B6nung&query_place_id=ChIJqT72aVpTqEcR0JMnM65Mu8Y" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width: 100%; margin-top: 0.5rem;">
+                Route auf Google Maps starten
+            </a>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <main class="section-container">
+        <div class="section-header">
+            <h2>Unsere Leistungen</h2>
+            <p>Spezialisiert auf Automotive-Folierungen direkt in Berlin.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Autofolierung</h3>
+                <p>Ganz- oder Teilfolierung Ihres Fahrzeugs mit strapazierfähigen Premium-Folien für einen individuellen Look und Lackschutz.</p>
+            </div>
+            
+            <div class="service-card">
+                <h3>Scheibentönung</h3>
+                <p>Fachgerechte Tönung der Autoscheiben für effektiven Sonnenschutz, mehr Privatsphäre und eine markante Optik.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Folientechnik & Details</h3>
+                <p>Präzise Ausführung und saubere Kantenverarbeitung für ein langlebiges und überzeugendes Ergebnis an Ihrem Fahrzeug.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Hours & Location Section -->
+    <section class="location-section">
+        <div class="location-inner">
+            <div class="location-text">
+                <h2>Vor Ort in Berlin</h2>
+                <p>Besuchen Sie uns direkt in der Residenzstraße oder kontaktieren Sie uns vorab telefonisch oder via WhatsApp für eine persönliche Beratung.</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=Folien%20Spezial%20-%20Autofolierung%20-%20Scheibent%C3%B6nung&query_place_id=ChIJqT72aVpTqEcR0JMnM65Mu8Y" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    Aktuelle Öffnungszeiten & Route auf Google Maps
+                </a>
+            </div>
+            <div>
+                <div class="info-card" style="background-color: #171d2b; border-color: rgba(255,255,255,0.1);">
+                    <div class="info-block">
+                        <span class="info-label" style="color: #94a3b8;">Adresse</span>
+                        <span class="info-value" style="color: var(--white);">Residenzstraße 69<br>13409 Berlin</span>
+                    </div>
+                    <div class="info-block" style="margin-top: 1rem;">
+                        <span class="info-label" style="color: #94a3b8;">Hinweis zu Öffnungszeiten</span>
+                        <span class="info-value" style="color: var(--white); font-weight: 400; font-size: 0.95rem;">Bitte beachten Sie die tagesaktuellen Zeiten direkt auf Google Maps oder vereinbaren Sie vorab unkompliziert einen Termin per Telefon oder WhatsApp.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+    </footer>
+
 </body>
 </html>

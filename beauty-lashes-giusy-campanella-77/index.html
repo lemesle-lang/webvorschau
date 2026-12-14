@@ -1,36 +1,31 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
   <meta name="description" content="Beauty&amp;Lashes Giusy Campanella in Stuttgart-Vaihingen. Bewertet mit 5★ (13 Google-Bewertungen). Direkt anrufen oder Route starten.">
   <meta property="og:title" content="Beauty&amp;Lashes Giusy Campanella — Facial spa in Stuttgart-Vaihingen">
   <meta property="og:description" content="Beauty&amp;Lashes Giusy Campanella in Stuttgart-Vaihingen. Bewertet mit 5★ (13 Google-Bewertungen). Direkt anrufen oder Route starten.">
   <meta property="og:type" content="website">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23111827%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F8FAFC%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Beauty&Lashes Giusy Campanella | Facial Spa Stuttgart-Vaihingen</title>
+    <title>Beauty&Lashes Giusy Campanella | Stuttgart-Vaihingen</title>
+    <link rel="stylesheet" href="../fonts/fonts.css">
     <style>
         :root {
-            --bg: #F3F6F2;
-            --surface: #FFFFFF;
-            --surface-glass: rgba(255, 255, 255, 0.85);
-            --contrast: #152820;
-            --text: #14221B;
-            --muted: #4A5D53;
-            --accent: #2F6F55;
-            --accent-hover: #245842;
-            --accent-light: #E5EFE8;
-            --aurora-1: #CBE4D6;
-            --aurora-2: #E5EFE8;
-            --border: rgba(47, 111, 85, 0.15);
-            --shadow-sm: 0 4px 20px -2px rgba(20, 34, 27, 0.05);
-            --shadow-lg: 0 20px 40px -10px rgba(20, 34, 27, 0.08);
-            --radius: 16px;
-            --radius-pill: 9999px;
-            --transition: cubic-bezier(0.16, 1, 0.3, 1);
+            --canvas: #F5F7F4;
+            --surface: #EAEFE8;
+            --deep-pine: #121C17;
+            --primary-ink: #18231D;
+            --muted: #526259;
+            --hairline: rgba(24, 35, 29, 0.10);
+            --accent: #366D55;
+            --specular-glow: rgba(54, 109, 85, 0.22);
+            --font-heading: "Fraunces", Georgia, serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            --max-width: 1200px;
         }
 
         *, *::before, *::after {
@@ -41,1235 +36,554 @@
 
         html {
             scroll-behavior: smooth;
-            font-size: 16px;
         }
 
         body {
-            background-color: var(--bg);
-            color: var(--text);
-            font-family: "Avenir Next", "Helvetica Neue", system-ui, -apple-system, sans-serif;
+            font-family: var(--font-body);
+            background-color: var(--canvas);
+            color: var(--primary-ink);
             line-height: 1.6;
-            overflow-x: hidden;
-            padding-bottom: env(safe-area-inset-bottom);
+            -webkit-font-smoothing: antialiased;
         }
 
-        h1, h2, h3, h4, .serif-font {
-            font-family: "Baskerville", Georgia, serif;
-            font-weight: 400;
-            letter-spacing: -0.01em;
-        }
-
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
-
-        ul {
-            list-style: none;
-        }
-
-        /* --- ATMOSPHERIC DEPTH & AURORA --- */
-        .ambient-bg {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100vw;
-            height: 100vh;
-            pointer-events: none;
-            z-index: -1;
-            overflow: hidden;
-            background-color: var(--bg);
-            background-image: 
-                radial-gradient(circle at 15% 20%, rgba(203, 228, 214, 0.5) 0%, transparent 40%),
-                radial-gradient(circle at 85% 70%, rgba(229, 239, 232, 0.7) 0%, transparent 50%);
-            animation: auroraDrift 14s ease-in-out infinite alternate;
-        }
-
-        @keyframes auroraDrift {
-            0% { transform: scale(1) translate(0, 0); }
-            100% { transform: scale(1.08) translate(-20px, 15px); }
-        }
-
-        .grid-mask {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100vw;
-            height: 100vh;
-            background-image: linear-gradient(to right, rgba(47, 111, 85, 0.03) 1px, transparent 1px),
-                              linear-gradient(to bottom, rgba(47, 111, 85, 0.03) 1px, transparent 1px);
-            background-size: 40px 40px;
-            z-index: -1;
-            pointer-events: none;
-        }
-
-        /* --- FLOATING GLASS NAVBAR --- */
-        .navbar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            z-index: 100;
-            background: var(--surface-glass);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--border);
-            transition: all 0.3s var(--transition);
-        }
-
-        .nav-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0.85rem 1.5rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .brand {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-        }
-
-        .brand-icon {
-            width: 38px;
-            height: 38px;
-            background: var(--contrast);
-            color: var(--bg);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-family: "Baskerville", Georgia, serif;
-            font-size: 1.1rem;
-            box-shadow: var(--shadow-sm);
-        }
-
-        .brand-text {
-            display: flex;
-            flex-direction: column;
-        }
-
-        .brand-name {
+        /* Typography */
+        h1, h2, h3 {
+            font-family: var(--font-heading);
             font-weight: 600;
-            font-size: 0.95rem;
-            color: var(--contrast);
-            letter-spacing: -0.01em;
+            letter-spacing: -0.02em;
+            color: var(--primary-ink);
         }
 
-        .brand-subtitle {
-            font-size: 0.75rem;
+        h1 {
+            font-size: clamp(2.2rem, 4.5vw, 3.8rem);
+            line-height: 1.15;
+            margin-bottom: 1.25rem;
+        }
+
+        h2 {
+            font-size: clamp(1.8rem, 3vw, 2.5rem);
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        p {
             color: var(--muted);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
+            font-size: 1.05rem;
+            margin-bottom: 1.5rem;
         }
 
-        .nav-actions {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .nav-links {
-            display: none;
-            gap: 1.5rem;
-            font-size: 0.9rem;
-            color: var(--muted);
-        }
-
-        @media(min-width: 768px) {
-            .nav-links { display: flex; }
-        }
-
-        .nav-links a:hover {
-            color: var(--accent);
-        }
-
-        .pill-cta {
-            background: var(--contrast);
-            color: #fff;
-            padding: 0.6rem 1.25rem;
-            border-radius: var(--radius-pill);
-            font-size: 0.875rem;
-            font-weight: 500;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            transition: transform 0.2s var(--transition), background 0.2s;
-            box-shadow: var(--shadow-sm);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .pill-cta:hover {
-            background: var(--accent);
-            transform: translateY(-2px);
-        }
-
-        .shimmer::after {
-            content: '';
-            position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0) 100%);
-            transform: rotate(30deg) translateY(-100%);
-            animation: shimmerSweep 4s infinite;
-        }
-
-        @keyframes shimmerSweep {
-            0% { transform: rotate(30deg) translateY(-100%); }
-            20% { transform: rotate(30deg) translateY(100%); }
-            100% { transform: rotate(30deg) translateY(100%); }
-        }
-
-        /* --- HERO SECTION --- */
-        .hero {
-            padding
-: 9rem 1.5rem 4rem;
-            max-width: 1200px;
+        /* Layout & Container */
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
             margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            position: z-index: 2;
+            padding: 0 1.5rem;
         }
 
-        .pill-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: var(--surface);
-            border: 1px solid var(--border);
-            padding: 0.4rem 1rem;
-            border-radius: var(--radius-pill);
-            font-size: 0.825rem;
-            color: var(--accent);
-            margin-bottom: 1.5rem;
-            box-shadow: var(--shadow-sm);
-            opacity: 0;
-            transform: translateY(15px);
-            animation: fadeUp 0.8s var(--transition) forwards;
+        section {
+            padding: 5rem 0;
+            border-bottom: 1px solid var(--hairline);
         }
 
-        .dot-pulse {
-            width: 8px;
-            height: 8px;
-            background: var(--accent);
-            border-radius: 50%;
-            position: relative;
-        }
-
-        .dot-pulse::after {
-            content: '';
-            position: absolute;
-            top: -2px; left: -2px; right: -2px; bottom: -2px;
-            border: 1px solid var(--accent);
-            border-radius: 50%;
-            animation: pulseRing 1.5s infinite;
-        }
-
-        @keyframes pulseRing {
-            0% { transform: scale(1); opacity: 1; }
-            100% { transform: scale(2.2); opacity: 0; }
-        }
-
-        .hero-title {
-            font-size: clamp(2.5rem, 5vw, 4.5rem);
-            color: var(--contrast);
-            line-height: 1.1;
-            max-width: 900px;
-            margin-bottom: 1.5rem;
-            opacity: 0;
-            transform: translateY(15px);
-            animation: fadeUp 0.8s 0.1s var(--transition) forwards;
-        }
-
-        .hero-title span {
-            font-style: italic;
-            color: var(--accent);
-        }
-
-        .hero-subtitle {
-            font-size: clamp(1rem, 2vw, 1.15rem);
-            color: var(--muted);
-            max-width: 600px;
-            margin-bottom: 2.5rem;
-            opacity: 0;
-            transform: translateY(15px);
-            animation: fadeUp 0.8s 0.2s var(--transition) forwards;
-        }
-
-        .hero-cta-group {
+        /* Buttons & CTAs */
+        .btn-group {
             display: flex;
             flex-wrap: wrap;
-            gap: 1rem;
-            justify-content: center;
-            margin-bottom: 3.5rem;
-            opacity: 0;
-            transform: translateY(15px);
-            animation: fadeUp 0.8s 0.3s var(--transition) forwards;
-        }
-
-        .btn-primary {
-            background: var(--contrast);
-            color: #fff;
-            padding: 0.9rem 2rem;
-            border-radius: var(--radius-pill);
-            font-weight: 500;
-            font-size: 0.95rem;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.75rem;
-            box-shadow: var(--shadow-sm);
-            transition: transform 0.2s, background 0.2s;
-            cursor: pointer;
-        }
-
-        .btn-primary:hover {
-            background: var(--accent);
-            transform: translateY(-2px);
-        }
-
-        .btn-secondary {
-            background: var(--surface);
-            color: var(--contrast);
-            border: 1px solid var(--border);
-            padding: 0.9rem 2rem;
-            border-radius: var(--radius-pill);
-            font-weight: 500;
-            font-size: 0.95rem;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.75rem;
-            box-shadow: var(--shadow-sm);
-            transition: transform 0.2s, background 0.2s;
-            cursor: pointer;
-        }
-
-        .btn-secondary:hover {
-            background: var(--accent-light);
-            transform: translateY(-2px);
-        }
-
-        @keyframes fadeUp {
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        /* --- TRUST SHOWCASE DOCK WITH BORDER BEAM --- */
-        .showcase-dock-wrapper {
-            position: relative;
-            width: 100%;
-            max-width: 950px;
-            border-radius: calc(var(--radius) + 2px);
-            padding: 2px;
-            overflow: hidden;
-            box-shadow: var(--shadow-lg);
-            opacity: 0;
-            transform: translateY(20px);
-            animation: fadeUp 0.8s 0.4s var(--transition) forwards;
-        }
-
-        /* Border Beam Conic Gradient Animation */
-        .showcase-dock-wrapper::before {
-            content: '';
-            position: absolute;
-            inset: -50%;
-            background: conic-gradient(from 0deg at 50% 50%, transparent 0deg, transparent 270deg, var(--accent) 310deg, #fff 360deg);
-            animation: borderBeam 6s linear infinite;
-        }
-
-        @keyframes borderBeam {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
-        }
-
-        .showcase-dock {
-            position: relative;
-            background: var(--surface);
-            border-radius: var(--radius);
-            padding: 1.5rem 2rem;
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 1.5rem;
-            text-align: left;
-            z-index: 1;
-        }
-
-        @media(min-width: 768px) {
-            .showcase-dock {
-                grid-template-columns: repeat(3, 1fr);
-                gap: 2rem;
-                align-items: center;
-                text-align: center;
-            }
-            .showcase-dock > div:not(:last-child) {
-                border-right: 1px solid var(--border);
-                padding-right: 1rem;
-            }
-        }
-
-        .stat-item {
-            display: flex;
-            flex-direction: column;
-            gap: 0.25rem;
-        }
-
-        .stat-value {
-            font-family: "Baskerville", Georgia, serif;
-            font-size: 2rem;
-            color: var(--contrast);
-            display: flex;
-            align-items: center;
-            justify-content: flex-start;
-            gap: 0.35rem;
-        }
-
-        @media(min-width: 768px) {
-            .stat-value { justify-content: center; }
-        }
-
-        .stat-stars {
-            color: #d4af37;
-            font-size: 1.2rem;
-            letter-spacing: -2px;
-        }
-
-        .stat-label {
-            font-size: 0.85rem;
-            color: var(--muted);
-        }
-
-        /* --- INFINITE MARQUEE TRUST RIBBON --- */
-        .marquee-container {
-            margin: 4rem 0;
-            background: var(--contrast);
-            color: var(--bg);
-            padding: 1rem 0;
-            overflow: hidden;
-            position: relative;
-            display: flex;
-            width: 100vw;
-            margin-left: calc(-50vw + 50%);
-        }
-
-        .marquee-track {
-            display: flex;
-            gap: 3rem;
-            white-space: nowrap;
-            animation: scrollMarquee 25s linear infinite;
-        }
-
-        .marquee-container:hover .marquee-track {
-            animation-play-state: paused;
-        }
-
-        .marquee-item {
-            display: inline-flex;
-            align-items: center;
-            gap: 1.5rem;
-            font-size: 0.9rem;
-            font-weight: 500;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-        }
-
-        .marquee-item span {
-            color: var(--aurora-1);
-        }
-
-        @keyframes scrollMarquee {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
-        }
-
-        /* --- SECTIONS & 3D TILT CARDS --- */
-        .section {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 5rem 1.5rem;
-        }
-
-        .section-header {
-            text-align: center;
-            max-width: 700px;
-            margin: 0 auto 3.5rem;
-        }
-
-        .section-tag {
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: var(--accent);
-            margin-bottom: 0.75rem;
-            display: block;
-            font-weight: 600;
-        }
-
-        .section-title {
-            font-size: clamp(2rem, 3.5vw, 2.75rem);
-            color: var(--contrast);
-            margin-bottom: 1rem;
-        }
-
-        .section-desc {
-            color: var(--muted);
-            font-size: 1rem;
-        }
-
-        /* Services Bento Grid */
-        .bento-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 1.5rem;
-        }
-
-        @media(min-width: 768px) {
-            .bento-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media(min-width: 1024px) {
-            .bento-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
-        }
-
-        .bento-card {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: var(--radius);
-            padding: 2rem;
-            position: relative;
-            overflow: hidden;
-            box-shadow: var(--shadow-sm);
-            transition: transform 0.3s var(--transition), box-shadow 0.3s var(--transition);
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-
-        .bento-card:hover {
-            box-shadow: var(--shadow-lg);
-            border-color: rgba(47, 111, 85, 0.3);
-        }
-
-        /* Spotlight effect */
-        .bento-card::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0; right: 0; bottom: 0;
-            background: radial-gradient(600px circle at var(--mx, 0) var(--my, 0), rgba(47, 111, 85, 0.06), transparent 40%);
-            opacity: 0;
-            transition: opacity 0.3s;
-            pointer-events: none;
-        }
-
-        .bento-card:hover::before {
-            opacity: 1;
-        }
-
-        .bento-icon {
-            width: 48px;
-            height: 48px;
-            background: var(--accent-light);
-            color: var(--accent);
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 1.5rem;
-            font-size: 1.25rem;
-        }
-
-        .bento-card h3 {
-            font-size: 1.35rem;
-            color: var(--contrast);
-            margin-bottom: 0.75rem;
-        }
-
-        .bento-card p {
-            color: var(--muted);
-            font-size: 0.925rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .bento-footer {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding-top: 1rem;
-            border-top: 1px solid rgba(47, 111, 85, 0.08);
-            font-size: 0.85rem;
-            font-weight: 500;
-            color: var(--accent);
-        }
-
-        /* --- ABOUT & EXPERIENCE BAND --- */
-        .experience-band {
-            background: var(--contrast);
-            color: var(--bg);
-            border-radius: var(--radius);
-            padding: 3rem 2rem;
-            margin: 4rem 0;
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 2.5rem;
-            position: relative;
-            overflow: hidden;
-        }
-
-        @media(min-width: 768px) {
-            .experience-band {
-                grid-template-columns: 1.2fr 0.8fr;
-                padding: 4rem;
-                align-items: center;
-            }
-        }
-
-        .exp-content h2 {
-            font-size: clamp(2rem, 3vw, 2.75rem);
-            color: #fff;
-            margin-bottom: 1rem;
-        }
-
-        .exp-content p {
-            color: rgba(243, 246, 242, 0.8);
-            margin-bottom: 1.5rem;
-            font-size: 1rem;
-        }
-
-        .exp-features {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
             gap: 1rem;
             margin-top: 2rem;
         }
 
-        .exp-feat-item {
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            min-height: 48px;
+            padding: 0.75rem 1.5rem;
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #ffffff;
+            box-shadow: 0 4px 12px var(--specular-glow);
+        }
+
+        .btn-primary:hover {
+            background-color: #2b5744;
+        }
+
+        .btn-secondary {
+            background-color: var(--surface);
+            color: var(--primary-ink);
+            border: 1px solid var(--hairline);
+        }
+
+        .btn-secondary:hover {
+            background-color: #dde5db;
+        }
+
+        /* Navigation */
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background-color: rgba(245, 247, 244, 0.9);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--hairline);
+            padding: 1rem 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand-name {
+            font-family: var(--font-heading);
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--primary-ink);
+            text-decoration: none;
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .nav-actions .btn {
+            min-height: 40px;
+            padding: 0.5rem 1rem;
+            font-size: 0.85rem;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            padding: 4rem 0 5rem;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .location-pill {
+            display: inline-flex;
+            width: fit-content;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: var(--surface);
+            border: 1px solid var(--hairline);
+            padding: 0.35rem 0.85rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--primary-ink);
+            margin-bottom: 1.5rem;
+        }
+
+        .trust-badge {
             display: flex;
             align-items: center;
             gap: 0.5rem;
-            font-size: 0.9rem;
-            color: #fff;
-        }
-
-        .exp-feat-item svg {
-            color: var(--aurora-1);
-        }
-
-        .exp-badge-box {
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            border-radius: var(--radius);
-            padding: 2rem;
-            backdrop-filter: blur(10px);
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-            text-align: center;
-        }
-
-        .exp-badge-box .rating-num {
-            font-family: "Baskerville", Georgia, serif;
-            font-size: 3.5rem;
-            color: #fff;
-            line-height: 1;
-        }
-
-        /* --- CONTACT & LOCATION CARD --- */
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
-        }
-
-        @media(min-width: 900px) {
-            .contact-grid {
-                grid-template-columns: 1fr 1.2fr;
-            }
-        }
-
-        .contact-card {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: var(--radius);
-            padding: 2.5rem;
-            box-shadow: var(--shadow-sm);
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-
-        .contact-info-list {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-            margin: 2rem 0;
-        }
-
-        .contact-info-item {
-            display: flex;
-            gap: 1rem;
-            align-items: flex-start;
-        }
-
-        .contact-icon {
-            width: 40px;
-            height: 40px;
-            background: var(--accent-light);
-            color: var(--accent);
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-        }
-
-        .contact-text h4 {
-            font-size: 0.85rem;
-            color: var(--muted);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            margin-bottom: 0.2rem;
-            font-family: "Avenir Next", sans-serif;
             font-weight: 600;
+            color: var(--primary-ink);
+            margin-top: 2rem;
+            font-size: 0.95rem;
         }
 
-        .contact-text p, .contact-text a {
-            font-size: 1.05rem;
-            color: var(--contrast);
-            font-weight: 500;
+        .stars {
+            color: #d4a373;
+            letter-spacing: 2px;
         }
 
-        .contact-text a:hover {
-            color: var(--accent);
-            text-decoration: underline;
-        }
-
-        .map-container {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: var(--radius);
-            overflow: hidden;
-            box-shadow: var(--shadow-sm);
-            display: flex;
-            flex-direction: column;
-        }
-
-        .map-placeholder {
-            flex-grow: 1;
-            min-height: 320px;
-            background: linear-gradient(135deg, var(--accent-light), #d1e2d6);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            padding: 2rem;
-            text-align: center;
+        .hero-visual {
+            background-color: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: 12px;
+            padding: 3rem 2rem;
             position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 340px;
+            box-shadow: 0 12px 32px rgba(18, 28, 23, 0.04);
         }
 
-        .map-placeholder::after {
+        /* SVG Concentric Rings Motif */
+        .hero-visual::before {
             content: '';
             position: absolute;
-            inset: 0;
-            background: radial-gradient(circle, transparent 40%, rgba(20, 34, 27, 0.15));
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 260px;
+            height: 260px;
+            border: 1px solid rgba(54, 109, 85, 0.15);
+            border-radius: 50%;
             pointer-events: none;
         }
 
-        .map-action-box {
-            background: var(--surface);
-            padding: 2rem;
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
+        .hero-visual::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 160px;
+            height: 160px;
+            border: 1px solid rgba(54, 109, 85, 0.25);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .visual-card-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+        }
+
+        .visual-card-content h3 {
+            font-size: 1.35rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .visual-card-content p {
+            font-size: 0.9rem;
+            margin-bottom: 0;
+        }
+
+        /* Intro Section */
+        .intro-section {
+            background-color: var(--canvas);
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
             align-items: center;
-            text-align: center;
         }
 
-        /* --- FOOTER --- */
-        footer {
-            background: var(--contrast);
-            color: rgba(243, 246, 242, 0.7);
-            padding: 4rem 1.5rem 6rem;
-            text-align: center;
-            font-size: 0.875rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        .feature-list {
+            list-style: none;
+            margin-top: 1.5rem;
         }
 
-        @media(min-width: 768px) {
-            footer { padding-bottom: 4rem; }
+        .feature-list li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.75rem;
+            font-weight: 500;
+            color: var(--primary-ink);
         }
 
-        .footer-content {
-            max-width: 800px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-        }
-
-        .footer-brand {
-            font-family: "Baskerville", Georgia, serif;
-            font-size: 1.5rem;
-            color: #fff;
-        }
-
-        .footer-note {
-            font-size: 0.8rem;
-            line-height: 1.6;
-            color: rgba(243, 246, 242, 0.5);
-            max-width: 650px;
-            margin: 0 auto;
-        }
-
-        /* --- MOBILE STICKY BOTTOM BAR --- */
-        .mobile-bottom-bar {
-            position: fixed;
-            bottom: 0;
+        .feature-list li::before {
+            content: "—";
+            position: absolute;
             left: 0;
-            width: 100%;
-            background: var(--surface-glass);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border-top: 1px solid var(--border);
-            padding: 0.75rem 1rem;
-            display: flex;
-            gap: 0.75rem;
-            z-index: 99;
-            box-shadow: 0 -4px 20px rgba(0,0,0,0.06);
+            color: var(--accent);
+            font-weight: 700;
         }
 
-        @media(min-width: 768px) {
-            .mobile-bottom-bar { display: none; }
+        /* Treatments Section */
+        .treatments-section {
+            background-color: var(--surface);
         }
 
-        .mobile-btn {
-            flex: 1;
-            padding: 0.7rem 0.5rem;
-            border-radius: var(--radius-pill);
-            font-size: 0.825rem;
-            font-weight: 600;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.35rem;
+        .treatments-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .treatment-card {
+            background-color: var(--canvas);
+            border: 1px solid var(--hairline);
+            padding: 2.5rem 2rem;
+            border-radius: 8px;
+        }
+
+        .treatment-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.75rem;
+        }
+
+        /* Location & Hours Section */
+        .location-section {
+            background-color: var(--canvas);
+        }
+
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .info-box {
+            background-color: var(--surface);
+            border: 1px solid var(--hairline);
+            padding: 2.5rem;
+            border-radius: 8px;
+            margin-top: 2rem;
+        }
+
+        .info-box p {
+            margin-bottom: 1rem;
+        }
+
+        .info-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Deep Pine Close Section */
+        .deep-pine-section {
+            background-color: var(--deep-pine);
+            color: #ffffff;
+            padding: 6rem 0;
             text-align: center;
-            box-shadow: var(--shadow-sm);
+            border-bottom: none;
         }
 
-        .mobile-btn.call {
-            background: var(--surface);
-            color: var(--contrast);
-            border: 1px solid var(--border);
+        .deep-pine-section h2, 
+        .deep-pine-section p {
+            color: #ffffff;
         }
 
-        .mobile-btn.whatsapp {
-            background: #25D366;
-            color: #fff;
+        .deep-pine-section p {
+            max-width: 600px;
+            margin: 0 auto 2rem auto;
+            opacity: 0.85;
         }
 
-        .mobile-btn.route {
-            background: var(--contrast);
-            color: #fff;
+        .deep-pine-section .btn-primary {
+            background-color: #ffffff;
+            color: var(--deep-pine);
         }
 
-        /* --- SCROLL REVEAL UTILS --- */
-        .reveal {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.8s var(--transition), transform 0.8s var(--transition);
+        .deep-pine-section .btn-primary:hover {
+            background-color: var(--surface);
         }
 
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
+        .deep-pine-section .btn-secondary {
+            background-color: transparent;
+            color: #ffffff;
+            border-color: rgba(255, 255, 255, 0.2);
         }
 
-        @media (prefers-reduced-motion: reduce) {
-            .ambient-bg, .showcase-dock-wrapper::before, .marquee-track, .shimmer::after, .dot-pulse::after {
-                animation: none !important;
+        .deep-pine-section .btn-secondary:hover {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0b120f;
+            color: #8fa397;
+            padding: 2.5rem 0;
+            font-size: 0.85rem;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        footer p {
+            color: #8fa397;
+            margin-bottom: 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .hero-grid,
+            .intro-grid,
+            .location-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
             }
-            .reveal {
-                opacity: 1 !important;
-                transform: none !important;
+            
+            .hero-visual {
+                min-height: 260px;
+            }
+
+            .nav-actions .btn span {
+                display: none;
             }
         }
     </style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #366D55; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
 </head>
 <body>
 
-    <!-- Ambient background & grid -->
-    <div class="ambient-bg"></div>
-    <div class="grid-mask"></div>
-
-    <!-- Floating Glass Navbar -->
-    <header class="navbar">
-        <div class="nav-container">
-            <a href="#" class="brand">
-                <div class="brand-icon">G</div>
-                <div class="brand-text">
-                    <span class="brand-name">Beauty & Lashes</span>
-                    <span class="brand-subtitle">Giusy Campanella</span>
-                </div>
-            </a>
-            <nav class="nav-links">
-                <a href="#leistungen">Leistungen</a>
-                <a href="#studio">Das Studio</a>
-                <a href="#kontakt">Kontakt & Anfahrt</a>
-            </nav>
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="#" class="brand-name">Beauty&Lashes Giusy Campanella</a>
             <div class="nav-actions">
-                <a href="https://wa.me/4917624014046" target="_blank" rel="noopener noreferrer" class="pill-cta shimmer">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-                    Termin anfragen
-                </a>
+                <a href="tel:+4917624014046" class="btn btn-secondary">Anrufen</a>
+                <a href="https://wa.me/4917624014046" class="btn btn-primary" target="_blank" rel="noopener noreferrer">WhatsApp</a>
             </div>
         </div>
     </header>
 
-    <main>
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="pill-badge">
-                <div class="dot-pulse"></div>
-                <span>Facial Spa in Stuttgart-Vaihingen</span>
-            </div>
-            
-            <h1 class="hero-title">
-                Zeitlose Eleganz & <span>perfektionierte</span> natürliche Schönheit.
-            </h1>
-            
-            <p class="hero-subtitle">
-                Erleben Sie maßgeschneiderte Gesichtsbehandlungen, professionelle Wimpernverlängerungen und hochwirksame Hautpflege in exklusiver Wohlfühlatmosphäre.
-            </p>
-            
-            <div class="hero-cta-group">
-                <a href="https://wa.me/4917624014046" target="_blank" rel="noopener noreferrer" class="btn-primary shimmer">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-                    WhatsApp Anfrage
-                </a>
-                <a href="tel:+4917624014046" class="btn-secondary">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                    Direkt anrufen
-                </a>
-            </div>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-grid">
+                <div>
+                    <div class="location-pill">
+                        <span>Stuttgart-Vaihingen</span>
+                    </div>
+                    <h1>Präzise Gesichts- und Wimpernpflege</h1>
+                    <p>Willkommen bei Beauty&Lashes Giusy Campanella. Genießen Sie professionelle Behandlungen in ruhiger, persönlicher Atmosphäre im Herzen von Stuttgart-Vaihingen.</p>
+                    
+                    <div class="btn-group">
+                        <a href="tel:+4917624014046" class="btn btn-primary">Jetzt anrufen</a>
+                        <a href="https://wa.me/4917624014046" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Per WhatsApp schreiben</a>
+                    </div>
 
-            <!-- Showcase Dock with Border Beam -->
-            <div class="showcase-dock-wrapper">
-                <div class="showcase-dock">
-                    <div class="stat-item">
-                        <div class="stat-value">
-                            <span id="rating-number" data-target="5.0">0.0</span>
-                            <span class="stat-stars">★★★★★</span>
-                        </div>
-                        <span class="stat-label">Google Bewertung</span>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-value">
-                            <span id="reviews-number" data-target="13">0</span>+
-                        </div>
-                        <span class="stat-label">Verifizierte Google-Reviews</span>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-value" style="font-size: 1.5rem; margin-top: 0.25rem;">
-                            Vaihingen
-                        </div>
-                        <span class="stat-label">Wankelstraße 14, Stuttgart</span>
+                    <div class="trust-badge">
+                        <span class="stars">★★★★★</span>
+                        <span>5.0 von 5 Sternen (13 Google-Bewertungen)</span>
                     </div>
                 </div>
-            </div>
-        </section>
 
-        <!-- Infinite Trust Marquee -->
-        <div class="marquee-container">
-            <div class="marquee-track">
-                <div class="marquee-item"><span>✦</span> Facial Spa Stuttgart-Vaihingen</div>
-                <div class="marquee-item"><span>✦</span> 5.0 Sterne Google Rating</div>
-                <div class="marquee-item"><span>✦</span> Premium Wimpernverlängerung</div>
-                <div class="marquee-item"><span>✦</span> Individuelle Gesichtsbehandlungen</div>
-                <div class="marquee-item"><span>✦</span> Exklusive Hautpflege</div>
-                <div class="marquee-item"><span>✦</span> Facial Spa Stuttgart-Vaihingen</div>
-                <div class="marquee-item"><span>✦</span> 5.0 Sterne Google Rating</div>
-                <div class="marquee-item"><span>✦</span> Premium Wimpernverlängerung</div>
-                <div class="marquee-item"><span>✦</span> Individuelle Gesichtsbehandlungen</div>
-                <div class="marquee-item"><span>✦</span> Exklusive Hautpflege</div>
+                <div class="hero-visual">
+                    <div class="visual-card-content">
+                        <h3>Ästhetik & Ruhe</h3>
+                        <p>Fokus auf natürliche Ausstrahlung und detailgenaue Pflege.</p>
+                    </div>
+                </div>
             </div>
         </div>
+    </section>
 
-        <!-- Services / Bento Grid Section -->
-        <section id="leistungen" class="section">
-            <div class="section-header reveal">
-                <span class="section-tag">Behandlungen & Expertise</span>
-                <h2 class="section-title">Maßgeschneiderte Pflege für Ihre Haut</h2>
-                <p class="section-desc">Entdecken Sie unsere spezialisierten Anwendungen, abgestimmt auf die individuellen Bedürfnisse Ihres Teints.</p>
-            </div>
-
-            <div class="bento-grid">
-                <!-- Card 1 -->
-                <div class="bento-card reveal" style="transition-delay: 0.1s;">
-                    <div>
-                        <div class="bento-icon">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
-                        </div>
-                        <h3>Advanced Facials</h3>
-                        <p>Intensive Gesichtsbehandlungen zur Tiefenreinigung, Revitalisierung und Feuchtigkeitsversorgung für einen strahlenden Glow.</p>
-                    </div>
-                    <div class="bento-footer">
-                        <span>Individuelle Hautanalyse</span>
-                        <span>→</span>
-                    </div>
+    <!-- Introduction Section -->
+    <section class="intro-section">
+        <div class="container">
+            <div class="intro-grid">
+                <div>
+                    <h2>Sorgfalt und Kompetenz für Ihre Ausstrahlung</h2>
+                    <p>In unserem Facial Spa in Stuttgart-Vaihingen stehen Sie im Mittelpunkt. Jede Behandlung wird individuell auf Ihre Hautbedürfnisse abgestimmt, um sichtbare Ergebnisse und tiefe Entspannung zu verbinden.</p>
+                    <p>Wir legen großen Wert auf hochwertige Produkte, hygienische Standards und eine diskrete, entspannte Atmosphäre fernab des Alltagsstresses.</p>
                 </div>
-
-                <!-- Card 2 -->
-                <div class="bento-card reveal" style="transition-delay: 0.2s;">
-                    <div>
-                        <div class="bento-icon">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
-                        </div>
-                        <h3>Lashes & Augenpartie</h3>
-                        <p>Professionelle Wimpernverlängerung und Wimpernverdichtung für einen ausdrucksstarken, eleganten Augenaufschlag ganz ohne Mascara.</p>
-                    </div>
-                    <div class="bento-footer">
-                        <span>Perfekter Schwung</span>
-                        <span>→</span>
-                    </div>
-                </div>
-
-                <!-- Card 3 -->
-                <div class="bento-card reveal" style="transition-delay: 0.3s;">
-                    <div>
-                        <div class="bento-icon">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-                        </div>
-                        <h3>Hautverjüngung & Care</h3>
-                        <p>Gezielte Anti-Aging-Methoden und hochwertige Wirkstoffkosmetik zur Verbesserung der Elastizität und für ein ebenmäßiges Hautbild.</p>
-                    </div>
-                    <div class="bento-footer">
-                        <span>Nachhaltige Ergebnisse</span>
-                        <span>→</span>
-                    </div>
+                <div>
+                    <ul class="feature-list">
+                        <li>Individuelle Gesichtsbehandlungen (Facial Spa)</li>
+                        <li>Professionelle Wimpernpflege und -veredelung</li>
+                        <li>Hochwertige Pflegeprodukte und zertifizierte Methoden</li>
+                        <li>Persönliche Betreuung in ruhiger Umgebung</li>
+                        <li>Zentral gelegen in Stuttgart-Vaihingen</li>
+                    </ul>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- Experience & About Band -->
-        <section id="studio" class="section" style="padding-top: 0; padding-bottom: 0;">
-            <div class="experience-band reveal">
-                <div class="exp-content">
-                    <span class="section-tag" style="color: var(--aurora-1);">Exzellenz vor Ort</span>
-                    <h2>Ihr Rückzugsort für Schönheit in Stuttgart-Vaihingen</h2>
-                    <p>Bei Beauty&Lashes Giusy Campanella steht Ihre natürliche Ausstrahlung im Mittelpunkt. In ruhiger und stilvoller Atmosphäre widmen wir uns voll und ganz Ihren individuellen Wünschen für Haut und Wimpern.</p>
+    <!-- Treatments Section -->
+    <section class="treatments-section">
+        <div class="container">
+            <div style="max-width: 600px;">
+                <h2>Unsere Schwerpunkte</h2>
+                <p>Spezialisiert auf ausgewählte Anwendungen für Gesicht und Wimpern.</p>
+            </div>
+
+            <div class="treatments-grid">
+                <div class="treatment-card">
+                    <h3>Facial Spa & Gesichtsbehandlungen</h3>
+                    <p>Maßgeschneiderte Pflege für Ihre Gesichtshaut. Reinigung, Versorgung und Regeneration, exakt abgestimmt auf Ihren Hauttyp.</p>
+                </div>
+
+                <div class="treatment-card">
+                    <h3>Lashes & Wimpernpflege</h3>
+                    <p>Ausdrucksstarke Akzente für Ihre Augenpartie. Professionelle Behandlungen für natürlich geschwungene und gepflegte Wimpern.</p>
+                </div>
+
+                <div class="treatment-card">
+                    <h3>Individuelle Beratung</h3>
+                    <p>Wir nehmen uns Zeit für Sie, analysieren den Zustand Ihrer Haut und wählen die optimal passenden Anwendungen aus.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact Details -->
+    <section class="location-section">
+        <div class="container">
+            <div class="location-grid">
+                <div>
+                    <h2>Standort & Kontakt</h2>
+                    <p>Sie finden unser Studio in Stuttgart-Vaihingen. Kommen Sie vorbei oder vereinbaren Sie vorab unkompliziert einen Termin telefonisch oder per Nachricht.</p>
                     
-                    <div class="exp-features">
-                        <div class="exp-feat-item">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span>Höchste Standards</span>
-                        </div>
-                        <div class="exp-feat-item">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span>Persönliche Beratung</span>
-                        </div>
-                        <div class="exp-feat-item">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span>Top bewertet (5.0★)</span>
-                        </div>
-                        <div class="exp-feat-item">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                            <span>Zentrale Lage</span>
-                        </div>
+                    <div class="info-box">
+                        <p><strong>Adresse:</strong><br>Beauty&Lashes Giusy Campanella<br>Wankelstraße 14<br>70563 Stuttgart-Vaihingen</p>
+                        <p style="margin-top: 1.5rem;"><strong>Telefon & Mobil:</strong><br><a href="tel:+4917624014046" style="color: var(--primary-ink); text-decoration: none; font-weight: 600;">+49 176 24014046</a></p>
                     </div>
                 </div>
 
-                <div class="exp-badge-box">
-                    <span class="rating-num">5.0</span>
-                    <div class="stat-stars" style="font-size: 1.5rem;">★★★★★</div>
-                    <p style="font-size: 0.9rem; color: rgba(243, 246, 242, 0.8);">Basierend auf ausnahmslos zufriedenen Kundenstimmen und Google-Bewertungen.</p>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Beauty%26Lashes%20Giusy%20Campanella&query_place_id=ChIJD_xg8CbdmUcRSV_NX9aXvnk" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="background: rgba(255,255,255,0.1); color: #fff; border-color: rgba(255,255,255,0.2);">
-                        Alle Bewertungen ansehen
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact & Location Card Section -->
-        <section id="kontakt" class="section">
-            <div class="section-header reveal">
-                <span class="section-tag">Standort & Kontakt</span>
-                <h2 class="section-title">Besuchen Sie uns in Stuttgart-Vaihingen</h2>
-                <p class="section-desc">Vereinbaren Sie ganz unkompliziert Ihren persönlichen Termin oder finden Sie den direkten Weg zu unserem Studio.</p>
-            </div>
-
-            <div class="contact-grid">
-                <!-- Info Column -->
-                <div class="contact-card reveal">
-                    <div>
-                        <h3 class="serif-font" style="font-size: 1.75rem; color: var(--contrast); margin-bottom: 0.5rem;">Beauty&Lashes</h3>
-                        <p style="color: var(--muted); font-size: 0.95rem;">Giusy Campanella • Facial Spa</p>
-
-                        <ul class="contact-info-list">
-                            <li class="contact-info-item">
-                                <div class="contact-icon">
-                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                                </div>
-                                <div class="contact-text">
-                                    <h4>Adresse</h4>
-                                    <p>Wankelstraße 14<br>70563 Stuttgart-Vaihingen</p>
-                                </div>
-                            </li>
-
-                            <li class="contact-info-item">
-                                <div class="contact-icon">
-                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                                </div>
-                                <div class="contact-text">
-                                    <h4>Telefon & WhatsApp</h4>
-                                    <a href="tel:+4917624014046">+49 176 24014046</a>
-                                </div>
-                            </li>
-
-                            <li class="contact-info-item">
-                                <div class="contact-icon">
-                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                                </div>
-                                <div class="contact-text">
-                                    <h4>Termine</h4>
-                                    <p>Nach vorheriger Vereinbarung per Telefon oder WhatsApp.</p>
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1rem;">
-                        <a href="https://wa.me/4917624014046" target="_blank" rel="noopener noreferrer" class="btn-primary" style="flex: 1; justify-content: center;">
-                            WhatsApp schreiben
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Map & Route Card -->
-                <div class="map-container reveal" style="transition-delay: 0.2s;">
-                    <div class="map-placeholder">
-                        <div style="width: 56px; height: 56px; background: var(--surface); color: var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; box-shadow: var(--shadow-sm);">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                        </div>
-                        <h4 style="font-size: 1.2rem; color: var(--contrast); margin-bottom: 0.5rem;" class="serif-font">Beauty&Lashes Giusy Campanella</h4>
-                        <p style="color: var(--muted); font-size: 0.9rem; max-width: 320px;">Wankelstraße 14, 70563 Stuttgart-Vaihingen</p>
-                    </div>
-                    <div class="map-action-box">
-                        <p style="font-size: 0.9rem; color: var(--muted);">Planen Sie Ihre Anfahrt direkt über Google Maps für aktuelle Öffnungszeiten und Routenführung.</p>
-                        <a href="https://www.google.com/maps/search/?api=1&query=Beauty%26Lashes%20Giusy%20Campanella&query_place_id=ChIJD_xg8CbdmUcRSV_NX9aXvnk" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width: 100%; justify-content: center;">
-                            Aktuelle Öffnungszeiten & Route auf Google Maps
-                        </a>
+                <div>
+                    <h2>Öffnungszeiten & Anfahrt</h2>
+                    <p>Aktuelle Informationen zu unseren tagesaktuellen Öffnungszeiten sowie die direkte Routenplanung finden Sie unkompliziert direkt bei Google Maps.</p>
+                    
+                    <div class="btn-group" style="margin-top: 1.5rem;">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Beauty%26Lashes%20Giusy%20Campanella&query_place_id=ChIJD_xg8CbdmUcRSV_NX9aXvnk" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
                     </div>
                 </div>
             </div>
-        </section>
-    </main>
+        </div>
+    </section>
+
+    <!-- Calm Close Section -->
+    <section class="deep-pine-section">
+        <div class="container">
+            <h2>Bereit für Ihre Auszeit?</h2>
+            <p>Kontaktieren Sie uns direkt für Terminvereinbarungen oder persönliche Fragen zu unseren Behandlungen in Stuttgart-Vaihingen.</p>
+            <div class="btn-group" style="justify-content: center;">
+                <a href="tel:+4917624014046" class="btn btn-primary">Jetzt anrufen</a>
+                <a href="https://wa.me/4917624014046" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">WhatsApp schreiben</a>
+            </div>
+        </div>
+    </section>
 
     <!-- Footer -->
     <footer>
-        <div class="footer-content">
-            <div class="footer-brand">Beauty&Lashes Giusy Campanella</div>
-            <p>Wankelstraße 14, 70563 Stuttgart-Vaihingen • Tel: +49 176 24014046</p>
-            <p class="footer-note">Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+        <div class="container">
+            <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
         </div>
     </footer>
 
-    <!-- Mobile Fixed Bottom Bar -->
-    <div class="mobile-bottom-bar">
-        <a href="tel:+4917624014046" class="mobile-btn call">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Anrufen
-        </a>
-        <a href="https://wa.me/4917624014046" target="_blank" rel="noopener noreferrer" class="mobile-btn whatsapp">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-            WhatsApp
-        </a>
-        <a href="https://www.google.com/maps/search/?api=1&query=Beauty%26Lashes%20Giusy%20Campanella&query_place_id=ChIJD_xg8CbdmUcRSV_NX9aXvnk" target="_blank" rel="noopener noreferrer" class="mobile-btn route">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
-            Route
-        </a>
-    </div>
-
-    <!-- Tiny Inline JS for Spotlight & Animated Number Ticker & Scroll Reveal -->
-    <script>
-        // 1. Bento Card Cursor Spotlight (--mx, --my)
-        const cards = document.querySelectorAll('.bento-card');
-        cards.forEach(card => {
-            card.addEventListener('pointermove', e => {
-                const rect = card.getBoundingClientRect();
-                const x = e.clientX - rect.left;
-                const y = e.clientY - rect.top;
-                card.style.setProperty('--mx', `${x}px`);
-                card.style.setProperty('--my', `${y}px`);
-            });
-        });
-
-        // 2. Animated Number Ticker & Scroll Reveal via IntersectionObserver
-        const observerOptions = {
-            threshold: 0.15
-        };
-
-        const revealObserver = new IntersectionObserver((entries, observer) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                    
-                    // Check if ticker elements are inside this entry or trigger them
-                    if (entry.target.querySelector('#rating-number') || entry.target.id === 'rating-number' || entry.target.closest('.showcase-dock')) {
-                        startTickerOnce();
-                    }
-                }
-            });
-        }, observerOptions);
-
-        document.querySelectorAll('.reveal, .showcase-dock-wrapper').forEach(el => {
-            revealObserver.observe(el);
-        });
-
-        let tickerHasRun = false;
-        function startTickerOnce() {
-            if (tickerHasRun) return;
-            tickerHasRun = true;
-
-            const ratingEl = document.getElementById('rating-number');
-            const reviewsEl = id => document.getElementById('reviews-number');
-            
-            animateValue(ratingEl, 0, 5.0, 1200, true);
-            animateValue(document.getElementById('reviews-number'), 0, 13, 1200, false);
-        }
-
-        function animateValue(obj, start, end, duration, isFloat) {
-            let startTimestamp = null;
-            const step = (timestamp) => {
-                if (!startTimestamp) startTimestamp = timestamp;
-                const progress = Math.min((timestamp - startTimestamp) / duration, 1);
-                // Ease out expo
-                const easeProgress = progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress);
-                const current = progress * (end - start) + start;
-                
-                if (isFloat) {
-                    obj.innerHTML = current.toFixed(1);
-                } else {
-                    obj.innerHTML = Math.floor(current);
-                }
-                
-                if (progress < 1) {
-                    window.requestAnimationFrame(step);
-                } else {
-                    obj.innerHTML = isFloat ? end.toFixed(1) : end;
-                }
-            };
-            window.requestAnimationFrame(step);
-        }
-    </script>
 </body>
 </html>
