@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Isar Malerbetrieb München in München. Bewertet mit 5★ (26 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="Isar Malerbetrieb München — Painter in München">
+  <meta property="og:description" content="Isar Malerbetrieb München in München. Bewertet mit 5★ (26 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23111827%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F8FAFC%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EI%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isar Malerbetrieb München | Exklusive Maler- und Lackierarbeiten</title>
+    <style>
+        :root {
+            --bg: #141010;
+            --surface: rgba(255, 248, 246, 0.04);
+            --surface-hover: rgba(255, 248, 246, 0.07);
+            --border: rgba(255, 248, 246, 0.08);
+            --border-hover: rgba(226, 163, 168, 0.3);
+            --text-main: #FAF4F2;
+            --text-muted: #BFAEA9;
+            --accent: #E2A3A8;
+            --accent-glow: rgba(226, 163, 168, 0.15);
+            --aurora-1: #6B323A;
+            --aurora-2: #E2A3A8;
+            --radius: 16px;
+            --transition: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--bg);
+            color: var(--text-main);
+            font-family: system-ui, -apple-system, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-main);
+            font-family: system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+            padding-bottom: 80px; /* Platz für Mobile Bottom Bar */
+        }
+
+        @media (min-width: 769px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, .font-editorial {
+            font-family: "Optima", "Trebuchet MS", sans-serif;
+            letter-spacing: -0.01em;
+            font-weight: 500;
+        }
+
+        /* Atmospheric Aurora & Grid */
+        .atmospheric-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: -1;
+            overflow: hidden;
+            background-color: var(--bg);
+            background-image: 
+                linear-gradient(to right, rgba(255,248,246,0.015) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255,248,246,0.015) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        .aurora-orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(90px);
+            opacity: 0.35;
+            animation: drift 18s infinite alternate ease-in-out;
+        }
+
+        .aurora-1 {
+            top: -10%;
+            left: -10%;
+            width: 50vw;
+            height: 50vw;
+            background: var(--aurora-1);
+        }
+
+        .aurora-2 {
+            bottom: 10%;
+            right: -10%;
+            width: 45vw;
+            height: 45vw;
+            background: var(--aurora-2);
+            animation-delay: -6s;
+        }
+
+        @keyframes drift {
+            0% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(5%, 8%) scale(1.1); }
+            100% { transform: translate(-5%, 3%) scale(0.95); }
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 100;
+            background: rgba(20, 16, 16, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--border);
+            transition: background 0.3s var(--transition);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--text-main);
+        }
+
+        .brand-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, var(--aurora-1), var(--aurora-2));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        .brand-text {
+            font-size: 1.05rem;
+            font-weight: 500;
+            letter-spacing: -0.01em;
+        }
+
+        .pill-cta {
+            position: relative;
+            background: var(--accent);
+            color: #141010;
+            padding: 0.6rem 1.25rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: transform 0.2s var(--transition), box-shadow 0.2s var(--transition);
+            box-shadow: 0 4px 20px rgba(226, 163, 168, 0.25);
+            overflow: hidden;
+        }
+
+        .pill-cta::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(60deg, transparent, rgba(255,255,255,0.3), transparent);
+            transform: translateX(-100%);
+            animation: shimmer 4s infinite;
+        }
+
+        @keyframes shimmer {
+            0% { transform: translateX(-100%); }
+            20% { transform: translateX(100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        .pill-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(226, 163, 168, 0.4);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 10rem 1.5rem 5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        @media (min-width: 900px) {
+            .hero {
+                grid-template-columns: 1.1fr 0.9fr;
+                padding: 12rem 1.5rem 6rem;
+            }
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            width: fit-content;
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            line-height: 1.1;
+            color: var(--text-main);
+        }
+
+        .hero-title span {
+            color: var(--accent);
+            display: block;
+        }
+
+        .hero-desc {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            max-width: 500px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 0.5rem;
+        }
+
+        .btn-secondary {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--text-main);
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: all 0.2s var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-secondary:hover {
+            background: var(--surface-hover);
+            border-color: var(--border-hover);
+        }
+
+        /* Trust Stamp */
+        .trust-stamp-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 1rem;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .rotating-stamp {
+            position: relative;
+            width: 60px;
+            height: 60px;
+            animation: rotateStamp 20s linear infinite;
+        }
+
+        @keyframes rotateStamp {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .rotating-stamp svg {
+            width: 100%;
+            height: 100%;
+            fill: var(--text-muted);
+        }
+
+        /* Animated Border-Beam Card */
+        .beam-card-container {
+            position: relative;
+            border-radius: var(--radius);
+            padding: 2px; /* Dicke des Strahls */
+            overflow: hidden;
+            background: var(--border);
+        }
+
+        .beam-card-container::before {
+            content: '';
+            position: absolute;
+            inset: -100%;
+            background: conic-gradient(from 0deg at 50% 50%, transparent 0deg, var(--accent) 60deg, transparent 120deg);
+            animation: spinBeam 6s linear infinite;
+        }
+
+        @keyframes spinBeam {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .beam-card-inner {
+            position: relative;
+            background: #191414;
+            border-radius: calc(var(--radius) - 2px);
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            z-index: 1;
+        }
+
+        .rating-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .stars {
+            color: #FFC107;
+            letter-spacing: 2px;
+            font-size: 1.2rem;
+        }
+
+        .rating-number {
+            font-size: 2.5rem;
+            font-weight: 600;
+            font-family: "Optima", "Trebuchet MS", sans-serif;
+            color: var(--text-main);
+            line-height: 1;
+        }
+
+        .address-box {
+            display: flex;
+            gap: 0.75rem;
+            align-items: flex-start;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            border-top: 1px solid var(--border);
+            padding-top: 1.25rem;
+        }
+
+        /* Infinite Marquee */
+        .marquee-section {
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            padding: 1.25rem 0;
+            background: rgba(20, 16, 16, 0.4);
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+        }
+
+        .marquee-section::before, .marquee-section::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            width: 100px;
+            height: 100%;
+            z-index: 2;
+            pointer-events: none;
+        }
+        .marquee-section::before { left: 0; background: linear-gradient(to right, var(--bg), transparent); }
+        .marquee-section::after { right: 0; background: linear-gradient(to left, var(--bg), transparent); }
+
+        .marquee-track {
+            display: inline-flex;
+            gap: 3rem;
+            animation: scrollMarquee 30s linear infinite;
+        }
+
+        .marquee-track:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes scrollMarquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .marquee-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 1rem;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        .marquee-dot {
+            width: 6px;
+            height: 6px;
+            background: var(--accent);
+            border-radius: 50%;
+        }
+
+        /* Editorial Showcase Services */
+        .section-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 6rem 1.5rem;
+        }
+
+        .section-header {
+            margin-bottom: 3.5rem;
+            max-width: 600px;
+        }
+
+        .section-tag {
+            color: var(--accent);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.75rem;
+            display: block;
+            font-weight: 600;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 3.5vw, 2.75rem);
+            line-height: 1.2;
+        }
+
+        .showcase-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .showcase-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .showcase-card {
+            position: relative;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 2.5rem;
+            overflow: hidden;
+            transition: border-color 0.3s var(--transition), transform 0.3s var(--transition);
+        }
+
+        .showcase-card:hover {
+            border-color: var(--border-hover);
+            transform: translateY(-4px);
+        }
+
+        .
+showcase-number {
+            font-size: 4rem;
+            font-family: "Optima", "Trebuchet MS", sans-serif;
+            font-weight: 300;
+            color: rgba(255, 248, 246, 0.05);
+            line-height: 1;
+            margin-bottom: 1rem;
+        }
+
+        .showcase-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: var(--text-main);
+        }
+
+        .showcase-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Why Locals Choose Us & FAQ Split */
+        .split-section {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        @media (min-width: 900px) {
+            .split-section {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .features-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .feature-item {
+            display: flex;
+            gap: 1.25rem;
+            align-items: flex-start;
+        }
+
+        .feature-icon-box {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            flex-shrink: 0;
+        }
+
+        .feature-text h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .feature-text p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        /* FAQ Accordion */
+        .faq-accordion {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            overflow: hidden;
+            transition: border-color 0.2s;
+        }
+
+        details[open] {
+            border-color: var(--border-hover);
+        }
+
+        summary {
+            padding: 1.25rem 1.5rem;
+            font-size: 1.05rem;
+            font-weight: 500;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--text-main);
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '+';
+            font-size: 1.25rem;
+            color: var(--accent);
+            transition: transform 0.2s;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-content {
+            padding: 0 1.5rem 1.5rem;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* High-Contrast Conversion Card */
+        .conversion-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem 6rem;
+        }
+
+        .conversion-card {
+            background: linear-gradient(135deg, #1e1516, #141010);
+            border: 1px solid var(--border-hover);
+            border-radius: calc(var(--radius) * 1.5);
+            padding: 3.5rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        }
+
+        @media (min-width: 768px) {
+            .conversion-card {
+                padding: 5rem 3rem;
+            }
+        }
+
+        .conversion-card h2 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            margin-bottom: 1rem;
+        }
+
+        .conversion-card p {
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto 2.5rem;
+            font-size: 1.05rem;
+        }
+
+        .conversion-actions {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(20, 16, 16, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--border);
+            padding: 0.75rem 1rem;
+            display: flex;
+            gap: 0.75rem;
+            z-index: 1000;
+        }
+
+        @media (min-width: 769px) {
+            .mobile-bottom-bar {
+                display: none;
+            }
+        }
+
+        .m-bar-btn {
+            flex: 1;
+            padding: 0.7rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.85rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            text-align: center;
+        }
+
+        .m-btn-call {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--text-main);
+        }
+
+        .m-btn-wa {
+            background: #25D366;
+            color: #fff;
+        }
+
+        .m-btn-map {
+            background: var(--accent);
+            color: #141010;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 3rem 1.5rem 5rem;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        @media (min-width: 769px) {
+            footer {
+                padding-bottom: 3rem;
+            }
+        }
+
+        footer p {
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.5;
+        }
+
+        /* Scroll Reveal Utility */
+        .reveal {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.8s var(--transition), transform 0.8s var(--transition);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+            .aurora-orb, .rotating-stamp, .beam-card-container::before, .pill-cta::after, .marquee-track {
+                animation: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Atmospheric Depth -->
+    <div class="atmospheric-bg">
+        <div class="aurora-orb aurora-1"></div>
+        <div class="aurora-orb aurora-2"></div>
+    </div>
+
+    <!-- Floating Glass Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand">
+                <div class="brand-icon">IM</div>
+                <span class="brand-text">Isar Malerbetrieb</span>
+            </a>
+            <a href="tel:+4915206339415" class="pill-cta">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                Jetzt anrufen
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+                Meisterbetrieb in München-Bogenhausen
+            </div>
+            <h1 class="hero-title">
+                Exklusive Raumgestaltung <span>& Malerhandwerk</span>
+            </h1>
+            <p class="hero-desc">
+                Wir verwandeln Wohn- und Gewerberäume in München mit höchster Präzision, erlesenen Materialien und kompromissloser Qualität.
+            </p>
+            <div class="hero-actions">
+                <a href="https://wa.me/4915206339415" target="_blank" rel="noopener noreferrer" class="pill-cta">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                    Per WhatsApp anfragen
+                </a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Isar%20Malerbetrieb%20M%C3%BCnchen&query_place_id=ChIJZ4Kvr6UYySURTKLESxyrU58" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    Google Maps Route
+                </a>
+            </div>
+
+            <div class="trust-stamp-wrapper">
+                <div class="rotating-stamp" aria-hidden="true">
+                    <svg viewBox="0 0 100 100">
+                        <path id="curve" fill="transparent" d="M 15, 50 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0" />
+                        <text font-size="12.5" fill="currentColor" letter-spacing="1.5">
+                            <textPath href="#curve" startOffset="0%">★ 5.0 GOOGLE BEWERTUNG ★</textPath>
+                        </text>
+                    </svg>
+                </div>
+                <div>
+                    <strong>Absolute Kundenzufriedenheit</strong><br>
+                    Basierend auf echten Google-Rezensionen aus München & Umgebung.
+                </div>
+            </div>
+        </div>
+
+        <!-- Animated Border-Beam Google Trust Card -->
+        <div class="beam-card-container">
+            <div class="beam-card-inner">
+                <div class="rating-header">
+                    <div>
+                        <div class="stars">★★★★★</div>
+                        <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Google Top-Bewertung</div>
+                    </div>
+                    <div style="text-align: right;">
+                        <div class="rating-number" id="ratingNumber">0.0</div>
+                        <div style="font-size: 0.8rem; color: var(--text-muted);" id="reviewCount">0 Bewertungen</div>
+                    </div>
+                </div>
+                <p style="font-size: 0.95rem; color: var(--text-main); font-style: italic;">
+                    „Zuverlässig, sauber, pünktlich und handwerklich auf höchstem Niveau. Absolut empfehlenswert für anspruchsvolle Projekte.“
+                </p>
+                <div class="address-box">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0; color: var(--accent);"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    <div>
+                        <strong>Isar Malerbetrieb München</strong><br>
+                        Cosimastraße 121, 81925 München
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Infinite Smooth Marquee -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-item"><div class="marquee-dot"></div>München & Umgebung</div>
+            <div class="marquee-item"><div class="marquee-dot"></div>5.0 Sterne Google Rating</div>
+            <div class="marquee-item"><div class="marquee-dot"></div>Exklusive Wandgestaltung</div>
+            <div class="marquee-item"><div class="marquee-dot"></div>Lackierarbeiten</div>
+            <div class="marquee-item"><div class="marquee-dot"></div>Fassadensanierung</div>
+            <div class="marquee-item"><div class="marquee-dot"></div>Termintreu & Sauber</div>
+            <!-- Duplicate for infinite seamless loop -->
+            <div class="marquee-item"><div class="marquee-dot"></div>München & Umgebung</div>
+            <div class="marquee-item"><div class="marquee-dot"></div>5.0 Sterne Google Rating</div>
+            <div class="marquee-item"><div class="marquee-dot"></div>Exklusive Wandgestaltung</div>
+            <div class="marquee-item"><div class="marquee-dot"></div>Lackierarbeiten</div>
+            <div class="marquee-item"><div class="marquee-dot"></div>Fassadensanierung</div>
+            <div class="marquee-item"><div class="marquee-dot"></div>Termintreu & Sauber</div>
+        </div>
+    </div>
+
+    <!-- Editorial Numbered Showcase -->
+    <section class="section-container">
+        <div class="section-header reveal">
+            <span class="section-tag">Leistungsspektrum</span>
+            <h2 class="section-title">Meisterhaftes Handwerk für höchste Ansprüche</h2>
+        </div>
+
+        <div class="showcase-grid">
+            <div class="showcase-card reveal">
+                <div class="showcase-number">01</div>
+                <h3>Exklusive Wandgestaltung</h3>
+                <p>Edle Spachteltechniken, hochwertige Tapeten und individuelle Farbkonzepte verleihen Ihren Räumen eine unverwechselbare Ästhetik.</p>
+            </div>
+            <div class="showcase-card reveal" style="transition-delay: 0.1s;">
+                <div class="showcase-number">02</div>
+                <h3>Klassische Malerarbeiten</h3>
+                <p>Perfekt ausgeführte Anstriche für Wände und Decken mit schadstoffarmen, langlebigen Materialien für ein gesundes Raumklima.</p>
+            </div>
+            <div class="showcase-card reveal" style="transition-delay: 0.2s;">
+                <div class="showcase-number">03</div>
+                <h3>Lackierarbeiten</h3>
+                <p>Präzise Lackierung von Türen, Fenstern, Geländern und Möbeln für makellose, strapazierfähige Oberflächen.</p>
+            </div>
+            <div class="showcase-card reveal" style="transition-delay: 0.3s;">
+                <div class="showcase-number">04</div>
+                <h3>Fassaden & Werterhalt</h3>
+                <p>Professioneller Schutz und farbliche Gestaltung Ihrer Außenfassade gegen Witterungseinflüsse und für bleibenden Wert.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Locals Choose Us & FAQ -->
+    <section class="section-container" style="padding-top: 0;">
+        <div class="split-section">
+            <div class="reveal">
+                <span class="section-tag">Ihre Vorteile</span>
+                <h2 class="section-title" style="margin-bottom: 2.5rem;">Warum Münchner Immobilienbesitzer uns vertrauen</h2>
+                
+                <div class="features-list">
+                    <div class="feature-item">
+                        <div class="feature-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        </div>
+                        <div class="feature-text">
+                            <h4>Höchste Handwerkspräzision</h4>
+                            <p>Mit Liebe zum Detail und Sinn für Ästhetik arbeiten wir sauber, exakt und termingerecht.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                        </div>
+                        <div class="feature-text">
+                            <h4>Transparente Angebote</h4>
+                            <p>Faire Festpreise ohne versteckte Kosten und eine ehrliche, umfassende Beratung vor Ort.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-box">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        </div>
+                        <div class="feature-text">
+                            <h4>Lokal in München verankert</h4>
+                            <p>Schnell vor Ort in Bogenhausen und im gesamten Stadtgebiet München für Ihr Projekt.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Accordion -->
+            <div class="reveal" style="transition-delay: 0.2s;">
+                <span class="section-tag">Häufige Fragen</span>
+                <h2 class="section-title" style="margin-bottom: 2.5rem;">Wissenswertes für Kunden</h2>
+
+                <div class="faq-accordion">
+                    <details>
+                        <summary>Wie vereinbare ich einen Beratungstermin?</summary>
+                        <div class="faq-content">
+                            Sie erreichen uns ganz unkompliziert telefonisch unter <a href="tel:+4915206339415" style="color: var(--accent); text-decoration: none;">+49 1520 6339415</a>, per WhatsApp oder über unseren Standort in München. Wir besprechen Ihr Projekt direkt vor Ort.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>In welchen Stadtteilen von München sind Sie tätig?</summary>
+                        <div class="faq-content">
+                            Unser Einsatzgebiet umfasst den gesamten Raum München sowie angrenzende Landkreise, mit einem besonderen Schwerpunkt auf Bogenhausen, Schwabing, Haidhausen und das Zentrum.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>Welche Materialien werden verwendet?</summary>
+                        <div class="faq-content">
+                            Wir verwenden ausschließlich hochwertige, atmungsaktive und schadstoffarme Profi-Farben und Materialien namhafter Hersteller, um Langlebigkeit und ein optimales Raumklima zu garantieren.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- High-Contrast Conversion Card -->
+    <div class="conversion-wrapper reveal">
+        <div class="conversion-card">
+            <h2>Bereit für frischen Glanz in Ihren Räumen?</h2>
+            <p>Lassen Sie uns Ihr nächstes Projekt in München besprechen. Wir freuen uns auf Ihre Kontaktaufnahme.</p>
+            <div class="conversion-actions">
+                <a href="tel:+4915206339415" class="pill-cta">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    Jetzt anrufen: +49 1520 6339415
+                </a>
+                <a href="https://wa.me/4915206339415" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                    WhatsApp Nachricht schreiben
+                </a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Isar%20Malerbetrieb%20M%C3%BCnchen&query_place_id=ChIJZ4Kvr6UYySURTKLESxyrU58" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                    Aktuelle Öffnungszeiten & Route auf Google Maps
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            <strong>Isar Malerbetrieb München</strong><br>
+            Cosimastraße 121, 81925 München, Germany<br><br>
+            Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+        </p>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+4915206339415" class="m-bar-btn m-btn-call">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Anrufen
+        </a>
+        <a href="https://wa.me/4915206339415" target="_blank" rel="noopener noreferrer" class="m-bar-btn m-btn-wa">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            WhatsApp
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Isar%20Malerbetrieb%20M%C3%BCnchen&query_place_id=ChIJZ4Kvr6UYySURTKLESxyrU58" target="_blank" rel="noopener noreferrer" class="m-bar-btn m-btn-map">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            Route
+        </a>
+    </div>
+
+    <!-- Tiny Inline JS for Number Ticker & Intersection Observer -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Scroll Reveal Observer
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // Animated Number Ticker for Google Rating & Reviews
+            const ratingTarget = 5.0;
+            const reviewsTarget = 26;
+            
+            const ratingEl = document.getElementById('ratingNumber');
+            const reviewsEl = document.getElementById('reviewCount');
+            const cardContainer = document.querySelector('.beam-card-container');
+
+            let animated = false;
+
+            const tickerObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting && !animated) {
+                        animated = true;
+                        let startTime = null;
+                        const duration = 1200; // 1.2s
+
+                        function step(timestamp) {
+                            if (!startTime) startTime = timestamp;
+                            const progress = Math.min((timestamp - startTime) / duration, 1);
+                            
+                            // Easing out cubic
+                            const easeProgress = 1 - Math.pow(1 - progress, 3);
+
+                            const currentRating = (easeProgress * ratingTarget).toFixed(1);
+                            const currentReviews = Math.floor(easeProgress * reviewsTarget);
+
+                            ratingEl.textContent = currentRating;
+                            reviewsEl.textContent = currentReviews + ' Bewertungen';
+
+                            if (progress < 1) {
+                                requestAnimationFrame(step);
+                            } else {
+                                ratingEl.textContent = ratingTarget.toFixed(1);
+                                reviewsEl.textContent = reviewsTarget + ' Bewertungen';
+                            }
+                        }
+
+                        requestAnimationFrame(step);
+                    }
+                });
+            }, { threshold: 0.3 });
+
+            if (cardContainer) {
+                tickerObserver.observe(cardContainer);
+            }
+        });
+    </script>
+</body>
+</html>
