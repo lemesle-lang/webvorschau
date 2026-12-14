@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Iladerm your Laser your Beauty in Stuttgart. Bewertet mit 5★ (38 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="Iladerm your Laser your Beauty — Cosmetics store in Stuttgart">
+  <meta property="og:description" content="Iladerm your Laser your Beauty in Stuttgart. Bewertet mit 5★ (38 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EI%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iladerm your Laser your Beauty — Stuttgart</title>
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-canvas: #F5F7F4;
+            --bg-surface: #EAEFE8;
+            --bg-deep: #121C17;
+            --ink-primary: #18231D;
+            --ink-muted: #526259;
+            --ink-light: #F4F2ED;
+            --hairline: rgba(24, 35, 29, 0.10);
+            --hairline-dark: rgba(244, 242, 237, 0.15);
+            --accent: #366D55;
+            --accent-hover: #2b5743;
+            --specular: rgba(54, 109, 85, 0.22);
+            --font-serif: "Fraunces", Georgia, serif;
+            --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-canvas);
+            color: var(--ink-primary);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+
+        /* Reading Progress Bar */
+        .reading-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 2px;
+            background-color: var(--accent);
+            width: 0%;
+            z-index: 1000;
+            transition: width 0.1s linear;
+        }
+
+        /* Navigation */
+        .nav-sticky {
+            position: fixed;
+            top: 2px;
+            left: 0;
+            right: 0;
+            z-index: 999;
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            background-color: rgba(245, 247, 244, 0.85);
+            border-bottom: 1px solid var(--hairline);
+            transition: background-color 0.3s ease;
+        }
+
+        .nav-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0.85rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--ink-primary);
+            font-weight: 600;
+            font-size: 0.95rem;
+            letter-spacing: -0.01em;
+        }
+
+        .brand-monogram {
+            width: 32px;
+            height: 32px;
+            background: var(--accent);
+            color: var(--ink-light);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            font-family: var(--font-serif);
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.6rem 1.25rem;
+            background-color: var(--accent);
+            color: var(--ink-light);
+            font-weight: 600;
+            font-size: 0.875rem;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease;
+            box-shadow: 0 4px 12px rgba(54, 109, 85, 0.2);
+            min-height: 44px;
+            min-width: 44px;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-primary:active {
+            transform: scale(0.98);
+        }
+
+        /* Hero Section */
+        .hero-section {
+            padding: calc(7rem + 2px) 2rem 5rem 2rem;
+            max-width: 1280px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .pill-badge {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.35rem 0.85rem;
+            background-color: var(--bg-surface);
+            border: 1px solid var(--hairline);
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-title {
+            font-family: var(--font-serif);
+            font-size: clamp(2.7rem, 5.2vw, 4.5rem);
+            font-weight: 700;
+            line-height: 1.05;
+            letter-spacing: -0.03em;
+            color: var(--ink-primary);
+            margin-bottom: 1.25rem;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 1.2vw, 1.15rem);
+            color: var(--ink-muted);
+            max-width: 60ch;
+            margin-bottom: 2.25rem;
+            line-height: 1.6;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.6rem 1.25rem;
+            background-color: transparent;
+            color: var(--ink-primary);
+            font-weight: 600;
+            font-size: 0.875rem;
+            border-radius: 50px;
+            text-decoration: none;
+            border: 1px solid var(--hairline);
+            transition: all 0.2s ease;
+            min-height: 44px;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        /* 3D Monolith Card */
+        .monolith-wrapper {
+            perspective: 1200px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            padding: 2rem 0;
+            overflow: visible;
+        }
+
+        .monolith-card {
+            position: relative;
+            width: 100%;
+            max-width: 440px;
+            background: #FFFFFF;
+            border-radius: 24px;
+            padding: 2.5rem;
+            box-shadow: 0 30px 60px rgba(24, 35, 29, 0.08), 0 10px 20px rgba(24, 35, 29, 0.04);
+            transform-style: preserve-3d;
+            transform: rotateY(-10deg) rotateX(5deg);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            border: 1px solid var(--hairline);
+            overflow: visible;
+        }
+
+        .monolith-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 24px;
+            background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), var(--specular) 0%, transparent 60%);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .monolith-content {
+            position: relative;
+            z-index: 2;
+            transform: translateZ(0);
+        }
+
+        .floating-badge {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            background: var(--bg-deep);
+            color: var(--ink-light);
+            padding: 0.6rem 1rem;
+            border-radius: 14px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+            transform: translateZ(48px);
+            z-index: 10;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            border: 1px solid var(--hairline-dark);
+            pointer-events: auto;
+        }
+
+        .rating-row {
+            display: flex;
+            align-items: baseline;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.25rem;
+            border-bottom: 1px solid var(--hairline);
+        }
+
+        .rating-score {
+            font-family: var(--font-serif);
+            font-size: 2.5rem;
+            font-weight: 700;
+            line-height: 1;
+            color: var(--ink-primary);
+        }
+
+        .stars {
+            color: #D97706;
+            letter-spacing: 2px;
+            font-size: 1.1rem;
+        }
+
+        .rating-meta {
+            font-size: 0.85rem;
+            color: var(--ink-muted);
+        }
+
+        .address-box {
+            background: var(--bg-canvas);
+            padding: 1.25rem;
+            border-radius: 14px;
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--hairline);
+        }
+
+        .address-title {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--ink-muted);
+            margin-bottom: 0.4rem;
+            font-weight: 600;
+        }
+
+        .address-text {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--ink-primary);
+            margin-bottom: 0.75rem;
+        }
+
+        .address-actions {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .btn-action {
+            flex: 1;
+            padding: 0.5rem 0.75rem;
+            background: #FFFFFF;
+            border: 1px solid var(--hairline);
+            border-radius: 8px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--ink-primary);
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.3rem;
+            min-height: 44px;
+        }
+
+        .btn-action:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--bg-deep);
+            color: var(--ink-light);
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 2000;
+            border: 1px solid var(--hairline-dark);
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background: var(--bg-surface);
+            padding: 2rem 0;
+            border-top: 1px solid var(--hairline);
+            border-bottom: 1px solid var(--hairline);
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            font-family: var(--font-serif);
+            font-size: clamp(2.2rem, 4.8vw, 4rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            will-change: transform;
+        }
+
+        .kinetic-item {
+            display: inline-block;
+            margin-right: 2rem;
+            color: var(--ink-primary);
+        }
+
+        .kinetic-item.outline {
+            color: transparent;
+            -webkit-text-stroke: 1px var(--ink-primary);
+        }
+
+        /* Contrast Flip Section (Dark Band) */
+        .dark-band {
+            background-color: var(--bg-deep);
+            color: var(--ink-light);
+            padding: 6rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .dark-band h1, .dark-band h2, .dark-band h3 {
+            color: var(--ink-light) !important;
+        }
+
+        .dark-band .section-eyebrow {
+            color: #8CA89A;
+        }
+
+        .dark-band .service-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--hairline-dark);
+            border-radius: 20px;
+            padding: 2.5rem;
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+
+        .dark-band .service-card:hover {
+            background: rgba(255, 255, 255, 0.06);
+            transform: translateY(-4px);
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin: 0 auto 4rem auto;
+            text-align: center;
+        }
+
+        .section-eyebrow {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(2.2rem, 4vw, 3.2rem);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+        }
+
+        .section-desc {
+            font-size: 1rem;
+            color: var(--ink-muted);
+            max-width: 55ch;
+            margin: 0 auto;
+        }
+
+        .dark-band .section-desc {
+            color: #A0B2A8;
+        }
+
+        .services-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-number {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            color: var(--accent);
+            font-weight: 700;
+            margin-bottom: 1.25rem;
+            display: block;
+        }
+
+        .service-heading {
+            font-family: var(--font-serif);
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            color: var(--ink-light);
+        }
+
+        .service-text {
+            font-size: 0.95rem;
+            color: #A0B2A8;
+            line-height: 1.6;
+        }
+
+        /* Hours & Directions Section (Light Canvas) */
+        .info-section {
+            padding: 6rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: stretch;
+        }
+
+        @media (max-width: 900px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .info-card {
+            background: #FFFFFF;
+            border: 1px solid var(--hairline);
+            border-radius: 24px;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .info-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .info-card p {
+            color: var(--ink-muted);
+            margin-bottom: 2rem;
+            font-size: 1rem;
+        }
+
+        /* High-Contrast Footer Contact Band */
+        .footer-band {
+            background-color: var(--bg-deep);
+            color: var(--ink-light);
+            padding: 6rem 2rem 4rem 2rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .footer-title {
+            font-family: var(--font-serif);
+            font-size: clamp(2.5rem, 4.5vw, 3.8rem);
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--ink-light);
+            letter-spacing: -0.02em;
+        }
+
+        .footer-desc {
+            color: #A0B2A8;
+            font-size: 1.1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .footer-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 4rem;
+        }
+
+        .legal-disclaimer {
+            font-size: 0.8rem;
+            color: #6C8276;
+            max-width: 50ch;
+            margin: 0 auto;
+            border-top: 1px solid var(--hairline-dark);
+            padding-top: 2rem;
+        }
+
+        /* Mobile Bottom Bar */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(18, 28, 23, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            padding: 0.75rem 1rem;
+            z-index: 998;
+            border-top: 1px solid var(--hairline-dark);
+            gap: 0.75rem;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 80px;
+            }
+        }
+
+        .mob-btn {
+            flex: 1;
+            padding: 0.75rem;
+            background: var(--accent);
+            color: var(--ink-light);
+            border-radius: 12px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            min-height: 44px;
+        }
+
+        .mob-btn.secondary {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid var(--hairline-dark);
+        }
+
+        /* Architectural Grid Background */
+        .architectural-grid {
+            background-image: linear-gradient(to right, var(--hairline) 1px, transparent 1px),
+                              linear-gradient(to bottom, var(--hairline) 1px, transparent 1px);
+            background-size: 60px 60px;
+            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+        }
+    </style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #366D55; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
+</head>
+<body>
+
+    <!-- Reading Progress Bar -->
+    <div class="reading-progress" id="progressBar"></div>
+
+    <!-- Sticky Navigation -->
+    <nav class="nav-sticky">
+        <div class="nav-container">
+            <a href="#" class="brand-link">
+                <span class="brand-monogram">I</span>
+                <span>Iladerm your Laser your Beauty</span>
+            </a>
+            <a href="tel:+491729383998" class="btn-primary">Jetzt anrufen</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section architectural-grid">
+        <div class="hero-grid">
+            <div>
+                <div class="pill-badge">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    Stuttgart · Steinhaldenstraße 173
+                </div>
+                <h1 class="hero-title">Präzise Ästhetik & moderne Laser-Kultur.</h1>
+                <p class="hero-subtitle">Willkommen bei Iladerm in Stuttgart. Erleben Sie hochentwickelte Kosmetik und professionelle Behandlungen in einer ruhigen, aufmerksamen Atmosphäre, die ganz auf Ihr Wohlbefinden ausgerichtet ist.</p>
+                <div class="hero-cta-group">
+                    <a href="tel:+491729383998" class="btn-primary">Direkt Termin anfragen</a>
+                    <a href="https://wa.me/491729383998" target="_blank" rel="noopener noreferrer" class="btn-secondary">Per WhatsApp schreiben</a>
+                </div>
+            </div>
+
+            <!-- 3D Monolith Showcase Card -->
+            <div class="monolith-wrapper">
+                <div class="monolith-card" id="monolithCard">
+                    <div class="floating-badge">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="#10B981" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        Verifiziertes Studio
+                    </div>
+                    <div class="monolith-content">
+                        <div class="rating-row">
+                            <div>
+                                <div class="rating-score">5.0</div>
+                                <div class="stars">★★★★★</div>
+                            </div>
+                            <div class="rating-meta">
+                                <strong>38 Google-Bewertungen</strong><br>
+                                Höchste Kundenzufriedenheit
+                            </div>
+                        </div>
+
+                        <div class="address-box">
+                            <div class="address-title">Standort Stuttgart</div>
+                            <div class="address-text" id="addressText">Steinhaldenstraße 173, 70378 Stuttgart</div>
+                            <div class="address-actions">
+                                <button class="btn-action" onclick="copyAddress()">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                                    Adresse kopieren
+                                </button>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Iladerm%20your%20Laser%20your%20Beauty&query_place_id=ChIJcZgOTZDFmUcRp3nutBdozzg" target="_blank" rel="noopener noreferrer" class="btn-action">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+                                    Route auf Karte
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Typography Band -->
+    <div class="kinetic-band">
+        <div class="kinetic-track" id="kineticTrack">
+            <span class="kinetic-item">Iladerm Stuttgart</span>
+            <span class="kinetic-item outline">Laser Beauty</span>
+            <span class="kinetic-item">Ästhetik</span>
+            <span class="kinetic-item outline">Steinhaldenstraße</span>
+            <span class="kinetic-item">Iladerm Stuttgart</span>
+            <span class="kinetic-item outline">Laser Beauty</span>
+            <span class="kinetic-item">Ästhetik</span>
+            <span class="kinetic-item outline">Steinhaldenstraße</span>
+        </div>
+    </div>
+
+    <!-- Contrast Flip Section: Services (Dark Band) -->
+    <section class="dark-band">
+        <div class="section-header">
+            <span class="section-eyebrow">Kernkompetenzen</span>
+            <h2 class="section-title">Behandlungsfelder mit höchstem Anspruch</h2>
+            <p class="section-desc">Sorgfältig konzipierte Kosmetik- und Laseranwendungen, individuell abgestimmt auf die Bedürfnisse Ihrer Haut in Stuttgart.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <span class="service-number">01</span>
+                <h3 class="service-heading">Moderne Laser-Anwendungen</h3>
+                <p class="service-text">Fortschrittliche Technologien für dauerhafte Ergebnisse und ein klares, ebenmäßiges Hautbild. Präzise, schonend und professionell durchgeführt.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-number">02</span>
+                <h3 class="service-heading">Individuelle Gesichtsbehandlungen</h3>
+                <p class="service-text">Maßgeschneiderte Pflegekonzepte für anspruchsvolle Haut. Tiefenwirksame Reinigung, Regeneration und wohltuende Revitalisierung.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-number">03</span>
+                <h3 class="service-heading">Ästhetische Kosmetik</h3>
+                <p class="service-text">Gezielte Anwendungen zur Verfeinerung des Hautbildes und zur Unterstreichung Ihrer natürlichen Ausstrahlung in ruhiger Studio-Atmosphäre.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours & Directions Section (Light Canvas) -->
+    <section class="info-section">
+        <div class="section-header">
+            <span class="section-eyebrow">Besuch & Orientierung</span>
+            <h2 class="section-title">Ihr Weg zu Iladerm in Stuttgart</h2>
+            <p class="section-desc">Besuchen Sie uns direkt in der Steinhaldenstraße für eine persönliche und diskrete Beratung.</p>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <div>
+                    <h3>Öffnungszeiten & Live-Status</h3>
+                    <p>Um Ihnen stets tagesaktuelle Informationen und flexible Termine garantieren zu können, richten sich unsere Besuchszeiten nach individueller Absprache und den tagesaktuellen Angaben auf Google Maps.</p>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Iladerm%20your%20Laser%20your%20Beauty&query_place_id=ChIJcZgOTZDFmUcRp3nutBdozzg" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width: 100%;">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+            </div>
+
+            <div class="info-card">
+                <div>
+                    <h3>Direkter Kontakt</h3>
+                    <p>Haben Sie Fragen zu unseren Behandlungen oder möchten Sie direkt einen persönlichen Termin vereinbaren? Wir stehen Ihnen telefonisch und via WhatsApp zur Verfügung.</p>
+                </div>
+                <div style="display: flex; gap: 1rem; flex-direction: column;">
+                    <a href="tel:+491729383998" class="btn-primary" style="width: 100%;">+49 172 9383998 anrufen</a>
+                    <a href="https://wa.me/491729383998" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="width: 100%; border-color: var(--hairline);">Per WhatsApp schreiben</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- High-Contrast Direct Contact & Footer Band -->
+    <footer class="footer-band">
+        <div class="footer-content">
+            <span class="section-eyebrow" style="color: #8CA89A;">Iladerm your Laser your Beauty</span>
+            <h2 class="footer-title">Bereit für Ihre Auszeit in Stuttgart?</h2>
+            <p class="footer-desc">Kontaktieren Sie uns jetzt für eine unverbindliche Beratung oder Ihren persönlichen Termin in der Steinhaldenstraße.</p>
+            
+            <div class="footer-buttons">
+                <a href="tel:+491729383998" class="btn-primary">Jetzt anrufen</a>
+                <a href="https://wa.me/491729383998" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="color: var(--ink-light); border-color: var(--hairline-dark);">WhatsApp Nachricht</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Iladerm%20your%20Laser%20your%20Beauty&query_place_id=ChIJcZgOTZDFmUcRp3nutBdozzg" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="color: var(--ink-light); border-color: var(--hairline-dark);">Route starten</a>
+            </div>
+
+            <div class="legal-disclaimer">
+                Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+491729383998" class="mob-btn">Anrufen</a>
+        <a href="https://wa.me/491729383998" target="_blank" rel="noopener noreferrer" class="mob-btn secondary">WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Iladerm%20your%20Laser%20your%20Beauty&query_place_id=ChIJcZgOTZDFmUcRp3nutBdozzg" target="_blank" rel="noopener noreferrer" class="mob-btn secondary">Route</a>
+    </div>
+
+    <!-- Toast Confirmation -->
+    <div class="toast" id="toast">Adresse erfolgreich kopiert ✓</div>
+
+    <script>
+        /* Reading Progress Bar */
+        window.addEventListener('scroll', () => {
+            const winScroll = document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('progressBar').style.width = scrolled + '%';
+        });
+
+        /* Copy Address Functionality */
+        function copyAddress() {
+            const address = document.getElementById('addressText').innerText;
+            navigator.clipboard.writeText(address).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            });
+        }
+
+        /* 3D Monolith Mouse Interaction */
+        const monolithCard = document.getElementById('monolithCard');
+        const wrapper = document.querySelector('.monolith-wrapper');
+
+        wrapper.addEventListener('mousemove', (e) => {
+            const rect = monolithCard.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            
+            const xc = rect.width / 2;
+            const yc = rect.height / 2;
+            
+            const dx = (x - xc) / xc;
+            const dy = (y - yc) / yc;
+
+            monolithCard.style.transform = `rotateY(${-10 + dx * 7}deg) rotateX(${5 - dy * 7}deg)`;
+            monolithCard.style.setProperty('--mx', `${(x / rect.width) * 100}%`);
+            monolithCard.style.setProperty('--my', `${(y / rect.height) * 100}%`);
+        });
+
+        wrapper.addEventListener('mouseleave', () => {
+            monolithCard.style.transform = 'rotateY(-10deg) rotateX(5deg)';
+        });
+
+        /* Kinetic Typography Scroll Sync */
+        let lastScrollTop = 0;
+        let kineticPos = 0;
+        const kineticTrack = document.getElementById('kineticTrack');
+
+        window.addEventListener('scroll', () => {
+            let st = window.pageYOffset || document.documentElement.scrollTop;
+            if (st > lastScrollTop) {
+                kineticPos -= 1.5;
+            } else {
+                kineticPos += 1.5;
+            }
+            lastScrollTop = st <= 0 ? 0 : st;
+            requestAnimationFrame(() => {
+                kineticTrack.style.transform = `translateX(${kineticPos % 1000}px)`;
+            });
+        }, { passive: true });
+    </script>
+</body>
+</html>
