@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="mk_clean1_berlin in Deutschland. Bewertet mit 5★ (10 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="mk_clean1_berlin — Car wash in Deutschland">
+  <meta property="og:description" content="mk_clean1_berlin in Deutschland. Bewertet mit 5★ (10 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mk_clean1_berlin | Professionelles Car Detailing & Lavage Auto</title>
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-canvas: #0F1013;
+            --bg-surface: #181A20;
+            --bg-light: #F5F4F0;
+            --text-light: #F4F3EE;
+            --text-dark: #141519;
+            --muted-dark: #A6AAB5;
+            --muted-light: #565B66;
+            --accent: #C8923C;
+            --accent-hover: #DCA44E;
+            --border-dark: rgba(255, 255, 255, 0.12);
+            --border-light: rgba(0, 0, 0, 0.12);
+            --font-heading: "Space Grotesk", system-ui, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--bg-canvas);
+            color: var(--text-light);
+            font-family: var(--font-body);
+        }
+
+        body {
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            padding-bottom: 80px;
+        }
+
+        @media (min-width: 769px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        /* Reading Progress Bar */
+        .progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 2px;
+            background-color: var(--accent);
+            width: 0%;
+            z-index: 1000;
+            transition: width 0.1s linear;
+        }
+
+        /* Navbar */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 900;
+            background-color: rgba(15, 16, 19, 0.95);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-dark);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--text-light);
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.1rem;
+            letter-spacing: -0.03em;
+        }
+
+        .nav-brand svg {
+            width: 32px;
+            height: 32px;
+            fill: var(--accent);
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rrems;
+            background-color: var(--accent);
+            color: #141519;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 0.95rem;
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+            border: none;
+            cursor: pointer;
+            width: fit-content;
+            max-width: 100%;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-primary:active {
+            transform: scale(0.98);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            background-color: transparent;
+            color: var(--text-light);
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 0.95rem;
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            border: 1px solid var(--border-dark);
+            transition: border-color 0.2s ease, background-color 0.2s ease;
+            cursor: pointer;
+            width: fit-content;
+            max-width: 100%;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--accent);
+            background-color: rgba(200, 146, 60, 0.05);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 5rem 2rem 6rem;
+            background-color: var(--bg-canvas);
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .hero-container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .hero-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2.5rem, 5vw, 5rem);
+            font-weight: 700;
+            line-height: 1.05;
+            letter-spacing: -0.03em;
+            color: var(--text-light);
+            margin-bottom: 3rem;
+            text-transform: uppercase;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        @media (min-width: 992px) {
+            .hero-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .hero-text {
+            font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+            line-height: 1.6;
+            color: var(--muted-dark);
+            max-width: 68ch;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        /* 3D Monolith Card */
+        .hero-3d-wrapper {
+            perspective: 1200px;
+            padding: 2rem 0;
+            overflow: visible;
+        }
+
+        .hero-3d-card {
+            position: relative;
+            transform-style: preserve-3d;
+            transform: rotateY(-10deg) rotateX(5deg);
+            transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-dark);
+            border-radius: 12px;
+            padding: 2.5rem;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            overflow: visible;
+        }
+
+        .hero-3d-card::before {
+            content: '';
+            position: absolute;
+            inset: -1px;
+            border-radius: 13px;
+            background: linear-gradient(135deg, rgba(200, 146, 60, 0.3), transparent 50%);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .floating-badge {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            transform: translateZ(48px);
+            background-color: var(--accent);
+            color: #141519;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 0.75rem 1.25rem;
+            border-radius: 50px;
+            box-shadow: 0 10px 25px rgba(200, 146, 60, 0.4);
+            letter-spacing: -0.01em;
+            white-space: nowrap;
+        }
+
+        .card-rating {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            width: fit-content;
+        }
+
+        .stars {
+            color: var(--accent);
+            letter-spacing: 2px;
+        }
+
+        .card-address-box {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .company-name-display {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.35rem;
+            color: var(--text-light);
+        }
+
+        .address-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            color: var(--muted-dark);
+            font-size: 0.95rem;
+        }
+
+        .copy-btn {
+            background: none;
+            border: 1px solid var(--border-dark);
+            color: var(--text-light);
+            padding: 0.35rem 0.75rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-family: var(--font-body);
+        }
+
+        .copy-btn:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background-color: var(--accent);
+            color: #141519;
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            font-weight: 600;
+            font-family: var(--font-heading);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 2000;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Kinetic Typography Marquee */
+        .marquee-section {
+            background-color: var(--bg-surface);
+            border-bottom: 1px solid var(--border-dark);
+            padding: 2.5rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .marquee-track {
+            display: inline-flex;
+            gap: 3rem;
+            animation: marquee 25s linear infinite;
+        }
+
+        .marquee-item {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -0.03em;
+            color: var(--text-light);
+        }
+
+        .marquee-item.outline {
+            color: transparent;
+            -webkit-text-stroke: 1.5px var(--muted-dark);
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Section 2: Light Contrast Canvas */
+        .section-light {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            padding: 7rem 2rem;
+        }
+
+        .section-container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            margin-bottom: 5rem;
+        }
+
+        .section-tag {
+            font-family: var(--font-heading);
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2.2rem, 4vw, 4rem);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.03em;
+            color: var(--text-dark);
+            text-transform: uppercase;
+        }
+
+        /* Asymmetric Numbered Showcase */
+        .showcase-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            border-top: 1px solid var(--border-light);
+        }
+
+        @media (min-width: 992px) {
+            .showcase-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        .showcase-item {
+            padding: 3rem 2rem;
+            border-bottom: 1px solid var(--border-light);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 2rem;
+            position: relative;
+        }
+
+        @media (min-width: 992px) {
+            .showcase-item {
+                border-right: 1px solid var(--border-light);
+                border-bottom: none;
+            }
+            .showcase-item:last-child {
+                border-right: none;
+            }
+        }
+
+        .showcase-number {
+            font-family: var(--font-heading);
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--muted-light);
+        }
+
+        .showcase-content h3 {
+            font-family: var(--font-heading);
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+            letter-spacing: -0.02em;
+        }
+
+        .showcase-content p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: var(--muted-light);
+        }
+
+        .showcase-highlight {
+            background-color: var(--text-dark);
+            color: var(--text-light);
+            padding: 3rem 2rem;
+            border-radius: 8px;
+            margin-top: 4rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .showcase-highlight h3 {
+            color: var(--text-light);
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+        }
+
+        .showcase-highlight p {
+            color: var(--muted-dark);
+            max-width: 68ch;
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+
+        /* Why Locals Choose Us (Dark Band) */
+        .section-dark-split {
+            background-color: var(--bg-canvas);
+            color: var(--text-light);
+            padding: 7rem 2rem;
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .split-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        @media (min-width: 992px) {
+            .split-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .split-text-column h2 {
+            font-family: var(--font-heading);
+            font-size: clamp(2.2rem, 4vw, 3.5rem);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.03em;
+            color: #F4F2ED;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+        }
+
+        .split-text-column p {
+            color: var(--muted-dark);
+            font-size: 1.05rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+
+        .features-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .feature-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .feature-row:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .feature-icon {
+            color: var(--accent);
+            font-weight: 700;
+            font-size: 1.25rem;
+            font-family: var(--font-heading);
+        }
+
+        .feature-content h4 {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #F4F2ED;
+            margin-bottom: 0.25rem;
+        }
+
+        .feature-content p {
+            color: var(--muted-dark);
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 0;
+        }
+
+        /* Direct Contact & Map Band (Light Tone) */
+        .section-contact-light {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            padding: 7rem 2rem;
+        }
+
+        .contact-box {
+            background-color: #FFFFFF;
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            padding: 4rem 3rem;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.04);
+        }
+
+        @media (min-width: 992px) {
+            .contact-box {
+                grid-template-columns: 1fr 1fr;
+                align-items: center;
+            }
+        }
+
+        .contact-info h3 {
+            font-family: var(--font-heading);
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            letter-spacing: -0.03em;
+            text-transform: uppercase;
+        }
+
+        .contact-info p {
+            color: var(--muted-light);
+            font-size: 1.05rem;
+            line-height: 1.6;
+            margin-bottom: 2.5rem;
+        }
+
+        .contact-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .hours-notice {
+            background: rgba(200, 146, 60, 0.08);
+            border-left: 3px solid var(--accent);
+            padding: 1.5rem;
+            border-radius: 0 8px 8px 0;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--bg-canvas);
+            color: var(--muted-dark);
+            padding: 3rem 2rem;
+            border-top: 1px solid var(--border-dark);
+            text-align: center;
+            font-size: 0.85rem;
+            line-height: 1.6;
+        }
+
+        .footer p {
+            max-width: 60ch;
+            margin: 0 auto;
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-action-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: rgba(15, 16, 19, 0.98);
+            backdrop-filter: blur(12px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.75rem 1rem;
+            display: flex;
+            gap: 0.75rem;
+            z-index: 990;
+        }
+
+        @media (min-width: 769px) {
+            .mobile-action-bar {
+                display: none;
+            }
+        }
+
+        .mobile-action-bar a {
+            flex: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            padding: 0.5rem;
+            border-radius: 4px;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .mob-btn-call {
+            background-color: var(--accent);
+            color: #141519;
+        }
+
+        .mob-btn-wa {
+            background-color: #25D366;
+            color: #FFFFFF;
+        }
+
+        .mob-btn-map {
+            background-color: transparent;
+            color: var(--text-light);
+            border: 1px solid var(--border-dark);
+        }
+    </style>
+
+  <style id="v10-crisp-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #C8923C; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    header, nav, main, section, footer { mask-image: none !important; -webkit-mask-image: none !important; }
+    
+    .tv10-stage {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 12px 14px;
+      margin: 0 0 18px 0;
+      border-radius: 14px;
+      border: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+      background: color-mix(in srgb, currentColor 4%, transparent);
+      transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1), border-color 240ms ease;
+    }
+    .tv10-stage:hover {
+      border-color: #C8923C;
+    }
+    .tv10-svg-wrap {
+      width: 72px;
+      height: 72px;
+      flex: 0 0 72px;
+      display: grid;
+      place-items: center;
+      border-radius: 11px;
+      border: 1px solid color-mix(in srgb, #C8923C 35%, transparent);
+      background: color-mix(in srgb, #C8923C 11%, transparent);
+    }
+    .tv10-svg-wrap svg {
+      width: 58px;
+      height: 58px;
+      display: block;
+    }
+    .tv10-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      min-width: 0;
+    }
+    .tv10-kicker {
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      line-height: 1.25;
+      color: currentColor;
+    }
+    .tv10-sub {
+      font-size: 0.78rem;
+      line-height: 1.35;
+      opacity: 0.78;
+      color: currentColor;
+    }
+    .tv10-wheel-spin {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tv10Spin 10s linear infinite;
+    }
+    .tv10-stage:hover .tv10-wheel-spin {
+      animation-duration: 2.6s;
+    }
+    .tv10-sheen {
+      animation: tv10Sweep 3.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+    .tv10-snip-top {
+      transform-box: view-box;
+      transform-origin: 34.5px 32px;
+      animation: tv10SnipTop 3.2s ease-in-out infinite;
+    }
+    .tv10-snip-bot {
+      transform-box: view-box;
+      transform-origin: 34.5px 32px;
+      animation: tv10SnipBot 3.2s ease-in-out infinite;
+    }
+    .tv10-pole-scroll {
+      animation: tv10Pole 2.6s linear infinite;
+    }
+    .tv10-pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tv10Pulse 2.4s ease-in-out infinite;
+    }
+    .tv10-pulse-delay {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tv10Pulse 2.4s ease-in-out 1.2s infinite;
+    }
+    .tv10-ripple-1 {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tv10Breathe 4.2s ease-in-out infinite;
+    }
+    .tv10-ripple-2 {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tv10Breathe 4.2s ease-in-out 0.7s infinite;
+    }
+    .tv10-gauge-needle {
+      transform-box: view-box;
+      transform-origin: 32px 29px;
+      animation: tv10Swing 3.8s ease-in-out infinite;
+    }
+    .tv10-sway {
+      transform-box: view-box;
+      transform-origin: 32px 48px;
+      animation: tv10Sway 4.4s ease-in-out infinite;
+    }
+    .tv10-steam-1 { animation: tv10Steam 2.8s ease-in-out infinite; }
+    .tv10-steam-2 { animation: tv10Steam 2.8s ease-in-out 0.6s infinite; }
+    .tv10-steam-3 { animation: tv10Steam 2.8s ease-in-out 1.2s infinite; }
+    @keyframes tv10Spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes tv10Sweep { 0% { transform: translateX(-20px) skewX(-24deg); opacity: 0; } 35% { opacity: 1; } 70% { transform: translateX(84px) skewX(-24deg); opacity: 0; } 100% { transform: translateX(84px) skewX(-24deg); opacity: 0; } }
+    @keyframes tv10SnipTop { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-10deg); } }
+    @keyframes tv10SnipBot { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(10deg); } }
+    @keyframes tv10Pole { from { transform: translateY(0px); } to { transform: translateY(-24px); } }
+    @keyframes tv10Pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(0.76); opacity: 0.45; } }
+    @keyframes tv10Breathe { 0%, 100% { transform: scale(0.95); opacity: 0.35; } 50% { transform: scale(1.04); opacity: 0.85; } }
+    @keyframes tv10Swing { 0%, 100% { transform: rotate(-18deg); } 50% { transform: rotate(16deg); } }
+    @keyframes tv10Sway { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(5deg); } }
+    @keyframes tv10Steam { 0%, 100% { transform: translateY(2px); opacity: 0.25; } 50% { transform: translateY(-4px); opacity: 0.95; } }
+    @media (prefers-reduced-motion: reduce) {
+      .tv10-wheel-spin, .tv10-sheen, .tv10-snip-top, .tv10-snip-bot, .tv10-pole-scroll,
+      .tv10-pulse, .tv10-pulse-delay, .tv10-ripple-1, .tv10-ripple-2, .tv10-gauge-needle,
+      .tv10-sway, .tv10-steam-1, .tv10-steam-2, .tv10-steam-3 { animation: none !important; }
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
+</head>
+<body>
+
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Sticky Navbar -->
+    <header class="navbar">
+        <a href="#" class="nav-brand">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+            mk_clean1_berlin
+        </a>
+        <a href="tel:+4915236770318" class="btn-primary">Jetzt anrufen</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <h1 class="hero-title">High-Craft Car Detailing & Lavage Auto</h1>
+            
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <p class="hero-text">
+                        Willkommen bei mk_clean1_berlin in Deutschland. Wir bieten Ihnen kompromisslose Lackpflege, hochpräzise Lackaufbereitung und exklusive Oberflächenveredelung für höchste Ansprüche. Jedes Fahrzeug erfährt bei uns eine maßgeschneiderte Behandlung mit modernsten Techniken.
+                    </p>
+                    <div class="hero-cta-group">
+                        <a href="tel:+4915236770318" class="btn-primary">Direkt anrufen</a>
+                        <a href="https://wa.me/4915236770318" target="_blank" rel="noopener noreferrer" class="btn-secondary">Per WhatsApp schreiben</a>
+                    </div>
+                </div>
+
+                <div class="hero-3d-wrapper">
+                    <div class="hero-3d-card" id="hero3DCard">
+                        <div class="floating-badge">Showroom Klasse</div>
+                        
+                        <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Fahrzeugaufbereitung">
+    <div class="tv10-svg-wrap">
+      <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <defs>
+          <clipPath id="tv10-car-clip">
+            <path d="M7 39 L13 33 L24 24 L43 24 L53 33 L58 36 L58 42 L7 42 Z"/>
+          </clipPath>
+        </defs>
+        <path d="M7 40 L12 34 L23 24.5 L42.5 24.5 L52 33 L57 35.5 L57 41.5 L50 41.5 M39 41.5 L23 41.5 M13 41.5 L7 41.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="18" cy="41.5" r="5" stroke="currentColor" stroke-width="2"/>
+        <circle cx="44.5" cy="41.5" r="5" stroke="currentColor" stroke-width="2"/>
+        <circle cx="18" cy="41.5" r="1.8" fill="#C8923C"/>
+        <circle cx="44.5" cy="41.5" r="1.8" fill="#C8923C"/>
+        <g clip-path="url(#tv10-car-clip)">
+          <rect x="-18" y="18" width="12" height="32" transform="skewX(-24)" fill="#C8923C" fill-opacity="0.38" class="tv10-sheen"/>
+        </g>
+        <path d="M47 13 L48.3 16.7 L52 18 L48.3 19.3 L47 23 L45.7 19.3 L42 18 L45.7 16.7 Z" fill="#C8923C" class="tv10-pulse"/>
+      </svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Fahrzeugaufbereitung</span>
+      <span class="tv10-sub">Lackpflege · Innenraum · Finish</span>
+    </div>
+  </div>
+
+                        <div class="card-rating">
+                            <span>5.0</span>
+                            <span class="stars">★★★★★</span>
+                            <span style="color: var(--muted-dark); font-size: 0.85rem; font-weight: 400;">(10 Bewertungen)</span>
+                        </div>
+
+                        <div class="card-address-box">
+                            <div class="company-name-display">mk_clean1_berlin</div>
+                            <div class="address-row">
+                                <span>Deutschland</span>
+                                <button class="copy-btn" onclick="copyAddress()">Adresse kopieren</button>
+                            </div>
+                        </div>
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=mk_clean1_berlin&query_place_id=ChIJdcmtVz-h6CgRqfrN-wnDpn4" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="width: 100%;">Route auf Google Maps öffnen</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Typography Marquee -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <span class="marquee-item">Lackaufbereitung</span>
+            <span class="marquee-item outline">Ceramic Care</span>
+            <span class="marquee-item">Innenraum-Restauration</span>
+            <span class="marquee-item outline">Detailing</span>
+            <span class="marquee-item">Lackaufbereitung</span>
+            <span class="marquee-item outline">Ceramic Care</span>
+            <span class="marquee-item">Innenraum-Restauration</span>
+            <span class="marquee-item outline">Detailing</span>
+        </div>
+    </div>
+
+    <!-- Section 2: Light Contrast Canvas & Showcase -->
+    <section class="section-light">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Leistungs-Spektrum</span>
+                <h2 class="section-title">Präzision bis ins Detail</h2>
+            </div>
+
+            <div class="showcase-grid">
+                <div class="showcase-item">
+                    <span class="showcase-number">01</span>
+                    <div class="showcase-content">
+                        <h3>Intensive Lackaufbereitung</h3>
+                        <p>Mehrstufige Polierverfahren zur Beseitigung von Mikrokrätzern, Hologrammen und Lackdefekten für spiegelnden Tiefenglanz.</p>
+                    </div>
+                </div>
+                <div class="showcase-item">
+                    <span class="showcase-number">02</span>
+                    <div class="showcase-content">
+                        <h3>Lackschutz & Versiegelung</h3>
+                        <p>Professioneller Oberflächenschutz auf Keramik- oder Polymerbasis zur dauerhaften Abweisung von Schmutz und Umwelteinflüssen.</p>
+                    </div>
+                </div>
+                <div class="showcase-item">
+                    <span class="showcase-number">03</span>
+                    <div class="showcase-content">
+                        <h3>Innenraum-Restauration</h3>
+                        <p>Tiefenreinigung und schonende Pflege von Ledersitzen, Alcantara, Cockpit-Oberflächen und Textilen mit speziellen Formeln.</p>
+                    </div>
+                </div>
+                <div class="showcase-item">
+                    <span class="showcase-number">04</span>
+                    <div class="showcase-content">
+                        <h3>Schonende Handwäsche</h3>
+                        <p>Lackschonende Vorwäsche und Handwäsche nach höchsten Detailing-Standards, inklusive Felgen- und Glasreinigung.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="showcase-highlight">
+                <h3>Unverwechselbare Ästhetik für Ihr Fahrzeug</h3>
+                <p>Jedes Detail zählt, wenn es um den Erhalt und die Aufwertung des Fahrzeugwerts geht. Wir setzen auf hochwertige Materialien und kompromisslose Handwerkskunst.</p>
+                <a href="tel:+4915236770318" class="btn-primary" style="background-color: var(--accent); color: #141519;">Termin anfragen</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Why Locals Choose Us (Dark Split Band) -->
+    <section class="section-dark-split">
+        <div class="section-container">
+            <div class="split-grid">
+                <div class="split-text-column">
+                    <span class="section-tag">Qualitätsversprechen</span>
+                    <h2>Warum Fahrzeughalter uns vertrauen</h2>
+                    <p>Fahrzeugpflege ist Vertrauenssache. Mit fundiertem Fachwissen, modernster Ausrüstung und einem unbestechlichen Blick für Perfektion sorgen wir für glänzende Resultate.</p>
+                    <a href="https://wa.me/4915236770318" target="_blank" rel="noopener noreferrer" class="btn-secondary">Per WhatsApp anfragen</a>
+                </div>
+
+                <div class="features-list">
+                    <div class="feature-row">
+                        <div class="feature-icon">01</div>
+                        <div class="feature-content">
+                            <h4>Individuelle Beratung</h4>
+                            <p>Wir analysieren den Zustand Ihres Lackes und stimmen alle Pflegeschritte exakt auf Ihre Bedürfnisse ab.</p>
+                        </div>
+                    </div>
+                    <div class="feature-row">
+                        <div class="feature-icon">02</div>
+                        <div class="feature-content">
+                            <h4>Höchste Materialqualität</h4>
+                            <p>Einsatz von erprobten, professionellen Detailing-Produkten ohne Kompromisse bei der Verträglichkeit.</p>
+                        </div>
+                    </div>
+                    <div class="feature-row">
+                        <div class="feature-icon">03</div>
+                        <div class="feature-content">
+                            <h4>Transparente Abwicklung</h4>
+                            <p>Klare Absprachen, verlässliche Abläufe und ein Höchstmaß an Sorgfalt im Umgang mit Ihrem Eigentum.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Direct Contact & Google Maps Band -->
+    <section class="section-contact-light">
+        <div class="section-container">
+            <div class="contact-box">
+                <div class="contact-info">
+                    <span class="section-tag">Direkter Kontakt</span>
+                    <h3>Sprechen Sie uns an</h3>
+                    <p>Sie möchten Ihr Fahrzeug aufwerten lassen oder haben Fragen zu unseren Leistungen? Kontaktieren Sie uns direkt telefonisch oder über WhatsApp.</p>
+                    
+                    <div class="hours-notice">
+                        <strong>Hinweis zu tagesaktuellen Öffnungszeiten:</strong><br>
+                        Bitte beachten Sie unsere tagesaktuellen Servicezeiten direkt im Google-Eintrag oder vereinbaren Sie Ihren Termin ganz unkompliziert im Voraus.
+                    </div>
+                </div>
+
+                <div class="contact-actions">
+                    <a href="tel:+4915236770318" class="btn-primary" style="width: 100%; justify-content: center; padding: 1rem;">Jetzt anrufen (+49 1523 6770318)</a>
+                    <a href="https://wa.me/4915236770318" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="width: 100%; justify-content: center; border-color: var(--border-light); color: var(--text-dark); padding: 1rem;">Per WhatsApp schreiben</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=mk_clean1_berlin&query_place_id=ChIJdcmtVz-h6CgRqfrN-wnDpn4" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="width: 100%; justify-content: center; border-color: var(--border-light); color: var(--text-dark); padding: 1rem;">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+    </footer>
+
+    <!-- Mobile Action Bar -->
+    <div class="mobile-action-bar">
+        <a href="tel:+4915236770318" class="mob-btn-call">Anrufen</a>
+        <a href="https://wa.me/4915236770318" target="_blank" rel="noopener noreferrer" class="mob-btn-wa">WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=mk_clean1_berlin&query_place_id=ChIJdcmtVz-h6CgRqfrN-wnDpn4" target="_blank" rel="noopener noreferrer" class="mob-btn-map">Route</a>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">Adresse kopiert ✓</div>
+
+    <script>
+        // Reading Progress Bar
+        window.addEventListener('scroll', () => {
+            const winScroll = document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('progressBar').style.width = scrolled + '%';
+        });
+
+        // Copy Address Function
+        function copyAddress() {
+            const addressText = "Deutschland";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2000);
+            });
+        }
+
+        // 3D Card Tilt Effect on Desktop
+        const card = document.getElementById('hero3DCard');
+        const wrapper = document.querySelector('.hero-3d-wrapper');
+
+        wrapper.addEventListener('mousemove', (e) => {
+            const rect = wrapper.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            const centerX = rect.width / 2;
+            const centerY = rect.height / 2;
+            const rotateX = ((y - centerY) / centerY) * -7;
+            const rotateY = ((x - centerX) / centerX) * 7;
+
+            card.style.transform = `rotateY(${rotateY - 9}deg) rotateX(${rotateX + 4}deg)`;
+        });
+
+        wrapper.addEventListener('mouseleave', () => {
+            card.style.transform = 'rotateY(-9deg) rotateX(4deg)';
+        });
+    </script>
+</body>
+</html>
