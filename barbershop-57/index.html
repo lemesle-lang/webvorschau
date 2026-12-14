@@ -1,1122 +1,1079 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" class="no-js">
 <head>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="description" content="Barbershop in Berlin. Bewertet mit 5★ (21 Google-Bewertungen). Direkt anrufen oder Route starten.">
   <meta property="og:title" content="Barbershop — Hairdresser in Berlin">
   <meta property="og:description" content="Barbershop in Berlin. Bewertet mit 5★ (21 Google-Bewertungen). Direkt anrufen oder Route starten.">
   <meta property="og:type" content="website">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23111827%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F8FAFC%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Barbershop Berlin | Premium Friseur & Bartpflege</title>
-    <style>
-        :root {
-            --bg: #F8F5F0;
-            --card-bg: #FFFFFF;
-            --card-border: #E6DFD5;
-            --text-main: #171614;
-            --text-muted: #5E5A54;
-            --accent: #B85A3A;
-            --accent-hover: #9E4A2E;
-            --dark-bg: #181715;
-            --dark-card: #23221F;
-            --dark-border: #33312C;
-            --aurora-1: #E8C5B0;
-            --aurora-2: #D6CFC2;
-            --font-serif: "Baskerville", Georgia, serif;
-            --font-sans: "Avenir Next", "Helvetica Neue", system-ui, sans-serif;
-            --shadow-subtle: 0 10px 30px -10px rgba(23, 22, 20, 0.06);
-            --shadow-hover: 0 20px 40px -15px rgba(23, 22, 20, 0.12);
-        }
-
-        *, *::before, *::after {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        html {
-            scroll-behavior: smooth;
-            font-size: 16px;
-        }
-
-        body {
-            background-color: var(--bg);
-            color: var(--text-main);
-            font-family: var(--font-sans);
-            line-height: 1.6;
-            overflow-x: hidden;
-            padding-bottom: env(safe-area-inset-bottom);
-        }
-
-        /* Ambient Aurora Background */
-        .aurora-container {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100vh;
-            overflow: hidden;
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        .aurora-blob {
-            position: absolute;
-            border-radius: 50%;
-            filter: blur(80px);
-            opacity: 0.5;
-            animation: drift 14s infinite alternate ease-in-out;
-        }
-
-        .aurora-blob-1 {
-            top: -10%;
-            left: -10%;
-            width: 50vw;
-            height: 50vw;
-            background: var(--aurora-1);
-        }
-
-        .aurora-blob-2 {
-            top: 20%;
-            right: -10%;
-            width: 40vw;
-            height: 40vw;
-            background: var(--aurora-2);
-            animation-delay: -5s;
-        }
-
-        @keyframes drift {
-            0% { transform: translate(0, 0) scale(1); }
-            100% { transform: translate(50px, 40px) scale(1.1); }
-        }
-
-        /* Layout Container */
-        .container {
-            width: 100%;
-            max-width: 1280px;
-            margin: 0 auto;
-            padding: 0 1.5rem;
-            position: relative;
-            z-index: 1;
-        }
-
-        /* Navbar */
-        .navbar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            z-index: 1000;
-            background: rgba(248, 245, 240, 0.82);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--card-border);
-            transition: all 0.3s ease;
-        }
-
-        .nav-content {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            height: 80px;
-            max-width: 1280px;
-            margin: 0 auto;
-            padding: 0 1.5rem;
-        }
-
-        .nav-brand {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            text-decoration: none;
-            color: var(--text-main);
-        }
-
-        .brand-icon {
-            width: 38px;
-            height: 38px;
-            background: var(--dark-bg);
-            color: var(--bg);
-            border-radius: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-family: var(--font-serif);
-            font-size: 1.25rem;
-            font-weight: bold;
-        }
-
-        .brand-text {
-            font-family: var(--font-serif);
-            font-size: 1.25rem;
-            font-weight: 700;
-            letter-spacing: -0.02em;
-        }
-
-        .nav-cta {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: var(--text-main);
-            color: var(--bg);
-            padding: 0.6rem 1.25rem;
-            border-radius: 50px;
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 500;
-            transition: background 0.2s ease, transform 0.2s ease;
-        }
-
-        .nav-cta:hover {
-            background: var(--accent);
-            transform: translateY(-1px);
-        }
-
-        /* Hero Section */
-        .hero {
-            padding: 140px 0 80px 0;
-            min-height: 90vh;
-            display: flex;
-            align-items: center;
-        }
-
-        .hero-grid {
-            display: grid;
-            grid-template-columns: 1.1fr 0.9fr;
-            gap: 4rem;
-            align-items: center;
-        }
-
-        @media (max-width: 968px) {
-            .hero-grid {
-                grid-template-columns: 1fr;
-                gap: 3rem;
-                text-align: center;
-            }
-            .hero-content {
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-            }
-        }
-
-        .trust-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
-            padding: 0.4rem 1rem;
-            border-radius: 50px;
-            font-size: 0.85rem;
-            font-weight: 500;
-            color: var(--text-muted);
-            margin-bottom: 1.5rem;
-            box-shadow: var(--shadow-subtle);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .trust-pill::after {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
-            animation: shimmer 3s infinite;
-        }
-
-        @keyframes shimmer {
-            0% { left: -100%; }
-            20% { left: 100%; }
-            100% { left: 100%; }
-        }
-
-        .hero h1 {
-            font-family: var(--font-serif);
-            font-size: clamp(2.75rem, 5vw, 4.5rem);
-            line-height: 1.08;
-            font-weight: 400;
-            letter-spacing: -0.03em;
-            margin-bottom: 1.25rem;
-            color: var(--text-main);
-        }
-
-        .hero h1 span {
-            color: var(--accent);
-            font-style: italic;
-        }
-
-        .hero p {
-            font-size: 1.125rem;
-            color: var(--text-muted);
-            max-width: 540px;
-            margin-bottom: 2rem;
-        }
-
-        .hero-actions {
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        @media (max-width: 968px) {
-            .hero-actions {
-                justify-content: center;
-            }
-        }
-
-        .btn-primary {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.75rem;
-            background: var(--accent);
-            color: #FFFFFF;
-            padding: 0.9rem 2rem;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 500;
-            box-shadow: 0 10px 20px -5px rgba(184, 90, 58, 0.3);
-            transition: all 0.2s ease;
-        }
-
-        .btn-primary:hover {
-            background: var(--accent-hover);
-            transform: translateY(-2px);
-            box-shadow: 0 15px 25px -5px rgba(184, 90, 58, 0.4);
-        }
-
-        .btn-outline {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.75rem;
-            background: transparent;
-            color: var(--text-main);
-            border: 1px solid var(--card-border);
-            padding: 0.9rem 2rem;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 500;
-            transition: all 0.2s ease;
-        }
-
-        .btn-outline:hover {
-            background: var(--card-bg);
-            border-color: var(--text-muted);
-            transform: translateY(-2px);
-        }
-
-        /* Trust Showcase Card (Border Beam) */
-        .trust-card-wrapper {
-            position: relative;
-            padding: 2px;
-            border-radius: 24px;
-            overflow: hidden;
-            box-shadow: var(--shadow-hover);
-            background: var(--card-border);
-        }
-
-        @keyframes spin {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
-        }
-
-        .trust-card-wrapper::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: conic-gradient(from 0deg, transparent 0deg, var(--accent) 90deg, transparent 180deg, transparent 360deg);
-            animation: spin 8s linear infinite;
-        }
-
-        .trust-card {
-            background: var(--card-bg);
-            border-radius: 22px;
-            padding: 2.5rem;
-            position: relative;
-            z-index: 1;
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-        }
-
-        .rating-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .stars {
-            display: flex;
-            gap: 0.25rem;
-            color: #F59E0B;
-        }
-
-        .google-badge {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            font-size: 0.85rem;
-            font-weight: 600;
-            color: var(--text-muted);
-            background: var(--bg);
-            padding: 0.3rem 0.75rem;
-            border-radius: 20px;
-        }
-
-        .rating-metrics {
-            display: flex;
-            align-items: baseline;
-            gap: 0.75rem;
-        }
-
-        .rating-number {
-            font-family: var(--font-serif);
-            font-size: 3.5rem;
-            line-height: 1;
-            font-weight: 700;
-        }
-
-        .rating-info p:first-child {
-            font-weight: 600;
-            color: var(--text-main);
-        }
-
-        .rating-info p:last-child {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-        }
-
-        .location-chip {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            padding-top: 1rem;
-            border-top: 1px solid var(--card-border);
-            font-size: 0.9rem;
-            color: var(--text-muted);
-        }
-
-        /* Infinite Marquee */
-        .marquee-section {
-            padding: 2rem 0;
-            background: var(--dark-bg);
-            color: var(--bg);
-            overflow: hidden;
-            position: relative;
-        }
-
-        .marquee-track {
-            display: flex;
-            gap: 3rem;
-            width: max-content;
-            animation: scroll 25s linear infinite;
-        }
-
-        .marquee-track:hover {
-            animation-play-state: paused;
-        }
-
-        @keyframes scroll {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
-        }
-
-        .marquee-item {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            font-size: 1rem;
-            font-weight: 500;
-            white-space: nowrap;
-            letter-spacing: 0.02em;
-        }
-
-        .marquee-dot {
-            width: 6px;
-            height: 6px;
-            background: var(--accent);
-            border-radius: 50%;
-        }
-
-        /* Section Commons */
-        section {
-            padding: 100px 0;
-        }
-
-        .section-header {
-            text-align: center;
-            max-width: 680px;
-            margin: 0 auto 4rem auto;
-        }
-
-        .section-tag {
-            font-size: 0.85rem;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: var(--accent);
-            font-weight: 600;
-            margin-bottom: 0.75rem;
-            display: block;
-        }
-
-        .section-title {
-            font-family: var(--font-serif);
-            font-size: clamp(2rem, 3.5vw, 3rem);
-            font-weight: 400;
-            line-height: 1.15;
-            letter-spacing: -0.02em;
-            margin-bottom: 1rem;
-        }
-
-        .section-desc {
-            color: var(--text-muted);
-            font-size: 1.05rem;
-        }
-
-        /* Bento Grid */
-        .bento-grid {
-            display: grid;
-            grid-template-columns: repeat(12, 1fr);
-            gap: 1.5rem;
-        }
-
-        .bento-card {
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
-            border-radius: 20px;
-            padding: 2.5rem;
-            position: relative;
-            overflow: hidden;
-            box-shadow: var(--shadow-subtle);
-            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
-        }
-
-        .bento-card:hover {
-            box-shadow: var(--shadow-hover);
-        }
-
-        .bento-featured {
-            grid-column: span 7;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-
-        .bento-side {
-            grid-column: span 5;
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-        }
-
-        .bento-stack {
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
-            border-radius: 20px;
-            padding: 2rem;
-            box-shadow: var(--shadow-subtle);
-            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
-        }
-
-        @media (max-width: 968px) {
-            .bento-featured, .bento-side {
-                grid-column: span 12;
-            }
-        }
-
-        .bento-icon {
-            width: 48px;
-            height: 48px;
-            background: var(--bg);
-            border: 1px solid var(--card-border);
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--accent);
-            margin-bottom: 1.5rem;
-        }
-
-        .bento-card h3, .bento-stack h3 {
-            font-family: var(--font-serif);
-            font-size: 1.5rem;
-            font-weight: 500;
-            margin-bottom: 0.75rem;
-            letter-spacing: -0.01em;
-        }
-
-        .bento-card p, .bento-stack p {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-        }
-
-        /* Timeline Section (How it works) */
-        .timeline-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 2rem;
-            position: relative;
-        }
-
-        @media (max-width: 768px) {
-            .timeline-grid {
-                grid-template-columns: 1fr;
-                gap: 2.5rem;
-            }
-        }
-
-        .timeline-item {
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
-            border-radius: 20px;
-            padding: 2.5rem 2rem;
-            position: relative;
-            box-shadow: var(--shadow-subtle);
-        }
-
-        .timeline-number {
-            font-family: var(--font-serif);
-            font-size: 2.5rem;
-            color: var(--accent);
-            line-height: 1;
-            margin-bottom: 1rem;
-            font-weight: 700;
-            opacity: 0.8;
-        }
-
-        .timeline-item h3 {
-            font-size: 1.25rem;
-            font-weight: 600;
-            margin-bottom: 0.5rem;
-        }
-
-        .timeline-item p {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-        }
-
-        /* High-Contrast Conversion Banner */
-        .conversion-banner {
-            background: var(--dark-bg);
-            color: var(--bg);
-            border-radius: 24px;
-            padding: 4rem 3rem;
-            position: relative;
-            overflow: hidden;
-            display: grid;
-            grid-template-columns: 1.2fr 0.8fr;
-            gap: 3rem;
-            align-items: center;
-            box-shadow: 0 20px 50px rgba(0,0,0,0.2);
-        }
-
-        @media (max-width: 968px) {
-            .conversion-banner {
-                grid-template-columns: 1fr;
-                padding: 3rem 1.5rem;
-                text-align: center;
-            }
-            .conversion-actions {
-                justify-content: center;
-            }
-        }
-
-        .conversion-banner h2 {
-            font-family: var(--font-serif);
-            font-size: clamp(2rem, 3vw, 2.75rem);
-            font-weight: 400;
-            line-height: 1.15;
-            margin-bottom: 1rem;
-            letter-spacing: -0.02em;
-        }
-
-        .conversion-banner p {
-            color: #A39E93;
-            font-size: 1.05rem;
-            margin-bottom: 2rem;
-            max-width: 500px;
-        }
-
-        .conversion-actions {
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        .btn-light {
-            background: var(--bg);
-            color: var(--text-main);
-            padding: 0.9rem 2rem;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 500;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.75rem;
-            transition: all 0.2s ease;
-        }
-
-        .btn-light:hover {
-            background: #FFFFFF;
-            transform: translateY(-2px);
-        }
-
-        .btn-subtle-dark {
-            background: transparent;
-            color: var(--bg);
-            border: 1px solid var(--dark-border);
-            padding: 0.9rem 2rem;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 500;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.75rem;
-            transition: all 0.2s ease;
-        }
-
-        .btn-subtle-dark:hover {
-            background: var(--dark-card);
-            border-color: #555;
-            transform: translateY(-2px);
-        }
-
-        /* Footer */
-        footer {
-            background: var(--dark-bg);
-            color: #8C877D;
-            padding: 4rem 0 2rem 0;
-            border-top: 1px solid var(--dark-border);
-            font-size: 0.9rem;
-        }
-
-        .footer-content {
-            display: grid;
-            grid-template-columns: 2fr 1fr 1fr;
-            gap: 3rem;
-            margin-bottom: 3rem;
-        }
-
-        @media (max-width: 768px) {
-            .footer-content {
-                grid-template-columns: 1fr;
-                gap: 2rem;
-            }
-        }
-
-        .footer-col h4 {
-            color: var(--bg);
-            font-family: var(--font-serif);
-            font-size: 1.1rem;
-            margin-bottom: 1rem;
-            font-weight: 500;
-        }
-
-        .footer-col p, .footer-col address {
-            font-style: normal;
-            line-height: 1.6;
-            margin-bottom: 0.5rem;
-        }
-
-        .footer-bottom {
-            padding-top: 2rem;
-            border-top: 1px solid var(--dark-border);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 1rem;
-        }
-
-        @media (max-width: 768px) {
-            .footer-bottom {
-                flex-direction: column;
-                text-align: center;
-            }
-        }
-
-        /* Mobile Bottom Action Bar */
-        .mobile-bar {
-            display: none;
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            background: rgba(24, 23, 21, 0.95);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            padding: 0.75rem 1rem;
-            z-index: 1000;
-            border-top: 1px solid var(--dark-border);
-            justify-content: space-around;
-            align-items: center;
-        }
-
-        @media (max-width: 768px) {
-            .mobile-bar {
-                display: flex;
-            }
-            body {
-                padding-bottom: 80px;
-            }
-        }
-
-        .mobile-bar-btn {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 0.2rem;
-            color: #FFFFFF;
-            text-decoration: none;
-            font-size: 0.7rem;
-            font-weight: 500;
-        }
-
-        .mobile-bar-btn svg {
-            width: 20px;
-            height: 20px;
-            stroke: var(--accent);
-        }
-
-        /* Scroll Reveal Utility */
-        .reveal {
-            opacity: 0;
-            transform: translateY(18px);
-            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-            will-change: opacity, transform;
-        }
-
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
-    </style>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barbershop — Berlin | Hair Salon & Präzisionshandwerk</title>
+<meta name="description" content="Ihr exklusiver Barbershop & Friseursalon in der Reinickendorfer Str. 72, 13347 Berlin. Meisterhafte Haarschnitte, Bartpflege und persönliche Beratung." />
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+  :root {
+    --bg-light: #F7F4EE;
+    --surface-light: #EDE7DC;
+    --ink-light: #1B1815;
+    --muted-light: #5E564C;
+    --border-light: rgba(27, 24, 21, 0.11);
+
+    --bg-dark: #141210;
+    --surface-dark: #1E1A17;
+    --ink-dark: #F4F2ED;
+    --muted-dark: #A8A095;
+    --border-dark: rgba(244, 242, 237, 0.12);
+
+    --accent: #994E30;
+    --accent-glow: rgba(153, 78, 48, 0.22);
+    --accent-hover: #7D3E24;
+
+    --font-heading: "Fraunces", Georgia, serif;
+    --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-dark);
+    color: var(--ink-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  /* Reading Progress Bar */
+  .reading-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 2px;
+    background-color: var(--accent);
+    width: 0%;
+    z-index: 1000;
+    transition: width 0.1s linear;
+  }
+
+  /* Sticky Navigation */
+  .site-nav {
+    position: fixed;
+    top: 2px;
+    left: 0;
+    width: 100%;
+    z-index: 900;
+    background: rgba(20, 18, 16, 0.85);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border-dark);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.85rem clamp(1.25rem, 4vw, 3rem);
+    transition: background 0.3s ease;
+  }
+
+  .nav-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    color: var(--ink-dark);
+    font-weight: 700;
+    font-size: 1.1rem;
+    letter-spacing: -0.02em;
+  }
+
+  .nav-brand svg {
+    width: 32px;
+    height: 32px;
+    fill: var(--accent);
+  }
+
+  .nav-actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: var(--accent);
+    color: #F4F2ED;
+    padding: 0.65rem 1.25rem;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: background 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.2s ease;
+    box-shadow: 0 4px 16px var(--accent-glow);
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .btn-primary:hover {
+    background-color: var(--accent-hover);
+    transform: translateY(-1px);
+  }
+
+  .btn-primary:active {
+    transform: scale(0.98);
+  }
+
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background: transparent;
+    color: var(--ink-dark);
+    padding: 0.65rem 1.25rem;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+    border: 1px solid var(--border-dark);
+    transition: background 0.2s ease, border-color 0.2s ease;
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .btn-ghost:hover {
+    background: rgba(244, 242, 237, 0.05);
+    border-color: rgba(244, 242, 237, 0.3);
+  }
+
+  /* Hero Section */
+  .hero-section {
+    position: relative;
+    padding: clamp(6rem, 9vw, 8rem) clamp(1.25rem, 5vw, 4rem) clamp(3rem, 6vw, 5rem);
+    background-color: var(--bg-dark);
+    background-image: radial-gradient(ellipse at center, rgba(153, 78, 48, 0.08) 0%, transparent 70%);
+    overflow: hidden;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+    align-items: center;
+    max-width: 1300px;
+    margin: 0 auto;
+  }
+
+  @media(min-width: 992px) {
+    .hero-grid {
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 4rem;
+    }
+  }
+
+  .trust-pill {
+    display: inline-flex;
+    width: fit-content;
+    max-width: 100%;
+    align-items: center;
+    gap: 0.6rem;
+    background: var(--surface-dark);
+    border: 1px solid var(--border-dark);
+    padding: 0.4rem 0.9rem;
+    border-radius: 100px;
+    font-size: 0.85rem;
+    color: var(--muted-dark);
+    margin-bottom: 1.5rem;
+  }
+
+  .pulse-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--accent);
+    border-radius: 50%;
+    box-shadow: 0 0 0 0 var(--accent-glow);
+    animation: pulse 2s infinite cubic-bezier(0.4, 0, 0.6, 1);
+  }
+
+  @keyframes pulse {
+    0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(153, 78, 48, 0.4); }
+    70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(153, 78, 48, 0); }
+    100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(153, 78, 48, 0); }
+  }
+
+  h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.7rem, 5.5vw, 5rem);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    color: var(--ink-dark);
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-lead {
+    font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+    color: var(--muted-dark);
+    max-width: 58ch;
+    margin-bottom: 2.25rem;
+    font-weight: 400;
+  }
+
+  .hero-cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+  }
+
+  /* 3D Monolith Stage */
+  .stage-3d-wrapper {
+    perspective: 1200px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 2rem 0;
+  }
+
+  .monolith-card {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    background: var(--surface-dark);
+    border: 1px solid var(--border-dark);
+    border-radius: 24px;
+    padding: 2.25rem;
+    transform-style: preserve-3d;
+    transform: rotateY(-10deg) rotateX(5deg);
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
+    box-shadow: 
+      -20px 30px 50px rgba(0, 0, 0, 0.5),
+      0 0 0 1px rgba(244, 242, 237, 0.03) inset;
+    overflow: visible;
+  }
+
+  .monolith-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 24px;
+    background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), var(--accent-glow) 0%, transparent 60%);
+    opacity: 0.6;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .monolith-inner {
+    position: relative;
+    z-index: 2;
+    transform: translateZ(0);
+  }
+
+  .floating-badge {
+    position: absolute;
+    top: -24px;
+    right: -16px;
+    background: var(--accent);
+    color: #F4F2ED;
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    transform: translateZ(48px);
+    box-shadow: 0 8px 24px rgba(153, 78, 48, 0.4);
+    z-index: 10;
+    white-space: nowrap;
+  }
+
+  .rating-block {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--border-dark);
+  }
+
+  .stars {
+    color: #E5A93B;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+  }
+
+  .rating-number {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--ink-dark);
+  }
+
+  .review-count {
+    font-size: 0.85rem;
+    color: var(--muted-dark);
+  }
+
+  .address-box {
+    margin-bottom
+: 1.75rem;
+  }
+
+  .company-title-card {
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--ink-dark);
+    margin-bottom: 0.35rem;
+  }
+
+  .address-text {
+    font-size: 0.95rem;
+    color: var(--muted-dark);
+    line-height: 1.5;
+    margin-bottom: 1rem;
+  }
+
+  .address-actions {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  .btn-micro {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: rgba(244, 242, 237, 0.06);
+    border: 1px solid var(--border-dark);
+    color: var(--ink-dark);
+    padding: 0.45rem 0.85rem;
+    border-radius: 8px;
+    font-size: 0.825rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease;
+    text-decoration: none;
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .btn-micro:hover {
+    background: rgba(244, 242, 237, 0.12);
+    border-color: rgba(244, 242, 237, 0.25);
+  }
+
+  .toast {
+    position: fixed;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: var(--ink-dark);
+    color: var(--bg-dark);
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 2000;
+    pointer-events: none;
+  }
+
+  .toast.show {
+    transform: translateX(-50%) translateY(0);
+  }
+
+  /* Kinetic Typography Band */
+  .kinetic-band {
+    background-color: var(--accent);
+    color: #F4F2ED;
+    padding: 1.25rem 0;
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+  }
+
+  .kinetic-track {
+    display: inline-flex;
+    gap: 3rem;
+    animation: none;
+    will-change: transform;
+  }
+
+  .kinetic-item {
+    font-family: var(--font-heading);
+    font-size: clamp(2.2rem, 4.8vw, 4rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+    display: inline-flex;
+    align-items: center;
+    gap: 3rem;
+  }
+
+  .kinetic-item span.outline {
+    color: transparent;
+    -webkit-text-stroke: 1.5px rgba(244, 242, 237, 0.85);
+  }
+
+  /* Architectural Light Section (Mandatory Contrast Flip) */
+  .light-section {
+    background-color: var(--bg-light);
+    color: var(--ink-light);
+    padding: clamp(5rem, 8vw, 7rem) clamp(1.25rem, 5vw, 4rem);
+    position: relative;
+    background-image: radial-gradient(ellipse at center, rgba(153, 78, 48, 0.04) 35%, transparent 80%);
+  }
+
+  .section-header {
+    max-width: 700px;
+    margin-bottom: 4rem;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1rem;
+  }
+
+  h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--ink-light);
+    margin-bottom: 1rem;
+  }
+
+  .section-desc {
+    font-size: 1.1rem;
+    color: var(--muted-light);
+    max-width: 60ch;
+  }
+
+  /* Bento Grid */
+  .bento-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 1300px;
+    margin: 0 auto;
+  }
+
+  @media(min-width: 768px) {
+    .bento-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media(min-width: 1024px) {
+    .bento-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .bento-card {
+    background: var(--surface-light);
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .bento-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(27, 24, 21, 0.06);
+  }
+
+  .bento-card.featured {
+    background: var(--ink-light);
+    color: var(--bg-light);
+    grid-column: 1 / -1;
+  }
+
+  @media(min-width: 1024px) {
+    .bento-card.featured {
+      grid-column: span 2;
+    }
+  }
+
+  .bento-card.featured h3, 
+  .bento-card.featured p {
+    color: var(--bg-light);
+  }
+
+  .bento-card.featured .bento-icon {
+    background: rgba(247, 244, 238, 0.1);
+    color: var(--accent);
+  }
+
+  .bento-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: rgba(153, 78, 48, 0.1);
+    color: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+    font-size: 1.25rem;
+  }
+
+  .bento-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    color: var(--ink-light);
+  }
+
+  .bento-card p {
+    font-size: 0.95rem;
+    color: var(--muted-light);
+    line-height: 1.6;
+  }
+
+  .bento-card.featured p {
+    color: #D0C9BE;
+  }
+
+  /* Opposite-Contrast 2-Column Process & FAQ Section */
+  .dark-editorial-section {
+    background-color: var(--bg-dark);
+    color: var(--ink-dark);
+    padding: clamp(5rem, 8vw, 7rem) clamp(1.25rem, 5vw, 4rem);
+    border-top: 1px solid var(--border-dark);
+    border-bottom: 1px solid var(--border-dark);
+  }
+
+  .editorial-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    max-width: 1300px;
+    margin: 0 auto;
+  }
+
+  @media(min-width: 992px) {
+    .editorial-grid {
+      grid-template-columns: 1fr 1.1fr;
+      gap: 6rem;
+    }
+  }
+
+  .editorial-column h2 {
+    color: var(--ink-dark);
+  }
+
+  .editorial-column .section-desc {
+    color: var(--muted-dark);
+  }
+
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+
+  details {
+    background: var(--surface-dark);
+    border: 1px solid var(--border-dark);
+    border-radius: 16px;
+    padding: 1.25rem 1.5rem;
+    transition: background 0.2s ease, border-color 0.2s ease;
+  }
+
+  details[open] {
+    background: rgba(30, 26, 23, 0.9);
+    border-color: rgba(153, 78, 48, 0.4);
+  }
+
+  summary {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--ink-dark);
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  summary::after {
+    content: '+';
+    font-size: 1.25rem;
+    color: var(--accent);
+    font-weight: 400;
+    transition: transform 0.2s ease;
+  }
+
+  details[open] summary::after {
+    transform: rotate(45deg);
+  }
+
+  details p {
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    color: var(--muted-dark);
+    line-height: 1.6;
+  }
+
+  .process-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2.5rem;
+  }
+
+  .process-step {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+  }
+
+  .step-number {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1;
+  }
+
+  .step-content h4 {
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--ink-dark);
+    margin-bottom: 0.35rem;
+  }
+
+  .step-content p {
+    font-size: 0.95rem;
+    color: var(--muted-dark);
+  }
+
+  /* High-Contrast Closing Contact Band */
+  .contact-section {
+    background-color: var(--bg-light);
+    color: var(--ink-light);
+    padding: clamp(5rem, 8vw, 7rem) clamp(1.25rem, 5vw, 4rem);
+    text-align: center;
+  }
+
+  .contact-card-inner {
+    max-width: 800px;
+    margin: 0 auto;
+    background: var(--surface-light);
+    border: 1px solid var(--border-light);
+    border-radius: 28px;
+    padding: clamp(2.5rem, 5vw, 4rem);
+    box-shadow: 0 20px 50px rgba(27, 24, 21, 0.05);
+  }
+
+  .contact-card-inner h2 {
+    color: var(--ink-light);
+  }
+
+  .contact-card-inner p {
+    color: var(--muted-light);
+    margin-bottom: 2.5rem;
+    font-size: 1.1rem;
+  }
+
+  .contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  /* Footer */
+  site-footer {
+    background-color: var(--bg-dark);
+    color: var(--muted-dark);
+    padding: 3rem clamp(1.25rem, 5vw, 4rem);
+    border-top: 1px solid var(--border-dark);
+    font-size: 0.85rem;
+    text-align: center;
+  }
+
+  .footer-inner {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+  }
+
+  /* Mobile Bottom Action Bar */
+  .mobile-action-bar {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(20, 18, 16, 0.95);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-top: 1px solid var(--border-dark);
+    padding: 0.75rem 1rem;
+    z-index: 950;
+    gap: 0.75rem;
+    box-shadow: 0 -10px 30px rgba(0,0,0,0.5);
+  }
+
+  @media(max-width: 768px) {
+    .mobile-action-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+    body {
+      padding-bottom: 84px;
+    }
+  }
+
+  .mobile-action-btn {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.2rem;
+    background: var(--surface-dark);
+    border: 1px solid var(--border-dark);
+    color: var(--ink-dark);
+    padding: 0.5rem;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-decoration: none;
+    min-height: 48px;
+  }
+
+  .mobile-action-btn.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #F4F2ED;
+  }
+</style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #994E30; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
 </head>
 <body>
 
-    <!-- Ambient Aurora Background -->
-    <div class="aurora-container">
-        <div class="aurora-blob aurora-blob-1"></div>
-        <div class="aurora-blob aurora-blob-2"></div>
+  <!-- Reading Progress Bar -->
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-nav">
+    <a href="#" class="nav-brand">
+      <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      Barbershop Berlin
+    </a>
+    <div class="nav-actions">
+      <a href="tel:+4917684784028" class="btn-primary">Jetzt anrufen</a>
     </div>
+  </header>
 
-    <!-- Floating Glass Navbar -->
-    <header class="navbar">
-        <div class="nav-content">
-            <a href="#" class="nav-brand">
-                <div class="brand-icon">B</div>
-                <span class="brand-text">Barbershop</span>
-            </a>
-            <a href="https://wa.me/4917684784028" target="_blank" rel="noopener noreferrer" class="nav-cta">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
-                Termin per WhatsApp
-            </a>
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="trust-pill">
+          <span class="pulse-dot"></span>
+          Berlin · Reinickendorfer Str. 72
         </div>
-    </header>
+        <h1>Präzises Handwerk. Charakter. Stil.</h1>
+        <p class="hero-lead">Erleben Sie erstklassige Friseur- und Bartpflegekunst in entspannter Atmosphäre mitten in Berlin. Maßgeschneiderte Beratung trifft auf meisterhafte Ausführung.</p>
+        <div class="hero-cta-group">
+          <a href="tel:+4917684784028" class="btn-primary">Jetzt anrufen</a>
+          <a href="https://wa.me/4917684784028" target="_blank" rel="noopener noreferrer" class="btn-ghost">Per WhatsApp schreiben</a>
+        </div>
+      </div>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-grid">
-                <div class="hero-content">
-                    <div class="trust-pill">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                        Ausgezeichneter Service in Berlin-Wedding
-                    </div>
-                    <h1>Klassische Handwerkskunst & <span>moderner Style</span></h1>
-                    <p>Erleben Sie traditionelle Rasur, präzise Haarschnitte und erstklassige Bartpflege in entspannter, stilvoller Atmosphäre am Kurt-Schumacher-Platz.</p>
-                    <div class="hero-actions">
-                        <a href="https://wa.me/4917684784028" target="_blank" rel="noopener noreferrer" class="btn-primary">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                            WhatsApp Termin
-                        </a>
-                        <a href="https://www.google.com/maps/search/?api=1&query=Barbershop&query_place_id=ChIJ2eG1OABTqEcR_G1-3x8xJpQ" target="_blank" rel="noopener noreferrer" class="btn-outline">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                            Route öffnen
-                        </a>
-                    </div>
-                </div>
-                <div>
-                    <div class="trust-card-wrapper">
-                        <div class="trust-card">
-                            <div class="rating-header">
-                                <div class="stars">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                </div>
-                                <div class="google-badge">
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
-                                    Google Bewertungen
-                                </div>
-                            </div>
-                            <div class="rating-metrics">
-                                <div class="rating-number" id="ratingTicker">0.0</div>
-                                <div class="rating-info">
-                                    <p>Perfekte 5 Sterne</p>
-                                    <p>Basierend auf <span id="reviewTicker">0</span> echten Google-Rezensionen</p>
-                                </div>
-                            </div>
-                            <div class="location-chip">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                                <span>Reinickendorfer Str. 72, 13347 Berlin</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+      <!-- 3D Monolith Stage Right -->
+      <div class="stage-3d-wrapper" id="heroStage">
+        <div class="monolith-card" id="monolithCard">
+          <div class="floating-badge">Verifiziertes Meisterhandwerk</div>
+          <div class="monolith-inner">
+            <div class="rating-block">
+              <div class="rating-number" id="ratingTicker">5,0</div>
+              <div>
+                <div class="stars">★★★★★</div>
+                <div class="review-count"><span id="reviewTicker">21</span> Google-Bewertungen</div>
+              </div>
             </div>
+            <div class="address-box">
+              <div class="company-title-card">Barbershop</div>
+              <div class="address-text" id="addressText">Reinickendorfer Str. 72, 13347 Berlin</div>
+              <div class="address-actions">
+                <button class="btn-micro" onclick="copyAddress()">
+                  <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                  Adresse kopieren
+                </button>
+                <a href="https://www.google.com/maps/search/?api=1&query=Barbershop&query_place_id=ChIJ2eG1OABTqEcR_G1-3x8xJpQ" target="_blank" rel="noopener noreferrer" class="btn-micro">
+                  <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  Route starten
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
-    </section>
-
-    <!-- Infinite Smooth Marquee -->
-    <div class="marquee-section">
-        <div class="marquee-track">
-            <div class="marquee-item"><span class="marquee-dot"></span> Präziser Haarschnitt</div>
-            <div class="marquee-item"><span class="marquee-dot"></span> Klassische Nassrasur</div>
-            <div class="marquee-item"><span class="marquee-dot"></span> Bartpflege & Konturen</div>
-            <div class="marquee-item"><span class="marquee-dot"></span> 5 Sterne bei Google (21 Bewertungen)</div>
-            <div class="marquee-item"><span class="marquee-dot"></span> Berlin Wedding</div>
-            <div class="marquee-item"><span class="marquee-dot"></span> Präziser Haarschnitt</div>
-            <div class="marquee-item"><span class="marquee-dot"></span> Klassische Nassrasur</div>
-            <div class="marquee-item"><span class="marquee-dot"></span> Bartpflege & Konturen</div>
-            <div class="marquee-item"><span class="marquee-dot"></span> 5 Sterne bei Google (21 Bewertungen)</div>
-            <div class="marquee-item"><span class="marquee-dot"></span> Berlin Wedding</div>
-        </div>
+      </div>
     </div>
+  </section>
 
-    <!-- Bento Grid Services -->
-    <section>
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-tag">Unsere Expertise</span>
-                <h2 class="section-title">Handwerkskunst für höchste Ansprüche</h2>
-                <p class="section-desc">Wir verbinden traditionelle Friseursatzung mit modernem Styling für Ihren perfekten Auftritt.</p>
-            </div>
-
-            <div class="bento-grid">
-                <!-- Featured Bento Card -->
-                <div class="bento-card bento-featured reveal">
-                    <div>
-                        <div class="bento-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
-                        </div>
-                        <h3>Herrenhaarschnitt & Styling</h3>
-                        <p>Individuell auf Ihren Kopf- und Barttyp abgestimmter Haarschnitt. Ob klassischer Fasson, moderner Fade oder strukturierter, natürlicher Look – bei uns sitzen die Übergänge.</p>
-                    </div>
-                    <div style="margin-top: 2rem;">
-                        <a href="https://wa.me/4917684784028" target="_blank" rel="noopener noreferrer" style="color: var(--accent); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem;">
-                            Termin anfragen &rarr;
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Side Bento Stack -->
-                <div class="bento-side reveal">
-                    <div class="bento-stack">
-                        <div class="bento-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-                        </div>
-                        <h3>Bartpflege & Nassrasur</h3>
-                        <p>Traditionelle Konturierung mit dem Rasiermesser, heiße Kompressen und erstklassige Bartöle für gepflegte Männlichkeit.</p>
-                    </div>
-                    <div class="bento-stack">
-                        <div class="bento-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
-                        </div>
-                        <h3>Komplett-Pakete</h3>
-                        <p>Das Rundum-sorglos-Paket aus Haarschnitt, Bartpflege und Gesichtsbehandlung für den perfekten Look im Alltag.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Timeline Section -->
-    <section style="background: var(--card-bg); border-top: 1px solid var(--card-border); border-bottom: 1px solid var(--card-border);">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-tag">Ablauf</span>
-                <h2 class="section-title">In 3 Schritten zu Ihrem neuen Look</h2>
-                <p class="section-desc">Unkompliziert, schnell und ganz auf Ihre Zeit abgestimmt.</p>
-            </div>
-
-            <div class="timeline-grid">
-                <div class="timeline-item reveal">
-                    <div class="timeline-number">01</div>
-                    <h3>Kontakt aufnehmen</h3>
-                    <p>Schreiben Sie uns ganz unkompliziert per WhatsApp oder rufen Sie direkt an, um Ihren Wunschtermin abzustimmen.</p>
-                </div>
-                <div class="timeline-item reveal" style="transition-delay: 0.1s;">
-                    <div class="timeline-number">02</div>
-                    <h3>Ankommen & Wohlfühlen</h3>
-                    <p>Genießen Sie die entspannte Atmosphäre in unserem Salon in der Reinickendorfer Straße 72 in Berlin.</p>
-                </div>
-                <div class="timeline-item reveal" style="transition-delay: 0.2s;">
-                    <div class="timeline-number">03</div>
-                    <h3>Perfekter Style</h3>
-                    <p>Lehnen Sie sich zurück, während wir Ihren Haarschnitt oder Bart mit höchster Präzision in Form bringen.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- High-Contrast Conversion Banner -->
-    <section>
-        <div class="container">
-            <div class="conversion-banner reveal">
-                <div>
-                    <h2>Bereit für einen frischen Look?</h2>
-                    <p>Vereinbaren Sie jetzt Ihren Termin in Berlin-Wedding. Wir freuen uns auf Ihren Besuch im Barbershop.</p>
-                    <div class="conversion-actions">
-                        <a href="https://wa.me/4917684784028" target="_blank" rel="noopener noreferrer" class="btn-light">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
-                            Per WhatsApp anfragen
-                        </a>
-                        <a href="tel:+4917684784028" class="btn-subtle-dark">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                            Jetzt anrufen
-                        </a>
-                    </div>
-                </div>
-                <div style="display: flex; justify-content: center;">
-                    <a href="https://www.google.com/maps/search/?api=1&query=Barbershop&query_place_id=ChIJ2eG1OABTqEcR_G1-3x8xJpQ" target="_blank" rel="noopener noreferrer" class="btn-subtle-dark" style="width: 100%; justify-content: center; padding: 1.25rem;">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                        Aktuelle Öffnungszeiten & Route auf Google Maps
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-col">
-                    <h4>Barbershop Berlin</h4>
-                    <p>Ihr exklusiver Friseur für traditionelle Rasuren und moderne Haarschnitte im Herzen von Berlin.</p>
-                </div>
-                <div class="footer-col">
-                    <h4>Standort & Kontakt</h4>
-                    <address>
-                        Reinickendorfer Str. 72<br>
-                        13347 Berlin, Germany<br><br>
-                        Tel: <a href="tel:+4917684784028" style="color: inherit; text-decoration: none;">+49 176 84784028</a>
-                    </address>
-                </div>
-                <div class="footer-col">
-                    <h4>Öffnungszeiten & Route</h4>
-                    <p>Für aktuelle Öffnungszeiten und Wegbeschreibungen besuchen Sie bitte direkt unseren Google Maps Eintrag.</p>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Barbershop&query_place_id=ChIJ2eG1OABTqEcR_G1-3x8xJpQ" target="_blank" rel="noopener noreferrer" style="color: var(--bg); text-decoration: underline; font-weight: 500;">Google Maps öffnen &rarr;</a>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; <span id="currentYear"></span> Barbershop Berlin. Alle Rechte vorbehalten.</p>
-                <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Mobile Bottom Action Bar -->
-    <div class="mobile-bar">
-        <a href="tel:+4917684784028" class="mobile-bar-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-            Anrufen
-        </a>
-        <a href="https://wa.me/4917684784028" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
-            WhatsApp
-        </a>
-        <a href="https://www.google.com/maps/search/?api=1&query=Barbershop&query_place_id=ChIJ2eG1OABTqEcR_G1-3x8xJpQ" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-            Route
-        </a>
+  <!-- Oversized Kinetic Typography Band -->
+  <div class="kinetic-band">
+    <div class="kinetic-track" id="kineticTrack">
+      <div class="kinetic-item">
+        <span>Präzision</span> <span class="outline">Berlin</span> <span>Handwerkskunst</span> <span class="outline">Schnitt</span> <span>Bartpflege</span> <span class="outline">Stil</span>
+      </div>
+      <div class="kinetic-item">
+        <span>Präzision</span> <span class="outline">Berlin</span> <span>Handwerkskunst</span> <span class="outline">Schnitt</span> <span>Bartpflege</span> <span class="outline">Stil</span>
+      </div>
     </div>
+  </div>
 
-    <!-- Minimal Clean Inline Script -->
-    <script>
-        // Set current year in footer
-        document.getElementById('currentYear').textContent = new Date().getFullYear();
+  <!-- Mandatory Contrast Flip Section: Light Canvas with Bento Grid -->
+  <section class="light-section">
+    <div style="max-width: 1300px; margin: 0 auto;">
+      <div class="section-header">
+        <div class="eyebrow">Unsere Leistungen</div>
+        <h2>Meisterhafte Ästhetik für Ihr Haar und Ihren Bart</h2>
+        <p class="section-desc">Entwickelt für Männer, die Wert auf kompromisslose Qualität, saubere Linienführung und individuelle Typberatung legen.</p>
+      </div>
 
-        // Scroll Reveal Observer
-        const revealElements = document.querySelectorAll('.reveal');
-        const revealObserver = new IntersectionObserver((entries, observer) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, {
-            threshold: 0.15
-        });
+      <div class="bento-grid">
+        <div class="bento-card featured">
+          <div>
+            <div class="bento-icon">✂</div>
+            <h3>Klassischer Haarschnitt & Modern Fade</h3>
+            <p>Ob zeitloser Klassiker oder präziser Haut-Fade: Jeder Schnitt wird exakt an Ihre Kopfform und Haarstruktur angepasst. Inklusive professionellem Styling und Beratung.</p>
+          </div>
+          <div style="margin-top: 2rem;">
+            <a href="tel:+4917684784028" class="btn-primary" style="background: var(--bg-light); color: var(--ink-light);">Termin anfragen</a>
+          </div>
+        </div>
 
-        revealElements.forEach(el => revealObserver.observe(el));
+        <div class="bento-card">
+          <div>
+            <div class="bento-icon">🪒</div>
+            <h3>Traditionelle Bartpflege & Rasur</h3>
+            <p>Heiße Kompressen, exakte Konturenrasur mit dem Rasiermesser und hochwertige Bartöle für ein gepflegtes Erscheinungsbild.</p>
+          </div>
+        </div>
 
-        // Animated Number Ticker for Google Rating & Reviews
-        const ratingTicker = document.getElementById('ratingTicker');
-        const reviewTicker = document.getElementById('reviewTicker');
-        let hasAnimated = false;
+        <div class="bento-card">
+          <div>
+            <div class="bento-icon">✦</div>
+            <h3>Individuelle Stilberatung</h3>
+            <p>Wir analysieren Ihren Typ, Ihre Bartwuchsrichtung und Ihren Alltag, um den perfekten Look zu kreieren, der zu Ihnen passt.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        const tickerObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting && !hasAnimated) {
-                    hasAnimated = true;
-                    
-                    // Rating Ticker (0.0 -> 5.0)
-                    let startRating = 0.0;
-                    const targetRating = 5.0;
-                    const durationRating = 1200;
-                    const startTimeRating = performance.now();
+  <!-- Opposite-Contrast Dark Section: Process & FAQ -->
+  <section class="dark-editorial-section">
+    <div class="editorial-grid">
+      <div class="editorial-column">
+        <div class="eyebrow">Ablauf & Philosophie</div>
+        <h2>Ihr Weg zum perfekten Look</h2>
+        <p class="section-desc">Wir nehmen uns die Zeit, die es für exzellentes Handwerk braucht. Keine Hektik, sondern pure Konzentration auf Ihr Ergebnis.</p>
+        
+        <div class="process-steps">
+          <div class="process-step">
+            <div class="step-number">01</div>
+            <div class="step-content">
+              <h4>Gespräch & Analyse</h4>
+              <p>Wir besprechen Ihre Wünsche, Ihren Stil und die optimale Pflege.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-number">02</div>
+            <div class="step-content">
+              <h4>Präzise Ausführung</h4>
+              <p>Handwerkliche Perfektion mit hochwertigen Werkzeugen und Produkten.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-number">03</div>
+            <div class="step-content">
+              <h4>Styling & Pflege-Tipps</h4>
+              <p>Tipps für das perfekte Styling zu Hause und langanhaltende Frische.</p>
+            </div>
+          </div>
+        </div>
+      </div>
 
-                    function updateRating(currentTime) {
-                        const elapsed = currentTime - startTimeRating;
-                        const progress = Math.min(elapsed / durationRating, 1);
-                        const current = (progress * targetRating).toFixed(1);
-                        ratingTicker.textContent = current;
-                        if (progress < 1) {
-                            requestAnimationFrame(updateRating);
-                        }
-                    }
-                    requestAnimationFrame(updateRating);
+      <div class="editorial-column">
+        <div class="eyebrow">Häufige Fragen</div>
+        <h2>Wichtige Informationen</h2>
+        
+        <div class="faq-list">
+          <details>
+            <summary>Wie erreiche ich den Salon in Berlin?</summary>
+            <p>Der Barbershop befindet sich zentral und gut erreichbar in der Reinickendorfer Str. 72, 13347 Berlin. Detaillierte Routeninformationen finden Sie direkt über Google Maps.</p>
+          </details>
+          <details>
+            <summary>Wie erfahre ich die tagesaktuellen Öffnungszeiten?</summary>
+            <p>Für tagesaktuelle Öffnungszeiten, Stoßzeiten und Live-Updates nutzen Sie bitte unseren Google-Maps-Eintrag oder rufen Sie uns direkt an.</p>
+          </details>
+          <details>
+            <summary>Wie kann ich einen Termin vereinbaren?</summary>
+            <p>Sie erreichen uns unkompliziert telefonisch unter +49 176 84784028 oder direkt per WhatsApp für eine schnelle Absprache.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
 
-                    // Review Ticker (0 -> 21)
-                    let startReviews = 0;
-                    const targetReviews = 21;
-                    const durationReviews = 1200;
-                    const startTimeReviews = performance.now();
+  <!-- High-Contrast Closing Contact Band -->
+  <section class="contact-section">
+    <div class="contact-card-inner">
+      <div class="eyebrow" style="justify-content: center;">Direkter Kontakt</div>
+      <h2>Besuchen Sie uns in Berlin</h2>
+      <p>Haben Sie Fragen oder möchten Sie direkt Ihren nächsten Termin vereinbaren? Wir freuen uns auf Ihren Besuch in der Reinickendorfer Str. 72.</p>
+      <div class="contact-actions">
+        <a href="tel:+4917684784028" class="btn-primary">Jetzt anrufen</a>
+        <a href="https://wa.me/4917684784028" target="_blank" rel="noopener noreferrer" class="btn-ghost" style="border-color: var(--border-light); color: var(--ink-light);">Per WhatsApp schreiben</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Barbershop&query_place_id=ChIJ2eG1OABTqEcR_G1-3x8xJpQ" target="_blank" rel="noopener noreferrer" class="btn-ghost" style="border-color: var(--border-light); color: var(--ink-light);">Route auf Google Maps</a>
+      </div>
+    </div>
+  </section>
 
-                    function updateReviews(currentTime) {
-                        const elapsed = currentTime - startTimeReviews;
-                        const progress = Math.min(elapsed / durationReviews, 1);
-                        const current = Math.floor(progress * targetReviews);
-                        reviewTicker.textContent = current;
-                        if (progress < 1) {
-                            requestAnimationFrame(updateReviews);
-                        } else {
-                            reviewTicker.textContent = targetReviews;
-                        }
-                    }
-                    requestAnimationFrame(updateReviews);
-                }
-            });
-        }, { threshold: 0.5 });
+  <!-- Footer -->
+  <site-footer>
+    <div class="footer-inner">
+      <p>© Barbershop · Reinickendorfer Str. 72, 13347 Berlin</p>
+      <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+    </div>
+  </site-footer>
 
-        if (ratingTicker) {
-            tickerObserver.observe(ratingTicker.closest('.trust-card'));
-        }
-    </script>
+  <!-- Mobile Bottom Action Bar -->
+  <div class="mobile-action-bar">
+    <a href="tel:+4917684784028" class="mobile-action-btn primary">Anrufen</a>
+    <a href="https://wa.me/4917684784028" target="_blank" rel="noopener noreferrer" class="mobile-action-btn">WhatsApp</a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Barbershop&query_place_id=ChIJ2eG1OABTqEcR_G1-3x8xJpQ" target="_blank" rel="noopener noreferrer" class="mobile-action-btn">Route</a>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">Adresse kopiert ✓</div>
+
+  <script>
+    // Reading Progress Bar
+    window.addEventListener('scroll', () => {
+      const winScroll = document.documentElement.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = (winScroll / height) * 100;
+      document.getElementById('readingProgress').style.width = scrolled + '%';
+    });
+
+    // Copy Address Functionality
+    function copyAddress() {
+      const text = document.getElementById('addressText').innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        const toast = document.getElementById('toast');
+        toast.classList.add('show');
+        setTimeout(() => {
+          toast.classList.remove('show');
+        }, 2000);
+      });
+    }
+
+    // 3D Card Specular & Tilt Interaction
+    const card = document.getElementById('monolithCard');
+    const stage = document.getElementById('heroStage');
+
+    stage.addEventListener('mousemove', (e) => {
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      
+      const xc = rect.width / 2;
+      const yc = rect.height / 2;
+      
+      const dx = (x - xc) / xc;
+      const dy = (y - yc) / yc;
+
+      card.style.transform = `rotateY(${-10 + dx * 7}deg) rotateX(${5 + -dy * 7}deg)`;
+      card.style.setProperty('--mx', `${(x / rect.width) * 100}%`);
+      card.style.setProperty('--my', `${(y / rect.height) * 100}%`);
+    });
+
+    stage.addEventListener('mouseleave', () => {
+      card.style.transform = 'rotateY(-10deg) rotateX(5deg)';
+    });
+
+    // Kinetic Typography Scroll Sync
+    let lastScrollY = window.scrollY;
+    let kineticOffset = 0;
+    const track = document.getElementById('kineticTrack');
+
+    window.addEventListener('scroll', () => {
+      const currentScrollY = window.scrollY;
+      const delta = currentScrollY - lastScrollY;
+      kineticOffset -= delta * 0.15;
+      track.style.transform = `translateX(${kineticOffset % 500}px)`;
+      lastScrollY = currentScrollY;
+    }, { passive: true });
+  </script>
 </body>
 </html>

@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Mobiler Reifenservice — Tire shop in Stuttgart">
+  <meta property="og:description" content="Mobiler Reifenservice in Stuttgart. Bewertet mit 5★ (22 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobiler Reifenservice Stuttgart – Vor-Ort Reifenwechsel & Montage in Bad Cannstatt</title>
+    <meta name="description" content="Professioneller mobiler Reifenservice in Stuttgart Bad Cannstatt. Direkter Vor-Ort-Service für Reifenwechsel, Montage und Auswuchten. Rufen Sie uns an: +49 1515 1852532.">
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-dark: #0E1014;
+            --surface-dark: #171B22;
+            --bg-light: #F4F5F7;
+            --surface-light: #FFFFFF;
+            --text-dark: #F2F4F8;
+            --text-light: #11141B;
+            --muted-dark: #9AA4B4;
+            --muted-light: #5A6474;
+            --accent: #E86A24;
+            --accent-glow: rgba(232, 106, 36, 0.26);
+            --border-dark: rgba(242, 244, 248, 0.11);
+            --border-light: rgba(17, 20, 27, 0.12);
+            --font-heading: "Space Grotesk", system-ui, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-dark);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+
+        /* Reading Progress Bar */
+        #scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 2px;
+            background-color: var(--accent);
+            z-index: 1000;
+            transition: width 0.1s linear;
+        }
+
+        /* Sticky Navigation */
+        header.site-header {
+            position: fixed;
+            top: 2px;
+            left: 0;
+            width: 100%;
+            z-index: 900;
+            background: rgba(14, 16, 20, 0.85);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--border-dark);
+            transition: background 0.3s ease;
+        }
+
+        .header-inner {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0.85rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand-logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--text-dark);
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.1rem;
+            letter-spacing: -0.03em;
+        }
+
+        .brand-monogram {
+            width: 36px;
+            height: 36px;
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            border-radius: 8px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        .header-nav-links {
+            display: none;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        @media (min-width: 900px) {
+            .header-nav-links {
+                display: flex;
+            }
+        }
+
+        .header-nav-links a {
+            color: var(--muted-dark);
+            text-decoration: none;
+            font-size: 0.925rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .header-nav-links a:hover {
+            color: var(--text-dark);
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: var(--accent);
+            color: #FFFFFF;
+            padding: 0.65rem 1.25rem;
+            border-radius: 6px;
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease;
+            box-shadow: 0 4px 20px var(--accent-glow);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-1px);
+            background-color: #d25a1b;
+        }
+
+        .btn-primary:active {
+            transform: scale(0.98);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: transparent;
+            color: var(--text-dark);
+            padding: 0.65rem 1.25rem;
+            border-radius: 6px;
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-decoration: none;
+            border: 1px solid var(--border-dark);
+            transition: all 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--muted-dark);
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        /* Hero Section */
+        section.hero-section {
+            padding: clamp(6rem, 9vw, 8rem) 2rem clamp(3rem, 5.5vw, 4.75rem);
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        @media (min-width: 1024px) {
+            section.hero-section {
+                grid-template-columns: 1.1fr 0.9fr;
+                gap: 3rem;
+            }
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        .trust-pill {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 0.6rem;
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            padding: 0.4rem 0.9rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--muted-dark);
+        }
+
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            background-color: var(--accent);
+            border-radius: 50%;
+            box-shadow: 0 0 10px var(--accent);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(0.95); opacity: 0.8; }
+            50% { transform: scale(1.2); opacity: 1; box-shadow: 0 0 15px var(--accent); }
+            100% { transform: scale(0.95); opacity: 0.8; }
+        }
+
+        h1 {
+            font-family: var(--font-heading);
+            font-size: clamp(2.7rem, 5.2vw, 4.2rem);
+            font-weight: 700;
+            line-height: 1.05;
+            letter-spacing: -0.03em;
+            color: var(--text-dark);
+        }
+
+        .hero-desc {
+            font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+            color: var(--muted-dark);
+            max-width: 58ch;
+            line-height: 1.5;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+
+        /* 3D Monolith Stage */
+        .hero-stage {
+            perspective: 1200px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem 0;
+        }
+
+        .monolith-card {
+            position: relative;
+            width: 100%;
+            max-width: 440px;
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            border-radius: 16px;
+            padding: 2.2rem;
+            transform-style: preserve-3d;
+            transform: rotateY(-10deg) rotateX(5deg);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5), 0 0 40px var(--accent-glow);
+            overflow: visible;
+        }
+
+        @media (max-width: 768px) {
+            .monolith-card {
+                transform: none !important;
+            }
+        }
+
+        /* Back-plate depth layer */
+        .monolith-card::before {
+            content: '';
+            position: absolute;
+            inset: -12px;
+            background: rgba(232, 106, 36, 0.03);
+            border: 1px solid rgba(242, 244, 248, 0.05);
+            border-radius: 20px;
+            transform: translateZ(-24px);
+            z-index: -1;
+        }
+
+        /* Anti-clipping inner layer for sheen */
+        .monolith-inner {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        /* Floating corner badge */
+        .floating-badge {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            background: #11141B;
+            border: 1px solid var(--border-dark);
+            color: var(--text-dark);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            transform: translateZ(48px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+            z-index: 10;
+        }
+
+        .rating-block {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid var(--border-dark);
+            padding-bottom: 1.25rem;
+        }
+
+        .stars {
+            color: #F59E0B;
+            letter-spacing: 2px;
+            font-size: 1.1rem;
+        }
+
+        .rating-score {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--text-dark);
+        }
+
+        .rating-count {
+            font-size: 0.85rem;
+            color: var(--muted-dark);
+        }
+
+        .address-box {
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+
+        .address-title {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--text-dark);
+        }
+
+        .address-street {
+            color: var(--muted-dark);
+            font-size: 0.925rem;
+        }
+
+        .address-actions {
+            display: flex;
+            gap: 0.75rem;
+            margin-top: 0.5rem;
+        }
+
+        .copy-btn {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid var(--border-dark);
+            color: var(--text-dark);
+            padding: 0.5rem 0.9rem;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .copy-btn:hover {
+            background: rgba(255,255,255,0.1);
+        }
+
+        /* Toast notification */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--surface-light);
+            color: var(--text-light);
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 2000;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background: var(--accent);
+            color: #FFFFFF;
+            padding: 1.25rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            transform: rotate(-1deg) scale(1.02);
+            margin: 2rem 0;
+            box-shadow: 0 10px 30px rgba(232, 106, 36, 0.3);
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            white-space: nowrap;
+            will-change: transform;
+            animation: none; /* Driven by JS scroll ticker */
+        }
+
+        .kinetic-item {
+            display: inline-block;
+            font-family: var(--font-heading);
+            font-size: clamp(2.2rem, 4.8vw, 4rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -0.03em;
+            padding-right: 2rem;
+        }
+
+        .kinetic-item.outline {
+            color: transparent;
+            -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.85);
+        }
+
+        /* MANDATORY CONTRAST FLIP SECTION: Crisp Blueprint Light Canvas */
+        section.light-canvas {
+            background-color: var(--bg-light);
+            color: var(--text-light);
+            padding: clamp(5rem, 8vw, 7rem) 2rem;
+            position: relative;
+            background-image: radial-gradient(circle at 50% 50%, rgba(17, 20, 27, 0.03) 0%, transparent 80%);
+        }
+
+        .section-header {
+            max-width: 1400px;
+            margin: 0 auto 4rem auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .section-eyebrow {
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--accent);
+            display: inline-flex;
+            width: fit-content;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2.2rem, 4vw, 3.4rem);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            color: var(--text-light);
+            max-width: 25ch;
+        }
+
+        /* Asymmetric Bento Grid */
+        .bento-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .bento-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .bento-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .bento-card {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 2rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .bento-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+        }
+
+        .bento-card.featured {
+            background: #11141B;
+            color: #F4F2ED;
+            border-color: rgba(255,255,255,0.1);
+            grid-column: 1 / -1;
+        }
+
+        @media (min-width: 1024px) {
+            .bento-card.featured {
+                grid-column: span 2;
+            }
+        }
+
+        .bento-card.featured h3 {
+            color: #F4F2ED;
+        }
+
+        .bento-card.featured p {
+            color: #9AA4B4;
+        }
+
+        .bento-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-light);
+            letter-spacing: -0.02em;
+        }
+
+        .bento-card p {
+            color: var(--muted-light);
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .bento-icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(232, 106, 36, 0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+        }
+
+        /* Opposite Contrast Section: Editorial Process & FAQ */
+        section.editorial-section {
+            background-color: var(--bg-dark);
+            color: var(--text-dark);
+            padding: clamp(5rem, 8vw, 7rem) 2rem;
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .editorial-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+        }
+
+        @media (min-width: 1024px) {
+            .editorial-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 5rem;
+            }
+        }
+
+        .process-list {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .process-item {
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+        }
+
+        .process-num {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent);
+            line-height: 1;
+        }
+
+        .process-text h4 {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #F4F2ED;
+            margin-bottom: 0.3rem;
+        }
+
+        .process-text p {
+            color: var(--muted-dark);
+            font-size: 0.95rem;
+        }
+
+        /* FAQ Accordion */
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details.faq-item {
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: border-color 0.2s ease;
+        }
+
+        details.faq-item[open] {
+            border-color: var(--accent);
+        }
+
+        summary.faq-summary {
+            padding: 1.25rem 1.5rem;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 1.05rem;
+            color: #F4F2ED;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        summary.faq-summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary.faq-summary::after {
+            content: '+';
+            font-size: 1.25rem;
+            color: var(--accent);
+            transition: transform 0.2s ease;
+        }
+
+        details.faq-item[open] summary.faq-summary::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-content {
+            padding: 0 1.5rem 1.25rem 1.5rem;
+            color: var(--muted-dark);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* High-Contrast Closing Contact Band */
+        section.contact-band {
+            background-color: var(--surface-dark);
+            color: var(--text-dark);
+            padding: clamp(5rem, 8vw, 7rem) 2rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .contact-inner {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .contact-inner h2 {
+            font-family: var(--font-heading);
+            font-size: clamp(2.5rem, 4.5vw, 3.8rem);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            color: #F4F2ED;
+        }
+
+        .contact-inner p {
+            color: var(--muted-dark);
+            font-size: 1.1rem;
+            max-width: 55ch;
+        }
+
+        .contact-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        /* Footer */
+        footer.site-footer {
+            background: var(--bg-dark);
+            border-top: 1px solid var(--border-dark);
+            padding: 3rem 2rem 6rem 2rem;
+            text-align: center;
+            color: var(--muted-dark);
+            font-size: 0.85rem;
+        }
+
+        @media (min-width: 769px) {
+            footer.site-footer {
+                padding-bottom: 3rem;
+            }
+        }
+
+        .footer-inner {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-action-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(14, 16, 20, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.75rem 1rem;
+            display: flex;
+            gap: 0.75rem;
+            z-index: 950;
+        }
+
+        @media (min-width: 769px) {
+            .mobile-action-bar {
+                display: none;
+            }
+        }
+
+        .mobile-btn {
+            flex: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            padding: 0.75rem;
+            border-radius: 8px;
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-decoration: none;
+            min-height: 44px;
+        }
+
+        .mobile-btn.call {
+            background-color: var(--accent);
+            color: #FFFFFF;
+        }
+
+        .mobile-btn.wa {
+            background-color: #25D366;
+            color: #FFFFFF;
+        }
+
+        .mobile-btn.map {
+            background-color: var(--surface-dark);
+            color: var(--text-dark);
+            border: 1px solid var(--border-dark);
+        }
+    </style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #E86A24; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
+</head>
+<body>
+
+    <!-- Reading Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Sticky Navigation -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#" class="brand-logo">
+                <span class="brand-monogram">MR</span>
+                Mobiler Reifenservice
+            </a>
+            <ul class="header-nav-links">
+                <li><a href="#leistungen">Leistungen</a></li>
+                <li><a href="#ablauf">Ablauf</a></li>
+                <li><a href="#anfahrt">Standort</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <a href="tel:+4915151852532" class="btn-primary">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Jetzt anrufen
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <div class="trust-pill">
+                <span class="pulse-dot"></span>
+                Bad Cannstatt, 70372 Stuttgart
+            </div>
+            <h1>Mobiler Reifenservice direkt vor Ort in Stuttgart</h1>
+            <p class="hero-desc">Sparen Sie sich den Weg in die Werkstatt. Wir kommen direkt zu Ihnen nach Hause oder an den Arbeitsplatz in Stuttgart und Bad Cannstatt für professionellen Reifenwechsel, Montage und Auswuchten.</p>
+            <div class="hero-actions">
+                <a href="tel:+4915151852532" class="btn-primary">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    Direkt anrufen
+                </a>
+                <a href="https://wa.me/4915151852532" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                    WhatsApp schreiben
+                </a>
+            </div>
+        </div>
+
+        <!-- 3D Monolith Stage (Right) -->
+        <div class="hero-stage" id="heroStage">
+            <div class="monolith-card" id="monolithCard">
+                <div class="floating-badge">
+                    <span class="pulse-dot"></span>
+                    Verified Partner
+                </div>
+                <div class="monolith-inner">
+                    <div class="rating-block">
+                        <div>
+                            <div class="rating-score">5.0 / 5.0</div>
+                            <div class="rating-count">22 Google-Bewertungen</div>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                    <div class="address-box">
+                        <div class="address-title">Mobiler Reifenservice</div>
+                        <div class="address-street" id="fullAddress">Bad Cannstatt, 70372 Stuttgart</div>
+                        <div class="address-actions">
+                            <button class="copy-btn" onclick="copyAddress()">
+                                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                                Adresse kopieren
+                            </button>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Mobiler%20Reifenservice&query_place_id=ChIJ7-tvHITFmUcR05HcNuR7yDo" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding: 0.5rem 0.9rem; font-size: 0.85rem;">
+                                Route
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Typography Band -->
+    <div class="kinetic-band">
+        <div class="kinetic-track" id="kineticTrack">
+            <span class="kinetic-item">Mobiler Reifenservice Stuttgart</span>
+            <span class="kinetic-item outline">Vor-Ort Montage</span>
+            <span class="kinetic-item">Bad Cannstatt</span>
+            <span class="kinetic-item outline">Auswuchten & Wechsel</span>
+            <span class="kinetic-item">Mobiler Reifenservice Stuttgart</span>
+            <span class="kinetic-item outline">Vor-Ort Montage</span>
+            <span class="kinetic-item">Bad Cannstatt</span>
+            <span class="kinetic-item outline">Auswuchten & Wechsel</span>
+        </div>
+    </div>
+
+    <!-- MANDATORY CONTRAST FLIP SECTION: Crisp Blueprint Light Canvas -->
+    <section class="light-canvas" id="leistungen">
+        <div class="section-header">
+            <span class="section-eyebrow">
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                Leistungsspektrum
+            </span>
+            <h2 class="section-title">Präziser Reifenservice direkt an Ihrem Wunschort in Stuttgart.</h2>
+        </div>
+
+        <div class="bento-grid">
+            <!-- Featured Bento Card -->
+            <div class="bento-card featured">
+                <div class="bento-icon">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>
+                </div>
+                <div>
+                    <h3>Mobiler Reifenwechsel vor Ort</h3>
+                    <p>Wir rücken direkt zu Ihrem PKW in ganz Stuttgart und Bad Cannstatt aus. Kompletter Räderwechsel inklusive professioneller Prüfung von Luftdruck und Profiltiefe – ohne Wartezeit in der Werkstatt.</p>
+                </div>
+                <a href="tel:+4915151852532" class="btn-primary" style="width: fit-content;">Termin anfragen</a>
+            </div>
+
+            <!-- Spotlight Card 2 -->
+            <div class="bento-card">
+                <div class="bento-icon">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/></svg>
+                </div>
+                <div>
+                    <h3>Auswuchten & Montage</h3>
+                    <p>Präzise Auswuchtung Ihrer Räder für vibrationsfreies Fahren und maximale Laufruhe auf der Straße.</p>
+                </div>
+            </div>
+
+            <!-- Spotlight Card 3 -->
+            <div class="bento-card">
+                <div class="bento-icon">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                </div>
+                <div>
+                    <h3>Reifenservice & Beratung</h3>
+                    <p>Fachmännische Begutachtung Ihrer Reifen und Empfehlungen für den optimalen Reifenwechsel.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Opposite Contrast Section: Editorial Process & FAQ -->
+    <section class="editorial-section" id="ablauf">
+        <div class="editorial-grid">
+            <div class="process-column">
+                <div class="section-header" style="margin-bottom: 2.5rem;">
+                    <span class="section-eyebrow">
+                        <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        Einfacher Ablauf
+                    </span>
+                    <h2 class="section-title" style="color: #F4F2ED;">In 3 Schritten zu Ihren neuen Reifen.</h2>
+                </div>
+                <div class="process-list">
+                    <div class="process-item">
+                        <div class="process-num">01</div>
+                        <div class="process-text">
+                            <h4>Kontakt aufnehmen</h4>
+                            <p>Rufen Sie uns an oder schreiben Sie uns direkt per WhatsApp mit Ihrem Anliegen und Standort in Stuttgart.</p>
+                        </div>
+                    </div>
+                    <div class="process-item">
+                        <div class="process-num">02</div>
+                        <div class="process-text">
+                            <h4>Termin & Standort vereinbaren</h4>
+                            <p>Wir stimmen den passenden Zeitpunkt und Ort ab – ob zu Hause in Bad Cannstatt oder direkt am Arbeitsplatz.</p>
+                        </div>
+                    </div>
+                    <div class="process-item">
+                        <div class="process-num">03</div>
+                        <div class="process-text">
+                            <h4>Vor-Ort Service genießen</h4>
+                            <p>Unser mobiler Reifenservice führt alle Arbeiten professionell vor Ort aus, während Sie sich anderen Dingen widmen.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-column" id="faq">
+                <div class="section-header" style="margin-bottom: 2.5rem;">
+                    <span class="section-eyebrow">
+                        <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3M12 17h.01"/></svg>
+                        Häufige Fragen
+                    </span>
+                    <h2 class="section-title" style="color: #F4F2ED;">Wissenswertes zum mobilen Reifenservice.</h2>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary class="faq-summary">In welchen Stadtteilen von Stuttgart sind Sie im Einsatz?</summary>
+                        <div class="faq-content">
+                            Wir sind primär in Bad Cannstatt sowie im gesamten Stuttgarter Stadtgebiet mobil für Sie unterwegs. Kontaktieren Sie uns einfach zur genauen Standortabstimmung.
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-summary">Welche Dienstleistungen werden direkt vor Ort angeboten?</summary>
+                        <div class="faq-content">
+                            Wir bieten professionellen Reifenwechsel, fachgerechte Montage, Auswuchten sowie die Überprüfung von Reifendruck und Profiltiefe direkt an Ihrem Wunschort an.
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-summary">Wie kann ich einen Termin vereinbaren?</summary>
+                        <div class="faq-content">
+                            Am schnellsten erreichen Sie uns telefonisch unter +49 1515 1852532 oder bequem per WhatsApp für eine schnelle und unkomplizierte Terminabsprache.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours & Directions Card Section (Light Canvas contrast flip) -->
+    <section class="light-canvas" id="anfahrt" style="text-align: center;">
+        <div class="section-header" style="align-items: center; margin-bottom: 2.5rem;">
+            <span class="section-eyebrow">
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Standort & Öffnungszeiten
+            </span>
+            <h2 class="section-title" style="text-align: center;">Besuchen Sie uns auf Google Maps für aktuelle Informationen.</h2>
+            <p style="color: var(--muted-light); max-width: 55ch; margin: 0 auto; font-size: 1.05rem;">
+                Für tagesaktuelle Öffnungszeiten und Routenplanungen zu unserem Standort in Bad Cannstatt, 70372 Stuttgart, nutzen Sie bitte direkt den offiziellen Google Maps Eintrag.
+            </p>
+        </div>
+        <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+            <a href="https://www.google.com/maps/search/?api=1&query=Mobiler%20Reifenservice&query_place_id=ChIJ7-tvHITFmUcR05HcNuR7yDo" target="_blank" rel="noopener noreferrer" class="btn-primary" style="background-color: var(--text-light); color: #FFFFFF;">
+                Aktuelle Öffnungszeiten & Route auf Google Maps
+            </a>
+        </div>
+    </section>
+
+    <!-- High-Contrast Closing Contact Band -->
+    <section class="contact-band">
+        <div class="contact-inner">
+            <h2>Bereit für Ihren Reifenwechsel in Stuttgart?</h2>
+            <p>Rufen Sie uns direkt an oder schreiben Sie uns per WhatsApp. Wir kümmern uns umgehend um Ihr Anliegen.</p>
+            <div class="contact-buttons">
+                <a href="tel:+4915151852532" class="btn-primary">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    +49 1515 1852532 anrufen
+                </a>
+                <a href="https://wa.me/4915151852532" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="border-color: var(--border-dark); color: #F4F2ED;">
+                    Per WhatsApp schreiben
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p><strong>Mobiler Reifenservice</strong> • Bad Cannstatt, 70372 Stuttgart</p>
+            <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-action-bar">
+        <a href="tel:+4915151852532" class="mobile-btn call">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Anrufen
+        </a>
+        <a href="https://wa.me/4915151852532" target="_blank" rel="noopener noreferrer" class="mobile-btn wa">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            WhatsApp
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Mobiler%20Reifenservice&query_place_id=ChIJ7-tvHITFmUcR05HcNuR7yDo" target="_blank" rel="noopener noreferrer" class="mobile-btn map">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Route
+        </a>
+    </div>
+
+    <!-- Toast Notification Element -->
+    <div class="toast" id="toast">Adresse kopiert ✓</div>
+
+    <script>
+        // Reading Progress Bar
+        window.addEventListener('scroll', () => {
+            const winScroll = document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('scroll-progress').style.width = scrolled + '%';
+        });
+
+        // Copy Address Function with Toast
+        function copyAddress() {
+            const addressText = document.getElementById('fullAddress').innerText;
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            });
+        }
+
+        // 3D Tilt Effect on Hero Monolith card for Desktop
+        const heroStage = document.getElementById('heroStage');
+        const monolithCard = document.getElementById('monolithCard');
+
+        if (window.innerWidth > 768) {
+            heroStage.addEventListener('mousemove', (e) => {
+                const rect = heroStage.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                
+                const rotateX = ((y - centerY) / centerY) * -7 + 5;
+                const rotateY = ((x - centerX) / centerX) * 7 - 10;
+
+                monolithCard.style.transform = `rotateY(${rotateY}deg) rotateX(${rotateX}deg)`;
+            });
+
+            heroStage.addEventListener('mouseleave', () => {
+                monolithCard.style.transform = 'rotateY(-10deg) rotateX(5deg)';
+            });
+        }
+
+        // Scroll-linked Kinetic Typography Band (rAF optimized)
+        const kineticTrack = document.getElementById('kineticTrack');
+        let currentTranslate = 0;
+        let lastScrollTop = window.pageYOffset;
+
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.pageYOffset;
+            const delta = scrollTop - lastScrollTop;
+            currentTranslate -= delta * 0.25;
+            lastScrollTop = scrollTop;
+        }, { passive: true });
+
+        function updateKinetic() {
+            // Infinite seamless loop feel via modulo simulation if desired, or smooth offset translation
+            if (kineticTrack) {
+                kineticTrack.style.transform = `translateX(${currentTranslate % 500}px)`;
+            }
+            requestAnimationFrame(updateKinetic);
+        }
+        requestAnimationFrame(updateKinetic);
+    </script>
+</body>
+</html>
