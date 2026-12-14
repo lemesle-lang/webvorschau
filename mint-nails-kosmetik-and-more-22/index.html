@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Mint Nails - Kosmetik and More in Berlin. Bewertet mit 5★ (55 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="Mint Nails - Kosmetik and More — Nail salon in Berlin">
+  <meta property="og:description" content="Mint Nails - Kosmetik and More in Berlin. Bewertet mit 5★ (55 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mint Nails - Kosmetik and More | Berlin</title>
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        /* ==========================================================================
+           0. CSS VARIABLES & RESET
+           ================================================================---------- */
+        :root {
+            --bg-light: #FAF6F2;
+            --surface-light: #F2EAE2;
+            --ink-light: #1F1916;
+            --muted-light: #655953;
+            
+            --bg-dark: #181413;
+            --surface-dark: #231E1C;
+            --ink-dark: #F4F2ED;
+            --muted-dark: #B8B0A6;
+            
+            --accent: #B35C48;
+            --accent-hover: #9E4E3D;
+            --specular: rgba(179, 92, 72, 0.22);
+            --hairline-light: rgba(31, 25, 22, 0.10);
+            --hairline-dark: rgba(244, 242, 237, 0.12);
+            
+            --font-serif: "Cormorant Garamond", Georgia, serif;
+            --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+            
+            --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-light);
+            color: var(--ink-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--font-serif);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+            border: none;
+            background: none;
+        }
+
+        /* ==========================================================================
+           1. FIXED READING PROGRESS & NAVBAR
+           ================================================================---------- */
+        .progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 2px;
+            background-color: var(--accent);
+            width: 0%;
+            z-index: 1000;
+            transition: width 0.1s linear;
+        }
+
+        .site-header {
+            position: fixed;
+            top: 2px;
+            left: 0;
+            width: 100%;
+            z-index: 999;
+            background: rgba(250, 246, 242, 0.85);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--hairline-light);
+            transition: background 0.3s ease, border-color 0.3s ease;
+        }
+
+        .nav-container {
+            max-width: 1320px;
+            margin: 0 auto;
+            padding: 0.9rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-family: var(--font-serif);
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--ink-light);
+        }
+
+        .brand-monogram {
+            width: 36px;
+            height: 36px;
+            background: var(--accent);
+            color: #fff;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            font-family: var(--font-serif);
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .nav-links {
+            display: none;
+            gap: 2rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--muted-light);
+        }
+
+        @media (min-width: 900px) {
+            .nav-links {
+                display: flex;
+            }
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            background-color: var(--accent);
+            color: #fff;
+            padding: 0.7rem 1.4rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: transform 0.2s var(--transition-smooth), background-color 0.2s ease;
+            box-shadow: 0 4px 14px rgba(179, 92, 72, 0.3);
+            width: fit-content;
+            max-width: 100%;
+        }
+
+        .btn-primary:active {
+            transform: scale(0.98);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            background-color: transparent;
+            color: var(--ink-light);
+            border: 1px solid var(--hairline-light);
+            padding: 0.7rem 1.4rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: all 0.2s var(--transition-smooth);
+            width: fit-content;
+            max-width: 100%;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        /* ==========================================================================
+           2. HERO SECTION & 3D MONOLITH
+           ================================================================---------- */
+        .hero-section {
+            padding: 8rem 2rem 5rem 2rem;
+            max-width: 1320px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3.5rem;
+            align-items: center;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-grid {
+                grid-template-columns: 1.1fr 0.9fr;
+                gap: 4rem;
+            }
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .pill-badge {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--surface-light);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--muted-light);
+            border: 1px solid var(--hairline-light);
+        }
+
+        .pill-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #22c55e;
+            border-radius: 50%;
+            box-shadow: 0 0 8px rgba(34, 197, 94, 0.4);
+        }
+
+        .hero-title {
+            font-size: clamp(2.8rem, 5.5vw, 4.2rem);
+            line-height: 1.05;
+            color: var(--ink-light);
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 1.5vw, 1.15rem);
+            color: var(--muted-light);
+            max-width: 58ch;
+            line-height: 1.6;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+
+        /* 3D MONOLITH CARD */
+        .hero-3d-wrapper {
+            perspective: 1200px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            padding: 2rem 0;
+        }
+
+        .monolith-card {
+            position: relative;
+            width: 100%;
+            max-width: 440px;
+            background: var(--surface-light);
+            border-radius: 24px;
+            padding: 2.5rem 2rem;
+            border: 1px solid var(--hairline-light);
+            transform-style: preserve-3d;
+            transform: rotateY(-10deg) rotateX(5deg);
+            transition: transform 0.4s var(--transition-smooth), box-shadow 0.4s ease;
+            box-shadow: 
+                -20px 20px 40px rgba(31, 25, 22, 0.08),
+                0 0 0 1px rgba(31, 25, 22, 0.04);
+            overflow: visible;
+        }
+
+        .monolith-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 24px;
+            background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), var(--specular), transparent 70%);
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .monolith-card:hover::before {
+            opacity: 1;
+        }
+
+        .floating-badge {
+            position: absolute;
+            top: -20px;
+            right: 24px;
+            background: var(--accent);
+            color: #fff;
+            padding: 0.6rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            transform: translateZ(48px);
+            box-shadow: 0 10px 25px rgba(179, 92, 72, 0.4);
+            display: inline-flex;
+            width: fit-content;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .monolith-inner {
+            transform: translateZ(0);
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        .card-block {
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--hairline-light);
+        }
+
+        .card-block:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .card-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--muted-light);
+            font-weight: 600;
+        }
+
+        .rating-row {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .stars {
+            color: #f59e0b;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+        }
+
+        .rating-score {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--ink-light);
+        }
+
+        .review-count {
+            font-size: 0.9rem;
+            color: var(--muted-light);
+        }
+
+        .address-box {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .address-text {
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--ink-light);
+            line-height: 1.4;
+        }
+
+        .copy-btn {
+            background: var(--bg-light);
+            border: 1px solid var(--hairline-light);
+            padding: 0.4rem 0.8rem;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--ink-light);
+            transition: all 0.2s ease;
+            position: relative;
+            display: inline-flex;
+            width: fit-content;
+            white-space: nowrap;
+        }
+
+        .copy-btn:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        /* Toast notification */
+        .copy-toast {
+            position: absolute;
+            top: -35px;
+            right: 0;
+            background: var(--ink-light);
+            color: var(--bg-light);
+            padding: 0.3rem 0.6rem;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.2s ease, transform 0.2s ease;
+            transform: translateY(4px);
+        }
+
+        .copy-toast.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ==========================================================================
+           3. KINETIC TYPOGRAPHY BAND
+           ================================================================---------- */
+        .kinetic-band {
+            background: var(--bg-dark);
+            color: var(--ink-dark);
+            padding: 2.5rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            border-top: 1px solid var(--hairline-dark);
+            border-bottom: 1px solid var(--hairline-dark);
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            font-family: var(--font-serif);
+            font-size: clamp(2.2rem, 4.8vw, 4rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            will-change: transform;
+        }
+
+        .kinetic-word {
+            display: inline-block;
+            margin-right: 1.5rem;
+        }
+
+        .kinetic-word.outline {
+            color: transparent;
+            -webkit-text-stroke: 1px rgba(244, 242, 237, 0.4);
+        }
+
+        /* ==========================================================================
+           4. DARK ARCHITECTURAL SERVICES BAND (CONTRAST FLIP)
+           ================================================================---------- */
+        .services-section {
+            background-color: var(--bg-dark);
+            color: var(--ink-dark);
+            padding: 7rem 2rem;
+            position: relative;
+        }
+
+        .section-container {
+            max-width: 1320px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            margin-bottom: 4rem;
+            max-width: 700px;
+        }
+
+        /* CONTRAST LOCK ENFORCEMENT */
+        .services-section h1,
+        .services-section h2,
+        .services-section h3 {
+            color: var(--ink-dark) !important;
+        }
+
+        .services-section .section-eyebrow {
+            color: var(--muted-dark) !important;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            display: inline-flex;
+            width: fit-content;
+        }
+
+        .services-section h2 {
+            font-size: clamp(2.2rem, 4vw, 3.2rem);
+            line-height: 1.1;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 900px) {
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .service-card {
+            background: var(--surface-dark);
+            border: 1px solid var(--hairline-dark);
+            border-radius: 20px;
+            padding: 2.5rem 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            transition: transform 0.3s var(--transition-smooth), border-color 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--accent);
+        }
+
+        .service-number {
+            font-family: var(--font-serif);
+            font-size: 1.1rem;
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .service-title {
+            font-size: 1.5rem;
+            color: var(--ink-dark);
+        }
+
+        .service-desc {
+            font-size: 0.95rem;
+            color: var(--muted-dark);
+            line-height: 1.6;
+        }
+
+        /* ==========================================================================
+           5. LIGHT ARCHITECTURAL HOURS & INFO BAND
+           ================================================================---------- */
+        .info-section {
+            background-color: var(--bg-light);
+            color: var(--ink-light);
+            padding: 7rem 2rem;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        @media (min-width: 900px) {
+            .info-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 5rem;
+            }
+        }
+
+        .info-card {
+            background: var(--surface-light);
+            border: 1px solid var(--hairline-light);
+            border-radius: 24px;
+            padding: 3rem 2.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .info-card h3 {
+            font-size: 2rem;
+            color: var(--ink-light);
+        }
+
+        .info-text {
+            font-size: 1.05rem;
+            color: var(--muted-light);
+            line-height: 1.7;
+        }
+
+        .features-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-weight: 500;
+            font-size: 1rem;
+        }
+
+        .feature-icon {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: rgba(179, 92, 72, 0.15);
+            color: var(--accent);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: 700;
+        }
+
+        /* ==========================================================================
+           6. DARK FOOTER & CONTACT BAND
+           ================================================================---------- */
+        .footer-section {
+            background-color: var(--bg-dark);
+            color: var(--ink-dark);
+            padding: 6rem 2rem 4rem 2rem;
+            border-top: 1px solid var(--hairline-dark);
+            position: relative;
+        }
+
+        .footer-section h1,
+        .footer-section h2,
+        .footer-section h3 {
+            color: var(--ink-dark) !important;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+            margin-bottom: 4rem;
+        }
+
+        @media (min-width: 900px) {
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .footer-cta-box {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .footer-title {
+            font-size: clamp(2.5rem, 4vw, 3.5rem);
+            line-height: 1.1;
+        }
+
+        .footer-subtitle {
+            font-size: 1.05rem;
+            color: var(--muted-dark);
+            max-width: 50ch;
+        }
+
+        .contact-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .footer-meta {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            justify-content: center;
+            padding: 2.5rem;
+            background: var(--surface-dark);
+            border-radius: 20px;
+            border: 1px solid var(--hairline-dark);
+        }
+
+        .meta-row {
+            display: flex;
+            flex-direction: column;
+            gap: 0.3rem;
+        }
+
+        .meta-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--muted-dark);
+            font-weight: 600;
+        }
+
+        .meta-value {
+            font-size: 1.15rem;
+            font-weight: 500;
+            color: var(--ink-dark);
+        }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid var(--hairline-dark);
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            align-items: center;
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--muted-dark);
+        }
+
+        @media (min-width: 768px) {
+            .footer-bottom {
+                flex-direction: row;
+                justify-content: space-between;
+                text-align: left;
+            }
+        }
+
+        /* ==========================================================================
+           7. MOBILE BOTTOM ACTION BAR
+           ================================================================---------- */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(24, 20, 19, 0.92);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--hairline-dark);
+            padding: 0.75rem 1rem;
+            z-index: 998;
+            box-shadow: 0 -10px 30px rgba(0,0,0,0.3);
+        }
+
+        @media (max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+                gap: 0.75rem;
+            }
+            body {
+                padding-bottom: 74px;
+            }
+        }
+
+        .mobile-action-btn {
+            flex: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            padding: 0.75rem 0.5rem;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            min-height: 44px;
+            text-align: center;
+        }
+
+        .mobile-action-btn.call {
+            background-color: var(--accent);
+            color: #fff;
+        }
+
+        .mobile-action-btn.wa {
+            background-color: #25d366;
+            color: #fff;
+        }
+
+        .mobile-action-btn.map {
+            background-color: var(--surface-dark);
+            color: var(--ink-dark);
+            border: 1px solid var(--hairline-dark);
+        }
+
+        /* Architectural line art background decoration */
+        .arch-grid {
+            position: absolute;
+            inset: 0;
+            background-image: 
+                linear-gradient(to right, var(--hairline-light) 1px, transparent 1px),
+                linear-gradient(to bottom, var(--hairline-light) 1px, transparent 1px);
+            background-size: 60px 60px;
+            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .arch-grid-dark {
+            position: absolute;
+            inset: 0;
+            background-image: 
+                linear-gradient(to right, var(--hairline-dark) 1px, transparent 1px),
+                linear-gradient(to bottom, var(--hairline-dark) 1px, transparent 1px);
+            background-size: 60px 60px;
+            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .hero-section > *, .services-section > *, .info-section > *, .footer-section > * {
+            position: relative;
+            z-index: 1;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+            .monolith-card {
+                transform: none !important;
+            }
+            .kinetic-track {
+                transform: none !important;
+            }
+        }
+    </style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #B35C48; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
+</head>
+<body>
+
+    <!-- Fixed Reading Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Sticky Header -->
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="#" class="brand-logo">
+                <span class="brand-monogram">M</span>
+                Mint Nails - Kosmetik and More
+            </a>
+            <nav class="nav-links">
+                <a href="#leistungen">Leistungen</a>
+                <a href="#studio">Studio & Berlin</a>
+                <a href="#kontakt">Kontakt & Anfahrt</a>
+            </nav>
+            <a href="tel:+4917655415974" class="btn-primary">Jetzt anrufen</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="arch-grid"></div>
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="pill-badge">
+                    <span class="pill-dot"></span>
+                    Exzellenz in Berlin-Blankenfelde
+                </div>
+                <h1 class="hero-title">Ästhetik & Präzision für Ihre Hände.</h1>
+                <p class="hero-subtitle">Erleben Sie erstklassige Nagelpflege und professionelle Kosmetikbehandlungen in ruhiger, anspruchsvoller Atmosphäre. Höchste Handwerkskunst im Herzen von Berlin.</p>
+                <div class="hero-actions">
+                    <a href="tel:+4917655415974" class="btn-primary">Direkt anrufen</a>
+                    <a href="https://wa.me/4917655415974" target="_blank" rel="noopener noreferrer" class="btn-secondary">Per WhatsApp schreiben</a>
+                </div>
+            </div>
+
+            <!-- 3D Monolith Centerpiece -->
+            <div class="hero-3d-wrapper">
+                <div class="monolith-card" id="monolithCard">
+                    <div class="floating-badge">
+                        ★ 5.0 Google Bewertung
+                    </div>
+                    <div class="monolith-inner">
+                        <div class="card-block">
+                            <span class="card-label">Kundenvertrauen</span>
+                            <div class="rating-row">
+                                <span class="rating-score">5.0</span>
+                                <div>
+                                    <div class="stars">★★★★★</div>
+                                    <span class="review-count">Aus 55 verifizierten Bewertungen</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card-block">
+                            <span class="card-label">Standort Berlin</span>
+                            <div class="address-box">
+                                <span class="address-text">Hermann-Hesse-Straße 11<br>13156 Berlin</span>
+                                <button class="copy-btn" id="copyAddressBtn" onclick="copyAddress()">
+                                    Adresse kopieren
+                                    <span class="copy-toast" id="copyToast">Kopiert ✓</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="card-block">
+                            <span class="card-label">Navigation</span>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Mint%20Nails%20-%20Kosmetik%20and%20More&query_place_id=ChIJv9OhJOtTqEcRgwMDzXmnc6g" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="width: 100%; justify-content: center;">
+                                Route auf Google Maps öffnen →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Typography Band -->
+    <div class="kinetic-band" id="kineticBand">
+        <div class="kinetic-track" id="kineticTrack">
+            <span class="kinetic-word">Mint Nails</span>
+            <span class="kinetic-word outline">Kosmetik</span>
+            <span class="kinetic-word">Berlin</span>
+            <span class="kinetic-word outline">Präzision</span>
+            <span class="kinetic-word">Wellness</span>
+            <span class="kinetic-word outline">Nageldesign</span>
+            <span class="kinetic-word">Mint Nails</span>
+            <span class="kinetic-word outline">Kosmetik</span>
+            <span class="kinetic-word">Berlin</span>
+            <span class="kinetic-word outline">Präzision</span>
+        </div>
+    </div>
+
+    <!-- Services Band (Dark Architectural Contrast Flip) -->
+    <section class="services-section" id="leistungen">
+        <div class="arch-grid-dark"></div>
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-eyebrow">Unser Portfolio</span>
+                <h2>Ausgewählte Leistungen für höchste Ansprüche</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-number">01</span>
+                    <h3 class="service-title">Professionelles Nageldesign</h3>
+                    <p class="service-desc">Maßgeschneiderte Nagelmodellage, langanhaltende Lackierungen und filigrane Verzierungen, präzise ausgeführt für einen makellosen Auftritt im Alltag und zu besonderen Anlässen.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-number">02</span>
+                    <h3 class="service-title">Ästhetische Kosmetik</h3>
+                    <p class="service-desc">Wohltuende Gesichts- und Körperbehandlungen, abgestimmt auf die individuellen Bedürfnisse Ihrer Haut. Für ein erfrischtes, natürliches und strahlendes Hautbild.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-number">03</span>
+                    <h3 class="service-title">Maniküre & Pediküre</h3>
+                    <p class="service-desc">Umfassende Pflege für Hände und Füße. Von fachgerechter Nagelpflege bis hin zu entspannenden Pflegeritualen für ein rundum gepflegtes Wohlbefinden.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours & Location Info Band (Light Architectural Contrast Flip) -->
+    <section class="info-section" id="studio">
+        <div class="section-container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Besuchen Sie uns in Berlin</h3>
+                    <p class="info-text">Unser Studio in der Hermann-Hesse-Straße empfängt Sie in einer ruhigen, entspannten Umgebung. Wir legen großen Wert auf höchste Hygiene, persönliche Beratung und erstklassige Materialien.</p>
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span> Zentrale Erreichbarkeit in 13156 Berlin
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span> Erstklassige Produktqualität & Sauberkeit
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span> Persönliche & individuelle Betreuung
+                        </div>
+                    </div>
+                </div>
+                <div class="info-card" style="background: var(--bg-light); border-style: dashed;">
+                    <h3>Öffnungszeiten & Anfahrt</h3>
+                    <p class="info-text">Um Ihnen stets die aktuellsten Informationen zu unseren flexiblen Öffnungszeiten bereitzustellen und Wartezeiten zu vermeiden, richten Sie sich bitte nach unserem Google Maps Profil.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Mint%20Nails%20-%20Kosmetik%20and%20More&query_place_id=ChIJv9OhJOtTqEcRgwMDzXmnc6g" target="_blank" rel="noopener noreferrer" class="btn-primary" style="margin-top: 1rem;">
+                        Aktuelle Öffnungszeiten & Route auf Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contact Band (Dark Architectural Contrast Flip) -->
+    <footer class="footer-section" id="kontakt">
+        <div class="arch-grid-dark"></div>
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-cta-box">
+                    <span class="section-eyebrow" style="color: var(--muted-dark);">Kontaktieren Sie uns</span>
+                    <h2 class="footer-title">Bereit für makellose Schönheit?</h2>
+                    <p class="footer-subtitle">Vereinbaren Sie Ihren persönlichen Termin telefonisch oder ganz bequem per WhatsApp. Wir freuen uns auf Ihren Besuch bei Mint Nails in Berlin.</p>
+                    <div class="contact-actions">
+                        <a href="tel:+4917655415974" class="btn-primary">Jetzt anrufen</a>
+                        <a href="https://wa.me/4917655415974" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="color: var(--ink-dark); border-color: var(--hairline-dark);">WhatsApp senden</a>
+                    </div>
+                </div>
+
+                <div class="footer-meta">
+                    <div class="meta-row">
+                        <span class="meta-label">Unternehmen</span>
+                        <span class="meta-value">Mint Nails - Kosmetik and More</span>
+                    </div>
+                    <div class="meta-row">
+                        <span class="meta-label">Standort</span>
+                        <span class="meta-value">Hermann-Hesse-Straße 11, 13156 Berlin</span>
+                    </div>
+                    <div class="meta-row">
+                        <span class="meta-label">Telefon & WhatsApp</span>
+                        <span class="meta-value">+49 176 55415974</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>© Mint Nails - Kosmetik and More, Berlin. Alle Rechte vorbehalten.</div>
+                <div>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+4917655415974" class="mobile-action-btn call">Anrufen</a>
+        <a href="https://wa.me/4917655415974" target="_blank" rel="noopener noreferrer" class="mobile-action-btn wa">WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Mint%20Nails%20-%20Kosmetik%20and%20More&query_place_id=ChIJv9OhJOtTqEcRgwMDzXmnc6g" target="_blank" rel="noopener noreferrer" class="mobile-action-btn map">Route</a>
+    </div>
+
+    <!-- JavaScript Micro-Interactions -->
+    <script>
+        // Reading Progress Bar
+        window.addEventListener('scroll', () => {
+            const winScroll = document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('progressBar').style.width = scrolled + '%';
+        });
+
+        // 3D Monolith Specular & Tilt Effect
+        const card = document.getElementById('monolithCard');
+        const isMobile = window.matchMedia('(max-width: 900px)').matches;
+
+        if (!isMobile) {
+            document.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                if (x >= -100 && x <= rect.width + 100 && y >= -100 && y <= rect.height + 100) {
+                    const xc = rect.width / 2;
+                    const yc = rect.height / 2;
+                    const dx = (x - xc) / xc;
+                    const dy = (y - yc) / yc;
+
+                    card.style.transform = `rotateY(${-10 + dx * 7}deg) rotateX(${5 - dy * 7}deg)`;
+                    card.style.setProperty('--mx', `${(x / rect.width) * 100}%`);
+                    card.style.setProperty('--my', `${(y / rect.height) * 100}%`);
+                }
+            });
+
+            document.addEventListener('mouseleave', () => {
+                card.style.transform = 'rotateY(-10deg) rotateX(5deg)';
+            });
+        }
+
+        // Copy Address Micro-Interaction
+        function copyAddress() {
+            const addressText = "Hermann-Hesse-Straße 11, 13156 Berlin";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('copyToast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2000);
+            });
+        }
+
+        // Kinetic Typography Scroll Sync (Optimized with rAF)
+        let lastScrollY = window.scrollY;
+        let ticking = false;
+        const kineticTrack = document.getElementById('kineticTrack');
+
+        window.addEventListener('scroll', () => {
+            lastScrollY = window.scrollY;
+            if (!ticking) {
+                window.requestAnimationFrame(() => {
+                    const offset = lastScrollY * 0.15;
+                    kineticTrack.style.transform = `translateX(${-offset % 500}px)`;
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        });
+    </script>
+</body>
+</html>

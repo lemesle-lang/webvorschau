@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="de" class="no-js">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Baracut Barbershop — Hairdresser in Berlin">
+  <meta property="og:description" content="Baracut Barbershop in Berlin. Bewertet mit 5★ (43 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baracut Barbershop — Präzises Handwerk in Berlin</title>
+    <meta name="description" content="Baracut Barbershop in der Transvaalstraße 1, 13351 Berlin. Meisterhafte Haarschnitte, traditionelle Bartpflege und individuelle Typberatung in entspannter Atmosphäre.">
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        /* Fallback system fonts if local font file is missing */
+        
+
+        :root {
+            --bg-dark: #100F0E;
+            --surface-dark: #191715;
+            --surface-dark-elevated: #221F1C;
+            --bg-light: #F5F0E8;
+            --surface-light: #EFE9DF;
+            --ink-dark: #141210;
+            --ink-light: #F5F0E8;
+            --muted-dark: #A9A094;
+            --muted-light: #6E685F;
+            --accent: #D4A459;
+            --accent-hover: #E0B46B;
+            --hairline-dark: rgba(245, 240, 232, 0.12);
+            --hairline-light: rgba(20, 18, 16, 0.12);
+            --specular: rgba(212, 164, 89, 0.24);
+            --font-serif: "Cormorant Garamond", Georgia, serif;
+            --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+            --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-dark);
+            color: var(--ink-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+
+        /* Reading Progress Bar */
+        .progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 2px;
+            background-color: var(--accent);
+            width: 0%;
+            z-index: 1000;
+            transition: width 0.1s linear;
+        }
+
+        /* Sticky Navigation */
+        .navbar {
+            position: fixed;
+            top: 2px;
+            left: 0;
+            right: 0;
+            height: 72px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 max(2rem, 5vw);
+            background: rgba(16, 15, 14, 0.85);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--hairline-dark);
+            z-index: 900;
+        }
+
+        .nav-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.875rem;
+            text-decoration: none;
+            color: var(--ink-light);
+        }
+
+        .nav-monogram {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: var(--surface-dark-elevated);
+            border: 1px solid var(--hairline-dark);
+            display: grid;
+            place-items: center;
+            font-family: var(--font-serif);
+            font-weight: 700;
+            font-size: 1.125rem;
+            color: var(--accent);
+        }
+
+        .nav-title {
+            font-family: var(--font-serif);
+            font-size: 1.25rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: transform 0.2s var(--transition-smooth), background-color 0.2s var(--transition-smooth), border-color 0.2s var(--transition-smooth);
+            border: 1px solid transparent;
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+            min-height: 44px;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: var(--bg-dark);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            border-color: var(--hairline-dark);
+            color: var(--ink-light);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .btn-light {
+            background-color: var(--ink-dark);
+            color: var(--bg-light);
+        }
+
+        .btn-light:hover {
+            background-color: #2b2724;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            padding: calc(72px + 3rem) max(2rem, 5vw) 4rem;
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: radial-gradient(ellipse at center, rgba(25,23,21,0.6) 0%, rgba(16,15,14,1) 80%);
+            border-bottom: 1px solid var(--hairline-dark);
+            overflow: visible;
+        }
+
+        .badge-pill {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            background: var(--surface-dark-elevated);
+            border: 1px solid var(--hairline-dark);
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 {
+            font-family: var(--font-serif);
+            font-size: clamp(2.75rem, 6vw, 5.5rem);
+            font-weight: 700;
+            line-height: 1.05;
+            letter-spacing: -0.03em;
+            text-align: center;
+            color: var(--ink-light);
+            max-width: 14ch;
+            margin-bottom: 1.25rem;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 1.5vw, 1.125rem);
+            color: var(--muted-dark);
+            text-align: center;
+            max-width: 62ch;
+            margin-bottom: 2.5rem;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 4rem;
+        }
+
+        /* 3D Monolith Dock */
+        .monolith-dock {
+            width: 100%;
+            max-width: 900px;
+            perspective: 1400px;
+            margin: 0 auto;
+            overflow: visible;
+        }
+
+        .monolith-card {
+            position: relative;
+            background: var(--surface-dark-elevated);
+            border: 1px solid var(--hairline-dark);
+            border-radius: 24px;
+            padding: 2.5rem;
+            transform-style: preserve-3d;
+            transform: rotateY(-10deg) rotateX(7deg);
+            transition: transform 0.6s var(--transition-smooth), border-color 0.3s ease;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.02) inset;
+            overflow: visible;
+        }
+
+        .monolith-card:hover {
+            border-color: rgba(212, 164, 89, 0.4);
+        }
+
+        .floating-badge {
+            position: absolute;
+            top: -18px;
+            right: 28px;
+            background: var(--accent);
+            color: var(--bg-dark);
+            font-weight: 700;
+            font-size: 0.75rem;
+            padding: 0.4rem 1rem;
+            border-radius: 9999px;
+            transform: translateZ(48px);
+            box-shadow: 0 10px 25px rgba(212, 164, 89, 0.3);
+            white-space: nowrap;
+            letter-spacing: 0.03em;
+            z-index: 10;
+        }
+
+        .monolith-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 2rem;
+            align-items: center;
+            transform: translateZ(0);
+        }
+
+        .monolith-col {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .monolith-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--muted-dark);
+            font-weight: 600;
+        }
+
+        .monolith-value {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--ink-light);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .stars {
+            color: var(--accent);
+            letter-spacing: -2px;
+        }
+
+        .address-box {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .address-text {
+            font-size: 0.95rem;
+            color: var(--ink-light);
+            line-height: 1.4;
+        }
+
+        .address-actions {
+            display: flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+
+        /* Toast notification */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+            transition: transform 0.3s var(--transition-smooth);
+            z-index: 2000;
+            pointer-events: none;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Kinetic Typography Scroll Band */
+        .kinetic-band {
+            background: var(--surface-dark);
+            border-top: 1px solid var(--hairline-dark);
+            border-bottom: 1px solid var(--hairline-dark);
+            padding: 2.5rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+        }
+
+        .kinetic-track {
+            display: inline-flex;
+            gap: 3rem;
+            will-change: transform;
+        }
+
+        .kinetic-item {
+            font-family: var(--font-serif);
+            font-size: clamp(2.2rem, 4.8vw, 4rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+            color: var(--ink-light);
+        }
+
+        .kinetic-item.outline {
+            color: transparent;
+            -webkit-text-stroke: 1px var(--muted-dark);
+        }
+
+        /* Services & Contrast Section (Daylight Chapter) */
+        .chapter-light {
+            background-color: var(--bg-light);
+            color: var(--ink-dark);
+            padding: 7rem max(2rem, 5vw);
+            position: relative;
+            background-image: radial-gradient(ellipse at center, rgba(245,240,232,1) 35%, rgba(225,218,206,1) 80%);
+        }
+
+        .chapter-header {
+            max-width: 700px;
+            margin-bottom: 4rem;
+        }
+
+        .chapter-eyebrow {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--muted-light);
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .chapter-title {
+            font-family: var(--font-serif);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            line-height: 1.05;
+            color: var(--ink-dark);
+        }
+
+        .services-layout {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        @media (max-width: 968px) {
+            .services-layout {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+        }
+
+        .service-tabs {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .service-tab {
+            background: var(--surface-light);
+            border: 1px solid var(--hairline-light);
+            padding: 1.5rem 2rem;
+            border-radius: 16px;
+            cursor: pointer;
+            text-align: left;
+            transition: all 0.3s var(--transition-smooth);
+            width: 100%;
+        }
+
+        .service-tab.active, .service-tab:hover {
+            background: var(--ink-dark);
+            color: var(--bg-light);
+            border-color: var(--ink-dark);
+            transform: translateX(8px);
+        }
+
+        .service-tab-title {
+            font-family: var(--font-serif);
+            font-size: 1.35rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .service-tab-desc {
+            font-size: 0.875rem;
+            opacity: 0.75;
+        }
+
+        .service-detail-panel {
+            background: var(--surface-light);
+            border: 1px solid var(--hairline-light);
+            border-radius: 24px;
+            padding: 3rem;
+            position: relative;
+            min-height: 360px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.04);
+        }
+
+        .service-detail-category {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--muted-light);
+        }
+
+        .service-detail-heading {
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--ink-dark);
+            margin: 1rem 0;
+            line-height: 1.15;
+        }
+
+        .service-detail-text {
+            font-size: 1rem;
+            color: var(--muted-light);
+            line-height: 1.6;
+        }
+
+        .service-highlight-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--accent);
+            color: var(--bg-dark);
+            font-weight: 700;
+            font-size: 0.75rem;
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            width: fit-content;
+            margin-top: 2rem;
+        }
+
+        /* Practical Info Chapter (Dark Chapter) */
+        .chapter-dark {
+            background-color: var(--bg-dark);
+            color: var(--ink-light);
+            padding: 7rem max(2rem, 5vw);
+            position: relative;
+            border-top: 1px solid var(--hairline-dark);
+            border-bottom: 1px solid var(--hairline-dark);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 4rem;
+        }
+
+        .info-card {
+            background: var(--surface-dark-elevated);
+            border: 1px solid var(--hairline-dark);
+            border-radius: 20px;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .info-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.75rem;
+            font-weight: 600;
+            color: var(--ink-light);
+            margin-bottom: 0.75rem;
+        }
+
+        .info-card p {
+            font-size: 0.95rem;
+            color: var(--muted-dark);
+            line-height: 1.6;
+        }
+
+        /* Contact & Footer Band (Light Chapter) */
+        .footer-band {
+            background-color: var(--bg-light);
+            color: var(--ink-dark);
+            padding: 6rem max(2rem, 5vw) 4rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 700px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .footer-title {
+            font-family: var(--font-serif);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            color: var(--ink-dark);
+            line-height: 1.1;
+        }
+
+        .footer-subtitle {
+            font-size: 1.125rem;
+            color: var(--muted-light);
+            max-width: 50ch;
+        }
+
+        .footer-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        .footer-disclaimer {
+            font-size: 0.75rem;
+            color: var(--muted-light);
+            margin-top: 4rem;
+            max-width: 60ch;
+            border-top: 1px solid var(--hairline-light);
+            padding-top: 2rem;
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(16, 15, 14, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--hairline-dark);
+            padding: 0.75rem 1rem;
+            z-index: 950;
+            gap: 0.75rem;
+            justify-content: space-around;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 80px;
+            }
+            .monolith-card {
+                transform: none !important;
+            }
+        }
+
+        .mobile-bar-btn {
+            flex: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem;
+            padding: 0.6rem 0.5rem;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-decoration: none;
+            min-height: 44px;
+            text-align: center;
+            border: 1px solid var(--hairline-dark);
+            background: var(--surface-dark-elevated);
+            color: var(--ink-light);
+        }
+
+        .mobile-bar-btn.primary {
+            background: var(--accent);
+            color: var(--bg-dark);
+            border-color: var(--accent);
+        }
+
+        /* Utilities */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+    </style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #D4A459; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
+</head>
+<body>
+
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Sticky Navigation -->
+    <header class="navbar">
+        <a href="#" class="nav-brand">
+            <div class="nav-monogram">B</div>
+            <span class="nav-title">Baracut Barbershop</span>
+        </a>
+        <div class="nav-actions">
+            <a href="tel:+491774662334" class="btn btn-primary">Jetzt anrufen</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="badge-pill">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            Transvaalstraße 1, 13351 Berlin
+        </div>
+
+        <h1>Präzises Handwerk in Berlin.</h1>
+        <p class="hero-subtitle">Erleben Sie traditionelle Bartpflege, meisterhafte Haarschnitte und kompromisslose Detailgenauigkeit im Herzen von Berlin.</p>
+
+        <div class="hero-cta-group">
+            <a href="tel:+491774662334" class="btn btn-primary">Telefonisch anfragen</a>
+            <a href="https://wa.me/491774662334" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">WhatsApp schreiben</a>
+        </div>
+
+        <!-- 3D Monolith Dock -->
+        <div class="monolith-dock" id="monolithDock">
+            <div class="monolith-card" id="monolithCard">
+                <div class="floating-badge">Verified Expert</div>
+                <div class="monolith-grid">
+                    <div class="monolith-col">
+                        <span class="monolith-label">Google Bewertung</span>
+                        <div class="monolith-value">
+                            <span class="stars">★★★★★</span> 5.0
+                        </div>
+                        <span style="font-size:0.8rem; color: var(--muted-dark);">43 verifizierte Bewertungen</span>
+                    </div>
+                    <div class="monolith-col">
+                        <span class="monolith-label">Standort Berlin</span>
+                        <div class="address-box">
+                            <span class="address-text" id="addressText">Transvaalstraße 1<br>13351 Berlin</span>
+                            <div class="address-actions">
+                                <button type="button" class="btn btn-secondary" style="padding: 0.4rem 0.8rem; font-size: 0.75rem;" onclick="copyAddress()">Adresse kopieren</button>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Baracut%20Barbershop&query_place_id=ChIJN_XoO6ZTqEcRwFtEzCtClQ0" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 0.4rem 0.8rem; font-size: 0.75rem;">Route öffnen</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Typography Scroll Band -->
+    <div class="kinetic-band">
+        <div class="kinetic-track" id="kineticTrack">
+            <span class="kinetic-item">Meisterhafter Haarschnitt</span>
+            <span class="kinetic-item outline">Präzise Bartpflege</span>
+            <span class="kinetic-item">Tradition & Moderne</span>
+            <span class="kinetic-item outline">Berlin Transvaalstraße</span>
+            <span class="kinetic-item">Meisterhafter Haarschnitt</span>
+            <span class="kinetic-item outline">Präzise Bartpflege</span>
+        </div>
+    </div>
+
+    <!-- Services Section (Daylight Chapter) -->
+    <section class="chapter-light">
+        <div class="chapter-header">
+            <span class="chapter-eyebrow">Dienstleistungen</span>
+            <h2 class="chapter-title">Spezialisiert auf Perfektion.</h2>
+        </div>
+
+        <div class="services-layout">
+            <div class="service-tabs" role="tablist">
+                <button type="button" class="service-tab active" role="tab" aria-selected="true" onclick="switchService(0)">
+                    <div class="service-tab-title">Klassischer Haarschnitt</div>
+                    <div class="service-tab-desc">Präzise Schnitte, maßgeschneidert auf Ihre Kopfform.</div>
+                </button>
+                <button type="button" class="service-tab" role="tab" aria-selected="false" onclick="switchService(1)">
+                    <div class="service-tab-title">Traditionelle Bartpflege</div>
+                    <div class="service-tab-desc">Konturen, Heißkompressen und makellose Rasur.</div>
+                </button>
+                <button type="button" class="service-tab" role="tab" aria-selected="false" onclick="switchService(2)">
+                    <div class="service-tab-title">Kombination & Styling</div>
+                    <div class="service-tab-desc">Das volle Pflegeprogramm für Haar und Bart.</div>
+                </button>
+            </div>
+
+            <div class="service-detail-panel" id="servicePanel">
+                <div>
+                    <span class="service-detail-category" id="panelCategory">Kategorie 01</span>
+                    <h3 class="service-detail-heading" id="panelHeading">Klassischer Haarschnitt</h3>
+                    <p class="service-detail-text" id="panelText">Jeder Haarschnitt beginnt mit einer individuellen Beratung. Wir analysieren Ihre Haarstruktur und Ihren persönlichen Stil, um ein Ergebnis zu erzielen, das im Alltag überzeugt und exakt sitzt.</p>
+                </div>
+                <div class="service-highlight-badge" id="panelBadge">
+                    Individuelle Typberatung inklusive
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Practical Info & FAQ Section (Dark Chapter) -->
+    <section class="chapter-dark">
+        <div class="chapter-header">
+            <span class="chapter-eyebrow" style="color: var(--accent);">Orientierung</span>
+            <h2 class="chapter-title" style="color: var(--ink-light);">Informationen & Anfahrt</h2>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <div>
+                    <h3>Öffnungszeiten</h3>
+                    <p>Besuchen Sie uns direkt vor Ort in der Transvaalstraße in Berlin. Um Wartezeiten zu vermeiden und Ihnen unsere ungeteilte Aufmerksamkeit zu widmen, empfehlen wir einen kurzen telefonischen oder digitalen Kontakt vorab.</p>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Baracut%20Barbershop&query_place_id=ChIJN_XoO6ZTqEcRwFtEzCtClQ0" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+            </div>
+
+            <div class="info-card">
+                <div>
+                    <h3>Direkter Kontakt</h3>
+                    <p>Sie haben Fragen zu unseren Services oder möchten kurzfristig anfragen? Rufen Sie uns direkt an oder schreiben Sie uns unkompliziert via WhatsApp.</p>
+                </div>
+                <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                    <a href="tel:+491774662334" class="btn btn-primary">Anrufen</a>
+                    <a href="https://wa.me/491774662334" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contact Band (Light Chapter) -->
+    <footer class="footer-band">
+        <div class="footer-content">
+            <span class="chapter-eyebrow">Besuchen Sie uns in Berlin</span>
+            <h2 class="footer-title">Bereit für Ihren neuen Look?</h2>
+            <p class="footer-subtitle">Erleben Sie erstklassiges Handwerk in entspannter Atmosphäre. Wir freuen uns auf Ihren Besuch im Baracut Barbershop.</p>
+            
+            <div class="footer-actions">
+                <a href="tel:+491774662334" class="btn btn-light">Jetzt anrufen: +49 177 4662334</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Baracut%20Barbershop&query_place_id=ChIJN_XoO6ZTqEcRwFtEzCtClQ0" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="border-color: var(--ink-dark); color: var(--ink-dark);">Route auf Google Maps</a>
+            </div>
+
+            <div class="footer-disclaimer">
+                Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+491774662334" class="mobile-bar-btn primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Anrufen
+        </a>
+        <a href="https://wa.me/491774662334" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            WhatsApp
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Baracut%20Barbershop&query_place_id=ChIJN_XoO6ZTqEcRwFtEzCtClQ0" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            Route
+        </a>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">Adresse in Zwischenablage kopiert ✓</div>
+
+    <script>
+        // Reading Progress Bar
+        window.addEventListener('scroll', () => {
+            const winScroll = document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('progressBar').style.width = scrolled + '%';
+        });
+
+        // Copy Address Function
+        function copyAddress() {
+            const addressText = "Transvaalstraße 1, 13351 Berlin";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            });
+        }
+
+        // 3D Monolith Mouse Tilt Interaction
+        const dock = document.getElementById('monolithDock');
+        const card = document.getElementById('monolithCard');
+
+        if (window.innerWidth > 768) {
+            dock.addEventListener('mousemove', (e) => {
+                const rect = dock.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                
+                const rotateX = ((y - centerY) / centerY) * -7 + 7;
+                const rotateY = ((x - centerX) / centerX) * 10 - 10;
+                
+                card.style.transform = `rotateY(${rotateY}deg) rotateX(${rotateX}deg)`;
+            });
+
+            dock.addEventListener('mouseleave', () => {
+                card.style.transform = `rotateY(-10deg) rotateX(7deg)`;
+            });
+        }
+
+        // Service Switcher Data
+        const serviceData = [
+            {
+                category: "Kategorie 01",
+                heading: "Klassischer Haarschnitt",
+                text: "Jeder Haarschnitt beginnt mit einer individuellen Beratung. Wir analysieren Ihre Haarstruktur und Ihren persönlichen Stil, um ein Ergebnis zu erzielen, das im Alltag überzeugt und exakt sitzt.",
+                badge: "Individuelle Typberatung inklusive"
+            },
+            {
+                category: "Kategorie 02",
+                heading: "Traditionelle Bartpflege",
+                text: "Von der exakten Konturrasur bis zur Pflege mit hochwertigen Ölen und warmen Kompressen: Wir pflegen Ihren Bart mit meisterhafter Präzision und traditionellem Handwerk.",
+                badge: "Inklusive Heißkompresse"
+            },
+            {
+                category: "Kategorie 03",
+                heading: "Kombination & Styling",
+                text: "Das komplette Pflegeprogramm für den modernen Mann. Perfekt abgestimmter Haarschnitt und makellose Bartpflege in einer Behandlung für einen rundum gepflegten Auftritt.",
+                badge: "Unser Komplettpaket"
+            }
+        ];
+
+        function switchService(index) {
+            const tabs = document.querySelectorAll('.service-tab');
+            tabs.forEach((tab, i) => {
+                if (i === index) {
+                    tab.classList.add('active');
+                    tab.setAttribute('aria-selected', 'true');
+                } else {
+                    tab.classList.remove('active');
+                    tab.setAttribute('aria-selected', 'false');
+                }
+            });
+
+            const data = serviceData[index];
+            document.getElementById('panelCategory').textContent = data.category;
+            document.getElementById('panelHeading').textContent = data.heading;
+            document.getElementById('panelText').textContent = data.text;
+            document.getElementById('panelBadge').textContent = data.badge;
+        }
+
+        // Kinetic Typography Scroll Sync
+        const track = document.getElementById('kineticTrack');
+        let scrollPos = 0;
+
+        window.addEventListener('scroll', () => {
+            scrollPos = window.pageYOffset;
+        }, { passive: true });
+
+        function animateKinetic() {
+            const offset = (scrollPos * 0.15) % 1000;
+            track.style.transform = `translateX(-${offset}px)`;
+            requestAnimationFrame(animateKinetic);
+        }
+        requestAnimationFrame(animateKinetic);
+    </script>
+</body>
+</html>

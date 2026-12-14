@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Auto Service S.Maajal in Berlin-Spandau. Bewertet mit 5★ (45 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="Auto Service S.Maajal — Auto machine shop in Berlin-Spandau">
+  <meta property="og:description" content="Auto Service S.Maajal in Berlin-Spandau. Bewertet mit 5★ (45 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EA%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Service S.Maajal | Präzise Kfz-Technik & Motoreninstandsetzung in Berlin-Spandau</title>
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-light: #F4F6F9;
+            --surface-light: #E8ECF2;
+            --bg-dark: #10141D;
+            --surface-dark: #182030;
+            --ink-primary: #121722;
+            --ink-light: #F4F2ED;
+            --muted-light: #4F596B;
+            --muted-dark: #A4B1C6;
+            --hairline-light: rgba(18, 23, 34, 0.10);
+            --hairline-dark: rgba(244, 242, 237, 0.12);
+            --accent: #1F51B0;
+            --accent-hover: #163C84;
+            --specular: rgba(31, 81, 176, 0.24);
+            --font-heading: "Space Grotesk", system-ui, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--ink-primary);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+
+        /* Reading Progress Bar */
+        .progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 2px;
+            background-color: var(--accent);
+            width: 0%;
+            z-index: 1000;
+            transition: width 0.1s linear;
+        }
+
+        /* Sticky Navigation */
+        .site-nav {
+            position: fixed;
+            top: 2px;
+            left: 0;
+            right: 0;
+            height: 72px;
+            background: rgba(244, 246, 249, 0.85);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--hairline-light);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 max(24px, 5vw);
+            z-index: 900;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--ink-primary);
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.05rem;
+            letter-spacing: -0.03em;
+        }
+
+        .nav-logo-icon {
+            width: 36px;
+            height: 36px;
+            background: var(--accent);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-weight: 700;
+            box-shadow: 0 4px 12px var(--specular);
+        }
+
+        .nav-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--accent);
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: background 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 0 4px 16px var(--specular);
+        }
+
+        .nav-cta:hover {
+            background: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .nav-cta:active {
+            transform: scale(0.98);
+        }
+
+        /* Architectural Grid & Vignette */
+        .architectural-grid {
+            background-image: 
+                linear-gradient(to right, var(--hairline-light) 1px, transparent 1px),
+                linear-gradient(to bottom, var(--hairline-light) 1px, transparent 1px);
+            background-size: 40px 40px;
+            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+        }
+
+        .architectural-grid-dark {
+            background-image: 
+                linear-gradient(to right, var(--hairline-dark) 1px, transparent 1px),
+                linear-gradient(to bottom, var(--hairline-dark) 1px, transparent 1px);
+            background-size: 40px 40px;
+            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+        }
+
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            padding: calc(72px + 48px) max(24px, 5vw) 80px;
+            background-color: var(--bg-light);
+            overflow: hidden;
+        }
+
+        .hero-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 32px;
+        }
+
+        .dynamic-pill {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 8px;
+            background: var(--surface-light);
+            border: 1px solid var(--hairline-light);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--muted-light);
+            letter-spacing: -0.01em;
+        }
+
+        .hero-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2.5rem, 6vw, 4.2rem);
+            font-weight: 700;
+            line-height: 1.05;
+            letter-spacing: -0.03em;
+            color: var(--ink-primary);
+            max-width: 900px;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 1.8vw, 1.2rem);
+            color: var(--muted-light);
+            max-width: 62ch;
+            line-height: 1.5;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: center;
+            align-items: center;
+            margin-top: 4px;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 10px;
+            background: var(--accent);
+            color: #fff;
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 0 8px 24px var(--specular);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px var(--specular);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 10px;
+            background: var(--surface-light);
+            color: var(--ink-primary);
+            border: 1px solid var(--hairline-light);
+            padding: 16px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .btn-secondary:hover {
+            background: #dce3ed;
+            transform: translateY(-2px);
+        }
+
+        /* 3D Monolith Dock */
+        .monolith-viewport {
+            width: 100%;
+            max-width: 960px;
+            margin-top: 24px;
+            perspective: 1400px;
+            overflow: visible;
+        }
+
+        .monolith-card {
+            position: relative;
+            transform-style: preserve-3d;
+            transform: rotateY(-10deg) rotateX(5deg);
+            transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+            background: var(--surface-light);
+            border: 1px solid var(--hairline-light);
+            border-radius: 24px;
+            padding: 40px;
+            box-shadow: 0 30px 60px rgba(18, 23, 34, 0.12), 0 10px 20px rgba(31, 81, 176, 0.08);
+            text-align: left;
+            overflow: visible;
+        }
+
+        .monolith-card:hover {
+            transform: rotateY(0deg) rotateX(0deg);
+        }
+
+        /* Anti-Clipping Inner & Badge Layers */
+        .monolith-inner {
+            position: relative;
+            z-index: 1;
+            transform: translateZ(0);
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 32px;
+            align-items: center;
+        }
+
+        .floating-badge {
+            position: absolute;
+            top: -20px;
+            right: 32px;
+            z-index: 10;
+            transform: translateZ(48px);
+            background: var(--ink-primary);
+            color: #fff;
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .metric-col {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .metric-value {
+            font-family: var(--font-heading);
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--ink-primary);
+            letter-spacing: -0.03em;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .metric-label {
+            font-size: 0.9rem;
+            color: var(--muted-light);
+            font-weight: 500;
+        }
+
+        .stars {
+            color: #F59E0B;
+            letter-spacing: 2px;
+        }
+
+        .address-box {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .address-text {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--ink-primary);
+            line-height: 1.4;
+        }
+
+        .action-inline-group {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .btn-mini {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 6px;
+            background: #fff;
+            color: var(--ink-primary);
+            border: 1px solid var(--hairline-light);
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+
+        .btn-mini:hover {
+            background: var(--accent);
+            color: #fff;
+            border-color: var(--accent);
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 32px;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--ink-primary);
+            color: #fff;
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 2000;
+            pointer-events: none;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Kinetic Typography Scroll Band (Dark Section Contrast Flip) */
+        .kinetic-band {
+            background-color: var(--bg-dark);
+            color: var(--ink-light);
+            padding: 48px 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            border-top: 1px solid var(--hairline-dark);
+            border-bottom: 1px solid var(--hairline-dark);
+        }
+
+        .kinetic-track {
+            display: inline-flex;
+            gap: 32px;
+            font-family: var(--font-heading);
+            font-size: clamp(2.2rem, 4.8vw, 4rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -0.03em;
+            will-change: transform;
+        }
+
+        .kinetic-item-solid {
+            color: var(--ink-light);
+        }
+
+        .kinetic-item-outline {
+            color: transparent;
+            -webkit-text-stroke: 1px rgba(244, 242, 237, 0.4);
+        }
+
+        /* Services Chapter (Light Architectural Band) */
+        .services-section {
+            background-color: var(--bg-light);
+            padding: 100px max(24px, 5vw);
+            position: relative;
+        }
+
+        .section-header {
+            max-width: 800px;
+            margin: 0 auto 64px;
+            text-align: center;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2.2rem, 4vw, 3.2rem);
+            font-weight: 700;
+            color: var(--ink-primary);
+            letter-spacing: -0.03em;
+            line-height: 1.1;
+            margin-bottom: 16px;
+        }
+
+        .section-desc {
+            font-size: 1.05rem;
+            color: var(--muted-light);
+            line-height: 1.6;
+        }
+
+        .services-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .service-card {
+            background: var(--surface-light);
+            border: 1px solid var(--hairline-light);
+            border-radius: 20px;
+            padding: 36px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent);
+        }
+
+        .service-icon-wrap {
+            width: 48px;
+            height: 48px;
+            background: var(--bg-light);
+            border: 1px solid var(--hairline-light);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+        }
+
+        .service-title {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--ink-primary);
+            letter-spacing: -0.02em;
+        }
+
+        .service-text {
+            font-size: 0.95rem;
+            color: var(--muted-light);
+            line-height: 1.5;
+        }
+
+        /* Contrast Flip: Deep Carbon Showcase Band (Hours & Practical Info) */
+        .info-section {
+            background-color: var(--bg-dark);
+            color: var(--ink-light);
+            padding: 100px max(24px, 5vw);
+            position: relative;
+        }
+
+        .info-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            align-items: center;
+        }
+
+        .info-heading-group {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .info-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2rem, 3.8vw, 3rem);
+            font-weight: 700;
+            color: var(--ink-light);
+            letter-spacing: -0.03em;
+            line-height: 1.1;
+        }
+
+        .info-desc {
+            font-size: 1.05rem;
+            color: var(--muted-dark);
+            line-height: 1.6;
+        }
+
+        .info-card {
+            background: var(--surface-dark);
+            border: 1px solid var(--hairline-dark);
+            border-radius: 24px;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .info-card-title {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--ink-light);
+        }
+
+        .info-card-text {
+            font-size: 1rem;
+            color: var(--muted-dark);
+            line-height: 1.6;
+        }
+
+        .btn-accent-invert {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 10px;
+            background: var(--ink-light);
+            color: var(--ink-primary);
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .btn-accent-invert:hover {
+            background: #fff;
+            transform: translateY(-2px);
+        }
+
+        /* Direct Contact & Footer Band (Light Architectural Band) */
+        .contact-section {
+            background-color: var(--bg-light);
+            padding: 100px max(24px, 5vw) 120px;
+            text-align: center;
+        }
+
+        .contact-container {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .contact-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+            font-weight: 700;
+            color: var(--ink-primary);
+            letter-spacing: -0.03em;
+            line-height: 1.1;
+        }
+
+        .contact-subtitle {
+            font-size: 1.1rem;
+            color: var(--muted-light);
+            max-width: 58ch;
+            line-height: 1.6;
+        }
+
+        .contact-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: center;
+        }
+
+        .footer-note {
+            margin-top: 64px;
+            font-size: 0.85rem;
+            color: var(--muted-light);
+            max-width: 70ch;
+            line-height: 1.5;
+            border-top: 1px solid var(--hairline-light);
+            padding-top: 32px;
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(244, 246, 249, 0.92);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-top: 1px solid var(--hairline-light);
+            padding: 12px 20px;
+            z-index: 950;
+            justify-content: space-around;
+            gap: 12px;
+        }
+
+        .mobile-action-btn {
+            flex: 1;
+            min-height: 48px;
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            background: var(--surface-light);
+            border: 1px solid var(--hairline-light);
+            border-radius: 12px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--ink-primary);
+            text-decoration: none;
+            transition: background 0.2s ease;
+        }
+
+        .mobile-action-btn.primary {
+            background: var(--accent);
+            color: #fff;
+            border-color: var(--accent);
+        }
+
+        @media (max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 80px;
+            }
+            .hero-section {
+                padding-top: calc(72px + 24px);
+                padding-bottom: 40px;
+            }
+            .monolith-card {
+                padding: 24px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+            .monolith-card {
+                transform: none !important;
+                transition: none !important;
+            }
+            .kinetic-track {
+                transform: none !important;
+                animation: none !important;
+            }
+        }
+    </style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #1F51B0; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
+</head>
+<body>
+
+    <!-- Reading Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Sticky Navigation -->
+    <nav class="site-nav">
+        <a href="#" class="nav-brand">
+            <div class="nav-logo-icon">S</div>
+            <span>Auto Service S.Maajal</span>
+        </a>
+        <a href="tel:+491629388099" class="nav-cta">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span>Jetzt anrufen</span>
+        </a>
+    </nav>
+
+    <!-- Toast Confirmation -->
+    <div class="toast" id="toast">Adresse erfolgreich kopiert ✓</div>
+
+    <!-- Hero Section -->
+    <section class="hero-section architectural-grid">
+        <div class="hero-container">
+            <div class="dynamic-pill">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="var(--accent)"><circle cx="12" cy="12" r="10"/></svg>
+                <span>Meisterbetrieb in Berlin-Spandau</span>
+            </div>
+
+            <h1 class="hero-title">Präzise Kfz-Technik & Motoreninstandsetzung</h1>
+
+            <p class="hero-subtitle">
+                Kompetenter Autoservice und fachgerechte Maschinenbearbeitung für höchste Ansprüche direkt in Berlin-Spandau. Direkte und transparente Betreuung für Ihr Fahrzeug.
+            </p>
+
+            <div class="hero-cta-group">
+                <a href="tel:+491629388099" class="btn-primary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    <span>Jetzt anrufen</span>
+                </a>
+                <a href="https://wa.me/491629388099" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                    <span>Per WhatsApp schreiben</span>
+                </a>
+            </div>
+
+            <!-- 3D Monolith Dock -->
+            <div class="monolith-viewport">
+                <div class="monolith-card">
+                    <div class="floating-badge">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <span>Top Verifiziert</span>
+                    </div>
+
+                    <div class="monolith-inner">
+                        <div class="metric-col">
+                            <div class="metric-value">
+                                <span>5.0</span>
+                                <span class="stars">★★★★★</span>
+                            </div>
+                            <div class="metric-label">45 Google-Bewertungen</div>
+                        </div>
+
+                        <div class="address-box">
+                            <div class="address-text" id="addressText">Zitadellenweg 20B<br>13599 Berlin-Spandau</div>
+                            <div class="action-inline-group">
+                                <button class="btn-mini" onclick="copyAddress()">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                                    <span>Adresse kopieren</span>
+                                </button>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Auto%20Service%20S.Maajal&query_place_id=ChIJq4VPXqBXqEcR72Q93Oqz-rs" target="_blank" rel="noopener noreferrer" class="btn-mini">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+                                    <span>Route auf Maps</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Oversized Scroll-Linked Kinetic Typography Band (Dark Contrast Flip) -->
+    <div class="kinetic-band">
+        <div class="kinetic-track" id="kineticTrack">
+            <span class="kinetic-item-solid">Auto Service S.Maajal</span>
+            <span class="kinetic-item-outline">Berlin-Spandau</span>
+            <span class="kinetic-item-solid">Präzision</span>
+            <span class="kinetic-item-outline">Motorentechnik</span>
+            <span class="kinetic-item-solid">Meisterbetrieb</span>
+            <span class="kinetic-item-outline">Kfz-Instandsetzung</span>
+            <span class="kinetic-item-solid">Auto Service S.Maajal</span>
+            <span class="kinetic-item-outline">Berlin-Spandau</span>
+            <span class="kinetic-item-solid">Präzision</span>
+            <span class="kinetic-item-outline">Motorentechnik</span>
+            <span class="kinetic-item-solid">Meisterbetrieb</span>
+            <span class="kinetic-item-outline">Kfz-Instandsetzung</span>
+        </div>
+    </div>
+
+    <!-- Services Chapter (Light Architectural Band) -->
+    <section class="services-section">
+        <div class="section-header">
+            <h2 class="section-title">Fachkompetenz für Ihr Fahrzeug</h2>
+            <p class="section-desc">Präzise Maschinenbearbeitung und professioneller Autoservice nach höchsten Qualitätsstandards in Berlin-Spandau.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon-wrap">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                </div>
+                <h3 class="service-title">Kfz-Instandsetzung</h3>
+                <p class="service-text">Umfassende mechanische und technische Reparaturen für diverse Fahrzeugmarken mit modernster Diagnoseausrüstung.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon-wrap">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                </div>
+                <h3 class="service-title">Motoren- & Maschinenbearbeitung</h3>
+                <p class="service-text">Spezialisierte maschinelle Bearbeitung von Motorenkomponenten und präzise Werkstattarbeiten nach strengen Vorgaben.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon-wrap">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                </div>
+                <h3 class="service-title">Diagnose & Service</h3>
+                <p class="service-text">Fehleranalyse, Wartung und professioneller technischer Check für zuverlässige Mobilität.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contrast Flip: Deep Carbon Showcase Band (Hours & Directions) -->
+    <section class="info-section architectural-grid-dark">
+        <div class="info-container">
+            <div class="info-heading-group">
+                <h2 class="info-title">Standort & Öffnungszeiten</h2>
+                <p class="info-desc">Besuchen Sie unsere Werkstatt in Berlin-Spandau oder kontaktieren Sie uns direkt für eine schnelle und verlässliche Klärung Ihres Anliegens.</p>
+            </div>
+
+            <div class="info-card">
+                <h3 class="info-card-title">Direkter Routen- & Zeit-Hinweis</h3>
+                <p class="info-card-text">
+                    Unsere tagesaktuellen Öffnungszeiten sowie die schnellste Verkehrsroute zu unserem Standort in Berlin-Spandau finden Sie direkt auf Google Maps.
+                </p>
+                <a href="https://www.google.com/maps/search/?api=1&query=Auto%20Service%20S.Maajal&query_place_id=ChIJq4VPXqBXqEcR72Q93Oqz-rs" target="_blank" rel="noopener noreferrer" class="btn-accent-invert">
+                    <span>Aktuelle Öffnungszeiten & Route auf Google Maps</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- High-Contrast Direct Contact & Footer Band (Light Architectural Band) -->
+    <section class="contact-section">
+        <div class="contact-container">
+            <h2 class="contact-title">Sprechen Sie mit Ihrem Meisterbetrieb</h2>
+            <p class="contact-subtitle">Haben Sie Fragen zu einer Reparatur oder wünschen Sie eine persönliche Beratung? Wir sind direkt für Sie erreichbar.</p>
+
+            <div class="contact-actions">
+                <a href="tel:+491629388099" class="btn-primary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    <span>+49 162 9388099 anrufen</span>
+                </a>
+                <a href="https://wa.me/491629388099" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                    <span>WhatsApp Nachricht senden</span>
+                </a>
+            </div>
+
+            <div class="footer-note">
+                Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+491629388099" class="mobile-action-btn primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span>Anrufen</span>
+        </a>
+        <a href="https://wa.me/491629388099" target="_blank" rel="noopener noreferrer" class="mobile-action-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            <span>WhatsApp</span>
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Auto%20Service%20S.Maajal&query_place_id=ChIJq4VPXqBXqEcR72Q93Oqz-rs" target="_blank" rel="noopener noreferrer" class="mobile-action-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+            <span>Route</span>
+        </a>
+    </div>
+
+    <!-- Micro-Interaction JavaScript -->
+    <script>
+        // Reading Progress Bar
+        window.addEventListener('scroll', () => {
+            const winScroll = document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('progressBar').style.width = scrolled + '%';
+        }, { passive: true });
+
+        // Copy Address Function with Toast
+        function copyAddress() {
+            const addressText = "Zitadellenweg 20B, 13599 Berlin-Spandau";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
+            });
+        }
+
+        // Kinetic Typography Scroll Sync via rAF
+        const kineticTrack = document.getElementById('kineticTrack');
+        let currentScroll = window.pageYOffset;
+        let targetScroll = currentScroll;
+        let tickerPos = 0;
+
+        window.addEventListener('scroll', () => {
+            targetScroll = window.pageYOffset;
+        }, { passive: true });
+
+        function updateKinetic() {
+            currentScroll += (targetScroll - currentScroll) * 0.1;
+            tickerPos = -(currentScroll * 0.15) % 1000;
+            if(kineticTrack) {
+                kineticTrack.style.transform = `translateX(${tickerPos}px)`;
+            }
+            requestAnimationFrame(updateKinetic);
+        }
+        requestAnimationFrame(updateKinetic);
+
+        // Subtle 3D Card Parallax on Desktop Pointermove
+        const monolithCard = document.querySelector('.monolith-card');
+        const heroSection = document.querySelector('.hero-section');
+
+        if (monolithCard && heroSection && window.matchMedia('(min-width: 769px)').matches) {
+            heroSection.addEventListener('mousemove', (e) => {
+                const rect = heroSection.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const xc = rect.width / 2;
+                const yc = rect.height / 2;
+                const dx = (x - xc) / xc;
+                const dy = (y - yc) / yc;
+
+                monolithCard.style.transform = `rotateY(${-10 + dx * 7}deg) rotateX(${5 - dy * 7}deg)`;
+            });
+
+            heroSection.addEventListener('mouseleave', () => {
+                monolithCard.style.transform = `rotateY(-10deg) rotateX(5deg)`;
+            });
+        }
+    </script>
+</body>
+</html>
