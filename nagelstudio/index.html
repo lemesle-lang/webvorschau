@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nagelstudio Spandau | Exklusive Nagelpflege & Handästhetik</title>
+  <meta name="description" content="Ihr Nagelstudio in der Havelstraße 18 in Bezirk Spandau. Professionelle Maniküre, Pediküre & Nagelmodellage. Jetzt telefonisch Termin anfragen.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-main: #11161D;
+      --bg-card: #1A222D;
+      --bg-card-alt: #232C3A;
+      --text-main: #EDF1F5;
+      --text-muted: #9AA7B6;
+      --accent: #E09F3E;
+      --accent-hover: #F2B354;
+      --accent-soft: rgba(224, 159, 62, 0.14);
+      --border: rgba(237, 241, 245, 0.1);
+      --border-accent: rgba(224, 159, 62, 0.35);
+      --star-color: #E09F3E;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --shadow: 0 16px 36px rgba(0, 0, 0, 0.38);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 400;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 84px;
+    }
+
+    @media (min-width: 769px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Fraunces', serif;
+      font-weight: 600;
+      color: var(--text-main);
+      line-height: 1.25;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* HEADER */
+    header {
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      background: rgba(17, 22, 29, 0.92);
+      backdrop-filter: blur(12px);
+      z-index: 100;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-title {
+      font-family: 'Fraunces', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+    }
+
+    .logo-subtitle {
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .header-cta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #11161D;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-outline {
+      border-color: var(--border-accent);
+      background-color: rgba(224, 159, 62, 0.05);
+      color: var(--accent);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--accent);
+      color: #11161D;
+    }
+
+    .btn-subtle {
+      border-color: var(--border);
+      background: var(--bg-card);
+      color: var(--text-main);
+    }
+
+    .btn-subtle:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* HERO */
+    .hero {
+      padding: 44px 0 52px;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1.2fr 0.9fr;
+        gap: 48px;
+      }
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 6px 12px;
+      border-radius: 30px;
+      margin-bottom: 16px;
+      border: 1px solid var(--border-accent);
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      margin-bottom: 16px;
+    }
+
+    .hero-lead {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      margin-bottom: 26px;
+      max-width: 540px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* SUMMARY CARD */
+    .summary-card {
+      background: linear-gradient(145deg, #1A222D 0%, #151C26 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .summary-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 130px;
+      height: 130px;
+      background: radial-gradient(circle, rgba(224, 159, 62, 0.18) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .rating-badge {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 20px;
+    }
+
+    .rating-score {
+      font-size: 2.3rem;
+      font-family: 'Fraunces', serif;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1;
+    }
+
+    .stars-group {
+      display: flex;
+      gap: 3px;
+      margin-bottom: 4px;
+    }
+
+    .star-icon {
+      width: 17px;
+      height: 17px;
+      fill: var(--star-color);
+    }
+
+    .star-icon.empty {
+      fill: rgba(224, 159, 62, 0.25);
+    }
+
+    .rating-count {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .source-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 8px;
+      border-radius: 4px;
+    }
+
+    .summary-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .summary-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .summary-icon {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      stroke: var(--accent);
+      margin-top: 2px;
+    }
+
+    .summary-text {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .summary-text strong {
+      display: block;
+      color: var(--text-main);
+      font-weight: 500;
+    }
+
+    /* SECTION BASICS */
+    section {
+      padding: 50px 0;
+    }
+
+    .section-title-wrap {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .section-subtitle {
+      font-size: 0.78rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .section-title {
+      font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+    }
+
+    /* INTERACTIVE TABS */
+    .tabs-wrapper {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+    }
+
+    .tab-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+      margin-bottom: 22px;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-muted);
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 500;
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      color: var(--text-main);
+      background: rgba(237, 241, 245, 0.05);
+    }
+
+    .tab-btn.active {
+      background: var(--accent);
+      color: #11161D;
+      font-weight: 600;
+    }
+
+    .tab-content {
+      display: none;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 680px) {
+      .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .service-card {
+      background: var(--bg-card-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      position: relative;
+    }
+
+    .service-card h4 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .service-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .service-badge {
+      font-size: 0.72rem;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      display: inline-block;
+      margin-bottom: 6px;
+    }
+
+    /* LOCATION & CONTACT BANNER */
+    .contact-banner {
+      background: linear-gradient(135deg, #1A222D 0%, #202936 100%);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 34px 26px;
+      margin-top: 10px;
+    }
+
+    .contact-banner-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 26px;
+      align-items: center;
+    }
+
+    @media (min-width: 820px) {
+      .contact-banner-grid {
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 36px;
+      }
+    }
+
+    .contact-info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .contact-info-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .contact-info-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--accent);
+    }
+
+    .contact-info-icon svg {
+      width: 20px;
+      height: 20px;
+      stroke: currentColor;
+    }
+
+    .contact-info-text strong {
+      display: block;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+
+    .contact-info-text p, .contact-info-text a {
+      font-size: 0.98rem;
+      color: var(--text-main);
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background: rgba(17, 22, 29, 0.6);
+      padding: 24px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+    }
+
+    .note-text {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-align: center;
+      line-height: 1.4;
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 34px 0 24px;
+      background: #0D1117;
+      margin-top: 50px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .footer-content {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      align-items: center;
+      text-align: center;
+    }
+
+    .preview-note {
+      background: rgba(224, 159, 62, 0.08);
+      border: 1px dashed var(--border-accent);
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      max-width: 600px;
+      color: #CAD5E2;
+    }
+
+    /* MOBILE BOTTOM ACTION BAR */
+    .mobile-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(21, 27, 36, 0.96);
+      border-top: 1px solid var(--border-accent);
+      padding: 10px 16px;
+      display: flex;
+      gap: 10px;
+      z-index: 999;
+      backdrop-filter: blur(10px);
+    }
+
+    .mobile-bar .btn {
+      flex: 1;
+      padding: 12px 14px;
+      font-size: 0.88rem;
+    }
+
+    @media (min-width: 769px) {
+      .mobile-bar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-inner">
+      <div class="logo">
+        <span class="logo-title">Nagelstudio</span>
+        <span class="logo-subtitle">Bezirk Spandau</span>
+      </div>
+      <div class="header-cta">
+        <a href="tel:+493033938904" class="btn btn-outline" aria-label="Telefonisch anrufen">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span class="desktop-only">030 33938904</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="hero-tag">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+              Spandau Havelstraße
+            </span>
+            <h1>Gepflegte Hände & ästhetisches Nageldesign.</h1>
+            <p class="hero-lead">
+              Willkommen bei Nagelstudio in Spandau. Wir bieten Ihnen präzise Hand- und Fußpflege, formschöne Modellagen sowie langanhaltende Looks für jeden Anlass. Vereinbaren Sie Ihren Termin bequem telefonisch.
+            </p>
+            <div class="hero-actions">
+              <a href="tel:+493033938904" class="btn btn-primary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Jetzt Termin anfragen
+              </a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Nagelstudio&query_place_id=ChIJHcI5TkFWqEcRkg2HjZrmRcQ" target="_blank" rel="noopener noreferrer" class="btn btn-subtle">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Route anzeigen
+              </a>
+            </div>
+          </div>
+
+          <!-- SUMMARY CARD WITH GOOGLE RATING -->
+          <div>
+            <div class="summary-card">
+              <div class="rating-badge">
+                <div>
+                  <div class="rating-score">4.0</div>
+                  <div class="stars-group" aria-label="Bewertung 4 von 5 Sternen">
+                    <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg class="star-icon empty" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  </div>
+                  <span class="rating-count">67 Bewertungen auf Google</span>
+                </div>
+                <span class="source-label">Google Profil</span>
+              </div>
+
+              <div class="summary-list">
+                <div class="summary-item">
+                  <svg class="summary-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <div class="summary-text">
+                    <strong>Standort in Spandau</strong>
+                    Havelstraße 18, 13597 Berlin-Spandau
+                  </div>
+                </div>
+
+                <div class="summary-item">
+                  <svg class="summary-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <div class="summary-text">
+                    <strong>Terminabstimmung per Telefon</strong>
+                    +49 30 33938904
+                  </div>
+                </div>
+
+                <div class="summary-item">
+                  <svg class="summary-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <div class="summary-text">
+                    <strong>Öffnungszeiten & Verfügbarkeit</strong>
+                    Tagesaktuelle Angaben direkt über Google Maps abrufbar
+                  </div>
+                </div>
+              </div>
+
+              <a href="https://www.google.com/maps/search/?api=1&query=Nagelstudio&query_place_id=ChIJHcI5TkFWqEcRkg2HjZrmRcQ" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="width: 100%;">
+                Bewertungen & Details auf Google ansehen
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE TABS SECTION -->
+    <section>
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-subtitle">Leistungsbereiche</span>
+          <h2 class="section-title">Unser Spektrum für Ihre Nägel</h2>
+        </div>
+
+        <div class="tabs-wrapper">
+          <nav class="tab-nav" aria-label="Leistungsübersicht">
+            <button class="tab-btn active" data-tab="tab-manicure">Klassische Maniküre</button>
+            <button class="tab-btn" data-tab="tab-modeling">Modellage & Gel</button>
+            <button class="tab-btn" data-tab="tab-pedicure">Pediküre & Pflege</button>
+            <button class="tab-btn" data-tab="tab-service">Studio-Ablauf</button>
+          </nav>
+
+          <div id="tab-manicure" class="tab-content active">
+            <div class="service-grid">
+              <div class="service-card">
+                <span class="service-badge">Handpflege</span>
+                <h4>Basis- & Express-Maniküre</h4>
+                <p>Sorgfältige Nagelhautbehandlung, Formen der Naturnägel und anschließende Glanzpolitur für gepflegte Hände im Alltag.</p>
+              </div>
+              <div class="service-card">
+                <span class="service-badge">Farbfinish</span>
+                <h4>Lack & Schutzschichten</h4>
+                <p>Auftragen langanhaltender Qualitätslacke inklusive Base- und Top-Coat zur Versiegelung und Stärkung des Naturnagels.</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="tab-modeling" class="tab-content">
+            <div class="service-grid">
+              <div class="service-card">
+                <span class="service-badge">Verstärkung</span>
+                <h4>Gel- & Acryl-Modellage</h4>
+                <p>Individuelle Neumodellage oder Naturnagelverstärkung für maximale Stabilität und gleichmäßige Formgebung.</p>
+              </div>
+              <div class="service-card">
+                <span class="service-badge">Refill & Design</span>
+                <h4>Auffüllen & Farbvarianten</h4>
+                <p>Regelmäßiges Auffüllen des herausgewachsenen Bereichs sowie zeitlose Designs wie French, Babyboomer oder Vollfarbe.</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="tab-pedicure" class="tab-content">
+            <div class="service-grid">
+              <div class="service-card">
+                <span class="service-badge">Fußpflege</span>
+                <h4>Kosmetische Pediküre</h4>
+                <p>Wohltuende Pflege für die Füße: Kürzen und Formen der Nägel sowie Entfernung rauer Stellen für ein gepflegtes Erscheinungsbild.</p>
+              </div>
+              <div class="service-card">
+                <span class="service-badge">Pediküre-Finish</span>
+                <h4>Farbveredelung für Fußnägel</h4>
+                <p>Langlebige Lackierung für die Fußnägel – passend abgestimmt auf Ihren persönlichen Stil oder die Sommer-Saison.</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="tab-service" class="tab-content">
+            <div class="service-grid">
+              <div class="service-card">
+                <span class="service-badge">Organisation</span>
+                <h4>Terminabstimmung vorab</h4>
+                <p>Um Wartezeiten zu vermeiden, empfehlen wir Ihnen eine rechtzeitige telefonische Abstimmung Ihres Wunschtermins.</p>
+              </div>
+              <div class="service-card">
+                <span class="service-badge">Standard</span>
+                <h4>Hygiene & Sorgfalt</h4>
+                <p>Wir legen größten Wert auf saubere Instrumente, ordentliche Arbeitsplätze und eine angenehme Atmosphäre während der Behandlung.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCATION & CONTACT BANNER -->
+    <section>
+      <div class="container">
+        <div class="contact-banner">
+          <div class="contact-banner-grid">
+            <div>
+              <span class="section-subtitle">Kontakt & Anfahrt</span>
+              <h2>Besuchen Sie uns in Berlin-Spandau</h2>
+              <p style="color: var(--text-muted); margin-top: 10px;">
+                Zentral in der Havelstraße gelegen, erreichen Sie uns bequem im Herzen von Bezirk Spandau. Für Ihre Fragen oder Terminabsprachen stehen wir Ihnen gerne zur Verfügung.
+              </p>
+
+              <div class="contact-info-list">
+                <div class="contact-info-item">
+                  <div class="contact-info-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  </div>
+                  <div class="contact-info-text">
+                    <strong>Adresse</strong>
+                    <p>Havelstraße 18, 13597 Bezirk Spandau, Deutschland</p>
+                  </div>
+                </div>
+
+                <div class="contact-info-item">
+                  <div class="contact-info-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  </div>
+                  <div class="contact-info-text">
+                    <strong>Telefon</strong>
+                    <a href="tel:+493033938904">+49 30 33938904</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <a href="tel:+493033938904" class="btn btn-primary" style="width: 100%;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Jetzt anrufen
+              </a>
+
+              <a href="https://www.google.com/maps/search/?api=1&query=Nagelstudio&query_place_id=ChIJHcI5TkFWqEcRkg2HjZrmRcQ" target="_blank" rel="noopener noreferrer" class="btn btn-subtle" style="width: 100%;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Aktuelle Öffnungszeiten & Route auf Google Maps
+              </a>
+
+              <p class="note-text">
+                Öffnungszeiten und Feiertagsregelungen entnehmen Sie bitte tagesaktuell dem offiziellen Google-Unternehmensprofil.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-content">
+      <div>
+        <p><strong>Nagelstudio</strong> &bull; Havelstraße 18, 13597 Bezirk Spandau</p>
+        <p style="margin-top: 4px;">Telefon: <a href="tel:+493033938904" style="text-decoration: underline;">+49 30 33938904</a></p>
+      </div>
+
+      <div class="preview-note">
+        Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen.
+      </div>
+
+      <p style="font-size: 0.75rem; color: #6D7885;">
+        &copy; <span id="current-year"></span> Nagelstudio – Alle Rechte vorbehalten.
+      </p>
+    </div>
+  </footer>
+
+  <!-- MOBILE BOTTOM BAR -->
+  <div class="mobile-bar">
+    <a href="tel:+493033938904" class="btn btn-primary">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Anrufen
+    </a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Nagelstudio&query_place_id=ChIJHcI5TkFWqEcRkg2HjZrmRcQ" target="_blank" rel="noopener noreferrer" class="btn btn-subtle">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Route
+    </a>
+  </div>
+
+  <script>
+    // Set Year
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Tab Navigation
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const tabContents = document.querySelectorAll('.tab-content');
+
+    tabButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const targetTabId = button.getAttribute('data-tab');
+
+        tabButtons.forEach(btn => btn.classList.remove('active'));
+        tabContents.forEach(content => content.classList.remove('active'));
+
+        button.classList.add('active');
+        const targetContent = document.getElementById(targetTabId);
+        if (targetContent) {
+          targetContent.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>

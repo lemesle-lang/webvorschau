@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kroschke Kfz Kennzeichen in Feuerbach</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #FAFAFC;
+            --card-color: #FFFFFF;
+            --text-color: #121826;
+            --text-muted: #565E6D;
+            --accent-color: #2452B3;
+            --accent-hover: #1b3e8c;
+            --border-color: #E2E4EC;
+            --shadow-sm: 0 4px 12px rgba(18, 24, 38, 0.04);
+            --shadow-md: 0 12px 32px rgba(18, 24, 38, 0.08);
+            --radius-lg: 16px;
+            --radius-md: 12px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding-bottom: 90px; /* Platz für mobile Bottom-Bar */
+        }
+
+        @media (min-width: 769px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        h1, h2, h3, .font-serif {
+            font-family: 'Fraunces', serif;
+            font-weight: 600;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header / Nav */
+        header {
+            padding: 24px 0;
+            background: var(--card-color);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-text {
+            font-size: 1.125rem;
+            font-weight: 700;
+            color: var(--text-color);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .logo-text span {
+            color: var(--accent-color);
+        }
+
+        /* Hero Sektion */
+        .hero {
+            padding: 48px 0 64px 0;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+            align-items: center;
+        }
+
+        @media (min-width: 769px
+) {
+            .hero-grid {
+                grid-template-columns: 1.2fr 0.8fr;
+                gap: 48px;
+            }
+        }
+
+        .hero-title {
+            font-size: clamp(2.25rem, 4vw, 3.25rem);
+            line-height: 1.15;
+            margin-bottom: 16px;
+            letter-spacing: -0.02em;
+        }
+
+        .hero-subtitle {
+            font-size: 1.125rem;
+            color: var(--text-muted);
+            margin-bottom: 32px;
+            font-weight: 300;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 24px;
+            border-radius: 99px;
+            font-weight: 500;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-color);
+            color: white;
+            box-shadow: 0 4px 14px rgba(36, 82, 179, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--text-color);
+            border: 1px solid var(--border-color);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--text-color);
+            background-color: rgba(18, 24, 38, 0.02);
+        }
+
+        /* Hero Karte / Google Rating Card */
+        .hero-card {
+            background: var(--card-color);
+            border-radius: var(--radius-lg);
+            padding: 32px;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+        }
+
+        .rating-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .rating-score {
+            font-size: 2rem;
+            font-weight: 700;
+            font-family: 'Fraunces', serif;
+            color: var(--text-color);
+            line-height: 1;
+        }
+
+        .stars {
+            display: flex;
+            gap: 4px;
+        }
+
+        .star {
+            width: 20px;
+            height: 20px;
+            fill: #FBBC04;
+        }
+
+        .rating-text {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+        }
+
+        .hero-card-address {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .hero-card-address svg {
+            flex-shrink: 0;
+            margin-top: 2px;
+            stroke: var(--accent-color);
+        }
+
+        /* Leistungs-Sektion (01, 02, 03 Layout) */
+        .services-section {
+            padding: 64px 0;
+            background: var(--card-color);
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .section-header {
+            max-width: 600px;
+            margin-bottom: 48px;
+        }
+
+        .section-title {
+            font-size: clamp(1.75rem, 3vw, 2.5rem);
+            margin-bottom: 12px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+        }
+
+        @media (min-width: 769px) {
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 32px;
+            }
+        }
+
+        .service-item {
+            padding: 32px;
+            background: var(--bg-color);
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-color);
+            position: relative;
+            transition: transform 0.2s ease;
+        }
+
+        .service-item:hover {
+            transform: translateY(-3px);
+        }
+
+        .service-number {
+            font-family: 'Fraunces', serif;
+            font-size: 1.25rem;
+            color: var(--accent-color);
+            font-weight: 600;
+            margin-bottom: 16px;
+            display: block;
+        }
+
+        .service-title {
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+        }
+
+        .service-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Infos & Kontakt Sektion (2 Spalten) */
+        .info-section {
+            padding: 64px 0;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+        }
+
+        @media (min-width: 769px) {
+            .info-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 32px;
+            }
+        }
+
+        .info-card {
+            background: var(--card-color);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .info-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 16px;
+        }
+
+        .info-card p {
+            color: var(--text-muted);
+            margin-bottom: 24px;
+        }
+
+        .info-details {
+            margin-bottom: 32px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .info-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--text-color);
+            font-weight: 500;
+        }
+
+        .info-row svg {
+            stroke: var(--accent-color);
+            flex-shrink: 0;
+        }
+
+        /* Footer */
+        footer {
+            padding: 40px 0;
+            background: var(--text-color);
+            color: #94A3B8;
+            font-size: 0.875rem;
+            text-align: center;
+        }
+
+        footer p {
+            margin-bottom: 8px;
+        }
+
+        .footer-disclaimer {
+            font-size: 0.75rem;
+            color: #64748B;
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-bottom-bar {
+            display: flex;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: var(--card-color);
+            padding: 12px 16px;
+            border-top: 1px solid var(--border-color);
+            box-shadow: 0 -4px 16px rgba(0,0,0,0.08);
+            z-index: 1000;
+            gap: 12px;
+        }
+
+        @media (min-width: 769px) {
+            .mobile-bottom-bar {
+                display: none;
+            }
+        }
+
+        .mobile-bottom-bar .btn {
+            flex: 1;
+            padding: 12px 16px;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-content">
+            <a href="#" class="logo-text">
+                Kroschke <span>Kfz Kennzeichen</span>
+            </a>
+            <div style="font-size: 0.875rem; color: var(--text-muted); font-weight: 500;">
+                Standort Feuerbach
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Sektion -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div>
+                    <h1 class="hero-title">Ihr Experte für Kfz-Kennzeichen in Feuerbach</h1>
+                    <p class="hero-subtitle">Schnell, zuverlässig und unkompliziert. Besuchen Sie uns vor Ort für Schilder und Services rund um Ihr Fahrzeug.</p>
+                    <div class="hero-actions">
+                        <a href="tel:+49711815686" class="btn btn-primary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            Anrufen
+                        </a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Kroschke%20Kfz%20Kennzeichen&query_place_id=ChIJQVlWy5dZr0cR0qDsTTutxas" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Route auf Google Maps
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <div class="hero-card">
+                        <div class="rating-box">
+                            <div class="rating-score">4.0</div>
+                            <div>
+                                <div class="stars">
+                                    <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg class="star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    <svg class="star" viewBox="0 0 24 24" style="fill: #E2E4EC;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                </div>
+                                <div class="rating-text">Basierend auf 90 Google-Bewertungen</div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">
+                            Schätzungen und Zufriedenheit unserer Kunden direkt aus der Region Feuerbach.
+                        </p>
+                        <div class="hero-card-address">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <div>
+                                <strong>Kurze Str. 14 a</strong><br>
+                                70469 Feuerbach, Germany
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leistungs-Sektion -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title font-serif">Unsere Leistungen vor Ort</h2>
+                <p style="color: var(--text-muted);">Wir unterstützen Sie kompetent bei allen Anliegen rund um Kfz-Kennzeichen und Schilderprägung.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-item">
+                    <span class="service-number">01</span>
+                    <h3 class="service-title font-serif">Kfz-Kennzeichen</h3>
+                    <p class="service-desc">Prägung von amtlichen Kfz-Kennzeichen, Kurzzeitkennzeichen, Ausfuhrkennzeichen und Saisonkennzeichen direkt zum Mitnehmen.</p>
+                </div>
+                <div class="service-item">
+                    <span class="service-number">02</span>
+                    <h3 class="service-title font-serif">Schilder & Zubehör</h3>
+                    <p class="service-desc">Große Auswahl an Parkschildern, Fun-Schildern, Kennzeichenträgern sowie dem passenden Befestigungsmaterial.</p>
+                </div>
+                <div class="service-item">
+                    <span class="service-number">03</span>
+                    <h3 class="service-title font-serif">Beratung & Service</h3>
+                    <p class="service-desc">Fachkundige Beratung zu allen Fragen rund um die Fahrzeugzulassung und die erforderlichen Schildergrößen an unserem Standort.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info & Kontakt Sektion -->
+    <section class="info-section">
+        <div class="container">
+            <div class="info-grid">
+                <!-- Info Spalte -->
+                <div class="info-card">
+                    <div>
+                        <h3 class="font-serif">Besuchen Sie uns in Feuerbach</h3>
+                        <p>Kommen Sie einfach während unserer Servicezeiten vorbei. Eine vorherige Terminvereinbarung ist für die Schilderprägung in der Regel nicht erforderlich.</p>
+                        <div class="info-details">
+                            <div class="info-row">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                Kurze Str. 14 a, 70469 Feuerbach
+                            </div>
+                            <div class="info-row">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                +49 711 815686
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Kroschke%20Kfz%20Kennzeichen&query_place_id=ChIJQVlWy5dZr0cR0qDsTTutxas" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width: 100%;">
+                            Aktuelle Öffnungszeiten & Route auf Google Maps
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kontakt Spalte -->
+                <div class="info-card">
+                    <div>
+                        <h3 class="font-serif">Direkter Kontakt</h3>
+                        <p>Haben Sie Fragen vorab oder möchten Sie sich kurz über die Verfügbarkeit bestimmter Sonderkennzeichen informieren? Rufen Sie uns direkt an.</p>
+                        <div class="info-details">
+                            <div style="background: var(--bg-color); padding: 20px; border-radius: var(--radius-md); border: 1px solid var(--border-color); text-align: center;">
+                                <div style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 4px;">Telefonischer Kundenservice</div>
+                                <div style="font-size: 1.25rem; font-weight: 700; color: var(--text-color);">+49 711 815686</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <a href="tel:+49711815686" class="btn btn-primary" style="width: 100%;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            Jetzt anrufen
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; Kroschke Kfz Kennzeichen – Feuerbach. Alle Rechte vorbehalten.</p>
+            <p class="footer-disclaimer">Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+49711815686" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Anrufen
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Kroschke%20Kfz%20Kennzeichen&query_place_id=ChIJQVlWy5dZr0cR0qDsTTutxas" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            Route
+        </a>
+    </div>
+
+</body>
+</html>
