@@ -4,36 +4,29 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
-  <meta property="og:title" content="SFS Gebäudereinigung Berlin GmbH — House cleaning service in Berlin">
+  <meta property="og:title" content="SFS Gebäudereinigung Berlin GmbH — Gebäudereinigung in Berlin">
   <meta property="og:description" content="SFS Gebäudereinigung Berlin GmbH in Berlin. Bewertet mit 5★ (38 Google-Bewertungen). Direkt anrufen oder Route starten.">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ES%3C%2Ftext%3E%3C%2Fsvg%3E">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SFS Gebäudereinigung Berlin GmbH – Professionelle Gebäudereinigung in Berlin</title>
-    <meta name="description" content="Zuverlässige und professionelle Gebäudereinigung in Berlin. SFS Gebäudereinigung Berlin GmbH bietet erstklassige Sauberkeit für Unternehmen und Immobilien.">
-    
-    <!-- Self-hosted local design fonts (DSGVO compliant) -->
+    <title>SFS Gebäudereinigung Berlin GmbH | Professionelle Gebäudereinigung</title>
+    <meta name="description" content="SFS Gebäudereinigung Berlin GmbH in Berlin. Professionelle Dienstleistungen für Unterhaltsreinigung, Glasreinigung und Büroreinigung in Berlin.">
     <link rel="stylesheet" href="../fonts/fonts.css">
-    
     <style>
-        /* Fallback / standard font imports mapped to local request */
-        
-
         :root {
+            --bg-dark: #12151B;
+            --surface-dark: #1C2029;
+            --text-light: #F5F4F0;
             --bg-light: #F6F5F1;
-            --surface-light: #EAE8E1;
-            --bg-dark: #111318;
-            --surface-dark: #1A1D24;
-            --text-primary-light: #14161B;
-            --text-primary-dark: #F4F2ED;
-            --text-muted: #535862;
-            --text-muted-dark: #9CA3AF;
-            --hairline-light: rgba(20,22,27,0.10);
-            --hairline-dark: rgba(244,242,237,0.12);
-            --accent: #C84B1F;
-            --accent-hover: #A73C17;
-            --specular: rgba(200,75,31,0.24);
+            --surface-light: #EAE7DF;
+            --text-dark: #17191F;
+            --accent: #E07542;
+            --accent-hover: #c96434;
+            --border-dark: rgba(245, 244, 240, 0.12);
+            --border-light: rgba(23, 25, 31, 0.12);
+            --font-head: "Space Grotesk", system-ui, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
         }
 
         *, *::before, *::after {
@@ -43,21 +36,28 @@
         }
 
         body {
-            font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-            background-color: var(--bg-light);
-            color: var(--text-primary-light);
-            line-height: 1.6;
+            font-family: var(--font-body);
+            background-color: var(--bg-dark);
+            color: var(--text-light);
             overflow-x: hidden;
-            padding-bottom: env(safe-area-inset-bottom);
+            -webkit-font-smoothing: antialiased;
+            padding-bottom: 80px; /* Space for mobile bottom action bar */
         }
 
-        h1, h2, h3, h4, .font-heading {
-            font-family: 'Space Grotesk', system-ui, sans-serif;
+        @media (min-width: 769px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-head);
             letter-spacing: -0.03em;
+            font-weight: 700;
         }
 
-        /* 2px Reading Progress Bar */
-        #progress-bar {
+        /* Reading Progress Bar */
+        .reading-progress {
             position: fixed;
             top: 0;
             left: 0;
@@ -68,26 +68,23 @@
             transition: width 0.1s linear;
         }
 
-        /* Navbar */
-        header {
+        /* Header Navigation */
+        .nav-container {
             position: fixed;
-            top: 2px;
-            left: 0;
-            width: 100%;
-            z-index: 900;
-            background: rgba(246, 245, 241, 0.85);
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            z-index: 999;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(18, 21, 27, 0.75);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--hairline-light);
-        }
-
-        .nav-container {
-            max-width: 1280px;
-            margin: 0 auto;
-            padding: 0.85rem 1.5rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
+            border: 1px solid var(--border-dark);
+            padding: 0.75rem 1.25rem;
+            border-radius: 9999px;
         }
 
         .brand-logo {
@@ -95,511 +92,479 @@
             align-items: center;
             gap: 0.75rem;
             text-decoration: none;
-            color: var(--text-primary-light);
-            font-weight: 700;
-            font-size: 1.05rem;
+            color: var(--text-light);
         }
 
-        .brand-icon {
+        .brand-monogram {
             width: 36px;
             height: 36px;
-            background: var(--text-primary-light);
-            color: var(--bg-light);
-            border-radius: 8px;
+            background: var(--accent);
+            color: #fff;
+            border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
+            font-family: var(--font-head);
             font-weight: 700;
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.1rem;
+            font-size: 0.95rem;
+        }
+
+        .brand-title {
+            font-family: var(--font-head);
+            font-size: 0.95rem;
+            font-weight: 600;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 280px;
+        }
+
+        @media (max-width: 640px) {
+            .brand-title {
+                max-width: 150px;
+            }
+        }
+
+        .nav-links {
+            display: none;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        @media (min-width: 900px) {
+            .nav-links {
+                display: flex;
+            }
+        }
+
+        .nav-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            opacity: 0.8;
+            transition: opacity 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            opacity: 1;
         }
 
         .nav-cta {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
             background-color: var(--accent);
-            color: #FFFFFF;
+            color: #fff;
             padding: 0.6rem 1.25rem;
             border-radius: 9999px;
-            font-weight: 600;
-            font-size: 0.9rem;
             text-decoration: none;
-            transition: background 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.1s ease;
-            box-shadow: 0 4px 14px var(--specular);
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: background-color 0.2s ease;
+            white-space: nowrap;
         }
 
         .nav-cta:hover {
             background-color: var(--accent-hover);
         }
-        .nav-cta:active {
-            transform: scale(0.98);
-        }
-
-        /* Vignetted Blueprint Architectural Grid Background */
-        .architectural-grid {
-            background-image: 
-                linear-gradient(to right, var(--hairline-light) 1px, transparent 1px),
-                linear-gradient(to bottom, var(--hairline-light) 1px, transparent 1px);
-            background-size: 40px 40px;
-            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
-            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
-        }
-
-        .dark-architectural-grid {
-            background-image: 
-                linear-gradient(to right, var(--hairline-dark) 1px, transparent 1px),
-                linear-gradient(to bottom, var(--hairline-dark) 1px, transparent 1px);
-            background-size: 40px 40px;
-            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
-            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
-        }
 
         /* Hero Section */
         .hero-section {
-            padding: clamp(3rem, 5.5vw, 4.75rem) 1.5rem clamp(2.5rem, 4.5vw, 3.75rem);
-            margin-top: 60px;
             position: relative;
+            padding-top: clamp(7rem, 12vw, 10rem);
+            padding-bottom: clamp(4rem, 8vw, 6rem);
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
             overflow: hidden;
         }
 
-        .hero-grid {
-            max-width: 1280px;
+        .hero-content {
+            width: min(92%, 1200px);
             margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 3.5rem;
-            align-items: center;
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
         }
 
-        @media (min-width: 992px) {
-            .hero-grid {
-                grid-template-columns: 1.1fr 0.9fr;
-                gap: 4rem;
+        /* Staggered entrance animations */
+        .hero-item {
+            opacity: 0;
+            transform: translateY(14px);
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .hero-item:nth-child(1) { animation-delay: 0ms; }
+        .hero-item:nth-child(2) { animation-delay: 120ms; }
+        .hero-item:nth-child(3) { animation-delay: 190ms; }
+        .hero-item:nth-child(4) { animation-delay: 260ms; }
+        .hero-item:nth-child(5) { animation-delay: 330ms; }
+
+        @keyframes heroStagger {
+            to {
+                opacity: 1;
+                transform: translateY(0);
             }
         }
 
-        .trust-pill {
+        @media (prefers-reduced-motion: reduce) {
+            .hero-item {
+                opacity: 1;
+                transform: none;
+                animation: none;
+            }
+        }
+
+        .rating-pill {
             display: inline-flex;
-            width: fit-content;
-            max-width: 100%;
             align-items: center;
             gap: 0.5rem;
-            background: var(--surface-light);
-            border: 1px solid var(--hairline-light);
-            padding: 0.4rem 0.9rem;
+            background: rgba(245, 243, 238, 0.06);
+            border: 1px solid var(--border-dark);
+            padding: 0.4rem 1rem;
             border-radius: 9999px;
             font-size: 0.85rem;
             font-weight: 500;
-            color: var(--text-primary-light);
             margin-bottom: 1.5rem;
+            color: var(--text-light);
         }
 
-        .pulse-dot {
-            width: 8px;
-            height: 8px;
-            background-color: var(--accent);
-            border-radius: 50%;
-            box-shadow: 0 0 0 0 rgba(200, 75, 31, 0.4);
-            animation: pulse-ring 2s infinite;
-        }
-
-        @keyframes pulse-ring {
-            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(200, 75, 31, 0.5); }
-            70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(200, 75, 31, 0); }
-            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(200, 75, 31, 0); }
+        .rating-stars {
+            color: #FBBF24;
+            letter-spacing: 2px;
         }
 
         .hero-title {
-            font-size: clamp(2.5rem, 5vw, 4.2rem);
-            font-weight: 700;
+            font-size: clamp(2.5rem, 6vw, 5rem);
             line-height: 1.05;
-            color: var(--text-primary-light);
+            font-weight: 700;
+            color: var(--text-light);
             margin-bottom: 1.5rem;
+            max-width: 900px;
         }
 
-        .hero-description {
-            font-size: clamp(1rem, 1.2vw, 1.15rem);
-            color: var(--text-muted);
-            margin-bottom: 2rem;
-            max-width: 60ch;
+        .hero-subtitle {
+            font-size: clamp(1.05rem, 2vw, 1.35rem);
+            line-height: 1.5;
+            color: var(--text-light);
+            opacity: 0.85;
+            margin-bottom: 2.5rem;
+            max-width: 650px;
         }
 
         .hero-cta-group {
             display: flex;
             flex-wrap: wrap;
             gap: 1rem;
-            align-items: center;
+            margin-bottom: 3.5rem;
         }
 
         .btn-primary {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
             background-color: var(--accent);
-            color: #FFFFFF;
-            padding: 0.85rem 1.75rem;
+            color: #fff;
+            padding: 0.9rem 2rem;
             border-radius: 9999px;
+            text-decoration: none;
             font-weight: 600;
             font-size: 1rem;
-            text-decoration: none;
-            transition: background 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.1s ease;
-            box-shadow: 0 8px 24px var(--specular);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            transition: background-color 0.2s ease, transform 0.2s ease;
         }
 
         .btn-primary:hover {
             background-color: var(--accent-hover);
-        }
-        .btn-primary:active {
-            transform: scale(0.98);
+            transform: translateY(-2px);
         }
 
-        .btn-secondary {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            background-color: transparent;
-            color: var(--text-primary-light);
-            border: 1px solid var(--hairline-light);
-            padding: 0.85rem 1.75rem;
+        .btn-secondary-glass {
+            background: rgba(245, 243, 238, 0.08);
+            border: 1px solid rgba(245, 243, 238, 0.34);
+            color: #F5F3EE;
+            padding: 0.9rem 2rem;
             border-radius: 9999px;
+            text-decoration: none;
             font-weight: 600;
             font-size: 1rem;
-            text-decoration: none;
-            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-
-        .btn-secondary:hover {
-            border-color: var(--text-primary-light);
-            background: rgba(20,22,27,0.03);
-        }
-
-        /* TRUE RESTING 3D MONOLITH STAGE */
-        .stage-3d-container {
-            perspective: 1200px;
-            width: 100%;
-            display: flex;
-            justify-content: center;
-            padding: 2rem 0;
-        }
-
-        .monolith-card {
-            position: relative;
-            width: 100%;
-            max-width: 440px;
-            background: #FFFFFF;
-            border-radius: 24px;
-            padding: 2.5rem 2rem 2rem;
-            box-shadow: 0 30px 60px rgba(0,0,0,0.08), 0 10px 20px rgba(0,0,0,0.04);
-            border: 1px solid var(--hairline-light);
-            transform-style: preserve-3d;
-            transform: rotateY(-10deg) rotateX(5deg);
-            transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-            overflow: visible;
-        }
-
-        /* Recessed architectural back-plate at translateZ(-24px) */
-        .monolith-card::before {
-            content: '';
-            position: absolute;
-            inset: -12px;
-            background: var(--surface-light);
-            border-radius: 30px;
-            transform: translateZ(-24px);
-            z-index: -1;
-            border: 1px dashed rgba(20,22,27,0.15);
-        }
-
-        /* Floating corner badge at translateZ(48px) – UNCLIPPED */
-        .floating-badge {
-            position: absolute;
-            top: -20px;
-            right: -20px;
-            background: var(--text-primary-light);
-            color: var(--bg-light);
-            padding: 0.6rem 1.1rem;
-            border-radius: 9999px;
-            font-weight: 700;
-            font-size: 0.85rem;
             display: inline-flex;
             align-items: center;
-            gap: 0.4rem;
-            box-shadow: 0 12px 28px rgba(0,0,0,0.2);
-            transform: translateZ(48px);
-            z-index: 10;
-        }
-
-        .rating-block {
-            display: flex;
-            align-items: center;
             gap: 0.75rem;
-            margin-bottom: 1.5rem;
+            backdrop-filter: blur(10px);
+            transition: background 0.2s ease, transform 0.2s ease;
         }
 
-        .stars {
-            color: #F59E0B;
-            font-size: 1.1rem;
-            letter-spacing: 2px;
+        .btn-secondary-glass:hover {
+            background: rgba(245, 243, 238, 0.15);
+            transform: translateY(-2px);
         }
 
-        .rating-score {
-            font-weight: 700;
-            font-size: 1.25rem;
-        }
-
-        .review-count {
-            font-size: 0.9rem;
-            color: var(--text-muted);
-        }
-
-        .company-heading-card {
-            font-size: 1.35rem;
-            font-weight: 700;
-            color: var(--text-primary-light);
-            margin-bottom: 0.5rem;
-            line-height: 1.2;
-        }
-
-        .address-box {
-            display: flex;
-            align-items: flex-start;
-            justify-content: space-between;
+        /* Hero Dock / Info Grid */
+        .hero-dock {
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr;
             gap: 1rem;
-            background: var(--bg-light);
-            padding: 1rem;
-            border-radius: 12px;
-            margin-bottom: 1.5rem;
-            border: 1px solid var(--hairline-light);
+            background: rgba(245, 243, 238, 0.04);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 20px;
+            padding: 1.5rem;
         }
 
-        .address-text {
+        @media (min-width: 768px) {
+            .hero-dock {
+                grid-template-columns: repeat(3, 1fr);
+                align-items: center;
+            }
+        }
+
+        .dock-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            padding: 0.5rem 1rem;
+            border-left: 1px solid var(--border-dark);
+        }
+
+        .dock-item:first-child {
+            border-left: none;
+            padding-left: 0;
+        }
+
+        .dock-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-light);
+            opacity: 0.6;
+        }
+
+        .dock-value {
             font-size: 0.95rem;
-            color: var(--text-muted);
+            font-weight: 500;
+            color: var(--text-light);
         }
 
         .copy-btn {
-            background: #FFFFFF;
-            border: 1px solid var(--hairline-light);
-            color: var(--text-primary-light);
-            padding: 0.4rem 0.75rem;
-            border-radius: 8px;
-            font-size: 0.8rem;
-            font-weight: 600;
+            background: none;
+            border: none;
+            color: var(--accent);
             cursor: pointer;
-            transition: all 0.15s ease;
-            white-space: nowrap;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            margin-top: 0.25s
+;
+            text-align: left;
         }
 
         .copy-btn:hover {
-            border-color: var(--accent);
+            text-decoration: underline;
+        }
+
+        /* Section 2: Architectural Light Canvas */
+        .light-section {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            padding: clamp(5rem, 8vw, 8rem) 0;
+            box-shadow: 0 -20px 52px rgba(0,0,0,0.28);
+        }
+
+        .container {
+            width: min(92%, 1200px);
+            margin: 0 auto;
+        }
+
+        .section-header {
+            margin-bottom: 4rem;
+            max-width: 700px;
+        }
+
+        .section-tag {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            line-height: 1.15;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+
+        .section-desc {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: var(--text-dark);
+            opacity: 0.75;
+        }
+
+        /* Service Showcase Grid (01-04) */
+        .services-grid {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-row {
+            display: grid;
+            grid-template-columns: 80px 1fr;
+            gap: 2rem;
+            padding: 2.5rem 0;
+            border-bottom: 1px solid var(--border-light);
+            align-items: flex-start;
+            transition: background-color 0.2s ease;
+        }
+
+        .service-row:first-child {
+            border-top: 1px solid var(--border-light);
+        }
+
+        @media (min-width: 768px) {
+            .service-row {
+                grid-template-columns: 100px 1fr 1fr;
+                align-items: center;
+            }
+        }
+
+        .service-num {
+            font-family: var(--font-head);
+            font-size: 1.5rem;
+            font-weight: 700;
             color: var(--accent);
         }
 
-        .maps-action-btn {
-            display: flex;
+        .service-name {
+            font-size: clamp(1.25rem, 2vw, 1.75rem);
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .service-details {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: var(--text-dark);
+            opacity: 0.8;
+        }
+
+        .service-highlight-tile {
+            background-color: var(--surface-light);
+            border-radius: 20px;
+            padding: 3rem;
+            margin-top: 4rem;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
             align-items: center;
-            justify-content: center;
-            gap: 0.5rem;
-            width: 100%;
-            background: var(--text-primary-light);
-            color: #FFFFFF;
-            padding: 0.85rem;
-            border-radius: 12px;
-            font-weight: 600;
-            font-size: 0.95rem;
-            text-decoration: none;
-            transition: background 0.2s ease;
         }
 
-        .maps-action-btn:hover {
-            background: var(--accent);
+        @media (min-width: 768px) {
+            .service-highlight-tile {
+                grid-template-columns: 1fr auto;
+            }
         }
 
-        /* Toast Notification */
-        #toast {
-            position: fixed;
-            bottom: 2rem;
-            left: 50%;
-            transform: translateX(-50%) translateY(100px);
-            background: var(--text-primary-light);
-            color: #FFFFFF;
-            padding: 0.75rem 1.5rem;
-            border-radius: 9999px;
-            font-size: 0.9rem;
-            font-weight: 600;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-            z-index: 2000;
-            pointer-events: none;
-        }
-        #toast.show {
-            transform: translateX(-50%) translateY(0);
-        }
-
-        /* Oversized Kinetic Typography Band */
+        /* Kinetic Typography Band */
         .kinetic-band {
-            background: var(--bg-dark);
-            color: var(--text-primary-dark);
-            padding: 2.2rem 0;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            padding: 3rem 0;
             overflow: hidden;
             white-space: nowrap;
             position: relative;
-            border-top: 1px solid var(--hairline-dark);
-            border-bottom: 1px solid var(--hairline-dark);
         }
 
         .kinetic-track {
             display: inline-block;
-            font-size: clamp(2.2rem, 4.8vw, 4rem);
+            animation: scrollTicker 25s linear infinite;
+            font-family: var(--font-head);
+            font-size: clamp(2rem, 4vw, 3.5rem);
             font-weight: 700;
-            font-family: 'Space Grotesk', system-ui, sans-serif;
             text-transform: uppercase;
-            will-change: transform;
         }
 
         .kinetic-item {
-            display: inline-block;
-            margin-right: 2rem;
+            margin-right: 3rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 3rem;
         }
 
         .kinetic-item.outline {
             color: transparent;
-            -webkit-text-stroke: 1px rgba(244, 242, 237, 0.35);
+            -webkit-text-stroke: 2px var(--text-light);
         }
 
-        /* Contrast Flip Section: Bento Grid (Dark Obsidian) */
-        .contrast-section {
-            background-color: var(--bg-dark);
-            color: var(--text-primary-dark);
-            padding: clamp(4rem, 8vw, 7rem) 1.5rem;
-            position: relative;
+        @keyframes scrollTicker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
         }
 
-        .section-header {
-            max-width: 1280px;
-            margin: 0 auto 4rem;
-        }
-
-        .section-header h2 {
-            font-size: clamp(2rem, 4vw, 3.2rem);
-            font-weight: 700;
-            color: var(--text-primary-dark) !important;
-            margin-bottom: 1rem;
-        }
-
-        .section-header p {
-            color: var(--text-muted-dark);
-            font-size: 1.1rem;
-            max-width: 55ch;
-        }
-
-        .bento-grid {
-            max-width: 1280px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 1.5rem;
-        }
-
-        @media (min-width: 768px) {
-            .bento-grid {
-                grid-template-columns: repeat(2, 1fr);
+        @media (prefers-reduced-motion: reduce) {
+            .kinetic-track {
+                animation: none;
+                white-space: normal;
+                text-align: center;
             }
         }
 
-        @media (min-width: 1024px) {
-            .bento-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
-        }
-
-        .bento-card {
-            background: var(--surface-dark);
-            border: 1px solid var(--hairline-dark);
-            border-radius: 20px;
-            padding: 2.5rem 2rem;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            transition: transform 0.2s ease, border-color 0.2s ease;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .bento-card:hover {
-            border-color: rgba(200, 75, 31, 0.4);
-            transform: translateY(-4px);
-        }
-
-        .bento-card.featured {
-            background: linear-gradient(135deg, #1A1D24 0%, #25120C 100%);
-            border-color: rgba(200, 75, 31, 0.3);
-        }
-
-        .bento-icon {
-            width: 48px;
-            height: 48px;
-            background: rgba(244, 242, 237, 0.06);
-            border: 1px solid var(--hairline-dark);
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 1.5rem;
-            color: var(--accent);
-        }
-
-        .bento-card h3 {
-            font-size: 1.35rem;
-            font-weight: 700;
-            color: var(--text-primary-dark) !important;
-            margin-bottom: 0.75rem;
-        }
-
-        .bento-card p {
-            color: var(--text-muted-dark);
-            font-size: 0.95rem;
-            line-height: 1.6;
-        }
-
-        /* Opposite Contrast Section: Editorial Process & FAQ (Light Canvas) */
-        .editorial-section {
+        /* Info & FAQ Section (Light) */
+        .info-faq-section {
             background-color: var(--bg-light);
-            color: var(--text-primary-light);
-            padding: clamp(4rem, 8vw, 7rem) 1.5rem;
-            position: relative;
+            color: var(--text-dark);
+            padding: clamp(5rem, 8vw, 8rem) 0;
         }
 
-        .editorial-grid {
-            max-width: 1280px;
-            margin: 0 auto;
+        .info-grid {
             display: grid;
             grid-template-columns: 1fr;
             gap: 4rem;
         }
 
-        @media (min-width: 992px) {
-            .editorial-grid {
+        @media (min-width: 900px) {
+            .info-grid {
                 grid-template-columns: 1fr 1fr;
-                gap: 5rem;
-                align-items: start;
+                gap: 6rem;
             }
         }
 
-        .editorial-content h2 {
-            font-size: clamp(2rem, 3.5vw, 2.8rem);
-            font-weight: 700;
-            color: var(--text-primary-light);
+        .info-card {
+            background-color: var(--surface-light);
+            padding: 3rem;
+            border-radius: 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .info-card h3 {
+            font-size: 1.75rem;
             margin-bottom: 1.5rem;
+            color: var(--text-dark);
         }
 
-        .editorial-content p {
-            color: var(--text-muted);
+        .info-card p {
             font-size: 1.05rem;
+            line-height: 1.6;
             margin-bottom: 2rem;
+            opacity: 0.8;
         }
 
-        /* Accordion FAQ */
+        /* FAQ Accordion */
         .faq-container {
             display: flex;
             flex-direction: column;
@@ -607,28 +572,26 @@
         }
 
         details {
-            background: #FFFFFF;
-            border: 1px solid var(--hairline-light);
-            border-radius: 14px;
-            padding: 1.25rem 1.5rem;
-            transition: all 0.2s ease;
+            background-color: var(--surface-light);
+            border-radius: 16px;
+            padding: 1.5rem 2rem;
+            transition: background-color 0.2s ease;
         }
 
         details[open] {
-            border-color: var(--text-primary-light);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            background-color: #dfdbce;
         }
 
         summary {
-            font-family: 'Space Grotesk', system-ui, sans-serif;
+            font-family: var(--font-head);
+            font-size: 1.15rem;
             font-weight: 600;
-            font-size: 1.1rem;
-            color: var(--text-primary-light);
             cursor: pointer;
             list-style: none;
             display: flex;
-            align-items: center;
             justify-content: space-between;
+            align-items: center;
+            color: var(--text-dark);
         }
 
         summary::-webkit-details-marker {
@@ -636,7 +599,7 @@
         }
 
         summary::after {
-            content: '+';
+            content: "+";
             font-size: 1.5rem;
             font-weight: 400;
             color: var(--accent);
@@ -647,427 +610,686 @@
             transform: rotate(45deg);
         }
 
-        details p {
-            color: var(--text-muted);
-            font-size: 0.95rem;
+        .faq-content {
             margin-top: 1rem;
-            margin-bottom: 0;
+            font-size: 1rem;
+            line-height: 1.6;
+            color: var(--text-dark);
+            opacity: 0.8;
         }
 
-        /* High-Contrast Closing Contact Band (Dark Obsidian) */
-        .contact-band {
+        /* Deep Dark Closing Contact & Footer */
+        .footer-section {
             background-color: var(--bg-dark);
-            color: var(--text-primary-dark);
-            padding: clamp(4rem, 8vw, 7rem) 1.5rem;
-            text-align: center;
-            position: relative;
+            color: var(--text-light);
+            padding: clamp(5rem, 8vw, 8rem) 0 3rem 0;
+            border-top: 1px solid var(--border-dark);
         }
 
-        .contact-container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .contact-container h2 {
-            font-size: clamp(2.2rem, 4.5vw, 3.5rem);
-            font-weight: 700;
-            color: var(--text-primary-dark) !important;
-            margin-bottom: 1.5rem;
-        }
-
-        .contact-container p {
-            color: var(--text-muted-dark);
-            font-size: 1.15rem;
-            margin-bottom: 2.5rem;
-        }
-
-        .contact-actions {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 1rem;
-        }
-
-        .hours-note {
-            margin-top: 2.5rem;
-            font-size: 0.95rem;
-            color: var(--text-muted-dark);
+        .footer-cta-box {
             background: var(--surface-dark);
-            border: 1px solid var(--hairline-dark);
-            padding: 1.25rem 1.75rem;
-            border-radius: 14px;
-            display: inline-block;
-            max-width: 600px;
-        }
-
-        /* Footer */
-        footer {
-            background-color: var(--bg-dark);
-            border-top: 1px solid var(--hairline-dark);
-            color: var(--text-muted-dark);
-            padding: 2.5rem 1.5rem 6rem;
+            border: 1px solid var(--border-dark);
+            border-radius: 32px;
+            padding: clamp(3rem, 5vw, 5rem);
             text-align: center;
-            font-size: 0.85rem;
+            margin-bottom: 5rem;
         }
 
-        @media (min-width: 769px) {
-            footer {
-                padding-bottom: 3rem;
+        .footer-cta-box h2 {
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            margin-bottom: 1.5rem;
+            color: var(--text-light);
+        }
+
+        .footer-cta-box p {
+            font-size: 1.15rem;
+            max-width: 600px;
+            margin: 0 auto 2.5rem auto;
+            color: var(--text-light);
+            opacity: 0.85;
+        }
+
+        .footer-bottom {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            padding-top: 3rem;
+            border-top: 1px solid var(--border-dark);
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .footer-bottom {
+                flex-direction: row;
+                justify-content: space-between;
+                text-align: left;
             }
         }
 
-        footer p {
-            max-width: 700px;
-            margin: 0 auto;
-            line-height: 1.6;
+        .footer-meta {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            opacity: 0.6;
+            max-width: 600px;
+            line-height: 1.5;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            list-style: none;
+        }
+
+        .footer-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-size: 0.9rem;
+            opacity: 0.8;
+            transition: opacity 0.2s ease;
+        }
+
+        .footer-links a:hover {
+            opacity: 1;
         }
 
         /* Mobile Bottom Action Bar */
-        .mobile-bottom-bar {
+        .mobile-action-bar {
             position: fixed;
             bottom: 0;
             left: 0;
             width: 100%;
-            background: rgba(26, 29, 36, 0.90);
+            background: rgba(18, 21, 27, 0.95);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
-            border-top: 1px solid var(--hairline-dark);
-            display: flex;
-            justify-content: space-around;
-            padding: 0.75rem 1rem;
+            border-top: 1px solid var(--border-dark);
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1px;
+            background-color: var(--border-dark);
             z-index: 1000;
         }
 
         @media (min-width: 769px) {
-            .mobile-bottom-bar {
+            .mobile-action-bar {
                 display: none;
             }
         }
 
         .mobile-action-btn {
-            flex: 1;
+            background: var(--bg-dark);
+            color: var(--text-light);
+            border: none;
+            padding: 1rem 0.5rem;
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            font-weight: 600;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            gap: 0.2rem;
-            color: var(--text-primary-dark);
+            gap: 0.25rem;
             text-decoration: none;
-            font-size: 0.75rem;
-            font-weight: 600;
-            padding: 0.4rem;
-            min-height: 44px;
+            min-height: 48px;
         }
 
-        .mobile-action-btn svg {
-            width: 20px;
-            height: 20px;
-            color: var(--accent);
+        .mobile-action-btn:active {
+            background: var(--surface-dark);
+        }
+
+        /* Toast notification */
+        .toast {
+            position: fixed;
+            bottom: 90px;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--surface-dark);
+            color: var(--text-light);
+            border: 1px solid var(--border-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            z-index: 1100;
+            opacity: 0;
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        @media (min-width: 769px) {
+            .toast {
+                bottom: 30px;
+            }
         }
     </style>
 
-  <style id="v9-pixel-polish">
+  <style id="v10-crisp-polish">
     html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
     h1, h2, h3 { text-wrap: balance; }
     p { text-wrap: pretty; }
     [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
-    ::selection { background: #C84B1F; color: #FAF9F6; }
+    ::selection { background: #E07542; color: #141518; }
     .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    header, nav, main, section, footer { mask-image: none !important; -webkit-mask-image: none !important; }
+    .pulse-dot, .status-dot, [class*="pulse-dot"], [class*="ping-dot"] { display: none !important; }
+    
+    [data-hero-bg="true"] {
+      position: relative !important;
+      isolation: isolate !important;
+      background-color: #12151B !important;
+      overflow: clip !important;
+    }
+    [data-hero-bg="true"]::before {
+      content: "" !important;
+      position: absolute !important;
+      inset: 0 !important;
+      z-index: 0 !important;
+      pointer-events: none !important;
+      background-image: url("../assets/electrician-build.jpg") !important;
+      background-size: cover !important;
+      background-position: center center !important;
+      background-repeat: no-repeat !important;
+      opacity: 0.27 !important;
+      filter: saturate(0.76) contrast(1.06) !important;
+      transform: scale(1.03);
+    }
+    [data-hero-bg="true"]::after {
+      content: "" !important;
+      position: absolute !important;
+      inset: 0 !important;
+      z-index: 1 !important;
+      pointer-events: none !important;
+      background: linear-gradient(
+        180deg,
+        color-mix(in srgb, #12151B 68%, transparent) 0%,
+        color-mix(in srgb, #12151B 58%, transparent) 46%,
+        color-mix(in srgb, #12151B 94%, transparent) 100%
+      ) !important;
+    }
+    [data-hero-bg="true"] > * {
+      position: relative !important;
+      z-index: 2 !important;
+    }
     body::after {
       content: "";
       position: fixed;
       inset: 0;
       pointer-events: none;
       z-index: 9998;
-      opacity: 0.028;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      opacity: 0.024;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
       background-repeat: repeat;
+    }
+    
+    .tv10-stage {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 0 0 16px 0;
+      margin: 0 0 18px 0;
+      border: 0;
+      border-bottom: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+      background: transparent;
+      transition: border-color 240ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .tv10-stage:hover {
+      border-bottom-color: #E07542;
+    }
+    .tv10-svg-wrap {
+      width: 64px;
+      height: 64px;
+      flex: 0 0 64px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      background: color-mix(in srgb, #E07542 14%, transparent);
+    }
+    .tv10-svg-wrap svg {
+      width: 52px;
+      height: 52px;
+      display: block;
+    }
+    .tv10-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      min-width: 0;
+    }
+    .tv10-kicker {
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1.25;
+      color: currentColor;
+    }
+    .tv10-sub {
+      font-size: 0.8rem;
+      line-height: 1.35;
+      opacity: 0.78;
+      color: currentColor;
+    }
+    .tv10-wheel-spin {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tv10Spin 10s linear infinite;
+    }
+    .tv10-stage:hover .tv10-wheel-spin {
+      animation-duration: 2.6s;
+    }
+    .tv10-sheen {
+      animation: tv10Sweep 3.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+    .tv10-snip-top {
+      transform-box: view-box;
+      transform-origin: 34.5px 32px;
+      animation: tv10SnipTop 3.2s ease-in-out infinite;
+    }
+    .tv10-snip-bot {
+      transform-box: view-box;
+      transform-origin: 34.5px 32px;
+      animation: tv10SnipBot 3.2s ease-in-out infinite;
+    }
+    .tv10-pole-scroll {
+      animation: tv10Pole 2.6s linear infinite;
+    }
+    .tv10-pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tv10Pulse 2.4s ease-in-out infinite;
+    }
+    .tv10-pulse-delay {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tv10Pulse 2.4s ease-in-out 1.2s infinite;
+    }
+    .tv10-ripple-1 {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tv10Breathe 4.2s ease-in-out infinite;
+    }
+    .tv10-ripple-2 {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tv10Breathe 4.2s ease-in-out 0.7s infinite;
+    }
+    .tv10-gauge-needle {
+      transform-box: view-box;
+      transform-origin: 32px 29px;
+      animation: tv10Swing 3.8s ease-in-out infinite;
+    }
+    .tv10-sway {
+      transform-box: view-box;
+      transform-origin: 32px 48px;
+      animation: tv10Sway 4.4s ease-in-out infinite;
+    }
+    .tv10-steam-1 { animation: tv10Steam 2.8s ease-in-out infinite; }
+    .tv10-steam-2 { animation: tv10Steam 2.8s ease-in-out 0.6s infinite; }
+    .tv10-steam-3 { animation: tv10Steam 2.8s ease-in-out 1.2s infinite; }
+    @keyframes tv10Spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes tv10Sweep { 0% { transform: translateX(-20px) skewX(-24deg); opacity: 0; } 35% { opacity: 1; } 70% { transform: translateX(84px) skewX(-24deg); opacity: 0; } 100% { transform: translateX(84px) skewX(-24deg); opacity: 0; } }
+    @keyframes tv10SnipTop { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-10deg); } }
+    @keyframes tv10SnipBot { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(10deg); } }
+    @keyframes tv10Pole { from { transform: translateY(0px); } to { transform: translateY(-24px); } }
+    @keyframes tv10Pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(0.76); opacity: 0.45; } }
+    @keyframes tv10Breathe { 0%, 100% { transform: scale(0.95); opacity: 0.35; } 50% { transform: scale(1.04); opacity: 0.85; } }
+    @keyframes tv10Swing { 0%, 100% { transform: rotate(-18deg); } 50% { transform: rotate(16deg); } }
+    @keyframes tv10Sway { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(5deg); } }
+    @keyframes tv10Steam { 0%, 100% { transform: translateY(2px); opacity: 0.25; } 50% { transform: translateY(-4px); opacity: 0.95; } }
+    @media (prefers-reduced-motion: reduce) {
+      .tv10-wheel-spin, .tv10-sheen, .tv10-snip-top, .tv10-snip-bot, .tv10-pole-scroll,
+      .tv10-pulse, .tv10-pulse-delay, .tv10-ripple-1, .tv10-ripple-2, .tv10-gauge-needle,
+      .tv10-sway, .tv10-steam-1, .tv10-steam-2, .tv10-steam-3 { animation: none !important; }
     }
     @media (max-width: 768px) {
       .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
         padding-bottom: max(12px, env(safe-area-inset-bottom));
       }
     }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
   </style>
 </head>
 <body>
 
-    <!-- 2px Fixed Reading Progress Bar -->
-    <div id="progress-bar"></div>
+    <!-- Reading Progress Bar -->
+    <div class="reading-progress" id="progressBar"></div>
 
-    <!-- Sticky Navigation -->
-    <header>
-        <div class="nav-container">
-            <a href="#" class="brand-logo">
-                <div class="brand-icon">S</div>
-                <span>SFS Gebäudereinigung Berlin GmbH</span>
-            </a>
-            <a href="tel:+4917688727272" class="nav-cta">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                <span>Jetzt anrufen</span>
-            </a>
-        </div>
-    </header>
+    <!-- Navigation -->
+    <nav class="nav-container">
+        <a href="#" class="brand-logo">
+            <div class="brand-monogram">S</div>
+            <span class="brand-title">SFS Gebäudereinigung Berlin GmbH</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#leistungen">Leistungen</a></li>
+            <li><a href="#anfahrt">Standort</a></li>
+            <li><a href="#faq">Häufige Fragen</a></li>
+        </ul>
+        <a href="tel:+4917688727272" class="nav-cta">Jetzt anrufen</a>
+    </nav>
 
-    <!-- Hero Section with Architectural Grid -->
-    <section class="hero-section architectural-grid">
-        <div class="hero-grid">
-            <!-- Left Column -->
-            <div>
-                <div class="trust-pill">
-                    <div class="pulse-dot"></div>
-                    <span>Berlin · Flottenstraße 58</span>
-                </div>
-                <h1 class="hero-title">Professionelle Gebäudereinigung in Berlin</h1>
-                <p class="hero-description">
-                    Zuverlässiger House cleaning service in Berlin. Wir sorgen für kompromisslose Sauberkeit und gepflegte Werte in Ihren gewerblichen und privaten Immobilien.
-                </p>
-                <div class="hero-cta-group">
-                    <a href="tel:+4917688727272" class="btn-primary">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                        <span>Direkt anrufen</span>
-                    </a>
-                    <a href="https://wa.me/4917688727272" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-                        <span>Per WhatsApp</span>
-                    </a>
+    <!-- Hero Section -->
+    <section class="hero-section" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="hero-item">
+                <div class="rating-pill">
+                    <span class="rating-stars">★★★★★</span>
+                    <span>5,0 Google-Bewertung (38 Bewertungen)</span>
                 </div>
             </div>
 
-            <!-- Right Column: TRUE Resting-Angle CSS 3D Monolith -->
-            <div class="stage-3d-container">
-                <div class="monolith-card" id="hero3DCard">
-                    <!-- Unclipped floating corner badge at translateZ(48px) -->
-                    <div class="floating-badge">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-                        <span>5.0 Google</span>
-                    </div>
+            <h1 class="hero-title hero-item">Präzise Gebäudereinigung für höchste Ansprüche in Berlin.</h1>
 
-                    <div class="rating-block">
-                        <div class="stars">★★★★★</div>
-                        <div>
-                            <div class="rating-score">5.0 / 5</div>
-                            <div class="review-count">Basierend auf 38 Bewertungen</div>
-                        </div>
-                    </div>
+            <p class="hero-subtitle hero-item">
+                SFS Gebäudereinigung Berlin GmbH steht für kompromisslose Sauberkeit, strukturierte Abläufe und zuverlässigen Fachservice direkt vor Ort in Berlin.
+            </p>
 
-                    <h2 class="company-heading-card">SFS Gebäudereinigung Berlin GmbH</h2>
+            <div class="hero-cta-group hero-item">
+                <a href="tel:+4917688727272" class="btn-primary">
+                    <span>Jetzt anrufen</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="https://wa.me/4917688727272" target="_blank" rel="noopener noreferrer" class="btn-secondary-glass">
+                    <span>Per WhatsApp schreiben</span>
+                </a>
+            </div>
 
-                    <div class="address-box">
-                        <div class="address-text">
-                            <strong>Flottenstraße 58</strong><br>
-                            13407 Berlin
-                        </div>
-                        <button class="copy-btn" onclick="copyAddress()">Adresse kopieren</button>
-                    </div>
-
-                    <a href="https://www.google.com/maps/search/?api=1&query=SFS%20Geb%C3%A4udereinigung%20Berlin%20GmbH&query_place_id=ChIJ33CtFTtTqEcRYmxClEbbDWY" target="_blank" rel="noopener noreferrer" class="maps-action-btn">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                        <span>Route auf Google Maps öffnen</span>
+            <!-- Hero Dock / Info Grid -->
+            <div class="hero-dock hero-item">
+                <div class="dock-item">
+                    <div class="dock-label">Fachbereich</div>
+                    <div class="dock-value">Handwerk & Fachservice</div>
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Handwerk &amp; Fachservice">
+    <div class="tv10-svg-wrap">
+      <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <polygon points="32,9 53,21 53,43 32,55 11,43 11,21" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+        <polyline points="11,21 32,33 53,21" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.65"/>
+        <line x1="32" y1="33" x2="32" y2="55" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.65"/>
+        <path d="M34 19 L26 32 H33 L30 45 L39 30 H32 Z" fill="#E07542" class="tv10-pulse"/>
+      </svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Handwerk &amp; Fachservice</span>
+      <span class="tv10-sub">Planung · Ausführung · Qualität</span>
+    </div>
+  </div>
+                </div>
+                <div class="dock-item">
+                    <div class="dock-label">Standort Berlin</div>
+                    <div class="dock-value" id="addressText">Flottenstraße 58, 13407 Berlin</div>
+                    <button class="copy-btn" onclick="copyAddress()">
+                        <span>Adresse kopieren</span>
+                    </button>
+                </div>
+                <div class="dock-item">
+                    <div class="dock-label">Direktverbindung</div>
+                    <div class="dock-value">+49 176 88727272</div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=SFS%20Geb%C3%A4udereinigung%20Berlin%20GmbH&query_place_id=ChIJ33CtFTtTqEcRYmxClEbbDWY" target="_blank" rel="noopener noreferrer" class="copy-btn" style="text-decoration: none;">
+                        Route auf Google Maps →
                     </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Toast Notification -->
-    <div id="toast">Adresse in die Zwischenablage kopiert ✓</div>
+    <!-- Section 2: Architectural Light Canvas (Services) -->
+    <section class="light-section" id="leistungen">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Unser Leistungsspektrum</span>
+                <h2 class="section-title">Strukturierte Sauberkeit für Ihr Objekt.</h2>
+                <p class="section-desc">Maßgeschneiderte Reinigungsdienstleistungen mit höchstem Qualitätsanspruch für gewerbliche und private Liegenschaften in Berlin.</p>
+            </div>
 
-    <!-- Oversized Scroll-Linked Kinetic Typography Band -->
+            <div class="services-grid">
+                <div class="service-row">
+                    <div class="service-num">01</div>
+                    <div class="service-name">Unterhaltsreinigung</div>
+                    <div class="service-details">Regelmäßige und gründliche Reinigung Ihrer Büro- und Geschäftsräume für ein dauerhaft gepflegtes Arbeitsumfeld.</div>
+                </div>
+                <div class="service-row">
+                    <div class="service-num">02</div>
+                    <div class="service-name">Glas- und Fensterreinigung</div>
+                    <div class="service-details">Streakfreie und professionelle Reinigung von Glasflächen, Schaufenstern und Rahmenkonstruktionen.</div>
+                </div>
+                <div class="service-row">
+                    <div class="service-num">03</div>
+                    <div class="service-name">Büroreinigung</div>
+                    <div class="service-details">Spezifische Pflege und Hygiene für Arbeitsplätze, Konferenzräume und Sanitärbereiche.</div>
+                </div>
+                <div class="service-row">
+                    <div class="service-num">04</div>
+                    <div class="service-name">Spezial- & Grundreinigung</div>
+                    <div class="service-details">Intensive Tiefenreinigung bei besonderen Anforderungen, nach Bauarbeiten oder vor Objektübergaben.</div>
+                </div>
+            </div>
+
+            <div class="service-highlight-tile">
+                <div>
+                    <span class="section-tag">Zuverlässig & Direkt</span>
+                    <h3 style="font-size: 1.8rem; margin-bottom: 0.5rem; color: var(--text-dark);">Bereit für Ihr Projekt in Berlin?</h3>
+                    <p style="opacity: 0.8; font-size: 1.05rem;">Besprechen Sie Ihr Anliegen direkt mit unserem Team – unkompliziert und persönlich.</p>
+                </div>
+                <div>
+                    <a href="tel:+4917688727272" class="btn-primary">Jetzt anrufen</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full-Width Dark Kinetic Typography Band -->
     <div class="kinetic-band">
-        <div class="kinetic-track" id="kineticTrack">
-            <span class="kinetic-item">GEBÄUDEREINIGUNG</span>
-            <span class="kinetic-item outline">BERLIN</span>
-            <span class="kinetic-item">UNTERHALTSREINIGUNG</span>
-            <span class="kinetic-item outline">FENSTERREINIGUNG</span>
-            <span class="kinetic-item">OBJEKTPFLEGE</span>
-            <span class="kinetic-item outline">ZUVERLÄSSIG</span>
-            <span class="kinetic-item">GEBÄUDEREINIGUNG</span>
-            <span class="kinetic-item outline">BERLIN</span>
-            <span class="kinetic-item">UNTERHALTSREINIGUNG</span>
-            <span class="kinetic-item outline">FENSTERREINIGUNG</span>
+        <div class="kinetic-track">
+            <span class="kinetic-item">SFS Gebäudereinigung Berlin</span>
+            <span class="kinetic-item outline">Präzision vor Ort</span>
+            <span class="kinetic-item">Handwerk & Fachservice</span>
+            <span class="kinetic-item outline">Flottenstraße 58</span>
+            <span class="kinetic-item">SFS Gebäudereinigung Berlin</span>
+            <span class="kinetic-item outline">Präzision vor Ort</span>
+            <span class="kinetic-item">Handwerk & Fachservice</span>
+            <span class="kinetic-item outline">Flottenstraße 58</span>
         </div>
     </div>
 
-    <!-- Contrast Flip Section: Bento Grid (Dark Obsidian) -->
-    <section class="contrast-section dark-architectural-grid">
-        <div class="section-header">
-            <h2>Unsere Kernleistungen in Berlin</h2>
-            <p>Präzise, gründlich und termingerecht – maßgeschneiderte Reinigungslösungen für höchste Ansprüche.</p>
-        </div>
+    <!-- Practical Info & FAQ Section -->
+    <section class="info-faq-section" id="anfahrt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Informationen & FAQ</span>
+                <h2 class="section-title">Alles Wichtige auf einen Blick.</h2>
+                <p class="section-desc">Häufig gestellte Fragen und direkte Anfahrtsmöglichkeiten zu unserem Standort in Berlin.</p>
+            </div>
 
-        <div class="bento-grid">
-            <div class="bento-card featured">
-                <div class="bento-icon">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+            <div class="info-grid">
+                <div class="info-card">
+                    <div>
+                        <h3>Standort & Anfahrt</h3>
+                        <p>Besuchen Sie uns direkt in Berlin oder planen Sie Ihre Route unkompliziert über Google Maps. Die tagesaktuellen Einsatzzeiten und Erreichbarkeiten entnehmen Sie bitte direkt den Google-Einträgen.</p>
+                        <p style="font-weight: 600; color: var(--text-dark); margin-bottom: 0.5rem;">SFS Gebäudereinigung Berlin GmbH</p>
+                        <p>Flottenstraße 58<br>13407 Berlin</p>
+                    </div>
+                    <div style="margin-top: 2rem;">
+                        <a href="https://www.google.com/maps/search/?api=1&query=SFS%20Geb%C3%A4udereinigung%20Berlin%20GmbH&query_place_id=ChIJ33CtFTtTqEcRYmxClEbbDWY" target="_blank" rel="noopener noreferrer" class="btn-primary" style="display: inline-flex;">
+                            <span>Aktuelle Öffnungszeiten & Route auf Google Maps</span>
+                        </a>
+                    </div>
                 </div>
-                <h3>Unterhaltsreinigung</h3>
-                <p>Regelmäßige und gründliche Reinigung Ihrer Büro- und Geschäftsräume für ein sauberes Arbeitsumfeld und einen bleibenden Eindruck.</p>
-            </div>
 
-            <div class="bento-card">
-                <div class="bento-icon">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
-                </div>
-                <h3>Glas- & Fensterreinigung</h3>
-                <p>Streifenfreie Sauberkeit für Glasflächen, Fenster und Schaufenster – für klaren Durchblick in jeder Etage.</p>
-            </div>
-
-            <div class="bento-card">
-                <div class="bento-icon">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
-                </div>
-                <h3>Grund- & Sonderreinigung</h3>
-                <p>Intensive Tiefenreinigung bei starker Beanspruchung, nach Renovierungen oder für besondere Anlässe in Berlin.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Opposite Contrast Section: Editorial Process & FAQ (Light Canvas) -->
-    <section class="editorial-section architectural-grid">
-        <div class="editorial-grid">
-            <div class="editorial-content">
-                <h2>Sauberkeit nach Maß. Direkt und unkompliziert.</h2>
-                <p>Als etablierter Meisterbetrieb in Berlin stehen wir für transparente Absprachen, geschultes Fachpersonal und kompromisslose Zuverlässigkeit. Wir analysieren Ihren Bedarf vor Ort und erstellen ein passgenaues Reinigungskonzept.</p>
-                <div style="margin-top: 2rem;">
-                    <a href="tel:+4917688727272" class="btn-primary">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                        <span>Jetzt Termin anfragen</span>
-                    </a>
-                </div>
-            </div>
-
-            <!-- FAQ Accordion -->
-            <div class="faq-container">
-                <details>
-                    <summary>Wie vereinbare ich einen Reinigungstermin?</summary>
-                    <p>Sie erreichen uns direkt telefonisch unter +49 176 88727272 oder per WhatsApp. Wir besprechen Ihr Anliegen kurz und unkompliziert.</p>
-                </details>
-
-                <details>
-                    <summary>In welchen Stadtteilen von Berlin sind Sie tätig?</summary>
-                    <p>Wir sind im gesamten Stadtgebiet von Berlin im Einsatz und betreuen gewerbliche sowie private Immobilien.</p>
-                </details>
-
-                <details>
-                    <summary>Welche Reinigungsleistungen werden angeboten?</summary>
-                    <p>Unser Portfolio umfasst die professionelle Unterhaltsreinigung, Glas- und Fensterreinigung sowie Grund- und Sonderreinigungen.</p>
-                </details>
-            </div>
-        </div>
-    </section>
-
-    <!-- High-Contrast Closing Contact Band (Dark Obsidian) -->
-    <section class="contact-band dark-architectural-grid">
-        <div class="contact-container">
-            <h2>Bereit für makellose Sauberkeit in Berlin?</h2>
-            <p>Sprechen Sie direkt mit unserem Team – schnell, persönlich und ohne Umwege.</p>
-            
-            <div class="contact-actions">
-                <a href="tel:+4917688727272" class="btn-primary">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                    <span>+49 176 88727272</span>
-                </a>
-                <a href="https://wa.me/4917688727272" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="border-color: var(--hairline-dark); color: var(--text-primary-dark);">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-                    <span>WhatsApp schreiben</span>
-                </a>
-            </div>
-
-            <div>
-                <div class="hours-note">
-                    Für tagesaktuelle Öffnungszeiten sowie direkte Anfahrtshinweise zu unserem Standort in der Flottenstraße 58, 13407 Berlin, nutzen Sie bitte Google Maps.<br><br>
-                    <a href="https://www.google.com/maps/search/?api=1&query=SFS%20Geb%C3%A4udereinigung%20Berlin%20GmbH&query_place_id=ChIJ33CtFTtTqEcRYmxClEbbDWY" target="_blank" rel="noopener noreferrer" class="btn-primary" style="margin-top: 0.75rem; font-size: 0.9rem; padding: 0.6rem 1.25rem;">
-                        Aktuelle Öffnungszeiten & Route auf Google Maps
-                    </a>
+                <div class="faq-container" id="faq">
+                    <details>
+                        <summary>Wie kann ich die SFS Gebäudereinigung Berlin GmbH kontaktieren?</summary>
+                        <div class="faq-content">
+                            Sie erreichen uns direkt telefonisch unter +49 176 88727272 oder schnell und unkompliziert per WhatsApp. Wir besprechen Ihr Anliegen umgehend persönlich.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>In welchen Bereichen in Berlin sind Sie tätig?</summary>
+                        <div class="faq-content">
+                            Wir sind als etablierter Fachbetrieb im gesamten Stadtgebiet von Berlin sowie in den angrenzenden Regionen für unsere Kunden im Einsatz.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>Wie werden Reinigungsaufträge kalkuliert?</summary>
+                        <div class="faq-content">
+                            Jedes Objekt ist individuell. Nach einer gemeinsamen Begehung und genauen Bestandsaufnahme erstellen wir Ihnen ein maßgeschneidertes Angebot.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>Welche Qualitätsstandards werden angewendet?</summary>
+                        <div class="faq-content">
+                            Unsere Arbeit basiert auf strukturierten Arbeitsabläufen, geschultem Personal und modernsten Reinigungsmethoden für dauerhaft perfekte Ergebnisse.
+                        </div>
+                    </details>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>SFS Gebäudereinigung Berlin GmbH · Flottenstraße 58, 13407 Berlin<br>
-        Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+    <!-- Deep Dark Closing Contact & Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-cta-box">
+                <h2>Lassen Sie Ihr Objekt in neuem Glanz erstrahlen.</h2>
+                <p>Verlassen Sie sich auf professionelle Gebäudereinigung in Berlin. Kontaktieren Sie uns direkt für ein unverbindliches Gespräch.</p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="tel:+4917688727272" class="btn-primary">Jetzt anrufen</a>
+                    <a href="https://wa.me/4917688727272" target="_blank" rel="noopener noreferrer" class="btn-secondary-glass">Per WhatsApp schreiben</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-meta">
+                    <strong style="color: var(--text-light); display: block; margin-bottom: 0.5rem;">SFS Gebäudereinigung Berlin GmbH</strong>
+                    Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#leistungen">Leistungen</a></li>
+                    <li><a href="#anfahrt">Standort</a></li>
+                    <li><a href="tel:+4917688727272">Kontakt</a></li>
+                </ul>
+            </div>
+        </div>
     </footer>
 
     <!-- Mobile Bottom Action Bar -->
-    <div class="mobile-bottom-bar">
+    <div class="mobile-action-bar">
         <a href="tel:+4917688727272" class="mobile-action-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
             <span>Anrufen</span>
         </a>
         <a href="https://wa.me/4917688727272" target="_blank" rel="noopener noreferrer" class="mobile-action-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
             <span>WhatsApp</span>
         </a>
         <a href="https://www.google.com/maps/search/?api=1&query=SFS%20Geb%C3%A4udereinigung%20Berlin%20GmbH&query_place_id=ChIJ33CtFTtTqEcRYmxClEbbDWY" target="_blank" rel="noopener noreferrer" class="mobile-action-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
             <span>Route</span>
         </a>
     </div>
 
-    <!-- JavaScript Interactions & Micro-Delights -->
+    <!-- Toast Notification Element -->
+    <div class="toast" id="toastNotification">Adresse in Zwischenablage kopiert.</div>
+
     <script>
         // Reading Progress Bar
         window.addEventListener('scroll', () => {
             const winScroll = document.documentElement.scrollTop;
             const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
             const scrolled = (winScroll / height) * 100;
-            document.getElementById('progress-bar').style.width = scrolled + '%';
+            document.getElementById('progressBar').style.width = scrolled + '%';
         });
 
-        // Copy Address Toast Function
+        // Copy Address Functionality
         function copyAddress() {
-            const addressText = "Flottenstraße 58, 13407 Berlin";
+            const addressText = document.getElementById('addressText').innerText;
             navigator.clipboard.writeText(addressText).then(() => {
-                const toast = document.getElementById('toast');
-                toast.classList.add('show');
-                setTimeout(() => {
-                    toast.classList.remove('show');
-                }, 2500);
+                showToast("Adresse in Zwischenablage kopiert.");
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
             });
         }
 
-        // Kinetic Typography Scroll Sync
-        const kineticTrack = document.getElementById('kineticTrack');
-        let currentScroll = 0;
-        let lastScrollTop = 0;
-        
-        window.addEventListener('scroll', () => {
-            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-            let scrollDelta = scrollTop - lastScrollTop;
-            currentScroll += scrollDelta * 0.35;
-            lastScrollTop = scrollTop;
-            
-            if(kineticTrack) {
-                kineticTrack.style.transform = `translateX(${-currentScroll % 500}px)`;
-            }
-        }, { passive: true });
-
-        // Desktop 3D Card Pointer Tilt Animation
-        const card3D = document.getElementById('hero3DCard');
-        const stageContainer = document.querySelector('.stage-3d-container');
-
-        if (card3D && stageContainer && window.innerWidth > 768) {
-            stageContainer.addEventListener('mousemove', (e) => {
-                const rect = stageContainer.getBoundingClientRect();
-                const x = e.clientX - rect.left;
-                const y = e.clientY - rect.top;
-                
-                const centerX = rect.width / 2;
-                const centerY = rect.height / 2;
-                
-                const rotateYVal = -10 + ((x - centerX) / centerX) * 7;
-                const rotateXVal = 5 - ((y - centerY) / centerY) * 7;
-                
-                card3D.style.transform = `rotateY(${rotateYVal}deg) rotateX(${rotateXVal}deg)`;
-            });
-
-            stageContainer.addEventListener('mouseleave', () => {
-                card3D.style.transform = `rotateY(-10deg) rotateX(5deg)`;
-            });
+        // Toast Display Logic
+        function showToast(message) {
+            const toast = document.getElementById('toastNotification');
+            toast.innerText = message;
+            toast.classList.add('show');
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
         }
     </script>
+<script id="v10-contrast-guard">
+(function(){
+  function parseRgb(str){
+    if(!str||str==='transparent') return null;
+    var m=str.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);
+    if(!m) return null;
+    var a=m[4]!==undefined?parseFloat(m[4]):1;
+    return {r:parseFloat(m[1]),g:parseFloat(m[2]),b:parseFloat(m[3]),a:a};
+  }
+  function lum(c){
+    var arr=[c.r,c.g,c.b].map(function(v){
+      v/=255;
+      return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);
+    });
+    return 0.2126*arr[0]+0.7152*arr[1]+0.0722*arr[2];
+  }
+  function ratio(c1,c2){
+    var l1=lum(c1),l2=lum(c2);
+    return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);
+  }
+  function effectiveBg(el){
+    var cur=el;
+    while(cur&&cur.nodeType===1){
+      var cs=getComputedStyle(cur);
+      var bg=parseRgb(cs.backgroundColor);
+      if(bg&&bg.a>=0.5) return bg;
+      cur=cur.parentElement;
+    }
+    return parseRgb(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};
+  }
+  function runContrastGuard(){
+    var white={r:245,g:243,b:238,a:1}, dark={r:20,g:23,b:31,a:1};
+    var sel='a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]';
+    var nodes=document.querySelectorAll(sel);
+    for(var i=0;i<nodes.length;i++){
+      var el=nodes[i];
+      if(el.closest&&el.closest('#trade-visual-v10')) continue;
+      var cs=getComputedStyle(el);
+      if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0)) continue;
+      var fg=parseRgb(cs.color);
+      if(!fg||fg.a<0.15) continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1) continue;
+      var bg=effectiveBg(el);
+      var cr=ratio(fg,bg);
+      var isBody=(el.tagName==='P'||el.tagName==='LI');
+      var minCr=isBody?4.0:3.4;
+      if(cr<minCr){
+        var useLight=ratio(white,bg)>=ratio(dark,bg);
+        el.style.setProperty('color',useLight?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ownBg=parseRgb(cs.backgroundColor);
+          if(!ownBg||ownBg.a<0.5){
+            el.style.setProperty('border-color',useLight?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',useLight?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',runContrastGuard);}
+  else{runContrastGuard();}
+})();
+</script>
 </body>
 </html>
