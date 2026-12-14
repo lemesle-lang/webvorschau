@@ -1,0 +1,1336 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Kosmetikstudio Nela in Frankfurt am Main. Bewertet mit 5★ (33 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="Kosmetikstudio Nela — Beauty salon in Frankfurt am Main">
+  <meta property="og:description" content="Kosmetikstudio Nela in Frankfurt am Main. Bewertet mit 5★ (33 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EK%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kosmetikstudio Nela | Frankfurt am Main</title>
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        /* ==========================================================================
+           DESIGN SYSTEM & CSS VARIABLES (Awwwards 9.5/10 Art Direction)
+           ========================================================================== */
+        :root {
+            --canvas: #181413;
+            --surface: #221D1B;
+            --surface-card: #2A2422;
+            --ink: #F4F2ED;
+            --muted: #A89F98;
+            --hairline: rgba(244, 242, 237, 0.12);
+            --accent: #B35C48;
+            --accent-hover: #C86B55;
+            --specular: rgba(179, 92, 72, 0.22);
+            --font-serif: "Cormorant Garamond", Georgia, serif;
+            --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+            --transition: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* Light band overrides */
+        .light-band {
+            --canvas: #FAF6F2;
+            --surface: #F2EAE2;
+            --surface-card: #EADFD5;
+            --ink: #1F1916;
+            --muted: #655953;
+            --hairline: rgba(31, 25, 22, 0.10);
+            --specular: rgba(179, 92, 72, 0.15);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--canvas);
+            color: var(--ink);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+
+        /* 2px Reading Progress Bar */
+        #progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 2px;
+            width: 0%;
+            background-color: var(--accent);
+            z-index: 1000;
+            transition: width 0.1s linear;
+        }
+
+        /* Vignette Grid Background */
+        .vignette-grid {
+            position: relative;
+        }
+        .vignette-grid::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: 
+                linear-gradient(to right, var(--hairline) 1px, transparent 1px),
+                linear-gradient(to bottom, var(--hairline) 1px, transparent 1px);
+            background-size: 64px 64px;
+            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        /* ==========================================================================
+           NAVIGATION
+           ========================================================================== */
+        header.site-header {
+            position: fixed;
+            top: 2px;
+            left: 0;
+            right: 0;
+            height: 76px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 max(2rem, 5vw);
+            background: rgba(24, 20, 19, 0.82);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--hairline);
+            z-index: 999;
+            transition: background 0.3s var(--transition);
+        }
+        .light-band header.site-header, header.site-header.light-nav {
+            background: rgba(250, 246, 242, 0.85);
+        }
+
+        .brand-logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.875rem;
+            text-decoration: none;
+            color: var(--ink);
+        }
+        .brand-monogram {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--surface-card);
+            border: 1px solid var(--hairline);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-serif);
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+        .brand-title {
+            font-family: var(--font-serif);
+            font-size: 1.25rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        .nav-actions {
+            display: inline-flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            background: var(--accent);
+            color: #FAF6F2;
+            font-family: var(--font-sans);
+            font-size: 0.9rem;
+            font-weight: 600;
+            border-radius: 50px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: transform 0.2s var(--transition), background-color 0.2s var(--transition), box-shadow 0.2s var(--transition);
+            box-shadow: 0 4px 20px var(--specular);
+        }
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 24px var(--specular);
+        }
+        .btn-primary:active {
+            transform: scale(0.98);
+        }
+
+        .btn-ghost {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            background: transparent;
+            color: var(--ink);
+            font-family: var(--font-sans);
+            font-size: 0.9rem;
+            font-weight: 600;
+            border-radius: 50px;
+            text-decoration: none;
+            border: 1px solid var(--hairline);
+            cursor: pointer;
+            transition: all 0.2s var(--transition);
+        }
+        .btn-ghost:hover {
+            border-color: var(--ink);
+            background: var(--surface-card);
+            transform: translateY(-2px);
+        }
+
+        /* ==========================================================================
+           HERO SECTION (3D Monolith Stage)
+           ========================================================================== */
+        section.hero {
+            position: relative;
+            padding: clamp(7rem, 11vw, 9.5rem) max(2rem, 5vw) clamp(3rem, 5.5vw, 4.75rem);
+            min-height: auto;
+            display: flex;
+            align-items: center;
+            z-index: 2;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(3rem, 5vw, 6rem);
+            align-items: center;
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 3.5rem;
+            }
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            z-index: 3;
+        }
+
+        .trust-pill {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 0.625rem;
+            padding: 0.4rem 1rem;
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--muted);
+            margin-bottom: 1.75rem;
+        }
+        .trust-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--accent);
+            border-radius: 50%;
+            box-shadow: 0 0 10px var(--accent);
+            animation: pulse-dot 2s infinite;
+        }
+        @keyframes pulse-dot {
+            0% { transform: scale(0.95); opacity: 0.8; }
+            50% { transform: scale(1.25); opacity: 1; box-shadow: 0 0 16px var(--accent); }
+            100% { transform: scale(0.95); opacity: 0.8; }
+        }
+
+        h1.hero-title {
+            font-family: var(--font-serif);
+            font-size: clamp(2.8rem, 5.2vw, 5rem);
+            font-weight: 700;
+            line-height: 1.05;
+            letter-spacing: -0.03em;
+            color: var(--ink);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-promise {
+            font-size: clamp(1rem, 1.2vw, 1.15rem);
+            color: var(--muted);
+            max-width: 58ch;
+            margin-bottom: 2.25rem;
+            line-height: 1.6;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        /* True 3D Monolith Stage Card */
+        .stage-3d-wrapper {
+            perspective: 1200px;
+            width: 100%;
+            max-width: 520px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem 1rem;
+        }
+
+        .monolith-card {
+            position: relative;
+            width: 100%;
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: 24px;
+            padding: 2.5rem 2rem;
+            transform-style: preserve-3d;
+            transform: rotateY(-10deg) rotateX(5deg);
+            transition: transform 0.4s var(--transition);
+            box-shadow: 
+                0 30px 60px rgba(0,0,0,0.35),
+                0 10px 20px rgba(0,0,0,0.2),
+                inset 0 1px 0 rgba(255,255,255,0.1);
+            overflow: visible;
+        }
+        .light-band .monolith-card {
+            box-shadow: 
+                0 30px 60px rgba(31,25,22,0.12),
+                0 10px 20px rgba(31,25,22,0.06),
+                inset 0 1px 0 rgba(255,255,255,0.8);
+        }
+
+        /* Recessed Back Plate (Layer -1) */
+        .monolith-card::before {
+            content: '';
+            position: absolute;
+            inset: -12px;
+            background: var(--surface-card);
+            border-radius: 32px;
+            border: 1px solid var(--hairline);
+            transform: translateZ(-24px);
+            z-index: -1;
+            opacity: 0.6;
+        }
+
+        /* Inner Sheen Layer (Anti-clipping protection for floating badge) */
+        .card-inner-sheen {
+            position: absolute;
+            inset: 0;
+            border-radius: 24px;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 1;
+        }
+        .card-inner-sheen::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; height: 100%;
+            background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), var(--specular) 0%, transparent 60%);
+            opacity: 0.8;
+            transition: opacity 0.3s;
+        }
+
+        /* Floating Corner Badge (Layer +1: translateZ(48px)) */
+        .floating-badge {
+            position: absolute;
+            top: -20px;
+            right: 24px;
+            background: var(--accent);
+            color: #FAF6F2;
+            padding: 0.5rem 1.125rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            transform: translateZ(48px);
+            box-shadow: 0 12px 28px var(--specular);
+            z-index: 10;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .card-body-content {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        .rating-block {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--hairline);
+        }
+        .rating-score {
+            font-family: var(--font-serif);
+            font-size: 2.75rem;
+            font-weight: 700;
+            line-height: 1;
+            color: var(--ink);
+        }
+        .rating-details {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+        .stars {
+            display: flex;
+            gap: 4px;
+            color: #E69B35;
+        }
+        .review-count {
+            font-size: 0.85rem;
+            color: var(--muted);
+            font-weight: 500;
+        }
+
+        .location-proof-block {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+        .proof-company {
+            font-family: var(--font-serif);
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: var(--ink);
+        }
+        .proof-address-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            background: var(--surface-card);
+            padding: 0.875rem 1rem;
+            border-radius: 12px;
+            border: 1px solid var(--hairline);
+        }
+        .proof-address-text {
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+        .copy-address-btn {
+            background: transparent;
+            border: 1px solid var(--hairline);
+            color: var(--ink);
+            padding: 0.4rem 0.75rem;
+            border-radius: 8px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            white-space: nowrap;
+        }
+        .copy-address-btn:hover {
+            background: var(--accent);
+            color: #FAF6F2;
+            border-color: var(--accent);
+        }
+
+        .toast-popup {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            background: var(--ink);
+            color: var(--canvas);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.3s var(--transition);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            z-index: 20;
+        }
+        .toast-popup.show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* ==========================================================================
+           KINETIC TYPOGRAPHY SCROLL BAND
+           ========================================================================== */
+        .kinetic-band {
+            position: relative;
+            background: var(--surface-card);
+            border-top: 1px solid var(--hairline);
+            border-bottom: 1px solid var(--hairline);
+            padding: 1.75rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            z-index: 3;
+        }
+        .kinetic-track {
+            display: inline-flex;
+            gap: 3rem;
+            will-change: transform;
+        }
+        .kinetic-item {
+            font-family: var(--font-serif);
+            font-size: clamp(2.2rem, 4.8vw, 4rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+            display: inline-flex;
+            align-items: center;
+            gap: 3rem;
+            color: var(--ink);
+        }
+        .kinetic-item.outline {
+            color: transparent;
+            -webkit-text-stroke: 1px var(--ink);
+            opacity: 0.45;
+        }
+        .kinetic-dot {
+            width: 12px;
+            height: 12px;
+            background: var(--accent);
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        /* ==========================================================================
+           MANDATORY CONTRAST FLIP SECTION: SERVICES BENTO
+           ========================================================================== */
+        section.services-section {
+            padding: clamp(5rem, 8vw, 8rem) max(2rem, 5vw);
+            position: relative;
+            z-index: 2;
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin-bottom: 4rem;
+        }
+        .section-eyebrow {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+        h2.section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(2.2rem, 3.8vw, 3.6rem);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.03em;
+            color: var(--ink);
+        }
+
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1.5rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .bento-card {
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: 24px;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s var(--transition), border-color 0.3s;
+        }
+        .bento-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--muted);
+        }
+
+        .bento-card.featured {
+            grid-column: span 7;
+            background: linear-gradient(135deg, var(--surface) 0%, var(--surface-card) 100%);
+            border-color: var(--accent);
+        }
+        .bento-card.standard {
+            grid-column: span 5;
+        }
+        .bento-card.metric {
+            grid-column: span 4;
+        }
+        .bento-card.compact {
+            grid-column: span 4;
+        }
+        .bento-card.wide {
+            grid-column: span 4;
+        }
+
+        @media (max-width: 1024px) {
+            .bento-card.featured,
+            .bento-card.standard,
+            .bento-card.metric,
+            .bento-card.compact,
+            .bento-card.wide {
+                grid-column: span 12;
+            }
+        }
+
+        .bento-number {
+            font-family: var(--font-serif);
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+        }
+        .bento-heading {
+            font-family: var(--font-serif);
+            font-size: clamp(1.5rem, 2.2vw, 2rem);
+            font-weight: 600;
+            color: var(--ink);
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        .bento-desc {
+            font-size: 0.95rem;
+            color: var(--muted);
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+
+        .bento-metric-value {
+            font-family: var(--font-serif);
+            font-size: clamp(3rem, 5vw, 4.5rem);
+            font-weight: 700;
+            color: var(--ink);
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+
+        /* ==========================================================================
+           EDITORIAL PROCESS & INTERACTIVE FAQ (Opposite Contrast Band)
+           ========================================================================== */
+        section.editorial-section {
+            padding: clamp(5rem, 8vw, 8rem) max(2rem, 5vw);
+            position: relative;
+            z-index: 2;
+        }
+
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(3rem, 6vw, 7rem);
+            max-width: 1400px;
+            margin: 0 auto;
+            align-items: flex-start;
+        }
+        @media (max-width: 1024px) {
+            .editorial-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .process-list {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+        .process-item {
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--hairline);
+        }
+        .process-step {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent);
+            line-height: 1;
+        }
+        .process-content h3 {
+            font-family: var(--font-serif);
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--ink);
+            margin-bottom: 0.5rem;
+        }
+        .process-content p {
+            font-size: 0.95rem;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        /* FAQ Accordion */
+        .faq-accordion {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .faq-item {
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: border-color 0.2s;
+        }
+        .faq-item[open] {
+            border-color: var(--muted);
+        }
+        .faq-question {
+            padding: 1.25rem 1.5rem;
+            font-family: var(--font-serif);
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--ink);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+        .faq-question::-webkit-details-marker {
+            display: none;
+        }
+        .faq-question::after {
+            content: '+';
+            font-family: var(--font-sans);
+            font-size: 1.25rem;
+            color: var(--accent);
+            transition: transform 0.2s;
+        }
+        .faq-item[open] .faq-question::after {
+            transform: rotate(45deg);
+        }
+        .faq-answer {
+            padding: 0 1.5rem 1.25rem 1.5rem;
+            font-size: 0.95rem;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        /* ==========================================================================
+           HOURS & DIRECTIONS CARD (Strict Compliance: NO day table)
+           ========================================================================== */
+        section.location-section {
+            padding: clamp(5rem, 8vw, 8rem) max(2rem, 5vw);
+            position: relative;
+            z-index: 2;
+        }
+
+        .location-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: 28px;
+            padding: clamp(2.5rem, 5vw, 4rem);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+        }
+        .light-band .location-container {
+            box-shadow: 0 20px 50px rgba(31,25,22,0.08);
+        }
+        .location-container h2 {
+            font-family: var(--font-serif);
+            font-size: clamp(2rem, 3.5vw, 3rem);
+            font-weight: 700;
+            color: var(--ink);
+            margin-bottom: 1rem;
+        }
+        .location-note {
+            font-size: 1.05rem;
+            color: var(--muted);
+            max-width: 54ch;
+            margin: 0 auto 2.5rem auto;
+            line-height: 1.6;
+        }
+        .location-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        /* ==========================================================================
+           CLOSING CONTACT BAND
+           ========================================================================== */
+        section.contact-band {
+            padding: clamp(6rem, 10vw, 9rem) max(2rem, 5vw);
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            border-top: 1px solid var(--hairline);
+        }
+        .contact-band h2 {
+            font-family: var(--font-serif);
+            font-size: clamp(2.5rem, 5vw, 4.2rem);
+            font-weight: 700;
+            color: var(--ink);
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.03em;
+        }
+        .contact-band p {
+            font-size: 1.1rem;
+            color: var(--muted);
+            max-width: 50ch;
+            margin: 0 auto 2.5rem auto;
+            line-height: 1.6;
+        }
+        .contact-buttons-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        /* ==========================================================================
+           FOOTER & MOBILE ACTION BAR
+           ========================================================================== */
+        footer.site-footer {
+            padding: 3rem max(2rem, 5vw) 6rem max(2rem, 5vw);
+            border-top: 1px solid var(--hairline);
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--muted);
+            background: var(--canvas);
+            position: relative;
+            z-index: 2;
+        }
+        footer.site-footer p {
+            max-width: 60ch;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-action-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(24, 20, 19, 0.92);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--hairline);
+            padding: 0.75rem 1rem;
+            z-index: 1000;
+            justify-content: space-around;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .light-band .mobile-action-bar, .mobile-action-bar.light-mob {
+            background: rgba(250, 246, 242, 0.95);
+        }
+        .mobile-action-btn {
+            flex: 1;
+            min-height: 44px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem;
+            padding: 0.6rem 0.5rem;
+            background: var(--surface);
+            color: var(--ink);
+            border: 1px solid var(--hairline);
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+        .mobile-action-btn.primary {
+            background: var(--accent);
+            color: #FAF6F2;
+            border-color: var(--accent);
+        }
+
+        @media (max-width: 768px) {
+            .mobile-action-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 84px;
+            }
+        }
+    </style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #B35C48; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
+</head>
+<body>
+
+    <!-- 2px Reading Progress Bar -->
+    <div id="progress-bar"></div>
+
+    <!-- Sticky Navigation -->
+    <header class="site-header">
+        <a href="#" class="brand-logo">
+            <span class="brand-monogram">N</span>
+            <span class="brand-title">Kosmetikstudio Nela</span>
+        </a>
+        <div class="nav-actions">
+            <a href="tel:+491776551514" class="btn-primary">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                <span>Jetzt anrufen</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- ==========================================================================
+       HERO SECTION (Dark Obsidian Band)
+       ========================================================================== -->
+    <section class="hero vignette-grid">
+        <div class="hero-grid">
+            
+            <!-- Left Column: Trust, H1, Promise, CTA -->
+            <div class="hero-content">
+                <div class="trust-pill">
+                    <span class="trust-dot"></span>
+                    <span>Frankfurt am Main &bull; Gronauer Str. 24</span>
+                </div>
+                
+                <h1 class="hero-title">Ästhetische Hautpflege &amp; Entspannung in Frankfurt</h1>
+                
+                <p class="hero-promise">
+                    Erleben Sie professionelle Kosmetikbehandlungen und maßgeschneiderte Gesichtsbehandlungen in ruhiger, exklusiver Atmosphäre. Für strahlende, gesunde Haut und wohltuende Momente der Regeneration im Herzen Frankfurts.
+                </p>
+                
+                <div class="hero-cta-group">
+                    <a href="tel:+491776551514" class="btn-primary">
+                        <span>Termin vereinbaren</span>
+                    </a>
+                    <a href="https://wa.me/491776551514" target="_blank" rel="noopener noreferrer" class="btn-ghost">
+                        <span>Per WhatsApp schreiben</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Column: True Resting 3D Monolith Stage Card -->
+            <div class="stage-3d-wrapper">
+                <div class="monolith-card" id="monolithCard">
+                    <!-- Floating Badge at translateZ(48px), safe from clipping -->
+                    <div class="floating-badge">Verified 5.0 Star Studio</div>
+                    
+                    <div class="card-inner-sheen"></div>
+                    
+                    <div class="card-body-content">
+                        <!-- Real Google Rating block -->
+                        <div class="rating-block">
+                            <div class="rating-score">5.0</div>
+                            <div class="rating-details">
+                                <div class="stars">
+                                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                                </div>
+                                <div class="review-count" id="tickerReviewCount">33 Google-Bewertungen</div>
+                            </div>
+                        </div>
+
+                        <!-- Business Name & Address with Copy micro-button -->
+                        <div class="location-proof-block">
+                            <div class="proof-company">Kosmetikstudio Nela</div>
+                            <div class="proof-address-row">
+                                <span class="proof-address-text" id="addressText">Gronauer Str. 24, 60385 Frankfurt am Main</span>
+                                <button class="copy-address-btn" onclick="copyStudioAddress()" type="button">Adresse kopieren</button>
+                            </div>
+                        </div>
+
+                        <!-- Direct Google Maps Directions Button -->
+                        <a href="https://www.google.com/maps/search/?api=1&query=Kosmetikstudio%20Nela%20Gronauer%20Str.%2024%2C%2060385%20Frankfurt%20am%20Main" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width: 100%; text-align: center;">
+                            <span>Route auf Google Maps</span>
+                        </a>
+                    </div>
+
+                    <!-- Toast Confirmation Popup -->
+                    <div class="toast-popup" id="copyToast">Adresse kopiert ✓</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       KINETIC TYPOGRAPHY SCROLL BAND
+       ========================================================================== -->
+    <div class="kinetic-band">
+        <div class="kinetic-track" id="kineticTrack">
+            <div class="kinetic-item">
+                <span>Kosmetikstudio Nela</span><span class="kinetic-dot"><span>
+                <span class="outline">Frankfurt am Main</span><span class="kinetic-dot"><span>
+                <span>Gesichtspflege</span><span class="kinetic-dot"><span>
+                <span class="outline">Beauty &amp; Wellness</span><span class="kinetic-dot"><span>
+            </div>
+            <div class="kinetic-item">
+                <span>Kosmetikstudio Nela</span><span class="kinetic-dot"><span>
+                <span class="outline">Frankfurt am Main</span><span class="kinetic-dot"><span>
+                <span>Gesichtspflege</span><span class="kinetic-dot"><span>
+                <span class="outline">Beauty &amp; Wellness</span><span class="kinetic-dot"><span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+       CONTRAST FLIP SECTION: LIGHT CANVAS (Services Bento Grid)
+       ========================================================================== -->
+    <section class="services-section light-band vignette-grid" id="leistungen">
+        <div style="max-width: 1400px; margin: 0 auto;">
+            <div class="section-header">
+                <div class="section-eyebrow">Individuelle Behandlungen</div>
+                <h2 class="section-title">Exzellenz in Ästhetik und Pflege</h2>
+            </div>
+
+            <div class="bento-grid">
+                
+                <!-- Bento Card 1: Featured -->
+                <div class="bento-card featured">
+                    <div>
+                        <div class="bento-number">01 / Kernleistung</div>
+                        <h3 class="bento-heading">Professionelle Gesichtsbehandlungen</h3>
+                        <p class="bento-desc">
+                            Maßgeschneiderte Pflegekonzepte, abgestimmt auf Ihren individuellen Hauttyp. Für porentiefe Reinigung, intensive Feuchtigkeit und ein vitales, ebenmäßiges Hautbild in Frankfurt.
+                        </p>
+                    </div>
+                    <a href="tel:+491776551514" class="btn-primary" style="width: fit-content;">Termin anfragen</a>
+                </div>
+
+                <!-- Bento Card 2: Standard -->
+                <div class="bento-card standard">
+                    <div>
+                        <div class="bento-number">02 / Spezialpflege</div>
+                        <h3 class="bento-heading">Anti-Aging &amp; Hautverjüngung</h3>
+                        <p class="bento-desc">
+                            Hochwertige Wirkstoffe und moderne Methoden zur sanften Milderung von Fältchen und zur Stärkung der natürlichen Elastizität Ihrer Haut.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/491776551514" target="_blank" rel="noopener noreferrer" class="btn-ghost" style="width: fit-content;">Beratung per WhatsApp</a>
+                </div>
+
+                <!-- Bento Card 3: Metric Tile -->
+                <div class="bento-card metric">
+                    <div class="bento-number">03 / Kundenzufriedenheit</div>
+                    <div class="bento-metric-value">5.0 ★</div>
+                    <p class="bento-desc" style="margin-bottom: 0;">Von allen Kunden auf Google mit Bestnoten bewertet für höchste Qualität und persönliche Betreuung.</p>
+                </div>
+
+                <!-- Bento Card 4: Compact Service -->
+                <div class="bento-card compact">
+                    <div>
+                        <div class="bento-number">04 / Ästhetik</div>
+                        <h3 class="bento-heading">Hautanalyse &amp; Beratung</h3>
+                        <p class="bento-desc">
+                            Fundierte Bestandsaufnahme Ihres Hautzustands als Basis für zielgerichtete Pflegeempfehlungen.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Bento Card 5: Wide Service -->
+                <div class="bento-card wide">
+                    <div>
+                        <div class="bento-number">05 / Wohlbefinden</div>
+                        <h3 class="bento-heading">Entspannende Wellness-Momente</h3>
+                        <p class="bento-desc">
+                            Genießen Sie eine Auszeit vom hektischen Alltag in entspannter Atmosphäre im Frankfurter Ostend.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       OPPOSITE-CONTRAST 2-COLUMN EDITORIAL PROCESS & FAQ (Dark Obsidian Band)
+       ========================================================================== -->
+    <section class="editorial-section" id="ablauf">
+        <div style="max-width: 1400px; margin: 0 auto;">
+            <div class="section-header">
+                <div class="section-eyebrow">Philosophie &amp; FAQ</div>
+                <h2 class="section-title">Ihr Weg zu strahlender Haut</h2>
+            </div>
+
+            <div class="editorial-grid">
+                
+                <!-- Left Column: Process Steps -->
+                <div class="process-list">
+                    <div class="process-item">
+                        <div class="process-step">01</div>
+                        <div class="process-content">
+                            <h3>Persönliche Kontaktaufnahme</h3>
+                            <p>Melden Sie sich telefonisch oder per WhatsApp, um Ihr Anliegen und Ihren Wunschtermin im Kosmetikstudio Nela zu besprechen.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-item">
+                        <div class="process-step">02</div>
+                        <div class="process-content">
+                            <h3>Individuelle Hautanalyse</h3>
+                            <p>Vor jeder Behandlung analysieren wir präzise Ihren aktuellen Hautzustand, um die optimalen Pflegeprodukte und Methoden auszuwählen.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-item">
+                        <div class="process-step">03</div>
+                        <div class="process-content">
+                            <h3>Entspannung &amp; Pflege</h3>
+                            <p>Genießen Sie Ihre professionelle Behandlung in ruhiger, entspannter Atmosphäre in der Gronauer Straße in Frankfurt.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive FAQ -->
+                <div class="faq-accordion">
+                    <details class="faq-item">
+                        <summary class="faq-question">Wie vereinbare ich einen Termin?</summary>
+                        <div class="faq-answer">
+                            Sie erreichen uns ganz unkompliziert telefonisch unter +49 177 6551514 oder direkt per WhatsApp für eine schnelle und persönliche Terminabsprache.
+                        </div>
+                    </details>
+
+                        <summary class="faq-question">Wo befindet sich das Studio?</summary>
+                        <div class="faq-answer">
+                            Das Kosmetikstudio Nela liegt zentral und gut erreichbar in der Gronauer Str. 24, 60385 Frankfurt am Main.
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-question">Welche Zahlungsarten werden akzeptiert?</summary>
+                        <div class="faq-answer">
+                            Informationen zu den Zahlungsmöglichkeiten vor Ort erhalten Sie gerne direkt bei Ihrer persönlichen Terminvereinbarung.
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-question">Sind Parkmöglichkeiten vorhanden?</summary>
+                        <div class="faq-answer">
+                            In der Umgebung der Gronauer Straße in Frankfurt stehen Ihnen reguläre Parkmöglichkeiten zur Verfügung. Wir empfehlen die Anreise mit öffentlichen Verkehrsmitteln oder eine kurze Routenplanung via Google Maps.
+                        </div>
+                    </details>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       HOURS & DIRECTIONS SECTION (Light Band)
+       ========================================================================== -->
+    <section class="location-section light-band vignette-grid" id="anfahrt">
+        <div class="location-container">
+            <h2>Öffnungszeiten &amp; Standort Frankfurt</h2>
+            <p class="location-note">
+                Bitte beachten Sie unsere tagesaktuellen Öffnungszeiten sowie exakte Routeninformationen direkt über Google Maps. Wir freuen uns auf Ihren Besuch in Frankfurt am Main.
+            </p>
+            <div class="location-actions">
+                <a href="https://www.google.com/maps/search/?api=1&query=Kosmetikstudio%20Nela%20Gronauer%20Str.%2024%2C%2060385%20Frankfurt%20am%20Main" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                    <span>Aktuelle Öffnungszeiten &amp; Route auf Google Maps</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       CLOSING CONTACT BAND (Dark Obsidian Band)
+       ========================================================================== -->
+    <section class="contact-band" id="kontakt">
+        <div style="max-width: 900px; margin: 0 auto;">
+            <h2>Bereit für Ihre Auszeit?</h2>
+            <p>
+                Kontaktieren Sie uns jetzt für Ihren persönlichen Wohlfühltermin im Kosmetikstudio Nela in Frankfurt am Main.
+            </p>
+            <div class="contact-buttons-row">
+                <a href="tel:+491776551514" class="btn-primary">
+                    <span>Jetzt anrufen (+49 177 6551514)</span>
+                </a>
+                <a href="https://wa.me/491776551514" target="_blank" rel="noopener noreferrer" class="btn-ghost">
+                    <span>Per WhatsApp schreiben</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       FOOTER & MOBILE BOTTOM BAR
+       ========================================================================== -->
+    <footer class="site-footer">
+        <p>
+            Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum &amp; Datenschutz werden bei Live-Schaltung ergänzt.<br>
+            &copy; Kosmetikstudio Nela &bull; Gronauer Str. 24, 60385 Frankfurt am Main
+        </p>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-action-bar">
+        <a href="tel:+491776551514" class="mobile-action-btn primary">Anrufen</a>
+        <a href="https://wa.me/491776551514" target="_blank" rel="noopener noreferrer" class="mobile-action-btn">WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Kosmetikstudio%20Nela%20Gronauer%20Str.%2024%2C%2060385%20Frankfurt%20am%20Main" target="_blank" rel="noopener noreferrer" class="mobile-action-btn">Route</a>
+    </div>
+
+    <!-- ==========================================================================
+       INTERACTIVE MICRO-SCRIPTS (3D tilt, Ticker, Copy Toast, Scroll Progress)
+       ========================================================================== -->
+    <script>
+        // Reading Progress Bar
+        window.addEventListener('scroll', () => {
+            const winScroll = document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('progress-bar').style.width = scrolled + '%';
+        });
+
+        // Copy Address Micro-Interaction
+        function copyStudioAddress() {
+            const addressText = document.getElementById('addressText').innerText;
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('copyToast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2000);
+            });
+        }
+
+        // 3D Monolith Card Tilt & Specular Sheen
+        const card = document.getElementById('monolithCard');
+        const wrapper = card.parentElement;
+
+        wrapper.addEventListener('pointermove', (e) => {
+            const rect = wrapper.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            
+            const xc = rect.width / 2;
+            const yc = rect.height / 2;
+            
+            const dx = (x - xc) / xc;
+            const dy = (y - yc) / yc;
+            
+            // Resting angle is rotateY(-10deg) rotateX(5deg), tilt offset around it
+            const rotY = -10 + (dx * 7);
+            const rotX = 5 + (-dy * 7);
+
+            card.style.transform = `rotateY(${rotY}deg) rotateX(${rotX}deg)`;
+
+            // Update sheen CSS variables
+            const mx = (x / rect.width) * 100;
+            const my = (y / rect.height) * 100;
+            card.style.setProperty('--mx', `${mx}%`);
+            card.style.setProperty('--my', `${my}%`);
+        });
+
+        wrapper.addEventListener('pointerleave', () => {
+            card.style.transform = 'rotateY(-10deg) rotateX(5deg)';
+            card.style.setProperty('--mx', '50%');
+            card.style.setProperty('--my', '50%');
+        });
+
+        // Kinetic Typography Infinite Scroll (rAF)
+        const track = document.getElementById('kineticTrack');
+        let scrollPos = 0;
+        let lastScrollY = window.pageYOffset;
+
+        function updateKineticScroll() {
+            const currentScrollY = window.pageYOffset;
+            const delta = currentScrollY - lastScrollY;
+            lastScrollY = currentScrollY;
+
+            scrollPos -= 1.5 + (delta * 0.15);
+            if (scrollPos <= -50) {
+                scrollPos = 0;
+            }
+            track.style.transform = `translateX(${scrollPos}px)`;
+            requestAnimationFrame(updateKineticScroll);
+        }
+        requestAnimationFrame(updateKineticScroll);
+
+        // Number Ticker Animation for Google Rating
+        let counted = false;
+        window.addEventListener('scroll', () => {
+            const reviewCountEl = document.getElementById('tickerReviewCount');
+            const rect = reviewCountEl.getBoundingClientRect();
+            if (!counted && rect.top < window.innerHeight && rect.bottom >= 0) {
+                counted = true;
+                let currentVal = 0;
+                const targetVal = 33;
+                const duration = 1200;
+                const startTime = performance.now();
+
+                function animateTicker(currentTime) {
+                    const elapsed = currentTime - startTime;
+                    const progress = Math.min(elapsed / duration, 1);
+                    currentVal = Math.floor(progress * targetVal);
+                    reviewCountEl.innerText = `${currentVal} Google-Bewertungen`;
+                    if (progress < 1) {
+                        requestAnimationFrame(animateTicker);
+                    } else {
+                        reviewCountEl.innerText = `${targetVal} Google-Bewertungen`;
+                    }
+                }
+                requestAnimationFrame(animateTicker);
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,1237 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="allesklar in Berlin-Lichtenberg. Bewertet mit 5★ (34 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="allesklar — Car detailing service in Berlin-Lichtenberg">
+  <meta property="og:description" content="allesklar in Berlin-Lichtenberg. Bewertet mit 5★ (34 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EA%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>allesklar | Car Detailing Service Berlin-Lichtenberg</title>
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --canvas: #F4F6F9;
+            --surface: #E8ECF2;
+            --surface-elevated: #FFFFFF;
+            --dark-band: #10141D;
+            --dark-card: #182030;
+            --ink: #121722;
+            --ink-light: #F4F2ED;
+            --muted: #4F596B;
+            --muted-dark: #9AA4B5;
+            --hairline: rgba(18, 23, 34, 0.10);
+            --hairline-dark: rgba(244, 242, 237, 0.12);
+            --accent: #1F51B0;
+            --accent-hover: #163d88;
+            --specular: rgba(31, 81, 176, 0.24);
+            --font-head: "Space Grotesk", system-ui, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--canvas);
+            color: var(--ink);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+
+        /* Reading Progress Bar */
+        .progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 2px;
+            background-color: var(--accent);
+            width: 0%;
+            z-index: 1000;
+            transition: width 0.1s linear;
+        }
+
+        /* Sticky Navigation */
+        .navbar {
+            position: fixed;
+            top: 2px;
+            left: 0;
+            width: 100%;
+            height: 72px;
+            background: rgba(244, 246, 249, 0.85);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--hairline);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 max(24px, 5vw);
+            z-index: 900;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--ink);
+            font-family: var(--font-head);
+            font-weight: 700;
+            font-size: 1.25rem;
+            letter-spacing: -0.03em;
+        }
+
+        .nav-logo-svg {
+            width: 36px;
+            height: 36px;
+            background: var(--accent);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            box-shadow: 0 4px 12px rgba(31, 81, 176, 0.3);
+        }
+
+        .nav-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--accent);
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 99px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: background-color 0.2s var(--transition-smooth), transform 0.2s var(--transition-smooth);
+            box-shadow: 0 4px 16px rgba(31, 81, 176, 0.25);
+        }
+
+        .nav-cta:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .nav-cta:active {
+            transform: scale(0.98);
+        }
+
+        /* Hero Section */
+        .hero-section {
+            padding: calc(72px + 4rem) max(24px, 5vw) 5rem max(24px, 5vw);
+            background: radial-gradient(ellipse at center, rgba(31,81,176,0.03) 0%, transparent 70%), var(--canvas);
+            position: relative;
+        }
+
+        .hero-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .location-pill {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 8px;
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            padding: 6px 14px;
+            border-radius: 99px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--muted);
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+        }
+
+        .location-pill svg {
+            width: 14px;
+            height: 14px;
+            stroke: var(--accent);
+        }
+
+        .hero-title {
+            font-family: var(--font-head);
+            font-size: clamp(2.5rem, 5.2vw, 4.8rem);
+            font-weight: 700;
+            line-height: 1.05;
+            letter-spacing: -0.03em;
+            color: var(--ink);
+            max-width: 22ch;
+            margin-bottom: 3rem;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        @media (max-width: 968px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .hero-left {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .hero-desc {
+            font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+            color: var(--muted);
+            max-width: 52ch;
+            line-height: 1.6;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            align-items: center;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--accent);
+            color: #fff;
+            padding: 16px 28px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.25s var(--transition-smooth);
+            box-shadow: 0 8px 24px rgba(31, 81, 176, 0.3);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px rgba(31, 81, 176, 0.4);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--surface);
+            color: var(--ink);
+            padding: 16px 28px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            border: 1px solid var(--hairline);
+            transition: all 0.25s var(--transition-smooth);
+        }
+
+        .btn-secondary:hover {
+            background: #dfe4ed;
+            transform: translateY(-2px);
+        }
+
+        /* 3D Monolith Card Stack */
+        .hero-right {
+            perspective: 1200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem 0;
+        }
+
+        .card-3d-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 480px;
+            transform-style: preserve-3d;
+            transform: rotateY(-10deg) rotateX(5deg);
+            transition: transform 0.4s var(--transition-smooth);
+            cursor: default;
+        }
+
+        /* Recessed Back Wireframe Plane (translateZ(-24px)) */
+        .card-back-plane {
+            position: absolute;
+            inset: 0;
+            background: var(--surface);
+            border: 1px dashed var(--muted);
+            border-radius: 20px;
+            transform: translateZ(-24px);
+            opacity: 0.6;
+            pointer-events: none;
+        }
+
+        /* Unified Elevated Surface (translateZ(0)) */
+        .card-surface {
+            position: relative;
+            background: var(--surface-elevated);
+            border-radius: 20px;
+            border: 1px solid var(--hairline);
+            padding: 36px;
+            transform: translateZ(0);
+            box-shadow: 0 30px 60px rgba(18, 23, 34, 0.12), 0 10px 20px rgba(31, 81, 176, 0.08);
+            overflow: visible; /* CRITICAL ANTI-CLIPPING */
+        }
+
+        /* Inner background container for effects without clipping badge */
+        .card-bg-inner {
+            position: absolute;
+            inset: 0;
+            border-radius: 20px;
+            overflow: hidden;
+            z-index: 1;
+            pointer-events: none;
+            background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), var(--specular) 0%, transparent 70%);
+        }
+
+        .card-content {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .proof-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid var(--hairline);
+            padding-bottom: 20px;
+        }
+
+        .rating-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .stars {
+            display: flex;
+            gap: 4px;
+            color: #F59E0B;
+        }
+
+        .rating-score {
+            font-family: var(--font-head);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--ink);
+        }
+
+        .review-count {
+            font-size: 0.85rem;
+            color: var(--muted);
+            font-weight: 500;
+        }
+
+        .badge-google {
+            background: #E8F0FE;
+            color: #1A73E8;
+            padding: 6px 12px;
+            border-radius: 99px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+            text-transform: uppercase;
+        }
+
+        .location-details {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .company-name-tag {
+            font-family: var(--font-head);
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--ink);
+        }
+
+        .address-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: var(--canvas);
+            padding: 12px 16px;
+            border-radius: 12px;
+            border: 1px solid var(--hairline);
+        }
+
+        .address-text {
+            font-size: 0.95rem;
+            color: var(--muted);
+            font-weight: 500;
+        }
+
+        .btn-copy {
+            background: var(--surface-elevated);
+            border: 1px solid var(--hairline);
+            color: var(--ink);
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .btn-copy:hover {
+            background: var(--accent);
+            color: #fff;
+            border-color: var(--accent);
+        }
+
+        .card-action-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            background: var(--ink);
+            color: var(--ink-light);
+            padding: 14px;
+            border-radius: 12px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+
+        .card-action-btn:hover {
+            background: var(--accent);
+        }
+
+        /* Floating Corner Badge (translateZ(48px)) */
+        .floating-badge {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            background: var(--accent);
+            color: #fff;
+            padding: 12px 20px;
+            border-radius: 14px;
+            font-family: var(--font-head);
+            font-weight: 700;
+            font-size: 0.85rem;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            transform: translateZ(48px);
+            box-shadow: 0 16px 32px rgba(31, 81, 176, 0.4);
+            z-index: 10;
+            pointer-events: none;
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--ink);
+            color: var(--ink-light);
+            padding: 12px 24px;
+            border-radius: 99px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.3s var(--transition-smooth);
+            z-index: 2000;
+            pointer-events: none;
+        }
+
+        .toast.visible {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Kinetic Typography Scroll Band */
+        .kinetic-band {
+            background: var(--dark-band);
+            color: var(--ink-light);
+            padding: 3rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            border-top: 1px solid var(--hairline-dark);
+            border-bottom: 1px solid var(--hairline-dark);
+        }
+
+        .kinetic-track {
+            display: inline-flex;
+            gap: 2rem;
+            will-change: transform;
+            font-family: var(--font-head);
+            font-size: clamp(2.2rem, 4.8vw, 4rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -0.03em;
+        }
+
+        .kinetic-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .kinetic-item span.solid {
+            color: var(--ink-light);
+        }
+
+        .kinetic-item span.outline {
+            color: transparent;
+            -webkit-text-stroke: 1px rgba(244, 242, 237, 0.4);
+        }
+
+        /* Contrast Flip Section: Asymmetric Editorial Showcase (Dark Band) */
+        .showcase-section {
+            background-color: var(--dark-band);
+            color: var(--ink-light);
+            padding: 7rem max(24px, 5vw);
+            position: relative;
+        }
+
+        .showcase-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            margin-bottom: 5rem;
+            max-width: 700px;
+        }
+
+        .section-eyebrow {
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--muted-dark);
+            margin-bottom: 1rem;
+        }
+
+        .section-title {
+            font-family: var(--font-head);
+            font-size: clamp(2.2rem, 4vw, 3.6rem);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.03em;
+            color: var(--ink-light); /* CONTRAST LOCK */
+        }
+
+        .showcase-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2px;
+            background: var(--hairline-dark);
+            border: 1px solid var(--hairline-dark);
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        @media (max-width: 1024px) {
+            .showcase-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .showcase-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .showcase-card {
+            background: var(--dark-card);
+            padding: 3rem 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: background 0.3s, transform 0.3s;
+            position: relative;
+        }
+
+        .showcase-card:hover {
+            background: #1f2a40;
+        }
+
+        .showcase-num {
+            font-family: var(--font-head);
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--muted-dark);
+            margin-bottom: 3rem;
+        }
+
+        .showcase-content h3 {
+            font-family: var(--font-head);
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--ink-light); /* CONTRAST LOCK */
+            margin-bottom: 1rem;
+            letter-spacing: -0.02em;
+        }
+
+        .showcase-content p {
+            color: var(--muted-dark);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Opposite Contrast Section: Why Locals Recommend Us (Light Band) */
+        .features-section {
+            background-color: var(--canvas);
+            color: var(--ink);
+            padding: 7rem max(24px, 5vw);
+            position: relative;
+        }
+
+        .features-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        @media (max-width: 968px) {
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .feature-box {
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: 20px;
+            padding: 3rem 2.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            transition: transform 0.3s var(--transition-smooth), box-shadow 0.3s var(--transition-smooth);
+        }
+
+        .feature-box:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(18,23,34,0.06);
+            background: var(--surface-elevated);
+        }
+
+        .feature-icon-wrap {
+            width: 54px;
+            height: 54px;
+            background: rgba(31, 81, 176, 0.1);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+        }
+
+        .feature-box h3 {
+            font-family: var(--font-head);
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--ink);
+            letter-spacing: -0.02em;
+        }
+
+        .feature-box p {
+            color: var(--muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* High-Contrast Direct Contact & Google Maps Band (Dark Band) */
+        .contact-band {
+            background-color: var(--dark-band);
+            color: var(--ink-light);
+            padding: 7rem max(24px, 5vw) 8rem max(24px, 5vw);
+            position: relative;
+        }
+
+        .contact-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        @media (max-width: 968px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .contact-info h2 {
+            font-family: var(--font-head);
+            font-size: clamp(2.2rem, 4vw, 3.6rem);
+            font-weight: 700;
+            color: var(--ink-light); /* CONTRAST LOCK */
+            line-height: 1.1;
+            letter-spacing: -0.03em;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info p {
+            color: var(--muted-dark);
+            font-size: 1.1rem;
+            max-width: 48ch;
+            margin-bottom: 2.5rem;
+        }
+
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .contact-method-card {
+            background: var(--dark-card);
+            border: 1px solid var(--hairline-dark);
+            padding: 20px 24px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            text-decoration: none;
+            color: var(--ink-light);
+            transition: background 0.2s, transform 0.2s;
+        }
+
+        .contact-method-card:hover {
+            background: #1f2a40;
+            transform: translateX(4px);
+        }
+
+        .contact-method-left {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .contact-method-icon {
+            width: 44px;
+            height: 44px;
+            background: rgba(31, 81, 176, 0.2);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+        }
+
+        .contact-method-title {
+            font-family: var(--font-head);
+            font-weight: 600;
+            font-size: 1.05rem;
+            color: var(--ink-light); /* CONTRAST LOCK */
+        }
+
+        .contact-method-subtitle {
+            font-size: 0.85rem;
+            color: var(--muted-dark);
+        }
+
+        /* Hours & Directions Card */
+        .hours-card {
+            background: var(--dark-card);
+            border: 1px solid var(--hairline-dark);
+            border-radius: 24px;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .hours-card h3 {
+            font-family: var(--font-head);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--ink-light); /* CONTRAST LOCK */
+        }
+
+        .hours-card p {
+            color: var(--muted-dark);
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        .footer {
+            background: #090c12;
+            color: var(--muted-dark);
+            padding: 3rem max(24px, 5vw);
+            border-top: 1px solid var(--hairline-dark);
+            font-size: 0.85rem;
+            text-align: center;
+        }
+
+        .footer-inner {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(16, 20, 29, 0.92);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--hairline-dark);
+            padding: 12px 16px;
+            z-index: 950;
+            gap: 12px;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 80px;
+            }
+        }
+
+        .mobile-bar-btn {
+            flex: 1;
+            min-height: 48px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-decoration: none;
+            color: #fff;
+            background: var(--accent);
+            box-shadow: 0 4px 12px rgba(31,81,176,0.3);
+        }
+
+        .mobile-bar-btn.secondary {
+            background: var(--dark-card);
+            border: 1px solid var(--hairline-dark);
+            color: var(--ink-light);
+            box-shadow: none;
+        }
+    </style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #1F51B0; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
+</head>
+<body>
+
+    <!-- Reading Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Sticky Navigation -->
+    <nav class="navbar">
+        <a href="#" class="nav-brand">
+            <div class="nav-logo-svg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            allesklar
+        </a>
+        <a href="tel:+4917687808157" class="nav-cta">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Jetzt anrufen
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="location-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Wartiner Str. • Berlin-Lichtenberg
+            </div>
+
+            <h1 class="hero-title">Präziser Car Detailing Service in Berlin-Lichtenberg.</h1>
+
+            <div class="hero-grid">
+                <div class="hero-left">
+                    <p class="hero-desc">
+                        Willkommen bei allesklar. Wir bieten professionelle Fahrzeugaufbereitung, Lackpflege und Detailing mit kompromisslosem Anspruch an Sauberkeit und Werterhalt für Ihr Automobil in Berlin.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="tel:+4917687808157" class="btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            Jetzt anrufen
+                        </a>
+                        <a href="https://wa.me/4917687808157" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            Per WhatsApp schreiben
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-right">
+                    <div class="card-3d-wrapper" id="heroCard3d">
+                        <!-- Recessed Back Wireframe Plane -->
+                        <div class="card-back-plane"></div>
+
+                        <!-- Elevated Surface -->
+                        <div class="card-surface">
+                            <div class="card-bg-inner"></div>
+                            <div class="card-content">
+                                <div class="proof-header">
+                                    <div class="rating-box">
+                                        <div class="rating-score">5.0</div>
+                                        <div>
+                                            <div class="stars">
+                                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                            </div>
+                                            <div class="review-count">34 verifizierte Google-Bewertungen</div>
+                                        </div>
+                                    </div>
+                                    <div class="badge-google">Google Maps</div>
+                                </div>
+
+                                <div class="location-details">
+                                    <div class="company-name-tag">allesklar</div>
+                                    <div class="address-row">
+                                        <span class="address-text" id="addressText">Wartiner Str., 13057 Berlin-Lichtenberg</span>
+                                        <button class="btn-copy" onclick="copyAddress()">
+                                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                                            Kopieren
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <a href="https://www.google.com/maps/search/?api=1&query=allesklar&query_place_id=ChIJzYRAL-xNqEcRy0aSdVLLcJU" target="_blank" rel="noopener noreferrer" class="card-action-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                                    Route auf Google Maps öffnen
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Floating Corner Badge -->
+                        <div class="floating-badge">Berlin-Lichtenberg</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Typography Scroll Band -->
+    <div class="kinetic-band">
+        <div class="kinetic-track" id="kineticTrack">
+            <div class="kinetic-item">
+                <span class="solid">Allesklargut</span>
+                <span class="outline">Detailing</span>
+                <span class="solid">Berlin</span>
+                <span class="outline">Lichtenberg</span>
+                <span class="solid">Lackpflege</span>
+                <span class="outline">Präzision</span>
+            </div>
+            <div class="kinetic-item" aria-hidden="true">
+                <span class="solid">Allesklargut</span>
+                <span class="outline">Detailing</span>
+                <span class="solid">Berlin</span>
+                <span class="outline">Lichtenberg</span>
+                <span class="solid">Lackpflege</span>
+                <span class="outline">Präzision</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Showcase Section (Dark Band) -->
+    <section class="showcase-section">
+        <div class="showcase-container">
+            <div class="section-header">
+                <div class="section-eyebrow">Leistungsprofil</div>
+                <h2 class="section-title">Fachkompetenz für höchste Ansprüche.</h2>
+            </div>
+
+            <div class="showcase-grid">
+                <div class="showcase-card">
+                    <div class="showcase-num">01</div>
+                    <div class="showcase-content">
+                        <h3>Lackaufbereitung & Polieren</h3>
+                        <p>Mehrstufige Lackkorrektur zur Entfernung von Kratzern, Hologrammen und Verunreinigungen für makellosen Tiefenglanz.</p>
+                    </div>
+                </div>
+                <div class="showcase-card">
+                    <div class="showcase-num">02</div>
+                    <div class="showcase-content">
+                        <h3>Innenraum-Detailing</h3>
+                        <p>Intensive Tiefenreinigung von Polstern, Leder, Armaturen und Teppichen mit schonenden, hochwertigen Substanzen.</p>
+                    </div>
+                </div>
+                <div class="showcase-card">
+                    <div class="showcase-num">03</div>
+                    <div class="showcase-content">
+                        <h3>Lackschutz & Versiegelung</h3>
+                        <p>Langfristiger Schutz vor Umwelteinflüssen, Witterung und UV-Strahlung durch moderne Versiegelungstechnologien.</p>
+                    </div>
+                </div>
+                <div class="showcase-card">
+                    <div class="showcase-num">04</div>
+                    <div class="showcase-content">
+                        <h3>Felgen- & Glaspflege</h3>
+                        <p>Sorgfältige Reinigung und Pflege von Felgen, Radkästen sowie sämtlichen Glasflächen für klare Sicht.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section (Light Band) -->
+    <section class="features-section">
+        <div class="features-container">
+            <div class="section-header">
+                <div class="section-eyebrow" style="color: var(--accent);">Warum allesklar</div>
+                <h2 class="section-title" style="color: var(--ink);">Worauf sich Autofahrer in Berlin verlassen.</h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Höchste Sorgfalt</h3>
+                    <p>Jedes Fahrzeug wird individuell begutachtet und mit fachlicher Expertise behandelt, um den perfekten Zustand herauszuarbeiten.</p>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    </div>
+                    <h3>Direkter Kontakt</h3>
+                    <p>Kurze Wege, schnelle Absprachen und unkomplizierte Terminvereinbarung per Telefon oder direkt über WhatsApp.</p>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    </div>
+                    <h3>Zentral in Lichtenberg</h3>
+                    <p>Optimal erreichbar in der Wartiner Straße im Berliner Bezirk Lichtenberg für Kunden aus der gesamten Hauptstadt.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Hours Band (Dark Band) -->
+    <section class="contact-band" id="kontakt">
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="section-eyebrow">Direkter Draht</div>
+                <h2>Sprechen Sie mit unserem Team.</h2>
+                <p>Sie möchten Ihr Fahrzeug aufbereiten lassen oder haben Fragen zu unseren Leistungen? Kontaktieren Sie uns direkt.</p>
+
+                <div class="contact-methods">
+                    <a href="tel:+4917687808157" class="contact-method-card">
+                        <div class="contact-method-left">
+                            <div class="contact-method-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div>
+                                <div class="contact-method-title">+49 176 87808157</div>
+                                <div class="contact-method-subtitle">Telefonischer Direktkontakt</div>
+                            </div>
+                        </div>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                    </a>
+
+                    <a href="https://wa.me/4917687808157" target="_blank" rel="noopener noreferrer" class="contact-method-card">
+                        <div class="contact-method-left">
+                            <div class="contact-method-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            </div>
+                            <div>
+                                <div class="contact-method-title">WhatsApp Nachricht</div>
+                                <div class="contact-method-subtitle">Schnelle Rückmeldung</div>
+                            </div>
+                        </div>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hours-card">
+                <div>
+                    <div class="section-eyebrow">Standort & Zeiten</div>
+                    <h3>Wartiner Str. in Berlin-Lichtenberg</h3>
+                </div>
+                <p>Bitte entnehmen Sie die tagesaktuellen Öffnungszeiten direkt unserem Google Maps Eintrag, um Ihren Besuch optimal zu planen.</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=allesklar&query_place_id=ChIJzYRAL-xNqEcRy0aSdVLLcJU" target="_blank" rel="noopener noreferrer" class="btn-primary" style="justify-content: center;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                    Aktuelle Öffnungszeiten & Route auf Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <p>&copy; <span id="currentYear"></span> allesklar Car Detailing Service. Alle Rechte vorbehalten.</p>
+            <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+4917687808157" class="mobile-bar-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Anrufen
+        </a>
+        <a href="https://wa.me/4917687808157" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            WhatsApp
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=allesklar&query_place_id=ChIJzYRAL-xNqEcRy0aSdVLLcJU" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+            Route
+        </a>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toastNotification">Adresse kopiert ✓</div>
+
+    <script>
+        // Set current year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Reading progress bar & scroll-linked kinetic typography
+        const progressBar = document.getElementById('progressBar');
+        const kineticTrack = document.getElementById('kineticTrack');
+        
+        let lastScrollY = window.scrollY;
+        let ticking = false;
+
+        function updateScrollEffects() {
+            const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = (window.scrollY / totalHeight) * 100;
+            progressBar.style.width = progress + '%';
+
+            // Kinetic typography scroll translation
+            const scrollDelta = window.scrollY;
+            const translateVal = (scrollDelta * 0.15) % 100;
+            kineticTrack.style.transform = `translateX(-${translateVal}%)`;
+
+            ticking = false;
+        }
+
+        window.addEventListener('scroll', () => {
+            lastScrollY = window.scrollY;
+            if (!ticking) {
+                window.requestAnimationFrame(updateScrollEffects);
+                ticking = true;
+            }
+        });
+
+        // 3D Card interactive specular tilt on desktop
+        const cardWrapper = document.getElementById('heroCard3d');
+        const isTouch = window.matchMedia('(pointer: coarse)').matches;
+
+        if (!isTouch && cardWrapper) {
+            document.addEventListener('mousemove', (e) => {
+                const rect = cardWrapper.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                if (x >= -100 && x <= rect.width + 100 && y >= -100 && y <= rect.height + 100) {
+                    const centerX = rect.width / 2;
+                    const centerY = rect.height / 2;
+                    const rotateX = ((y - centerY) / centerY) * -7 + 5;
+                    const rotateY = ((x - centerX) / centerX) * 7 - 10;
+                    
+                    cardWrapper.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+                    
+                    const percentX = (x / rect.width) * 100;
+                    const percentY = (y / rect.height) * 100;
+                    cardWrapper.style.setProperty('--mx', percentX + '%');
+                    cardWrapper.style.setProperty('--my', percentY + '%');
+                }
+            });
+
+            cardWrapper.addEventListener('mouseleave', () => {
+                cardWrapper.style.transform = `rotateY(-10deg) rotateX(5deg)`;
+            });
+        }
+
+        // Copy Address Function with Toast
+        function copyAddress() {
+            const address = document.getElementById('addressText').textContent;
+            navigator.clipboard.writeText(address).then(() => {
+                const toast = document.getElementById('toastNotification');
+                toast.classList.add('visible');
+                setTimeout(() => {
+                    toast.classList.remove('visible');
+                }, 2500);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
+            });
+        }
+    </script>
+</body>
+</html>

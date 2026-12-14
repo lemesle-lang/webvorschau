@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Scars Performance — Car wash in Berlin">
+  <meta property="og:description" content="Scars Performance in Berlin. Bewertet mit 5★ (36 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ES%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scars Performance — Professionelle Fahrzeugpflege in Berlin</title>
+    <meta name="description" content="Erstklassiges Car Detailing & Fahrzeugpflege in Berlin. Höchste Präzision, 5-Sterne-Qualität bei Scars Performance in der Holzstraße 4, 13359 Berlin.">
+    
+    <!-- Self-hosted font definition & fallbacks -->
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        
+
+        :root {
+            --bg-dark: #0E1014;
+            --surface-dark: #171B22;
+            --surface-dark-border: rgba(242, 244, 248, 0.11);
+            
+            --bg-light: #F4F5F7;
+            --surface-light: #FFFFFF;
+            --surface-light-border: rgba(17, 20, 27, 0.12);
+            
+            --text-dark-h: #F4F2ED;
+            --text-dark-body: #9AA4B4;
+            
+            --text-light-h: #11141B;
+            --text-light-body: #4A5568;
+            
+            --accent: #E86A24;
+            --accent-glow: rgba(232, 106, 36, 0.26);
+            
+            --font-heading: "Space Grotesk", system-ui, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            
+            --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--bg-dark);
+            color: var(--text-dark-body);
+            font-family: var(--font-body);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            position: relative;
+            overflow-x: hidden;
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+
+        /* Reading Progress Bar */
+        .reading-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 2px;
+            background-color: var(--accent);
+            width: 0%;
+            z-index: 1000;
+            transition: width 0.1s linear;
+        }
+
+        /* Sticky Navigation */
+        .site-nav {
+            position: fixed;
+            top: 2px;
+            left: 0;
+            right: 0;
+            height: 72px;
+            background: rgba(14, 16, 20, 0.82);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--surface-dark-border);
+            z-index: 900;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 max(5vw, 24px);
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--text-dark-h);
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.1rem;
+            letter-spacing: -0.03em;
+        }
+
+        .nav-brand svg {
+            width: 34px;
+            height: 34px;
+            fill: var(--accent);
+        }
+
+        .nav-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--accent);
+            color: #FFFFFF;
+            padding: 10px 20px;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: transform 0.2s var(--transition-smooth), background-color 0.2s;
+        }
+
+        .nav-cta:hover {
+            background-color: #d15a1a;
+            transform: translateY(-1px);
+        }
+
+        .nav-cta:active {
+            transform: scale(0.98);
+        }
+
+        /* Grid Vignette Pattern */
+        .grid-vignette {
+            position: absolute;
+            inset: 0;
+            background-image: 
+                linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .grid-vignette-light {
+            position: absolute;
+            inset: 0;
+            background-image: 
+                linear-gradient(to right, rgba(0,0,0,0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(0,0,0,0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        /* Section Base Layouts */
+        section {
+            position: relative;
+            padding: 100px max(5vw, 24px) 90px;
+        }
+
+        .dark-section {
+            background-color: var(--bg-dark);
+            color: var(--text-dark-body);
+        }
+
+        .dark-section h1, .dark-section h2, .dark-section h3 {
+            color: var(--text-dark-h);
+        }
+
+        .light-section {
+            background-color: var(--bg-light);
+            color: var(--text-light-body);
+        }
+
+        .light-section h1, .light-section h2, .light-section h3 {
+            color: var(--text-light-h);
+        }
+
+        /* Hero Band */
+        .hero-section {
+            padding-top: 140px;
+            min-height: auto;
+        }
+
+        .hero-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        @media(max-width: 992px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+        }
+
+        .dynamic-pill {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 8px;
+            background: var(--surface-dark);
+            border: 1px solid var(--surface-dark-border);
+            padding: 6px 14px;
+            border-radius: 9999px;
+            font-size: 0.82rem;
+            font-weight: 500;
+            color: var(--text-dark-h);
+            margin-bottom: 24px;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #22c55e;
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba(34, 197, 94, 0.5);
+        }
+
+        .hero-content h1 {
+            font-family: var(--font-heading);
+            font-size: clamp(2.7rem, 5vw, 4.2rem);
+            font-weight: 700;
+            line-height: 1.05;
+            letter-spacing: -0.03em;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: clamp(1rem, 1.5vw, 1.15rem);
+            line-height: 1.6;
+            max-width: 62ch;
+            margin-bottom: 36px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: var(--accent);
+            color: #FFFFFF;
+            padding: 16px 28px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: transform 0.2s var(--transition-smooth), background-color 0.2s;
+            box-shadow: 0 10px 30px var(--accent-glow);
+        }
+
+        .btn-primary:hover {
+            background-color: #d15a1a;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: var(--surface-dark);
+            border: 1px solid var(--surface-dark-border);
+            color: var(--text-dark-h);
+            padding: 16px 28px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: transform 0.2s var(--transition-smooth), border-color 0.2s;
+        }
+
+        .btn-secondary:hover {
+            border-color: rgba(242, 244, 248, 0.3);
+            transform: translateY(-2px);
+        }
+
+        /* True Resting 3D Monolith Card */
+        .hero-3d-wrapper {
+            perspective: 1200px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            padding: 20px 0;
+        }
+
+        .hero-3d-card {
+            position: relative;
+            width: 100%;
+            max-width: 480px;
+            transform-style: preserve-3d;
+            transform: rotateY(-10deg) rotateX(5deg);
+            transition: transform 0.3s ease-out;
+            will-change: transform;
+            overflow: visible;
+        }
+
+        /* Anti-Clipping Inner Layer */
+        .hero-card-inner {
+            background: var(--surface-dark);
+            border: 1px solid var(--surface-dark-border);
+            border-radius: 24px;
+            padding: 36px;
+            transform: translateZ(0);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5), 0 0 40px var(--accent-glow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .specular-sheen {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgba(232,106,36,0.15) 0%, transparent 60%);
+            pointer-events: none;
+            mix-blend-mode: screen;
+        }
+
+        /* Floating Corner Badge at translateZ(48px) - Absolutely Safe from Clipping */
+        .floating-badge {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            background: var(--accent);
+            color: #FFFFFF;
+            padding: 12px 18px;
+            border-radius: 14px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            font-family: var(--font-heading);
+            transform: translateZ(48px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            z-index: 10;
+        }
+
+        .card-metrics {
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+            transform: translateZ(0);
+        }
+
+        .metric-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 24px;
+            border-bottom: 1px solid var(--surface-dark-border);
+        }
+
+        .metric-row:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .rating-display {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .rating-stars {
+            display: flex;
+            gap: 4px;
+            color: #f59e0b;
+        }
+
+        .rating-stars svg {
+            width: 18px;
+            height: 18px;
+            fill: currentColor;
+        }
+
+        .rating-number {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-dark-h);
+        }
+
+        .address-box {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .address-title {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-dark-body);
+        }
+
+        .address-value {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            color: var(--text-dark-h);
+            font-weight: 600;
+        }
+
+        .card-actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 8px;
+        }
+
+        .btn-card-action {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 16px;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background-color 0.2s, transform 0.2s;
+        }
+
+        .btn-copy {
+            background: rgba(242, 244, 248, 0.06);
+            border: 1px solid var(--surface-dark-border);
+            color: var(--text-dark-h);
+        }
+
+        .btn-copy:hover {
+            background: rgba(242, 244, 248, 0.12);
+        }
+
+        .btn-directions {
+            background: var(--accent);
+            color: #FFFFFF;
+        }
+
+        .btn-directions:hover {
+            background-color: #d15a1a;
+        }
+
+        /* Toast Confirmation */
+        .copy-toast {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            background: #22c55e;
+            color: #FFFFFF;
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.2s, transform 0.2s;
+            z-index: 20;
+        }
+
+        .copy-toast.show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Kinetic Typography Scroll Band */
+        .kinetic-band {
+            background: var(--accent);
+            color: #0E1014;
+            padding: 24px 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            z-index: 5;
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            font-family: var(--font-heading);
+            font-size: clamp(2.2rem, 4.8vw, 4rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+            will-change: transform;
+        }
+
+        .kinetic-item {
+            display: inline-block;
+            padding: 0 24px;
+        }
+
+        .kinetic-item.outline {
+            color: transparent;
+            -webkit-text-stroke: 1.5px #0E1014;
+        }
+
+        /* Services & Expertise Section (Light Band) */
+        .services-section {
+            background-color: var(--bg-light);
+            color: var(--text-light-body);
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-family: var(--font-heading);
+            font-size: clamp(2.2rem, 3.8vw, 3.2rem);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            color: var(--text-light-h);
+            margin-bottom: 16px;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .service-card {
+            background: var(--surface-light);
+            border: 1px solid var(--surface-light-border);
+            border-radius: 20px;
+            padding: 36px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            transition: transform 0.3s var(--transition-smooth), box-shadow 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+        }
+
+        .service-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: rgba(232, 106, 36, 0.1);
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .service-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2;
+        }
+
+        .service-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.35rem;
+            color: var(--text-light-h);
+            letter-spacing: -0.02em;
+        }
+
+        .service-card p {
+            font-size: 0.98rem;
+            line-height: 1.6;
+        }
+
+        /* Practical Info & FAQ Section (Dark Band) */
+        .info-section {
+            background-color: var(--bg-dark);
+            color: var(--text-dark-body);
+        }
+
+        .info-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+            position: relative;
+            z-index: 2;
+        }
+
+        @media(max-width: 992px) {
+            .info-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+
+        .info-card {
+            background: var(--surface-dark);
+            border: 1px solid var(--surface-dark-border);
+            border-radius: 24px;
+            padding: 40px;
+        }
+
+        .info-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.6rem;
+            color: var(--text-dark-h);
+            margin-bottom: 20px;
+            letter-spacing: -0.02em;
+        }
+
+        .info-card p {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: 24px;
+        }
+
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .faq-item {
+            background: var(--surface-dark);
+            border: 1px solid var(--surface-dark-border);
+            border-radius: 16px;
+            padding: 24px;
+        }
+
+        .faq-item h4 {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            color: var(--text-dark-h);
+            margin-bottom: 8px;
+        }
+
+        .faq-item p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 0;
+        }
+
+        /* Footer & Direct Contact Band (Light Band) */
+        .footer-section {
+            background-color: var(--bg-light);
+            color: var(--text-light-body);
+            padding: 100px max(5vw, 24px) 60px;
+            border-top: 1px solid var(--surface-light-border);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 60px;
+            max-width: 1300px;
+            margin: 0 auto 60px;
+            position: relative;
+            z-index: 2;
+        }
+
+        @media(max-width: 992px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+
+        .footer-cta-card {
+            background: var(--surface-light);
+            border: 1px solid var(--surface-light-border);
+            border-radius: 24px;
+            padding: 50px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.04);
+        }
+
+        .footer-cta-card h2 {
+            font-family: var(--font-heading);
+            font-size: clamp(2rem, 3.5vw, 2.8rem);
+            color: var(--text-light-h);
+            margin-bottom: 20px;
+            letter-spacing: -0.03em;
+        }
+
+        .footer-cta-card p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 36px;
+            max-width: 55ch;
+        }
+
+        .footer-actions {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn-footer-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--accent);
+            color: #FFFFFF;
+            padding: 16px 28px;
+            border-radius: 12px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .btn-footer-primary:hover {
+            background-color: #d15a1a;
+            transform: translateY(-2px);
+        }
+
+        .btn-footer-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #25d366;
+            color: #FFFFFF;
+            padding: 16px 28px;
+            border-radius: 12px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .btn-footer-whatsapp:hover {
+            background-color: #20ba5a;
+            transform: translateY(-2px);
+        }
+
+        .footer-meta {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            justify-content: center;
+        }
+
+        .meta-block {
+            background: var(--surface-light);
+            border: 1px solid var(--surface-light-border);
+            border-radius: 16px;
+            padding: 24px;
+        }
+
+        .meta-block h4 {
+            font-family: var(--font-heading);
+            font-size: 1rem;
+            color: var(--text-light-h);
+            margin-bottom: 8px;
+        }
+
+        .meta-block p {
+            font-size: 0.95krem;
+            line-height: 1.5;
+        }
+
+        .footer-bottom {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding-top: 40px;
+            border-top: 1px solid var(--surface-light-border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-size: 0.85rem;
+            color: var(--text-light-body);
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-action-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(14, 16, 20, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--surface-dark-border);
+            padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+            z-index: 950;
+            gap: 12px;
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        @media(max-width: 768px) {
+            .mobile-action-bar {
+                display: grid;
+            }
+            body {
+                padding-bottom: 80px;
+            }
+        }
+
+        .mob-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 12px 8px;
+            border-radius: 12px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            text-decoration: none;
+            min-height: 44px;
+        }
+
+        .mob-call {
+            background: var(--accent);
+            color: #FFFFFF;
+        }
+
+        .mob-wa {
+            background: #25d366;
+            color: #FFFFFF;
+        }
+
+        .mob-dir {
+            background: var(--surface-dark);
+            border: 1px solid var(--surface-dark-border);
+            color: var(--text-dark-h);
+        }
+
+        @media(prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+            .hero-3d-card {
+                transform: none !important;
+                transition: none !important;
+            }
+            .kinetic-track {
+                transform: none !important;
+                animation: none !important;
+            }
+        }
+    </style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #E86A24; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
+</head>
+<body>
+
+    <!-- Top Reading Progress Bar -->
+    <div class="reading-progress" id="readingProgress"></div>
+
+    <!-- Sticky Navigation -->
+    <nav class="site-nav">
+        <a href="#" class="nav-brand">
+            <svg viewBox="0 0 24 24">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Scars Performance
+        </a>
+        <a href="tel:+491636479524" class="nav-cta">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Jetzt anrufen
+        </a>
+    </nav>
+
+    <!-- HERO SECTION (Dark Band with 3D Monolith Card) -->
+    <section class="dark-section hero-section">
+        <div class="grid-vignette"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="dynamic-pill">
+                    <span class="status-dot"></span>
+                    Offizieller Standort Berlin-Wedding
+                </div>
+                <h1>Präzise Fahrzeugpflege & Detailing in Berlin</h1>
+                <p>Willkommen bei Scars Performance in der Holzstraße 4. Wir bieten kompromisslose Lackpflege, professionelle Aufbereitung und höchste Handwerkskunst für Ihr Fahrzeug.</p>
+                <div class="hero-actions">
+                    <a href="tel:+491636479524" class="btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Telefonisch anfragen
+                    </a>
+                    <a href="https://wa.me/491636479524" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                        WhatsApp schreiben
+                    </a>
+                </div>
+            </div>
+
+            <!-- True Resting 3D Monolith Card -->
+            <div class="hero-3d-wrapper" id="hero3DWrapper">
+                <div class="hero-3d-card" id="hero3DCard">
+                    <!-- Floating Corner Badge at translateZ(48px) - Completely outside overflow hidden -->
+                    <div class="floating-badge">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        Top Rated
+                    </div>
+
+                    <!-- Inner Anti-Clipping Wrapper -->
+                    <div class="hero-card-inner">
+                        <div class="specular-sheen" id="specularSheen"></div>
+                        
+                        <div class="card-metrics">
+                            <!-- Real Google Rating & Reviews -->
+                            <div class="metric-row">
+                                <div class="rating-display">
+                                    <div class="rating-number">5.0</div>
+                                    <div>
+                                        <div class="rating-stars">
+                                            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                        </div>
+                                        <div style="font-size: 0.8rem; color: var(--text-dark-body); margin-top: 2px;">Aus 36 verifizierten Google-Bewertungen</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Business Name & Address with Copy Function -->
+                            <div class="metric-row">
+                                <div class="address-box">
+                                    <span class="address-title">Scars Performance</span>
+                                    <div class="address-value" id="addressText">Holzstraße 4, 13359 Berlin</div>
+                                </div>
+                            </div>
+
+                            <!-- Actions -->
+                            <div class="card-actions">
+                                <button class="btn-card-action btn-copy" id="copyAddressBtn" type="button">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                                    Adresse kopieren
+                                </button>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Scars%20Performance&query_place_id=ChIJWZQNTbpLqEcRzm3HxT6KCE8" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-directions">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+                                    Route starten
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Copy Confirmation Toast -->
+                        <div class="copy-toast" id="copyToast">Adresse kopiert ✓</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Scroll-Linked Typography Band -->
+    <div class="kinetic-band" aria-hidden="true">
+        <div class="kinetic-track" id="kineticTrack">
+            <span class="kinetic-item">Scars Performance</span>
+            <span class="kinetic-item outline">Car Wash</span>
+            <span class="kinetic-item">Berlin</span>
+            <span class="kinetic-item outline">Detailing</span>
+            <span class="kinetic-item">Oberflächenveredelung</span>
+            <span class="kinetic-item outline">5 Sterne</span>
+            <span class="kinetic-item">Scars Performance</span>
+            <span class="kinetic-item outline">Car Wash</span>
+            <span class="kinetic-item">Berlin</span>
+            <span class="kinetic-item outline">Detailing</span>
+        </div>
+    </div>
+
+    <!-- SERVICES SECTION (Light Band) -->
+    <section class="light-section services-section">
+        <div class="grid-vignette-light"></div>
+        <div style="max-width: 1300px; margin: 0 auto;">
+            <div class="section-header">
+                <h2>Unsere Kernkompetenzen</h2>
+                <p>Präzise Handarbeit, professionelle Ausrüstung und spezialisierte Pflegetechniken für höchste Ansprüche in Berlin.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Professionelle Fahrzeugwäsche</h3>
+                    <p>Schonende Handwäsche und porentiefe Grundreinigung für Lack, Felgen und empfindliche Oberflächen.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+                    </div>
+                    <h3>Lackaufbereitung & Politur</h3>
+                    <p>Mehrstufige Lackkorrektur zur Beseitigung von Kratzern, Hologrammen und Verunreinigungen für perfekten Tiefenglanz.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+                    </div>
+                    <h3>Oberflächenschutz & Detailing</h3>
+                    <p>Sorgfältige Versiegelung und Innenraumaufbereitung für langanhaltenden Werterhalt und makellose Optik.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOURS & DIRECTIONS SECTION (Dark Band) -->
+    <section class="dark-section info-section">
+        <div class="grid-vignette"></div>
+        <div style="max-width: 1300px; margin: 0 auto;">
+            <div class="info-container">
+                <div class="info-card">
+                    <h3>Standort & Anfahrt</h3>
+                    <p>Scars Performance befindet sich zentral und verkehrsgünstig erreichbar in der Holzstraße 4, 13359 Berlin. Besuchen Sie uns vor Ort für eine persönliche Beratung.</p>
+                    <p>Aktuelle Öffnungszeiten sowie kurzfristige Änderungen entnehmen Sie bitte direkt unserem offiziellen Google Maps Eintrag, um stets tagesgenaue Informationen zu erhalten.</p>
+                    <div style="margin-top: 32px;">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Scars%20Performance&query_place_id=ChIJWZQNTbpLqEcRzm3HxT6KCE8" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                            Öffnungszeiten & Route auf Google Maps
+                        </a>
+                    </div>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <h4>Wo befindet sich Scars Performance?</h4>
+                        <p>Unser Betrieb liegt in der Holzstraße 4, 13359 Berlin. Die Anfahrt ist unkompliziert.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Wie erreiche ich das Team am schnellsten?</h4>
+                        <p>Sie erreichen uns telefonisch unter +49 163 6479524 oder ganz unkompliziert per WhatsApp.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Sind Termine erforderlich?</h4>
+                        <p>Um Wartezeiten zu vermeiden und eine optimale Betreuung Ihres Fahrzeugs zu garantieren, empfehlen wir die vorherige Absprache.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER & DIRECT CONTACT BAND (Light Band) -->
+    <footer class="footer-section">
+        <div class="grid-vignette-light"></div>
+        <div class="footer-grid">
+            <div class="footer-cta-card">
+                <h2>Bereit für makellosen Glanz?</h2>
+                <p>Kontaktieren Sie uns direkt für eine unverbindliche Anfrage oder vereinbaren Sie Ihren Termin bei Scars Performance in Berlin.</p>
+                <div class="footer-actions">
+                    <a href="tel:+491636479524" class="btn-footer-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        +49 163 6479524 anrufen
+                    </a>
+                    <a href="https://wa.me/491636479524" target="_blank" rel="noopener noreferrer" class="btn-footer-whatsapp">
+                        Per WhatsApp schreiben
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-meta">
+                <div class="meta-block">
+                    <h4>Adresse</h4>
+                    <p>Holzstraße 4<br>13359 Berlin</p>
+                </div>
+                <div class="meta-block">
+                    <h4>Qualität</h4>
+                    <p>5.0 ★★★★★<br>36 Google-Bewertungen</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div>&copy; <span id="currentYear"></span> Scars Performance. Alle Rechte vorbehalten.</div>
+            <div>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-action-bar">
+        <a href="tel:+491636479524" class="mob-btn mob-call">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Anrufen
+        </a>
+        <a href="https://wa.me/491636479524" target="_blank" rel="noopener noreferrer" class="mob-btn mob-wa">
+            WhatsApp
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Scars%20Performance&query_place_id=ChIJWZQNTbpLqEcRzm3HxT6KCE8" target="_blank" rel="noopener noreferrer" class="mob-btn mob-dir">
+            Route
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Set copyright year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Reading Progress Bar
+        window.addEventListener('scroll', () => {
+            const winScroll = document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('readingProgress').style.width = scrolled + '%';
+        });
+
+        // 3D Tilt & Specular Sheen Effect
+        const heroWrapper = document.getElementById('hero3DWrapper');
+        const heroCard = document.getElementById('hero3DCard');
+        const sheen = document.getElementById('specularSheen');
+
+        if (heroWrapper && heroCard && window.matchMedia('(pointer: fine)').matches) {
+            heroWrapper.addEventListener('mousemove', (e) => {
+                const rect = heroWrapper.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                const xc = rect.width / 2;
+                const yc = rect.height / 2;
+                
+                const dx = (x - xc) / xc;
+                const dy = (y - yc) / yc;
+                
+                // Resting base: rotateY(-10deg) rotateX(5deg) + tilt offset
+                const rotateY = -10 + (dx * 7);
+                const rotateX = 5 - (dy * 7);
+                
+                heroCard.style.transform = `rotateY(${rotateY}deg) rotateX(${rotateX}deg)`;
+                
+                sheen.style.setProperty('--mx', `${(x / rect.width) * 100}%`);
+                sheen.style.setProperty('--my', `${(y / rect.height) * 100}%`);
+            });
+
+            heroWrapper.addEventListener('mouseleave', () => {
+                heroCard.style.transform = 'rotateY(-10deg) rotateX(5deg)';
+            });
+        }
+
+        // Kinetic Typography Scroll Sync
+        const kineticTrack = document.getElementById('kineticTrack');
+        let lastScrollY = window.scrollY;
+        let kineticOffset = 0;
+
+        window.addEventListener('scroll', () => {
+            const currentScrollY = window.scrollY;
+            const delta = currentScrollY - lastScrollY;
+            lastScrollY = currentScrollY;
+            
+            kineticOffset -= delta * 0.15;
+            if (kineticTrack) {
+                kineticTrack.style.transform = `translateX(${kineticOffset}px)`;
+            }
+        }, { passive: true });
+
+        // Copy Address Functionality with Toast
+        const copyBtn = document.getElementById('copyAddressBtn');
+        const addressText = document.getElementById('addressText').textContent;
+        const copyToast = document.getElementById('copyToast');
+
+        if (copyBtn) {
+            copyBtn.addEventListener('click', () => {
+                navigator.clipboard.writeText(addressText).then(() => {
+                    copyToast.classList.add('show');
+                    setTimeout(() => {
+                        copyToast.classList.remove('show');
+                    }, 2000);
+                }).catch(err => {
+                    console.error('Fehler beim Kopieren der Adresse', err);
+                });
+            });
+        }
+    </script>
+</body>
+</html>

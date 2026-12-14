@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Myla Aesthetic in Frankfurt am Main. Bewertet mit 5★ (31 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="Myla Aesthetic — Facial spa in Frankfurt am Main">
+  <meta property="og:description" content="Myla Aesthetic in Frankfurt am Main. Bewertet mit 5★ (31 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Myla Aesthetic | Facial Spa Frankfurt am Main</title>
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --canvas: #FAF6F2;
+            --surface: #F2EAE2;
+            --obsidian: #181413;
+            --ink: #1F1916;
+            --muted: #655953;
+            --hairline: rgba(31, 25, 22, 0.10);
+            --accent: #B35C48;
+            --specular: rgba(179, 92, 72, 0.22);
+            --light-ink: #F4F2ED;
+            --radius-outer: 24px;
+            --radius-inner: 16px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--canvas);
+            color: var(--ink);
+            font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            position: relative;
+            overflow-x: hidden;
+            padding-bottom: 80px;
+        }
+
+        /* Reading Progress Bar */
+        .progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 2px;
+            background-color: var(--accent);
+            width: 0%;
+            z-index: 1000;
+            transition: width 0.1s linear;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            line-height: 1.05;
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: var(--muted);
+        }
+
+        /* Sticky Navigation */
+        .site-header {
+            position: sticky;
+            top: 2px;
+            z-index: 900;
+            background: rgba(250, 246, 242, 0.85);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--hairline);
+            padding: 1rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand-logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--ink);
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+        }
+
+        .brand-monogram {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: var(--obsidian);
+            color: var(--light-ink);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            letter-spacing: 0.05em;
+        }
+
+        .nav-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--accent);
+            color: #fff;
+            padding: 0.6rem 1.25rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 0.875rem;
+            font-weight: 600;
+            transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s;
+            box-shadow: 0 4px 12px var(--specular);
+        }
+
+        .nav-cta:hover {
+            transform: scale(1.02);
+            background: #9d4f3e;
+        }
+
+        .nav-cta:active {
+            transform: scale(0.98);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 4rem 2rem 3rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        @media (max-width: 968px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .badge-pill {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--ink);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.8rem, 5vw, 4.5rem);
+            margin-bottom: 1.5rem;
+            color: var(--ink);
+        }
+
+        .hero p.lead {
+            font-size: 1.15rem;
+            max-width: 60ch;
+            margin-bottom: 2.5rem;
+            color: var(--muted);
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            background: var(--ink);
+            color: var(--light-ink);
+            padding: 0.85rem 1.75rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            background: transparent;
+            color: var(--ink);
+            border: 1px solid var(--hairline);
+            padding: 0.85rem 1.75rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: border-color 0.2s, background-color 0.2s;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--ink);
+            background: var(--surface);
+        }
+
+        /* 3D Monolith Card Stack */
+        .monolith-wrapper {
+            perspective: 1200px;
+            padding: 2rem 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .monolith-card {
+            position: relative;
+            width: 100%;
+            max-width: 440px;
+            transform-style: preserve-3d;
+            transform: rotateY(-10deg) rotateX(5deg);
+            transition: transform 0.1s ease-out;
+            cursor: pointer;
+        }
+
+        /* Recessed back plane (translateZ(-24px)) */
+        .monolith-back-plane {
+            position: absolute;
+            inset: -12px;
+            border-radius: calc(var(--radius-outer) + 6px);
+            background: var(--surface);
+            border: 1px dashed var(--hairline);
+            transform: translateZ(-24px);
+            z-index: 1;
+        }
+
+        /* Unified elevated surface (translateZ(0)) */
+        .monolith-surface {
+            position: relative;
+            background: #fff;
+            border-radius: var(--radius-outer);
+            border: 1px solid var(--hairline);
+            padding: 2.5rem;
+            transform: translateZ(0);
+            z-index: 2;
+            box-shadow: 0 25px 50px -12px rgba(31, 25, 22, 0.12), 0 0 0 1px var(--hairline);
+        }
+
+        /* Overlapping floating corner badge (translateZ(48px)) */
+        .floating-badge {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            background: var(--obsidian);
+            color: var(--light-ink);
+            padding: 0.75rem 1.25rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transform: translateZ(48px);
+            z-index: 10;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            letter-spacing: 0.02em;
+        }
+
+        .rating-box {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.25rem;
+            border-bottom: 1px solid var(--hairline);
+        }
+
+        .stars {
+            color: #D97706;
+            letter-spacing: 2px;
+        }
+
+        .rating-score {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--ink);
+        }
+
+        .rating-count {
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+
+        .address-box {
+            background: var(--canvas);
+            border-radius: var(--radius-inner);
+            padding: 1.25rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--hairline);
+        }
+
+        .address-title {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--muted);
+            margin-bottom: 0.35rem;
+            font-weight: 600;
+        }
+
+        .address-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .address-text {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--ink);
+        }
+
+        .copy-btn {
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            color: var(--ink);
+            padding: 0.4rem 0.8rem;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s, color 0.2s;
+            position: relative;
+        }
+
+        .copy-btn:hover {
+            background: var(--ink);
+            color: var(--light-ink);
+        }
+
+        /* Toast notification */
+        .toast {
+            position: absolute;
+            bottom: 115%;
+            right: 0;
+            background: var(--obsidian);
+            color: var(--light-ink);
+            padding: 0.3rem 0.7rem;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.2s, transform 0.2s;
+            transform: translateY(4px);
+            white-space: nowrap;
+        }
+
+        .toast.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .card-actions {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0.75rem;
+        }
+
+        .map-link-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            background: var(--surface);
+            color: var(--ink);
+            text-decoration: none;
+            padding: 0.75rem;
+            border-radius: 12px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            border: 1px solid var(--hairline);
+            transition: background-color 0.2s, border-color 0.2s;
+        }
+
+        .map-link-btn:hover {
+            background: var(--canvas);
+            border-color: var(--muted);
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background: var(--obsidian);
+            color: var(--light-ink);
+            padding: 1.5rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            position: relative;
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            font-size: clamp(2.2rem, 4.8vw, 4rem);
+            font-weight: 700;
+            font-family: "Cormorant Garamond", Georgia, serif;
+            text-transform: uppercase;
+            letter-spacing: -0.01em;
+            will-change: transform;
+        }
+
+        .kinetic-item {
+            display: inline-block;
+            margin-right: 1.5rem;
+        }
+
+        .kinetic-item.outline {
+            color: transparent;
+            -webkit-text-stroke: 1px rgba(244, 242, 237, 0.6);
+        }
+
+        /* Contrast Flip Section: Asymmetric Editorial Showcase (Dark Obsidian Showcase Band) */
+        .showcase-band {
+            background-color: var(--obsidian);
+            color: var(--light-ink);
+            padding: 6rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Vignette grid */
+        .showcase-band::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+            background-size: 60px 60px;
+            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            pointer-events: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2.2rem, 4vw, 3.5rem);
+            color: var(--light-ink);
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            color: #b0a69f;
+            font-size: 1.1rem;
+        }
+
+        .showcase-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .showcase-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .showcase-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: var(--radius-outer);
+            padding: 3rem;
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s, border-color 0.3s;
+            position: relative;
+        }
+
+        .showcase-card:hover {
+            transform: translateY(-6px);
+            background: rgba(255, 255, 255, 0.06);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .showcase-num {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-size: 1.25rem;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            display: block;
+            font-weight: 600;
+        }
+
+        .showcase-card h3 {
+            font-size: 1.8rem;
+            color: var(--light-ink);
+            margin-bottom: 1rem;
+        }
+
+        .showcase-card p {
+            color: #b0a69f;
+            font-size: 1.05rem;
+        }
+
+        .accent-callout-panel {
+            background: linear-gradient(135deg, rgba(179, 92, 72, 0.15), rgba(24, 20, 19, 0.8));
+            border-color: rgba(179, 92, 72, 0.3);
+        }
+
+        /* Opposite Contrast Section: Why Locals Recommend Us (Light Canvas) */
+        .features-band {
+            background-color: var(--canvas);
+            color: var(--ink);
+            padding: 6rem 2rem;
+            position: relative;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        @media (max-width: 968px) {
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .feature-item {
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: var(--radius-outer);
+            padding: 2.5rem;
+            position: relative;
+        }
+
+        .feature-item h3 {
+            font-size: 1.5rem;
+            color: var(--ink);
+            margin-bottom: 0.75rem;
+        }
+
+        .feature-item p {
+            color: var(--muted);
+        }
+
+        .architectural-svg {
+            position: absolute;
+            top: 2rem;
+            right: 2rem;
+            opacity: 0.25;
+            pointer-events: none;
+        }
+
+        /* High-Contrast Direct Contact & Google Maps Band (Dark Obsidian) */
+        .contact-band {
+            background-color: var(--obsidian);
+            color: var(--light-ink);
+            padding: 6rem 2rem;
+            position: relative;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .contact-info h2 {
+            font-size: clamp(2.2rem, 4vw, 3.5rem);
+            color: var(--light-ink);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info p {
+            color: #b0a69f;
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+
+        .contact-actions-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .contact-card-box {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: var(--radius-outer);
+            padding: 3rem;
+        }
+
+        .contact-card-box h3 {
+            color: var(--light-ink);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-card-box p {
+            color: #b0a69f;
+            margin-bottom: 2rem;
+        }
+
+        /* Footer */
+        .site-footer {
+            background-color: #120f0e;
+            color: #8c7e77;
+            padding: 3rem 2rem;
+            text-align: center;
+            font-size: 0.85rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .site-footer p {
+            color: #8c7e77;
+            max-width: 70ch;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Mobile Bottom Action Bar */
+        .mobile-action-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(24, 20, 19, 0.95);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 0.75rem 1rem;
+            z-index: 950;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-action-bar {
+                display: grid;
+            }
+        }
+
+        .mob-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--light-ink);
+            text-decoration: none;
+            padding: 0.65rem;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            min-height: 44px;
+        }
+
+        .mob-btn.primary-mob {
+            background: var(--accent);
+            border-color: transparent;
+        }
+    </style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #B35C48; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
+</head>
+<body>
+
+    <!-- Reading Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Sticky Navigation -->
+    <header class="site-header">
+        <a href="#" class="brand-logo">
+            <div class="brand-monogram">MA</div>
+            <span>Myla Aesthetic</span>
+        </a>
+        <a href="tel:+491785305014" class="nav-cta">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Jetzt anrufen
+        </a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="badge-pill">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    Alt-Harheim 20, Frankfurt am Main
+                </div>
+                <h1>Präzise Gesichtspflege & Ästhetik in Frankfurt</h1>
+                <p class="lead">Erleben Sie zielgerichtete, hochentwickelte Behandlungen für verfeinerte Hautstrukturen und natürliche Regeneration in einem ruhigen, anspruchsvollen Ambiente.</p>
+                <div class="hero-actions">
+                    <a href="tel:+491785305014" class="btn-primary">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        Termin anfragen
+                    </a>
+                    <a href="https://wa.me/491785305014" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                        WhatsApp schreiben
+                    </a>
+                </div>
+            </div>
+
+            <!-- 3D Monolith Card Stack -->
+            <div class="monolith-wrapper" id="monolithWrapper">
+                <div class="monolith-card" id="monolithCard">
+                    <!-- Recessed back wireframe plane -->
+                    <div class="monolith-back-plane"></div>
+
+                    <!-- Floating corner badge -->
+                    <div class="floating-badge">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        5.0 Bewertung
+                    </div>
+
+                    <!-- Unified elevated surface -->
+                    <div class="monolith-surface">
+                        <div class="rating-box">
+                            <div class="stars">★★★★★</div>
+                            <div>
+                                <div class="rating-score">5.0 / 5.0</div>
+                                <div class="rating-count">Basierend auf 31 verifizierten Google-Bewertungen</div>
+                            </div>
+                        </div>
+
+                        <div class="address-box">
+                            <div class="address-title">Standort Frankfurt am Main</div>
+                            <div class="address-row">
+                                <span class="address-text" id="addressText">Alt-Harheim 20, 60437 Frankfurt am Main</span>
+                                <div style="position: relative;">
+                                    <button class="copy-btn" id="copyAddressBtn" onclick="copyAddress()">Adresse kopieren</button>
+                                    <span class="toast" id="copyToast">Kopiert ✓</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card-actions">
+                            <a href="https://www.google.com/maps/search/?api=1&query=Myla%20Aesthetic%20Alt-Harheim%2020%2C%2060437%20Frankfurt%20am%20Main" target="_blank" rel="noopener noreferrer" class="map-link-btn">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon><line x1="8" y1="2" x2="8" y2="18"></line><line x1="16" y1="6" x2="16" y2="22"></line></svg>
+                                Route auf Google Maps öffnen
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Oversized Scroll-Linked Kinetic Typography Band -->
+    <div class="kinetic-band" aria-hidden="true">
+        <div class="kinetic-track" id="kineticTrack">
+            <span class="kinetic-item">Myla Aesthetic Frankfurt</span>
+            <span class="kinetic-item outline">Facial Spa</span>
+            <span class="kinetic-item">Hautverjüngung</span>
+            <span class="kinetic-item outline">Ästhetik</span>
+            <span class="kinetic-item">Alt-Harheim 20</span>
+            <span class="kinetic-item outline">Exzellenz</span>
+            <span class="kinetic-item">Myla Aesthetic Frankfurt</span>
+            <span class="kinetic-item outline">Facial Spa</span>
+        </div>
+    </div>
+
+    <!-- Contrast Flip Section: Asymmetric Editorial Numbered Showcase (Dark Obsidian Showcase Band) -->
+    <section class="showcase-band">
+        <div class="container">
+            <div class="section-header">
+                <h2>Spezialisierte Behandlungsansätze</h2>
+                <p>Jede Anwendung im Facial Spa ist präzise auf die physiologischen Bedürfnisse Ihrer Haut abgestimmt – für nachhaltige Ergebnisse und sichtbare Vitalität.</p>
+            </div>
+
+            <div class="showcase-grid">
+                <div class="showcase-card">
+                    <span class="showcase-num">01 / Kernleistung</span>
+                    <h3>Intensive Tiefenreinigung & Ausreinigung</h3>
+                    <p>Befreit die Poren porentief von Ablagerungen und Umweltbelastungen, optimiert das Hautbild und schafft eine klare, aufnahmefähige Basis für hochwertige Wirkstoffe.</p>
+                </div>
+
+                <div class="showcase-card">
+                    <span class="showcase-num">02 / Kernleistung</span>
+                    <h3>Fortschrittliche Wirkstoff-Infusionen</h3>
+                    <p>Gezielter Einschleusungsprozess hochkonzentrierter Seren und Antioxidantien tief in die Hautschichten, um Feuchtigkeitsdepots sofort aufzufüllen.</p>
+                </div>
+
+                <div class="showcase-card">
+                    <span class="showcase-num">03 / Kernleistung</span>
+                    <h3>Revitalisierende Gesichtsbehandlungen</h3>
+                    <p>Stimulation der Zelltätigkeit und Förderung der Mikrozirkulation für einen ebenmäßigen, strahlenden Teint und langanhaltenden Glow.</p>
+                </div>
+
+                <div class="showcase-card accent-callout-panel">
+                    <span class="showcase-num">04 / Philosophie</span>
+                    <h3>Individuelle Hautanalyse in Frankfurt</h3>
+                    <p>Keine standardisierten Abläufe. Wir analysieren Ihren Hautzustand direkt vor Ort in Alt-Harheim, um die optimale Behandlungskombination zu bestimmen.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Opposite-Contrast "Why Locals Recommend Us" Split Band (Light Canvas) -->
+    <section class="features-band">
+        <div class="container">
+            <div class="section-header">
+                <h2>Warum anspruchsvolle Kunden Myla Aesthetic schätzen</h2>
+                <p>Verlässliche Qualität, kompromisslose Hygiene und eine entspannte Atmosphäre im Herzen von Frankfurt-Harheim.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-item">
+                    <svg class="architectural-svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    <h3>Absolute Exzellenz</h3>
+                    <p>Höchste Standards bei Techniken, Produkten und Behandlungsabläufen garantieren Ihnen ein sicheres und luxuriöses Spa-Erlebnis.</p>
+                </div>
+
+                <div class="feature-item">
+                    <svg class="architectural-svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    <h3>Persönliche Betreuung</h3>
+                    <p>In ruhiger, privater Atmosphäre widmen wir uns voll und ganz Ihren individuellen Wünschen für ein rundum stimmiges Wohlbefinden.</p>
+                </div>
+
+                <div class="feature-item">
+                    <svg class="architectural-svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <h3>Zentraler Standort</h3>
+                    <p>Bequem erreichbar in Alt-Harheim 20 mit hervorragender Anbindung innerhalb von Frankfurt am Main.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- High-Contrast Direct Contact & Google Maps Band (Dark Obsidian) -->
+    <section class="contact-band">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Besuchen Sie uns in Frankfurt</h2>
+                    <p>Sie möchten einen Termin vereinbaren oder haben Fragen zu unseren Gesichtsbehandlungen? Kontaktieren Sie uns direkt telefonisch oder per WhatsApp.</p>
+                    <div class="contact-actions-stack">
+                        <a href="tel:+491785305014" class="btn-primary" style="background: var(--accent); border-color: transparent;">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            +49 178 5305014 anrufen
+                        </a>
+                        <a href="https://wa.me/491785305014" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="color: var(--light-ink); border-color: rgba(255,255,255,0.2);">
+                            Per WhatsApp schreiben
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-card-box">
+                    <h3>Öffnungszeiten & Anfahrt</h3>
+                    <p>Aktuelle Öffnungszeiten sowie tagesgenaue Verfügbarkeiten für Ihren Besuch bei Myla Aesthetic entnehmen Sie bitte direkt unserem offiziellen Google Maps Eintrag.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Myla%20Aesthetic%20Alt-Harheim%2020%2C%2060437%20Frankfurt%20am%20Main" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width: 100%; justify-content: center; background: var(--light-ink); color: var(--obsidian);">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon><line x1="8" y1="2" x2="8" y2="18"></line><line x1="16" y1="6" x2="16" y2="22"></line></svg>
+                        Aktuelle Öffnungszeiten & Route auf Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>Myla Aesthetic &bull; Alt-Harheim 20, 60437 Frankfurt am Main &bull; Tel: +49 178 5305014<br><br>
+            Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-action-bar">
+        <a href="tel:+491785305014" class="mob-btn primary-mob">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Anrufen
+        </a>
+        <a href="https://wa.me/491785305014" target="_blank" rel="noopener noreferrer" class="mob-btn">
+            WhatsApp
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Myla%20Aesthetic%20Alt-Harheim%2020%2C%2060437%20Frankfurt%20am%20Main" target="_blank" rel="noopener noreferrer" class="mob-btn">
+            Route
+        </a>
+    </div>
+
+    <!-- Script Interactions -->
+    <script>
+        // Reading Progress Bar
+        window.addEventListener('scroll', () => {
+            const winScroll = document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('progressBar').style.width = scrolled + '%';
+        });
+
+        // Copy Address Function with Toast
+        function copyAddress() {
+            const address = document.getElementById('addressText').innerText;
+            navigator.clipboard.writeText(address).then(() => {
+                const toast = document.getElementById('copyToast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2000);
+            });
+        }
+
+        // 3D Monolith Tilt Effect on Desktop Pointer Move
+        const monolithCard = document.getElementById('monolithCard');
+        const monolithWrapper = document.getElementById('monolithWrapper');
+
+        if (monolithWrapper && monolithCard) {
+            monolithWrapper.addEventListener('mousemove', (e) => {
+                const rect = monolithWrapper.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                
+                const rotateX = -((y - centerY) / centerY) * 7 + 5;
+                const rotateY = ((x - centerX) / centerX) * 7 - 10;
+                
+                monolithCard.style.transform = `rotateY(${rotateY}deg) rotateX(${rotateX}deg)`;
+            });
+
+            monolithWrapper.addEventListener('mouseleave', () => {
+                monolithCard.style.transform = `rotateY(-10deg) rotateX(5deg)`;
+            });
+        }
+
+        // Kinetic Typography Scroll Sync via requestAnimationFrame
+        let lastScrollY = window.scrollY;
+        let currentTranslate = 0;
+        const kineticTrack = document.getElementById('kineticTrack');
+
+        function updateKinetic() {
+            const scrollY = window.scrollY;
+            const delta = scrollY - lastScrollY;
+            lastScrollY = scrollY;
+            
+            currentTranslate -= delta * 0.25;
+            // Loop adjustment
+            if (currentTranslate < -1200) currentTranslate = 0;
+            if (currentTranslate > 0) currentTranslate = -1200;
+
+            if (kineticTrack) {
+                kineticTrack.style.transform = `translateX(${currentTranslate}px)`;
+            }
+            requestAnimationFrame(updateKinetic);
+        }
+        requestAnimationFrame(updateKinetic);
+    </script>
+</body>
+</html>

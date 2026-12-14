@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Malerbetrieb Farbwerk Berlin — Painter in Berlin">
+  <meta property="og:description" content="Malerbetrieb Farbwerk Berlin in Berlin. Bewertet mit 5★ (33 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malerbetrieb Farbwerk Berlin — Meisterbetrieb für Wandgestaltung in Berlin</title>
+  <meta name="description" content="Ihr verlässlicher Malerbetrieb in Berlin. Professionelle Raumgestaltung, Lackierarbeiten und Fassadenanstrich vom Meisterbetrieb. Jetzt direkt anrufen oder per WhatsApp schreiben.">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <style>
+    /* CSS RESET & VARIABLES */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --canvas: #F5F7FA;
+      --surface: #E8EDF4;
+      --surface-card: #FFFFFF;
+      --blueprint: #0F1724;
+      --blueprint-card: #162032;
+      --blueprint-border: rgba(255, 255, 255, 0.08);
+      --ink: #111827;
+      --ink-light: #F4F2ED;
+      --muted: #4B586E;
+      --muted-dark: #9AA4B2;
+      --hairline: rgba(17, 24, 39, 0.10);
+      --accent: #1D52C7;
+      --accent-hover: #16409E;
+      --specular: rgba(29, 82, 199, 0.24);
+      --success: #0E8345;
+      
+      --font-heading: "Space Grotesk", system-ui, sans-serif;
+      --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+      
+      --shadow-elevation: 0 20px 40px -15px rgba(17, 24, 39, 0.12), 0 0 1px 1px rgba(17, 24, 39, 0.06);
+      --shadow-blueprint: 0 24px 48px -12px rgba(0, 0, 0, 0.4), 0 0 1px 1px rgba(255, 255, 255, 0.08);
+      --radius-lg: 20px;
+      --radius-md: 12px;
+      --radius-pill: 9999px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--canvas);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    /* TYPOGRAPHY */
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+    }
+
+    p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 68ch;
+    }
+
+    .dark-section h1, 
+    .dark-section h2, 
+    .dark-section h3, 
+    .dark-section h4 {
+      color: var(--ink-light) !important;
+    }
+
+    .dark-section p, 
+    .dark-section span.muted-label {
+      color: var(--muted-dark) !important;
+    }
+
+    /* READING PROGRESS BAR */
+    #progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      background-color: var(--accent);
+      width: 0%;
+      z-index: 1000;
+      transition: width 0.1s linear;
+    }
+
+    /* STICKY NAVBAR */
+    header.sticky-nav {
+      position: fixed;
+      top: 2px;
+      left: 0;
+      right: 0;
+      height: 72px;
+      background: rgba(245, 247, 250, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--hairline);
+      z-index: 900;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 max(4vw, 24px);
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+
+    .nav-brand svg {
+      width: 36px;
+      height: 36px;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: none;
+      gap: 32px;
+      list-style: none;
+    }
+
+    @media (min-width: 992px) {
+      .nav-links {
+        display: flex;
+      }
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    /* PILLS & BUTTONS */
+    .pill {
+      display: inline-flex;
+      width: fit-content;
+      max-width: 100%;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      padding: 6px 16px;
+      border-radius: var(--radius-pill);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--ink);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .dark-section .pill {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: var(--blueprint-border);
+      color: var(--ink-light);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: var(--radius-pill);
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.98rem;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      border: 1px solid transparent;
+      min-height: 48px;
+      min-width: 44px;
+      text-align: center;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #fff;
+      box-shadow: 0 10px 25px -5px rgba(29, 82, 199, 0.35);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      box-shadow: 0 14px 30px -5px rgba(29, 82, 199, 0.45);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      border-color: var(--hairline);
+      color: var(--ink);
+    }
+
+    .dark-section .btn-secondary {
+      border-color: var(--blueprint-border);
+      color: var(--ink-light);
+    }
+
+    .btn-secondary:hover {
+      background-color: rgba(0,0,0,0.04);
+    }
+
+    .dark-section .btn-secondary:hover {
+      background-color: rgba(255,255,255,0.06);
+    }
+
+    /* GRID BACKGROUND VIGNETTE */
+    .grid-bg {
+      background-image: 
+        linear-gradient(to right, var(--hairline) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--hairline) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+      -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+    }
+
+    .dark-section.grid-bg {
+      background-image: 
+        linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px);
+    }
+
+    /* HERO SECTION */
+    section.hero {
+      padding: calc(72px + 4rem) 5vw 4rem 5vw;
+      min-height: auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero-container {
+      width: 100%;
+      max-width: 1200px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    @media (min-width: 992px) {
+      .hero-container {
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 4rem;
+      }
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1.5rem;
+    }
+
+    .hero-content h1 {
+      font-size: clamp(2.6rem, 5vw, 4.2rem);
+      color: var(--ink);
+      max-width: 18ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 0.5rem;
+    }
+
+    /* 3D MONOLITH CARD (HERO RIGHT) */
+    .monolith-wrapper {
+      perspective: 1200px;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      padding: 2rem 0;
+    }
+
+    .monolith-card {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      background: var(--surface-card);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-elevation);
+      border: 1px solid var(--hairline);
+      transform-style: preserve-3d;
+      transform: rotateY(-10deg) rotateX(5deg);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      overflow: visible; /* CRITICAL ANTI-CLIPPING */
+    }
+
+    .monolith-inner-bg {
+      position: absolute;
+      inset: 0;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      z-index: 1;
+      background: var(--surface-card);
+      pointer-events: none;
+    }
+
+    .monolith-card > * {
+      position: relative;
+      z-index: 2;
+    }
+
+    .monolith-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: var(--radius-lg);
+      background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), var(--specular) 0%, transparent 70%);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    .monolith-card:hover::after {
+      opacity: 1;
+    }
+
+    /* FLOATING CORNER BADGE (translateZ 48px) */
+    .floating-badge {
+      position: absolute;
+      top: -20px;
+      right: -20px;
+      background: var(--blueprint);
+      color: var(--ink-light);
+      padding: 12px 20px;
+      border-radius: var(--radius-pill);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.85rem;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.25);
+      transform: translateZ(48px);
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid rgba(255,255,255,0.15);
+      white-space: nowrap;
+    }
+
+    .floating-badge span.star {
+      color: #FBBF24;
+    }
+
+    .card-metrics {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .metric-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .metric-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .metric-title {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .metric-value {
+      font-family: var(--font-heading);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .address-box {
+      background: var(--canvas);
+      padding: 16px;
+      border-radius: var(--radius-md);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      border: 1px solid var(--hairline);
+    }
+
+    .address-text {
+      font-weight: 600;
+      color: var(--ink);
+      font-size: 1rem;
+    }
+
+    .address-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.85rem;
+      min-height: 38px;
+    }
+
+    /* TOAST NOTIFICATION */
+    #toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--blueprint);
+      color: var(--ink-light);
+      padding: 12px 24px;
+      border-radius: var(--radius-pill);
+      font-weight: 600;
+      font-size: 0.9rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      z-index: 2000;
+      pointer-events: none;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    #toast.show {
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* KINETIC TYPOGRAPHY BAND */
+    .kinetic-band {
+      background: var(--blueprint);
+      color: var(--ink-light);
+      padding: 32px 0;
+      overflow: hidden;
+      white-space: nowrap;
+      position: relative;
+      border-top: 1px solid var(--blueprint-border);
+      border-bottom: 1px solid var(--blueprint-border);
+    }
+
+    .kinetic-track {
+      display: inline-flex;
+      gap: 40px;
+      will-change: transform;
+    }
+
+    .kinetic-item {
+      font-family: var(--font-heading);
+      font-size: clamp(2.2rem, 4.8vw, 4rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+    }
+
+    .kinetic-item.solid {
+      color: var(--ink-light);
+    }
+
+    .kinetic-item.outline {
+      color: transparent;
+      -webkit-text-stroke: 1px rgba(244, 242, 237, 0.4);
+    }
+
+    /* DARK BLUEPRINT SECTION (SERVICES) */
+    .dark-section {
+      background-color: var(--blueprint);
+      color: var(--ink-light);
+      padding: 6rem 5vw;
+      position: relative;
+    }
+
+    .section-header {
+      max-width: 800px;
+      margin-bottom: 4rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(2.2rem, 4vw, 3.4rem);
+      margin-top: 1rem;
+      color: var(--ink-light);
+    }
+
+    /* SERVICE TABS & SPOTLIGHT PANEL */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    @media (min-width: 992px) {
+      .services-grid {
+        grid-template-columns: 1fr 1.2fr;
+      }
+    }
+
+    .service-tabs {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .service-tab-btn {
+      background: var(--blueprint-card);
+      border: 1px solid var(--blueprint-border);
+      padding: 20px 24px;
+      border-radius: var(--radius-md);
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .service-tab-btn:hover {
+      border-color: rgba(255,255,255,0.25);
+    }
+
+    .service-tab-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      box-shadow: 0 10px 30px rgba(29, 82, 199, 0.4);
+    }
+
+    .service-tab-title {
+      font-family: var(--font-heading);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--ink-light);
+    }
+
+    .service-tab-sub {
+      font-size: 0.9rem;
+      color: var(--muted-dark);
+    }
+
+    .service-tab-btn.active .service-tab-sub {
+      color: rgba(255,255,255,0.85);
+    }
+
+    .service-spotlight {
+      background: var(--blueprint-card);
+      border: 1px solid var(--blueprint-border);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      position: relative;
+      box-shadow: var(--shadow-blueprint);
+      min-height: 380px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .spotlight-content {
+      display: none;
+      animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .spotlight-content.active {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .spotlight-content h3 {
+      font-size: 1.8rem;
+      color: var(--ink-light);
+    }
+
+    .spotlight-content p {
+      color: var(--muted-dark);
+      font-size: 1.1rem;
+    }
+
+    .spotlight-badge {
+      display: inline-flex;
+      width: fit-content;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid var(--blueprint-border);
+      padding: 8px 16px;
+      border-radius: var(--radius-pill);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--ink-light);
+    }
+
+    /* LIGHT SECTION (HOURS & PRACTICAL INFO) */
+    .light-section {
+      background-color: var(--canvas);
+      color: var(--ink);
+      padding: 6rem 5vw;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .info-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .info-card {
+      background: var(--surface-card);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      box-shadow: var(--shadow-elevation);
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      justify-content: space-between;
+    }
+
+    .info-card h3 {
+      font-size: 1.6rem;
+      color: var(--ink);
+    }
+
+    /* FOOTER / CONTACT SECTION */
+    .contact-section {
+      background-color: var(--blueprint);
+      color: var(--ink-light);
+      padding: 6rem 5vw 4rem 5vw;
+      text-align: center;
+      position: relative;
+    }
+
+    .contact-container {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .contact-container h2 {
+      font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+      color: var(--ink-light);
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 1rem;
+    }
+
+    .footer-note {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--blueprint-border);
+      font-size: 0.85rem;
+      color: var(--muted-dark);
+      max-width: 60ch;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* MOBILE BOTTOM ACTION BAR */
+    .mobile-action-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(15, 23, 36, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--blueprint-border);
+      padding: 12px 16px;
+      display: flex;
+      gap: 10px;
+      z-index: 950;
+    }
+
+    @media (min-width: 769px) {
+      .mobile-action-bar {
+        display: none;
+      }
+    }
+
+    .mobile-action-bar .btn {
+      flex: 1;
+      padding: 12px 8px;
+      font-size: 0.88rem;
+      min-height: 44px;
+      border-radius: var(--radius-md);
+    }
+
+    .mobile-action-bar .btn-secondary {
+      background: rgba(255,255,255,0.08);
+      color: #fff;
+      border-color: rgba(255,255,255,0.15);
+    }
+
+    /* REDUCED MOTION */
+    @media (prefers-reduced-motion: reduce) {
+      .monolith-card {
+        transform: none !important;
+      }
+      .kinetic-track {
+        transform: none !important;
+      }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #1D52C7; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- READING PROGRESS BAR -->
+  <div id="progress-bar"></div>
+
+  <!-- STICKY NAVBAR -->
+  <header class="sticky-nav">
+    <a href="#" class="nav-brand">
+      <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="36" height="36" rx="8" fill="#1D52C7"/>
+        <path d="M10 26V13C10 11.8954 10.8954 11 12 11H24C25.1046 11 26 11.8954 26 13V26" stroke="#F4F2ED" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M14 18H22" stroke="#F4F2ED" stroke-width="2" stroke-linecap="round"/>
+        <path d="M14 22H20" stroke="#F4F2ED" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span>Malerbetrieb Farbwerk Berlin</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#leistungen">Leistungen</a></li>
+      <li><a href="#zeiten">Öffnungszeiten & Anfahrt</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+    <a href="tel:+491771640480" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem; min-height: 40px;">
+      Jetzt anrufen
+    </a>
+  </header>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast">Adresse erfolgreich kopiert ✓</div>
+
+  <!-- HERO SECTION -->
+  <section class="hero grid-bg">
+    <div class="hero-container">
+      
+      <!-- HERO LEFT CONTENT -->
+      <div class="hero-content">
+        <div class="pill">
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor"><circle cx="6" cy="6" r="5"/></svg>
+          Meisterbetrieb für Berlin
+        </div>
+        <h1>Präzise Wandgestaltung & Lackierarbeiten in Berlin.</h1>
+        <p>Ihr verlässlicher Malerbetrieb für exzellente Handwerksqualität. Wir realisieren Ihre Projekte termingerecht, sauber und mit höchstem Anspruch an Ästhetik.</p>
+        <div class="hero-actions">
+          <a href="tel:+491771640480" class="btn btn-primary">
+            Jetzt anrufen: +49 177 1640480
+          </a>
+          <a href="https://wa.me/491771640480" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            Per WhatsApp schreiben
+          </a>
+        </div>
+      </div>
+
+      <!-- HERO RIGHT 3D MONOLITH SHOWCASE -->
+      <div class="monolith-wrapper">
+        <div class="monolith-card" id="monolithCard">
+          <div class="monolith-inner-bg"></div>
+          
+          <!-- FLOATING CORNER BADGE (translateZ 48px) -->
+          <div class="floating-badge">
+            <span class="star">★</span> 5.0 Google Bewertung
+          </div>
+
+          <div class="card-metrics">
+            <div class="metric-row">
+              <div>
+                <div class="metric-title">Kundenzufriedenheit</div>
+                <div class="metric-value">5 / 5 Sternen</div>
+              </div>
+              <div style="text-align: right;">
+                <div class="metric-title">Verifiziert</div>
+                <div class="metric-value">33 Bewertungen</div>
+              </div>
+            </div>
+
+            <div class="address-box">
+              <div class="metric-title">Standort</div>
+              <div class="address-text" id="companyAddress">Berlin</div>
+              <div class="address-actions">
+                <button type="button" class="btn btn-secondary btn-sm" onclick="copyAddress()">
+                  Adresse kopieren
+                </button>
+                <a href="https://www.google.com/maps/search/?api=1&query=Malerbetrieb%20Farbwerk%20Berlin&query_place_id=ChIJj2g-iNNufaMREyJEjcT4Sy4" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  Google Maps
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- OVERSIZED KINETIC TYPOGRAPHY BAND -->
+  <div class="kinetic-band" aria-hidden="true">
+    <div class="kinetic-track" id="kineticTrack">
+      <span class="kinetic-item solid">Meisterqualität</span>
+      <span class="kinetic-item outline">Farbdesign</span>
+      <span class="kinetic-item solid">Lackierarbeiten</span>
+      <span class="kinetic-item outline">Berlin</span>
+      <span class="kinetic-item solid">Wandgestaltung</span>
+      <span class="kinetic-item outline">Sauber & Pünktlich</span>
+      <span class="kinetic-item solid">Meisterqualität</span>
+      <span class="kinetic-item outline">Farbdesign</span>
+      <span class="kinetic-item solid">Lackierarbeiten</span>
+      <span class="kinetic-item outline">Berlin</span>
+    </div>
+  </div>
+
+  <!-- DARK BLUEPRINT SECTION (SERVICES) -->
+  <section class="dark-section grid-bg" id="leistungen">
+    <div class="section-header">
+      <div class="pill">Kompetenzprofil</div>
+      <h2>Unsere Leistungen im Überblick</h2>
+      <p>Sorgfältige Ausführung, hochwertige Materialien und termingerechte Projektumsetzung für private und gewerbliche Kunden in Berlin.</p>
+    </div>
+
+    <div class="services-grid">
+      <!-- TABS -->
+      <div class="service-tabs">
+        <button type="button" class="service-tab-btn active" onclick="switchService(0)">
+          <span class="service-tab-title">1. Innenanstrich & Wandgestaltung</span>
+          <span class="service-tab-sub">Edle Oberflächen, exakte Farbabstimmungen</span>
+        </button>
+        <button type="button" class="service-tab-btn" onclick="switchService(1)">
+          <span class="service-tab-title">2. Lackierarbeiten</span>
+          <span class="service-tab-sub">Türen, Fenster, Heizkörper & Holzelemente</span>
+        </button>
+        <button type="button" class="service-tab-btn" onclick="switchService(2)">
+          <span class="service-tab-title">3. Tapezierarbeiten</span>
+          <span class="service-tab-sub">Vliestapeten, Raufaser & Spezialtapeten</span>
+        </button>
+        <button type="button" class="service-tab-btn" onclick="switchService(3)">
+          <span class="service-tab-title">4. Fassadenanstrich</span>
+          <span class="service-tab-sub">Witterungsbeständig & langlebiger Schutz</span>
+        </button>
+      </div>
+
+      <!-- SPOTLIGHT DETAIL PANEL -->
+      <div class="service-spotlight">
+        
+        <div class="spotlight-content active" data-index="0">
+          <div class="spotlight-badge">Kernleistung 01</div>
+          <h3>Innenanstrich & Wandgestaltung</h3>
+          <p>Wir gestalten Ihre Wohn- und Geschäftsräume in Berlin mit hochwertigen Farben und präziser Technik. Von klassischem Weiß bis zu individuellen Akzentwänden – sauber, geruchsarm und termingerecht.</p>
+          <div style="margin-top: 1rem;">
+            <a href="tel:+491771640480" class="btn btn-primary btn-sm">Beratung anfordern</a>
+          </div>
+        </div>
+
+        <div class="spotlight-content" data-index="1">
+          <div class="spotlight-badge">Kernleistung 02</div>
+          <h3>Professionelle Lackierarbeiten</h3>
+          <p>Fachgerechte Lackierung von Türen, Türzargen, Fenstern und Heizkörpern. Wir sorgen für makellose, stoßfeste Oberflächen und eine langlebige Veredelung Ihrer Bauelemente.</p>
+          <div style="margin-top: 1rem;">
+            <a href="tel:+491771640480" class="btn btn-primary btn-sm">Jetzt anfragen</a>
+          </div>
+        </div>
+
+        <div class="spotlight-content" data-index="2">
+          <div class="spotlight-badge">Kernleistung 03</div>
+          <h3>Präzise Tapezierarbeiten</h3>
+          <p>Fachgerechtes Anbringen aller Tapetenarten. Ob strapazierfähige Raufaser, moderne Vliestapeten oder exklusive Designtapeten – wir garantieren ansatzfreie und saubere Ergebnisse.</p>
+          <div style="margin-top: 1rem;">
+            <a href="tel:+491771640480" class="btn btn-primary btn-sm">Projekt besprechen</a>
+          </div>
+        </div>
+
+        <div class="spotlight-content" data-index="3">
+          <div class="spotlight-badge">Kernleistung 04</div>
+          <h3>Fassadenanstrich & Schutz</h3>
+          <p>Schützen Sie Ihr Gebäude vor Witterungseinflüssen. Wir bieten professionelle Fassadenanstriche mit langlebigen, wetterbeständigen Farben, die Ihr Objekt in neuem Glanz erstrahlen lassen.</p>
+          <div style="margin-top: 1rem;">
+            <a href="tel:+491771640480" class="btn btn-primary btn-sm">Angebot einholen</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHT SECTION (HOURS & PRACTICAL INFO) -->
+  <section class="light-section" id="zeiten">
+    <div class="section-header" style="max-width: 100%; margin-bottom: 3rem;">
+      <div class="pill">Standort & Erreichbarkeit</div>
+      <h2>Öffnungszeiten & Anfahrt in Berlin</h2>
+    </div>
+
+    <div class="info-grid">
+      
+      <!-- HOURS CARD -->
+      <div class="info-card">
+        <div>
+          <h3>Öffnungszeiten</h3>
+          <p style="margin-top: 1rem;">Bitte beachten Sie unsere tagesaktuellen Öffnungszeiten und Erreichbarkeiten direkt auf Google Maps.</p>
+        </div>
+        <div style="margin-top: 2rem;">
+          <a href="https://www.google.com/maps/search/?api=1&query=Malerbetrieb%20Farbwerk%20Berlin&query_place_id=ChIJj2g-iNNufaMREyJEjcT4Sy4" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%;">
+            Aktuelle Öffnungszeiten auf Google Maps
+          </a>
+        </div>
+      </div>
+
+      <!-- DIRECTIONS CARD -->
+      <div class="info-card">
+        <div>
+          <h3>Direkter Kontakt & Standort</h3>
+          <p style="margin-top: 1rem;">Malerbetrieb Farbwerk Berlin ist Ihr flexibler Partner im gesamten Stadtgebiet von Berlin. Kontaktieren Sie uns für eine unkomplizierte Absprache.</p>
+        </div>
+        <div style="margin-top: 2rem; display: flex; flex-direction: column; gap: 12px;">
+          <a href="tel:+491771640480" class="btn btn-primary" style="width: 100%;">
+            Telefonisch kontaktieren
+          </a>
+          <a href="https://wa.me/491771640480" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width: 100%;">
+            Per WhatsApp schreiben
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DARK CONTACT / FOOTER BAND -->
+  <section class="contact-section grid-bg" id="kontakt">
+    <div class="contact-container">
+      <div class="pill">Direktverbindung</div>
+      <h2>Bereit für Ihr nächstes Projekt in Berlin?</h2>
+      <p style="color: var(--muted-dark); max-width: 55ch;">Sprechen Sie direkt mit unserem Meisterbetrieb. Wir beraten Sie persönlich, kompetent und unverbindlich.</p>
+      
+      <div class="contact-actions">
+        <a href="tel:+491771640480" class="btn btn-primary">
+          +49 177 1640480 anrufen
+        </a>
+        <a href="https://wa.me/491771640480" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+          WhatsApp Nachricht senden
+        </a>
+      </div>
+
+      <div class="footer-note">
+        Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+      </div>
+    </div>
+  </section>
+
+  <!-- MOBILE BOTTOM ACTION BAR -->
+  <div class="mobile-action-bar">
+    <a href="tel:+491771640480" class="btn btn-primary">Anrufen</a>
+    <a href="https://wa.me/491771640480" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">WhatsApp</a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Malerbetrieb%20Farbwerk%20Berlin&query_place_id=ChIJj2g-iNNufaMREyJEjcT4Sy4" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Route</a>
+  </div>
+
+  <!-- JAVASCRIPT MICRO-INTERACTIONS -->
+  <script>
+    // 1. Reading Progress Bar
+    window.addEventListener('scroll', () => {
+      const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = (winScroll / height) * 100;
+      document.getElementById('progress-bar').style.width = scrolled + '%';
+    });
+
+    // 2. 3D Monolith Tilt & Specular Light Effect
+    const monolithCard = document.getElementById('monolithCard');
+    const isReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (!isReducedMotion && monolithCard) {
+      monolithCard.addEventListener('mousemove', (e) => {
+        const rect = monolithCard.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        
+        const xc = rect.width / 2;
+        const yc = rect.height / 2;
+        
+        const dx = (x - xc) / xc;
+        const dy = (y - yc) / yc;
+        
+        monolithCard.style.transform = `rotateY(${-10 + dx * 7}deg) rotateX(${5 + -dy * 7}deg)`;
+        
+        monolithCard.style.setProperty('--mx', `${(x / rect.width) * 100}%`);
+        monolithCard.style.setProperty('--my', `${(y / rect.height) * 100}%`);
+      });
+
+      monolithCard.addEventListener('mouseleave', () => {
+        monolithCard.style.transform = 'rotateY(-10deg) rotateX(5deg)';
+      });
+    }
+
+    // 3. Kinetic Typography Continuous Scroll (rAF)
+    const kineticTrack = document.getElementById('kineticTrack');
+    if (kineticTrack && !isReducedMotion) {
+      // Duplicate track content for seamless loop
+      kineticTrack.innerHTML += kineticTrack.innerHTML;
+      let xPos = 0;
+      const speed = 0.5;
+
+      function stepKinetic() {
+        xPos -= speed;
+        if (Math.abs(xPos) >= kineticTrack.scrollWidth / 2) {
+          xPos = 0;
+        }
+        kineticTrack.style.transform = `translateX(${xPos}px)`;
+        requestAnimationFrame(stepKinetic);
+      }
+      requestAnimationFrame(stepKinetic);
+    }
+
+    // 4. Service Switcher Tabs
+    function switchService(index) {
+      const buttons = document.querySelectorAll('.service-tab-btn');
+      const contents = document.querySelectorAll('.spotlight-content');
+
+      buttons.forEach((btn, idx) => {
+        if (idx === index) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+
+      contents.forEach((content, idx) => {
+        if (idx === index) {
+          content.classList.add('active');
+        } else {
+          content.classList.remove('active');
+        }
+      });
+    }
+
+    // 5. Copy Address Toast Function
+    function copyAddress() {
+      const addressText = document.getElementById('companyAddress').innerText + ", Berlin";
+      navigator.clipboard.writeText(addressText).then(() => {
+        const toast = document.getElementById('toast');
+        toast.classList.add('show');
+        setTimeout(() => {
+          toast.classList.remove('show');
+        }, 2500);
+      }).catch(err => {
+        console.error('Fehler beim Kopieren: ', err);
+      });
+    }
+  </script>
+</body>
+</html>
