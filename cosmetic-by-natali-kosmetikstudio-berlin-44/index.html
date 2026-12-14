@@ -1,31 +1,35 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="description" content="Cosmetic by Natali - Kosmetikstudio Berlin in Berlin-Bezirk Pankow. Bewertet mit 5★ (28 Google-Bewertungen). Direkt anrufen oder Route starten.">
-  <meta property="og:title" content="Cosmetic by Natali - Kosmetikstudio Berlin — Nail salon in Berlin-Bezirk Pankow">
-  <meta property="og:description" content="Cosmetic by Natali - Kosmetikstudio Berlin in Berlin-Bezirk Pankow. Bewertet mit 5★ (28 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta name="description" content="Cosmetic by Natali - Kosmetikstudio Berlin in Berlin-Berlin-Pankow. Bewertet mit 5★ (28 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="Cosmetic by Natali - Kosmetikstudio Berlin — Nail salon in Berlin-Berlin-Pankow">
+  <meta property="og:description" content="Cosmetic by Natali - Kosmetikstudio Berlin in Berlin-Berlin-Pankow. Bewertet mit 5★ (28 Google-Bewertungen). Direkt anrufen oder Route starten.">
   <meta property="og:type" content="website">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23111827%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F8FAFC%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EC%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EC%3C%2Ftext%3E%3C%2Fsvg%3E">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cosmetic by Natali - Kosmetikstudio Berlin in Berlin-Pankow</title>
+    <title>Cosmetic by Natali - Kosmetikstudio Berlin</title>
+    <link rel="stylesheet" href="../fonts/fonts.css">
     <style>
         :root {
-            --bg-color: #0D1117;
-            --card-bg: #151B24;
-            --card-border: #242E3D;
-            --text-primary: #F0F4F8;
-            --text-muted: #94A3B8;
-            --accent: #F59E0B;
-            --accent-glow: rgba(245, 158, 11, 0.15);
-            --aurora-1: rgba(245, 158, 11, 0.08);
-            --aurora-2: rgba(30, 58, 95, 0.25);
-            --font-sans: "SF Pro Display", "Segoe UI", system-ui, -apple-system, sans-serif;
-            --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, monospace;
-            --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            --canvas-light: #FAF6F2;
+            --surface-light: #F2EAE2;
+            --dark-showcase: #181413;
+            --primary-ink: #1F1916;
+            --muted-ink: #655953;
+            --light-ink: #F4F2ED;
+            --hairline-light: rgba(31, 25, 22, 0.10);
+            --hairline-dark: rgba(244, 242, 237, 0.12);
+            --accent: #B35C48;
+            --specular: rgba(179, 92, 72, 0.22);
+            
+            --font-heading: "Cormorant Garamond", Georgia, serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            
+            --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
         }
 
         *, *::before, *::after {
@@ -36,982 +40,1209 @@
 
         html {
             scroll-behavior: smooth;
+            background-color: var(--canvas-light);
+            color: var(--primary-ink);
+            font-family: var(--font-body);
+            -webkit-font-smoothing: antialiased;
         }
 
         body {
-            background-color: var(--bg-color);
-            color: var(--text-primary);
-            font-family: var(--font-sans);
-            line-height: 1.6;
+            position: relative;
             overflow-x: hidden;
-            padding-bottom: env(safe-area-inset-bottom);
+            padding-bottom: 72px; /* space for mobile sticky bar */
         }
 
-        @media (max-width: 768px) {
+        @media (min-width: 769px) {
             body {
-                padding-bottom: 84px;
+                padding-bottom: 0;
             }
         }
 
-        /* Ambient Aurora & Grid Background */
-        .aurora-bg {
+        /* Reading Progress Bar */
+        .progress-bar {
             position: fixed;
             top: 0;
             left: 0;
-            width: 100vw;
-            height: 100vh;
-            pointer-events: none;
-            z-index: 0;
-            overflow: hidden;
+            height: 2px;
+            background-color: var(--accent);
+            width: 0%;
+            z-index: 1000;
+            transition: width 0.1s linear;
         }
 
-        .aurora-orb {
-            position: absolute;
-            border-radius: 50%;
-            filter: blur(80px);
-            opacity: 0.7;
-            animation: drift 14s ease-in-out infinite alternate;
-        }
-
-        .orb-1 {
-            top: -10%;
-            left: 20%;
-            width: 50vw;
-            height: 50vw;
-            background: var(--aurora-1);
-        }
-
-        .orb-2 {
-            top: 30%;
-            right: -10%;
-            width: 45vw;
-            height: 45vw;
-            background: var(--aurora-2);
-            animation-delay: -5s;
-        }
-
-        @keyframes drift {
-            0% { transform: translateY(0) scale(1); }
-            100% { transform: translateY(40px) scale(1.08); }
-        }
-
-        .grid-overlay {
-            position: fixed;
+        /* Navigation */
+        .nav-sticky {
+            position: sticky;
             top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-image: radial-gradient(rgba(148, 163, 184, 0.05) 1px, transparent 1px);
-            background-size: 32px 32px;
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        /* Floating Glass Navbar */
-        .navbar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            z-index: 100;
-            background: rgba(13, 17, 23, 0.8);
+            z-index: 900;
+            background-color: rgba(250, 246, 242, 0.82);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--card-border);
-        }
-
-        .nav-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0.9rem 1.5rem;
+            border-bottom: 1px solid var(--hairline-light);
             display: flex;
             align-items: center;
             justify-content: space-between;
+            padding: 1rem 2rem;
         }
 
-        .brand {
+        .nav-brand {
             display: flex;
             align-items: center;
             gap: 0.75rem;
             text-decoration: none;
-            color: var(--text-primary);
+            color: var(--primary-ink);
         }
 
-        .brand-icon {
-            width: 36px;
-            height: 36px;
-            border-radius: 8px;
-            background: linear-gradient(135deg, var(--accent), #d97706);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: 800;
-            color: #0d1117;
-            font-size: 1.1rem;
-            box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+        .nav-logo-svg {
+            width: 32px;
+            height: 32px;
+            flex-shrink: 0;
         }
 
-        .brand-text {
-            font-weight: 800;
-            letter-spacing: -0.03em;
-            font-size: 1.05rem;
+        .nav-title {
+            font-family: var(--font-heading);
+            font-size: 1.15rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 360px;
+        }
+
+        @media (max-width: 640px) {
+            .nav-title {
+                max-width: 200px;
+                font-size: 1rem;
+            }
         }
 
         .nav-cta {
-            background: var(--accent);
-            color: #0d1117;
-            padding: 0.5rem 1.25rem;
-            border-radius: 9999px;
-            font-weight: 700;
-            font-size: 0.9rem;
-            text-decoration: none;
-            transition: var(--transition);
-            box-shadow: 0 2px 10px rgba(245, 158, 11, 0.2);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .nav-cta:hover {
-            transform: translateY(-1px);
-            box-shadow: 0 4px 16px rgba(245, 158, 11, 0.4);
-        }
-
-        /* Layout & Container */
-        .container {
-            position: relative;
-            z-index: 1;
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 1.5rem;
-        }
-
-        /* Hero Section */
-        .hero {
-            padding-top: 9rem;
-            padding-bottom: 4rem;
-            text-align: center;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        .pill-badge {
             display: inline-flex;
             align-items: center;
             gap: 0.5rem;
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
-            padding: 0.35rem 1rem;
-            border-radius: 9999px;
-            font-family: var(--font-mono);
-            font-size: 0.75rem;
-            color: var(--text-muted);
-            margin-bottom: 1.5rem;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            background-color: var(--primary-ink);
+            color: var(--light-ink);
+            padding: 0.6rem 1.25rem;
+            border-radius: 999px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: transform 0.2s var(--transition-smooth), background-color 0.2s;
         }
 
-        .pill-dot {
-            width: 6px;
-            height: 6px;
+        .nav-cta:hover {
             background-color: var(--accent);
-            border-radius: 50%;
-            box-shadow: 0 0 8px var(--accent);
+            transform: translateY(-1px);
         }
 
-        h1 {
-            font-size: clamp(2.2rem, 5vw, 4rem);
-            font-weight: 800;
-            letter-spacing: -0.03em;
-            line-height: 1.1;
-            max-width: 900px;
-            margin-bottom: 1.25rem;
+        .nav-cta:active {
+            transform: scale(0.98);
         }
 
-        h1 span {
-            background: linear-gradient(135deg, #F0F4F8 30%, var(--accent) 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+        /* Grid Background Pattern with Vignette */
+        .bg-grid {
+            background-image: 
+                linear-gradient(to right, var(--hairline-light) 1px, transparent 1px),
+                linear-gradient(to bottom, var(--hairline-light) 1px, transparent 1px);
+            background-size: 40px 40px;
+            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
         }
 
-        .hero-subtitle {
-            font-size: clamp(1rem, 2vw, 1.15rem);
-            color: var(--text-muted);
-            max-width: 650px;
-            margin-bottom: 2.5rem;
+        .bg-grid-dark {
+            background-image: 
+                linear-gradient(to right, var(--hairline-dark) 1px, transparent 1px),
+                linear-gradient(to bottom, var(--hairline-dark) 1px, transparent 1px);
+            background-size: 40px 40px;
+            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+        }
+
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            padding: 4rem 2rem 5rem 2rem;
+            background-color: var(--canvas-light);
+            overflow: visible;
+        }
+
+        .hero-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: var(--surface-light);
+            border: 1px solid var(--hairline-light);
+            padding: 0.35rem 0.85rem;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--muted-ink);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2.7rem, 5.5vw, 5.2rem);
+            font-weight: 700;
+            line-height: 1.05;
+            letter-spacing: -0.02em;
+            color: var(--primary-ink);
+            max-width: 24ch;
+            margin-bottom: 2rem;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-grid {
+                grid-template-columns: 1.1fr 0.9fr;
+                gap: 4rem;
+            }
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            max-width: 60ch;
+        }
+
+        .hero-desc {
+            font-size: 1.125rem;
+            line-height: 1.6;
+            color: var(--muted-ink);
         }
 
         .hero-actions {
             display: flex;
-            gap: 1rem;
             flex-wrap: wrap;
-            justify-content: center;
-            margin-bottom: 3.5rem;
+            gap: 1rem;
+            margin-top: 0.5rem;
         }
 
         .btn-primary {
-            background: var(--accent);
-            color: #0d1117;
-            padding: 0.85rem 2rem;
-            border-radius: 9999px;
-            font-weight: 800;
-            font-size: 1rem;
-            text-decoration: none;
-            transition: var(--transition);
-            box-shadow: 0 4px 20px rgba(245, 158, 11, 0.3);
             display: inline-flex;
             align-items: center;
-            gap: 0.5rem;
+            gap: 0.6rem;
+            background-color: var(--primary-ink);
+            color: var(--light-ink);
+            padding: 0.9rem 1.8rem;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: transform 0.2s var(--transition-smooth), background-color 0.2s;
+            box-shadow: 0 10px 25px -5px rgba(31, 25, 22, 0.15);
         }
 
         .btn-primary:hover {
+            background-color: var(--accent);
             transform: translateY(-2px);
-            box-shadow: 0 6px 24px rgba(245, 158, 11, 0.45);
+        }
+
+        .btn-primary:active {
+            transform: scale(0.98);
         }
 
         .btn-secondary {
-            background: var(--card-bg);
-            color: var(--text-primary);
-            border: 1px solid var(--card-border);
-            padding: 0.85rem 2rem;
-            border-radius: 9999px;
-            font-weight: 700;
-            font-size: 1rem;
-            text-decoration: none;
-            transition: var(--transition);
             display: inline-flex;
             align-items: center;
-            gap: 0.5rem;
+            gap: 0.6rem;
+            background-color: transparent;
+            color: var(--primary-ink);
+            border: 1px solid var(--hairline-light);
+            padding: 0.9rem 1.8rem;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: all 0.2s var(--transition-smooth);
         }
 
         .btn-secondary:hover {
-            background: rgba(36, 46, 61, 0.8);
-            border-color: var(--text-muted);
+            border-color: var(--primary-ink);
+            background-color: var(--surface-light);
             transform: translateY(-2px);
         }
 
-        /* Showcase Dock with Border Beam */
-        .showcase-dock {
-            width: 100%;
-            max-width: 900px;
-            position: relative;
-            border-radius: 20px;
-            padding: 1.5px;
-            overflow: hidden;
-            background: var(--card-border);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
-            margin-top: 1rem;
+        .btn-secondary:active {
+            transform: scale(0.98);
         }
 
-        .showcase-dock::before {
-            content: '';
-            position: absolute;
-            inset: -50%;
-            background: conic-gradient(from 0deg at 50% 50%, transparent 0deg, var(--accent) 90deg, transparent 180deg, var(--accent) 270deg, transparent 360deg);
-            animation: spin 6s linear infinite;
-        }
-
-        @keyframes spin {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
-        }
-
-        .showcase-inner {
-            position: relative;
-            background: var(--card-bg);
-            border-radius: 19px;
-            padding: 1.5rem;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 1.5rem;
-            text-align: left;
-        }
-
-        .showcase-item {
+        /* 3D Monolith Card */
+        .hero-3d-wrapper {
+            perspective: 1200px;
             display: flex;
-            flex-direction: column;
-            gap: 0.25rem;
-            padding-left: 1rem;
-            border-left: 2px solid var(--card-border);
+            justify-content: center;
+            align-items: center;
+            padding: 2rem 0;
+            overflow: visible;
         }
 
-        .showcase-item:first-child {
-            border-left: none;
-            padding-left: 0;
+        .monolith-card {
+            position: relative;
+            width: 100%;
+            max-width: 440px;
+            transform-style: preserve-3d;
+            transform: rotateY(-10deg) rotateX(5deg);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            overflow: visible;
+            cursor: default;
         }
 
-        .showcase-label {
-            font-family: var(--font-mono);
-            font-size: 0.75rem;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
+        /* 3 Distinct Depth Layers */
+        .layer-wireframe {
+            position: absolute;
+            inset: -12px;
+            border: 1px dashed rgba(179, 92, 72, 0.35);
+            border-radius: 28px;
+            transform: translateZ(-24px);
+            pointer-events: none;
+            background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), var(--specular), transparent 70%);
         }
 
-        .showcase-value {
-            font-size: 1.25rem;
-            font-weight: 800;
-            color: var(--text-primary);
+        .layer-surface {
+            position: relative;
+            background: var(--surface-light);
+            border: 1px solid var(--hairline-light);
+            border-radius: 20px;
+            padding: 2.25rem;
+            transform: translateZ(0);
+            box-shadow: 0 30px 60px -15px rgba(31, 25, 22, 0.12), 0 10px 20px -10px rgba(31, 25, 22, 0.08);
+            overflow: hidden; /* inner wrapper for overflow hidden, leaves badge unclipped */
+        }
+
+        .layer-badge-floating {
+            position: absolute;
+            top: -22px;
+            right: -16px;
+            background: var(--primary-ink);
+            color: var(--light-ink);
+            padding: 0.75rem 1.25rem;
+            border-radius: 14px;
+            transform: translateZ(48px);
+            box-shadow: 0 15px 35px rgba(31, 25, 22, 0.25);
             display: flex;
             align-items: center;
             gap: 0.5rem;
-        }
-
-        .stars {
-            color: var(--accent);
-            font-size: 1rem;
-            letter-spacing: 2px;
-        }
-
-        /* Infinite Marquee */
-        .marquee-wrapper {
-            width: 100%;
-            overflow: hidden;
-            background: rgba(21, 27, 36, 0.5);
-            border-top: 1px solid var(--card-border);
-            border-bottom: 1px solid var(--card-border);
-            padding: 1rem 0;
-            margin: 4rem 0;
-            position: relative;
-            z-index: 1;
-        }
-
-        .marquee-wrapper::before, .marquee-wrapper::after {
-            content: '';
-            position: absolute;
-            top: 0;
-            width: 100px;
-            height: 100%;
-            z-index: 2;
-            pointer-events: none;
-        }
-
-        .marquee-wrapper::before {
-            left: 0;
-            background: linear-gradient(to right, var(--bg-color), transparent);
-        }
-
-        .marquee-wrapper::after {
-            right: 0;
-            background: linear-gradient(to left, var(--bg-color), transparent);
-        }
-
-        .marquee-track {
-            display: flex;
-            gap: 3rem;
-            width: max-content;
-            animation: scroll 25s linear infinite;
-        }
-
-        .marquee-track:hover {
-            animation-play-state: paused;
-        }
-
-        @keyframes scroll {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
-        }
-
-        .marquee-item {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            font-family: var(--font-mono);
             font-size: 0.85rem;
-            color: var(--text-muted);
-            white-space: nowrap;
-        }
-
-        .marquee-item span {
-            color: var(--accent);
-        }
-
-        /* Services / Bento Section */
-        .section {
-            padding: 5rem 0;
-            position: relative;
-            z-index: 1;
-        }
-
-        .section-header {
-            text-align: center;
-            max-width: 700px;
-            margin: 0 auto 3.5rem;
-        }
-
-        .section-tag {
-            font-family: var(--font-mono);
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: var(--accent);
-            margin-bottom: 0.75rem;
-            display: block;
-        }
-
-        .section-title {
-            font-size: clamp(1.8rem, 3vw, 2.5rem);
-            font-weight: 800;
-            letter-spacing: -0.03em;
-            margin-bottom: 1rem;
-        }
-
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 1.5rem;
-        }
-
-        .service-card {
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
-            border-radius: 20px;
-            padding: 2rem;
-            position: relative;
-            overflow: hidden;
-            transition: var(--transition);
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-
-        .service-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: radial-gradient(800px circle at var(--mx, 0) var(--my, 0), rgba(245, 158, 11, 0.06), transparent 40%);
-            opacity: 0;
-            transition: opacity 0.3s;
-            pointer-events: none;
-        }
-
-        .service-card:hover::before {
-            opacity: 1;
-        }
-
-        .service-card:hover {
-            border-color: rgba(245, 158, 11, 0.4);
-            transform: translateY(-4px);
-            box-shadow: 0 12px 30px rgba(0,0,0,0.3);
-        }
-
-        .service-icon-box {
-            width: 48px;
-            height: 48px;
-            border-radius: 12px;
-            background: rgba(245, 158, 11, 0.1);
-            border: 1px solid rgba(245, 158, 11, 0.2);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--accent);
-            margin-bottom: 1.5rem;
-            font-size: 1.25rem;
-        }
-
-        .service-title {
-            font-size: 1.25rem;
-            font-weight: 800;
-            margin-bottom: 0.75rem;
-            letter-spacing: -0.02em;
-        }
-
-        .service-desc {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .service-footer {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            font-family: var(--font-mono);
-            font-size: 0.75rem;
-            color: var(--accent);
-            border-top: 1px solid var(--card-border);
-            padding-top: 1rem;
-        }
-
-        /* Contact & Maps Section */
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 2rem;
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
-            border-radius: 24px;
-            overflow: hidden;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
-        }
-
-        @media (max-width: 900px) {
-            .contact-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        .contact-info {
-            padding: 3rem;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-
-        .contact-details {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-            margin: 2rem 0;
-        }
-
-        .contact-item {
-            display: flex;
-            gap: 1rem;
-            align-items: flex-start;
-        }
-
-        .contact-icon {
-            width: 40px;
-            height: 40px;
-            border-radius: 10px;
-            background: rgba(245, 158, 11, 0.1);
-            color: var(--accent);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-            font-size: 1rem;
-        }
-
-        .contact-text h4 {
-            font-size: 0.85rem;
-            font-family: var(--font-mono);
-            color: var(--text-muted);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            margin-bottom: 0.2rem;
-        }
-
-        .contact-text p, .contact-text a {
-            color: var(--text-primary);
-            font-size: 1.05rem;
-            text-decoration: none;
             font-weight: 600;
+            letter-spacing: 0.02em;
+            border: 1px solid rgba(255,255,255,0.15);
+            z-index: 10;
         }
 
-        .contact-text a:hover {
-            color: var(--accent);
-        }
-
-        .contact-actions {
+        .proof-rating-row {
             display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        .map-wrapper {
-            background: #11161d;
-            min-height: 350px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            padding: 3rem;
-            text-align: center;
-            border-left: 1px solid var(--card-border);
-            position: relative;
-            overflow: hidden;
-        }
-
-        @media (max-width: 900px) {
-            .map-wrapper {
-                border-left: none;
-                border-top: 1px solid var(--card-border);
-            }
-        }
-
-        .map-badge {
-            width: 64px;
-            height: 64px;
-            border-radius: 50%;
-            background: rgba(245, 158, 11, 0.15);
-            border: 2px solid var(--accent);
-            color: var(--accent);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.75rem;
+            align-items: baseline;
+            gap: 0.75rem;
             margin-bottom: 1.25rem;
-            box-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
         }
 
-        .map-title {
+        .proof-score {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            font-weight: 700;
+            line-height: 1;
+            color: var(--primary-ink);
+        }
+
+        .proof-stars {
+            display: flex;
+            gap: 3px;
+            color: #D97706;
+            margin-bottom: 0.25rem;
+        }
+
+        .proof-reviews-count {
+            font-size: 0.875rem;
+            color: var(--muted-ink);
+            font-weight: 500;
+        }
+
+        .proof-divider {
+            height: 1px;
+            background-color: var(--hairline-light);
+            margin: 1.25rem 0;
+        }
+
+        .proof-biz-name {
+            font-family: var(--font-heading);
             font-size: 1.25rem;
-            font-weight: 800;
+            font-weight: 600;
+            color: var(--primary-ink);
             margin-bottom: 0.5rem;
         }
 
-        .map-desc {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-            max-width: 320px;
-            margin-bottom: 2rem;
+        .proof-address-row {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
         }
 
-        /* Footer */
-        footer {
-            background: #090c10;
-            border-top: 1px solid var(--card-border);
-            padding: 3rem 1.5rem;
-            text-align: center;
-            position: relative;
-            z-index: 1;
-            color: var(--text-muted);
-            font-size: 0.85rem;
-        }
-
-        footer p {
-            max-width: 700px;
-            margin: 0 auto 1rem;
+        .proof-address-text {
+            font-size: 0.925rem;
+            color: var(--muted-ink);
             line-height: 1.5;
         }
 
-        .footer-brand {
-            font-weight: 800;
-            color: var(--text-primary);
-            margin-bottom: 0.5rem;
-            font-size: 1rem;
+        .btn-copy {
+            background: transparent;
+            border: 1px solid var(--hairline-light);
+            color: var(--primary-ink);
+            padding: 0.4rem 0.75rem;
+            border-radius: 8px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            white-space: nowrap;
         }
 
-        /* Mobile Bottom Action Bar */
+        .btn-copy:hover {
+            background-color: var(--primary-ink);
+            color: var(--light-ink);
+            border-color: var(--primary-ink);
+        }
+
+        .toast-popup {
+            position: absolute;
+            bottom: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            background: var(--primary-ink);
+            color: var(--light-ink);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.25s var(--transition-smooth);
+            z-index: 20;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+
+        .toast-popup.show {
+            opacity: 1;
+            visibility: visible;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        .btn-maps-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            width: 100%;
+            background-color: var(--primary-ink);
+            color: var(--light-ink);
+            padding: 0.75rem;
+            border-radius: 12px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background-color 0.2s, transform 0.2s;
+        }
+
+        .btn-maps-link:hover {
+            background-color: var(--accent);
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background-color: var(--primary-ink);
+            color: var(--light-ink);
+            padding: 1.75rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            border-top: 1px solid rgba(244,242,237,0.1);
+            border-bottom: 1px solid rgba(244,242,237,0.1);
+        }
+
+        .kinetic-track {
+            display: inline-flex;
+            gap: 3rem;
+            will-change: transform;
+        }
+
+        .kinetic-item {
+            font-family: var(--font-heading);
+            font-size: clamp(2.2rem, 4.8vw, 4rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -0.01em;
+            display: inline-flex;
+            align-items: center;
+            gap: 3rem;
+        }
+
+        .kinetic-solid {
+            color: var(--light-ink);
+        }
+
+        .kinetic-outline {
+            color: transparent;
+            -webkit-text-stroke: 1px rgba(244, 242, 237, 0.4);
+        }
+
+        /* Asymmetric Editorial Numbered Showcase (Dark Band) */
+        .showcase-section {
+            background-color: var(--dark-showcase);
+            color: var(--light-ink);
+            padding: 6rem 2rem;
+            position: relative;
+        }
+
+        .showcase-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .section-header-wrap {
+            max-width: 700px;
+            margin-bottom: 4rem;
+        }
+
+        .section-eyebrow {
+            display: inline-flex;
+            width: fit-content;
+            max-width: 100%;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+
+        .section-heading-dark {
+            font-family: var(--font-heading);
+            font-size: clamp(2.2rem, 4vw, 3.8rem);
+            font-weight: 700;
+            line-height: 1.1;
+            color: var(--light-ink) !important;
+            letter-spacing: -0.02em;
+        }
+
+        .showcase-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .showcase-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .showcase-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        .showcase-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid var(--hairline-dark);
+            border-radius: 16px;
+            padding: 2.5rem 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.3s var(--transition-smooth), background-color 0.3s, border-color 0.3s;
+            position: relative;
+            min-height: 320px;
+        }
+
+        .showcase-card:hover {
+            transform: translateY(-6px);
+            background: rgba(255, 255, 255, 0.04);
+            border-color: rgba(179, 92, 72, 0.5);
+        }
+
+        .showcase-num {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--accent);
+        }
+
+        .showcase-card-body h3 {
+            font-family: var(--font-heading);
+            font-size: 1.75rem;
+            font-weight: 600;
+            color: var(--light-ink) !important;
+            margin-bottom: 1rem;
+            letter-spacing: -0.01em;
+        }
+
+        .showcase-card-body p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #D1CBC5;
+        }
+
+        .showcase-accent-panel {
+            background: linear-gradient(135deg, rgba(179, 92, 72, 0.18), rgba(24, 20, 19, 0.8));
+            border: 1px solid rgba(179, 92, 72, 0.3);
+            border-radius: 16px;
+            padding: 2.5rem 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            grid-column: 1 / -1;
+        }
+
+        @media (min-width: 1024px) {
+            .showcase-accent-panel {
+                grid-column: span 2;
+            }
+        }
+
+        .showcase-accent-panel h3 {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--light-ink) !important;
+            margin-bottom: 1rem;
+        }
+
+        .showcase-accent-panel p {
+            font-size: 1.05rem;
+            line-height: 1.6;
+            color: #E2DDD8;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Why Locals Recommend Us (Light Contrast Flip Band) */
+        .locals-section {
+            background-color: var(--canvas-light);
+            color: var(--primary-ink);
+            padding: 6rem 2rem;
+            position: relative;
+        }
+
+        .locals-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .locals-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        @media (min-width: 1024px) {
+            .locals-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 5rem;
+            }
+        }
+
+        .locals-heading {
+            font-family: var(--font-heading);
+            font-size: clamp(2.4rem, 4.5vw, 4rem);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            margin-bottom: 1.5rem;
+        }
+
+        .locals-text {
+            font-size: 1.1rem;
+            line-height: 1.65;
+            color: var(--muted-ink);
+            margin-bottom: 2rem;
+        }
+
+        .architectural-art-box {
+            position: relative;
+            background: var(--surface-light);
+            border: 1px solid var(--hairline-light);
+            border-radius: 24px;
+            padding: 3rem;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .arch-line-art {
+            width: 100%;
+            height: auto;
+            opacity: 0.85;
+        }
+
+        .locals-stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            border-top: 1px solid var(--hairline-light);
+            padding-top: 2rem;
+        }
+
+        .stat-number {
+            font-family: var(--font-heading);
+            font-size: 2.75rem;
+            font-weight: 700;
+            color: var(--primary-ink);
+            line-height: 1;
+            margin-bottom: 0.35rem;
+        }
+
+        .stat-label {
+            font-size: 0.875rem;
+            color: var(--muted-ink);
+            font-weight: 500;
+        }
+
+        /* Direct Contact & Hours Band (Dark Contrast Flip Band) */
+        .contact-section {
+            background-color: var(--dark-showcase);
+            color: var(--light-ink);
+            padding: 6rem 2rem;
+            position: relative;
+        }
+
+        .contact-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+
+        @media (min-width: 1024px) {
+            .contact-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 4rem;
+            }
+        }
+
+        .contact-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid var(--hairline-dark);
+            border-radius: 24px;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .contact-card h3 {
+            font-family: var(--font-heading);
+            font-size: 2.2rem;
+            font-weight: 600;
+            color: var(--light-ink) !important;
+            margin-bottom: 1rem;
+            letter-spacing: -0.01em;
+        }
+
+        .contact-card p {
+            font-size: 1.05rem;
+            line-height: 1.6;
+            color: #D1CBC5;
+            margin-bottom: 2rem;
+        }
+
+        .contact-buttons-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .btn-contact-action {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--hairline-dark);
+            color: var(--light-ink);
+            padding: 1.15rem 1.5rem;
+            border-radius: 14px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.2s var(--transition-smooth);
+        }
+
+        .btn-contact-action:hover {
+            background-color: var(--accent);
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        .btn-contact-action:active {
+            transform: scale(0.98);
+        }
+
+        /* Footer Note */
+        .footer-note {
+            background-color: var(--primary-ink);
+            color: rgba(244, 242, 237, 0.6);
+            padding: 3rem 2rem;
+            text-align: center;
+            font-size: 0.85rem;
+            line-height: 1.6;
+            border-top: 1px solid rgba(244,242,237,0.08);
+        }
+
+        .footer-note p {
+            max-width: 68ch;
+            margin: 0 auto;
+        }
+
+        /* Mobile Sticky Bottom Action Bar */
         .mobile-bottom-bar {
-            display: none;
             position: fixed;
             bottom: 0;
             left: 0;
             width: 100%;
-            background: rgba(13, 17, 23, 0.95);
+            background: rgba(31, 25, 22, 0.94);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
-            border-top: 1px solid var(--card-border);
+            border-top: 1px solid rgba(244,242,237,0.12);
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
             padding: 0.75rem 1rem;
-            z-index: 999;
-            box-shadow: 0 -10px 30px rgba(0,0,0,0.5);
-            gap: 0.75rem;
+            z-index: 950;
         }
 
-        @media (max-width: 768px) {
+        @media (min-width: 769px) {
             .mobile-bottom-bar {
-                display: flex;
+                display: none;
             }
         }
 
-        .mobile-btn {
-            flex: 1;
-            padding: 0.75rem 0.5rem;
-            border-radius: 12px;
-            font-weight: 700;
-            font-size: 0.85rem;
-            text-decoration: none;
-            display: flex;
+        .mobile-bar-btn {
+            display: inline-flex;
+            flex-direction: column;
             align-items: center;
             justify-content: center;
-            gap: 0.35rem;
-            border: 1px solid var(--card-border);
-            background: var(--card-bg);
-            color: var(--text-primary);
+            gap: 2px;
+            color: var(--light-ink);
+            text-decoration: none;
+            font-size: 0.75rem;
+            font-weight: 500;
+            min-height: 44px;
+            min-width: 44px;
+            flex: 1;
         }
 
-        .mobile-btn.primary {
-            background: var(--accent);
-            color: #0d1117;
-            border-color: var(--accent);
-            box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+        .mobile-bar-btn svg {
+            width: 20px;
+            height: 20px;
+            stroke: var(--light-ink);
+        }
+
+        /* Reduced Motion */
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+            .monolith-card, .showcase-card, .btn-primary, .btn-secondary, .btn-contact-action {
+                transform: none !important;
+                transition: none !important;
+            }
+            .kinetic-track {
+                animation: none !important;
+            }
         }
     </style>
+
+  <style id="v9-pixel-polish">
+    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
+    ::selection { background: #B35C48; color: #FAF9F6; }
+    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+      }
+    }
+  </style>
 </head>
 <body>
 
-    <!-- Ambient Background Elements -->
-    <div class="aurora-bg">
-        <div class="aurora-orb orb-1"></div>
-        <div class="aurora-orb orb-2"></div>
-    </div>
-    <div class="grid-overlay"></div>
+    <!-- Top Reading Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
 
-    <!-- Floating Glass Navbar -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#" class="brand">
-                <div class="brand-icon">N</div>
-                <div class="brand-text">Cosmetic by Natali</div>
-            </a>
-            <a href="tel:+4917665170280" class="nav-cta">Termin anfragen</a>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <header class="hero container">
-        <div class="pill-badge">
-            <span class="pill-dot"></span>
-            <span>Nail Salon &amp; Kosmetikstudio in Berlin-Pankow</span>
-        </div>
-
-        <h1>Exquisite Nagelpflege &amp; <span>Schönheit in Berlin</span></h1>
-        
-        <p class="hero-subtitle">
-            Erleben Sie erstklassige Kosmetik und professionelle Nagelpflege im Herzen von Berlin-Pankow. Perfektion, Eleganz und höchste Standards für Ihr Wohlbefinden.
-        </p>
-
-        <div class="hero-actions">
-            <a href="https://wa.me/4917665170280" target="_blank" rel="noopener noreferrer" class="btn-primary">
-                Per WhatsApp anfragen
-            </a>
-            <a href="#kontakt" class="btn-secondary">
-                Standort &amp; Kontakt
-            </a>
-        </div>
-
-        <!-- Showcase Dock with Border Beam -->
-        <div class="showcase-dock">
-            <div class="showcase-inner">
-                <div class="showcase-item">
-                    <span class="showcase-label">Google Bewertung</span>
-                    <div class="showcase-value">
-                        <span id="rating-number">5.0</span>
-                        <span class="stars">★★★★★</span>
-                    </div>
-                </div>
-                <div class="showcase-item">
-                    <span class="showcase-label">Zufriedene Kunden</span>
-                    <div class="showcase-value">
-                        <span id="reviews-number">28</span>+ Rezensionen
-                    </div>
-                </div>
-                <div class="showcase-item">
-                    <span class="showcase-label">Standort</span>
-                    <div class="showcase-value" style="font-size: 1.05rem;">
-                        Pasedagpl. 3-4, Pankow
-                    </div>
-                </div>
-            </div>
-        </div>
+    <!-- Sticky Navigation -->
+    <header class="nav-sticky">
+        <a href="#" class="nav-brand">
+            <svg class="nav-logo-svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="16" cy="16" r="14" stroke="#1F1916" stroke-width="2"/>
+                <path d="M11 16C11 13.2386 13.2386 11 16 11C18.7614 11 21 13.2386 21 16C21 18.7614 18.7614 21 16 21" stroke="#B35C48" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span class="nav-title">Cosmetic by Natali</span>
+        </a>
+        <a href="tel:+4917665170280" class="nav-cta">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Jetzt anrufen</span>
+        </a>
     </header>
 
-    <!-- Infinite Trust Marquee -->
-    <div class="marquee-wrapper">
-        <div class="marquee-track">
-            <div class="marquee-item"><span>★</span> 5.0 Google Rating</div>
-            <div class="marquee-item"><span>•</span> Professionelles Nail Design</div>
-            <div class="marquee-item"><span>•</span> Berlin-Pankow</div>
-            <div class="marquee-item"><span>★</span> 28+ Verifizierte Bewertungen</div>
-            <div class="marquee-item"><span>•</span> Exklusive Kosmetik</div>
-            <div class="marquee-item"><span>•</span> Höchste Hygienestandards</div>
-            <div class="marquee-item"><span>★</span> 5.0 Google Rating</div>
-            <div class="marquee-item"><span>•</span> Professionelles Nail Design</div>
-            <div class="marquee-item"><span>•</span> Berlin-Pankow</div>
-            <div class="marquee-item"><span>★</span> 28+ Verifizierte Bewertungen</div>
-            <div class="marquee-item"><span>•</span> Exklusive Kosmetik</div>
-            <div class="marquee-item"><span>•</span> Höchste Hygienestandards</div>
+    <!-- Hero Section -->
+    <section class="hero-section bg-grid">
+        <div class="hero-container">
+            <div class="hero-badge">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+                Berlin-Berlin-Pankow
+            </div>
+
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1 class="hero-title">Ästhetische Perfektion für anspruchsvolle Nagelpflege</h1>
+                    <p class="hero-desc">
+                        Willkommen bei Cosmetic by Natali in Berlin-Berlin-Pankow. Erleben Sie professionelle Kosmetik und makellose Nagelpflege in einer ruhigen, souveränen Atmosphäre, die ganz auf Ihr Wohlbefinden ausgerichtet ist.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="tel:+4917665170280" class="btn-primary">
+                            <span>Jetzt anrufen</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                        <a href="https://wa.me/4917665170280" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                            <span>Per WhatsApp schreiben</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right 3D Monolith Depth Stack -->
+                <div class="hero-3d-wrapper" id="hero3DWrapper">
+                    <div class="monolith-card" id="monolithCard">
+                        <!-- Recessed Back Wireframe Plane -->
+                        <div class="layer-wireframe"></div>
+
+                        <!-- Elevated Unified Surface (Inner wrapper for overflow clipping safety) -->
+                        <div class="layer-surface">
+                            <div class="proof-rating-row">
+                                <div class="proof-score">5.0</div>
+                                <div>
+                                    <div class="proof-stars">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    </div>
+                                    <div class="proof-reviews-count" id="reviewTicker">Basierend auf 28 Google-Bewertungen</div>
+                                </div>
+                            </div>
+
+                            <div class="proof-divider"></div>
+
+                            <h2 class="proof-biz-name">Cosmetic by Natali - Kosmetikstudio Berlin</h2>
+                            
+                            <div class="proof-address-row">
+                                <span class="proof-address-text">Pasedagpl. 3-4<br>13088 Berlin-Berlin-Pankow</span>
+                                <button class="btn-copy" id="copyAddressBtn" type="button">Adresse kopieren</button>
+                            </div>
+
+                            <a href="https://www.google.com/maps/search/?api=1&query=Cosmetic%20by%20Natali%20-%20Kosmetikstudio%20Berlin&query_place_id=ChIJk5iu8KtNqEcRlz3Vu441nqY" target="_blank" rel="noopener noreferrer" class="btn-maps-link">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                <span>Google Maps Route starten</span>
+                            </a>
+
+                            <div class="toast-popup" id="toastPopup">Adresse in Zwischenablage kopiert ✓</div>
+                        </div>
+
+                        <!-- Unclipped Floating Corner Badge at translateZ(48px) -->
+                        <div class="layer-badge-floating">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Top-Bewertet 5.0★
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Oversized Scroll-Linked Kinetic Typography Band -->
+    <div class="kinetic-band" aria-hidden="true">
+        <div class="kinetic-track" id="kineticTrack">
+            <div class="kinetic-item">
+                <span class="kinetic-solid">Präzision</span>
+                <span class="kinetic-outline">Nageldesign</span>
+                <span class="kinetic-solid">Berlin-Berlin-Pankow</span>
+                <span class="kinetic-outline">Ästhetik</span>
+                <span class="kinetic-solid">Sorgfalt</span>
+                <span class="kinetic-outline">Cosmetic by Natali</span>
+            </div>
+            <div class="kinetic-item">
+                <span class="kinetic-solid">Präzision</span>
+                <span class="kinetic-outline">Nageldesign</span>
+                <span class="kinetic-solid">Berlin-Berlin-Pankow</span>
+                <span class="kinetic-outline">Ästhetik</span>
+                <span class="kinetic-solid">Sorgfalt</span>
+                <span class="kinetic-outline">Cosmetic by Natali</span>
+            </div>
         </div>
     </div>
 
-    <!-- Services Section -->
-    <section class="section container" id="leistungen">
-        <div class="section-header">
-            <span class="section-tag">Unsere Expertise</span>
-            <h2 class="section-title">Professionelle Leistungen für Ihre Ausstrahlung</h2>
-            <p style="color: var(--text-muted);">Sorgfältig abgestimmte Behandlungen in entspannter, hochklassiger Atmosphäre.</p>
-        </div>
-
-        <div class="services-grid">
-            <!-- Service 1 -->
-            <div class="service-card">
-                <div>
-                    <div class="service-icon-box">💅</div>
-                    <h3 class="service-title">Professionelles Nail Design</h3>
-                    <p class="service-desc">Hochwertige Maniküre, präzise Nagelmodellage und langanhaltende Lackierungen mit Sinn für Ästhetik und Detail.</p>
-                </div>
-                <div class="service-footer">
-                    <span>Individuelle Beratung</span>
-                    <span>→</span>
-                </div>
+    <!-- Asymmetric Editorial Numbered Showcase (Dark Contrast Flip Band) -->
+    <section class="showcase-section bg-grid-dark">
+        <div class="showcase-container">
+            <div class="section-header-wrap">
+                <div class="section-eyebrow">Fachkompetenz & Leistungen</div>
+                <h2 class="section-heading-dark">Sorgfältig kuratierte Behandlungen für Ihre Hände und Nägel</h2>
             </div>
 
-            <!-- Service 2 -->
-            <div class="service-card">
-                <div>
-                    <div class="service-icon-box">✨</div>
-                    <h3 class="service-title">Ästhetische Kosmetik</h3>
-                    <p class="service-desc">Gepflegte Gesichts- und Körperbehandlungen, die Ihre natürliche Schönheit unterstreichen und für Regeneration sorgen.</p>
+            <div class="showcase-grid">
+                <div class="showcase-card">
+                    <div class="showcase-num">01</div>
+                    <div class="showcase-card-body">
+                        <h3>Klassische Maniküre</h3>
+                        <p>Professionelle Pflege und schonende Formgebung der Naturnägel für ein gepflegtes, elegantes Auftreten im Alltag.</p>
+                    </div>
                 </div>
-                <div class="service-footer">
-                    <span>Sanfte Pflege</span>
-                    <span>→</span>
-                </div>
-            </div>
 
-            <!-- Service 3 -->
-            <div class="service-card">
-                <div>
-                    <div class="service-icon-box">💎</div>
-                    <h3 class="service-title">Hand- &amp; Nagelpflege</h3>
-                    <p class="service-desc">Intensive Pflege für beanspruchte Hände, inklusive Peeling, Nagelbettpflege und exklusiven Spa-Anwendungen.</p>
+                <div class="showcase-card">
+                    <div class="showcase-num">02</div>
+                    <div class="showcase-card-body">
+                        <h3>Nageldesign & Modellage</h3>
+                        <p>Individuelle und langlebige Nagelgestaltungen mit hochwertigen Materialien, präzise auf Ihren persönlichen Stil abgestimmt.</p>
+                    </div>
                 </div>
-                <div class="service-footer">
-                    <span>Pure Entspannung</span>
-                    <span>→</span>
+
+                <div class="showcase-card">
+                    <div class="showcase-num">03</div>
+                    <div class="showcase-card-body">
+                        <h3>Gepflegte Ästhetik</h3>
+                        <p>Sorgfältige Nagelhautpflege und langanhaltender Glanz für ein makelloses Finish bis in die feinsten Details.</p>
+                    </div>
+                </div>
+
+                <div class="showcase-accent-panel">
+                    <div class="showcase-num" style="color: var(--light-ink);">04</div>
+                    <div>
+                        <h3>Individuelle Beratung vor Ort</h3>
+                        <p>Jede Behandlung beginnt mit einer genauen Betrachtung Ihrer Nagelbeschaffenheit, um optimale Ergebnisse und höchste Materialverträglichkeit zu garantieren.</p>
+                    </div>
+                    <div style="font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent);">
+                        Berlin-Berlin-Pankow Studio
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact & Maps Section -->
-    <section class="section container" id="kontakt">
-        <div class="section-header">
-            <span class="section-tag">Besuchen Sie uns</span>
-            <h2 class="section-title">Kontakt &amp; Standort in Pankow</h2>
-            <p style="color: var(--text-muted);">Wir freuen uns darauf, Sie persönlich in unserem Studio begrüßen zu dürfen.</p>
-        </div>
-
-        <div class="contact-grid">
-            <div class="contact-info">
+    <!-- Why Locals Recommend Us (Light Contrast Flip Band) -->
+    <section class="locals-section">
+        <div class="locals-container">
+            <div class="locals-grid">
                 <div>
-                    <span class="section-tag" style="margin-bottom: 0.5rem;">Direkter Draht</span>
-                    <h3 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 1rem;">Cosmetic by Natali</h3>
-                    <p style="color: var(--text-muted); font-size: 0.95rem;">Ihr vertrauensvolles Studio für Nagelpflege und Kosmetik in Berlin-Pankow.</p>
-                </div>
-
-                <div class="contact-details">
-                    <div class="contact-item">
-                        <div class="contact-icon">📍</div>
-                        <div class="contact-text">
-                            <h4>Adresse</h4>
-                            <p>Pasedagpl. 3-4<br>13088 Berlin-Bezirk Pankow</p>
+                    <div class="section-eyebrow">Lokales Vertrauen</div>
+                    <h2 class="locals-heading">Warum Kundinnen aus Berlin-Berlin-Pankow uns schätzen</h2>
+                    <p class="locals-text">
+                        In unserem Studio in der Pasedagpl. verbinden wir handwerkliche Präzision mit einer ruhigen, entspannten Atmosphäre. Hier steht Ihre persönliche Auszeit im Mittelpunkt – ohne Hektik, dafür mit kompromisslosem Anspruch an Qualität und Hygiene.
+                    </p>
+                    <div class="locals-stats-grid">
+                        <div>
+                            <div class="stat-number">5.0</div>
+                            <div class="stat-label">Google Bewertung</div>
                         </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">📞</div>
-                        <div class="contact-text">
-                            <h4>Telefon &amp; WhatsApp</h4>
-                            <p><a href="tel:+4917665170280">+49 176 65170280</a></p>
+                        <div>
+                            <div class="stat-number">28</div>
+                            <div class="stat-label">Verifizierte Stimmen</div>
                         </div>
                     </div>
                 </div>
 
-                <div class="contact-actions">
-                    <a href="tel:+4917665170280" class="btn-primary" style="padding: 0.75rem 1.5rem; font-size: 0.9rem;">Anrufen</a>
-                    <a href="https://wa.me/4917665170280" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="padding: 0.75rem 1.5rem; font-size: 0.9rem;">WhatsApp</a>
+                <div class="architectural-art-box">
+                    <!-- Bespoke 1px Architectural Line Art SVG -->
+                    <svg class="arch-line-art" viewBox="0 0 400 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="40" y="40" width="320" height="160" rx="8" stroke="#1F1916" stroke-width="1" stroke-dasharray="4 4"/>
+                        <circle cx="200" cy="120" r="60" stroke="#B35C48" stroke-width="1.5"/>
+                        <circle cx="200" cy="120" r="30" stroke="#1F1916" stroke-width="1"/>
+                        <line x1="200" y1="40" x2="200" y2="200" stroke="#1F1916" stroke-width="0.75" stroke-opacity="0.4"/>
+                        <line x1="40" y1="120" x2="360" y2="120" stroke="#1F1916" stroke-width="0.75" stroke-opacity="0.4"/>
+                        <circle cx="200" cy="120" r="3" fill="#B35C48"/>
+                    </svg>
+                    <div style="font-family: var(--font-heading); font-size: 1.35rem; font-weight: 600; text-align: center;">
+                        Ästhetische Klarheit & kompromisslose Hygiene
+                    </div>
                 </div>
-            </div>
-
-            <div class="map-wrapper">
-                <div class="map-badge">📍</div>
-                <h4 class="map-title">In Pankow vor Ort</h4>
-                <p class="map-desc">Planen Sie Ihre Anfahrt direkt über Google Maps und finden Sie aktuelle Öffnungszeiten.</p>
-                <a href="https://www.google.com/maps/search/?api=1&query=Cosmetic%20by%20Natali%20-%20Kosmetikstudio%20Berlin&query_place_id=ChIJk5iu8KtNqEcRlz3Vu441nqY" target="_blank" rel="noopener noreferrer" class="btn-primary" style="font-size: 0.9rem; padding: 0.75rem 1.5rem;">
-                    Route auf Google Maps öffnen
-                </a>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-brand">Cosmetic by Natali - Kosmetikstudio Berlin</div>
-            <p>Pasedagpl. 3-4, 13088 Berlin-Bezirk Pankow</p>
-            <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum &amp; Datenschutz werden bei Live-Schaltung ergänzt.</p>
-            <p style="font-family: var(--font-mono); font-size: 0.75rem; color: #64748b; margin-top: 1.5rem;">&copy; <span id="current-year">2025</span> Cosmetic by Natali. Alle Rechte vorbehalten.</p>
+    <!-- High-Contrast Direct Contact & Google Maps Band (Dark Contrast Flip Band) -->
+    <section class="contact-section bg-grid-dark" id="kontakt">
+        <div class="contact-container">
+            <div class="section-header-wrap" style="margin-bottom: 3rem;">
+                <div class="section-eyebrow">Kontakt & Standort</div>
+                <h2 class="section-heading-dark">Besuchen Sie uns in Berlin-Berlin-Pankow</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div>
+                        <h3>Direkter Kontakt</h3>
+                        <p>Haben Sie Fragen oder möchten Sie direkt einen Termin vereinbaren? Wir stehen Ihnen telefonisch oder über WhatsApp zur Verfügung.</p>
+                    </div>
+                    <div class="contact-buttons-stack">
+                        <a href="tel:+4917665170280" class="btn-contact-action">
+                            <span>+49 176 65170280</span>
+                            <span style="font-size: 0.85rem; color: var(--accent);">Anrufen &rarr;</span>
+                        </a>
+                        <a href="https://wa.me/4917665170280" target="_blank" rel="noopener noreferrer" class="btn-contact-action">
+                            <span>Per WhatsApp schreiben</span>
+                            <span style="font-size: 0.85rem; color: var(--accent);">Chatten &rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div>
+                        <h3>Standort & Öffnungszeiten</h3>
+                        <p>Für unsere tagesaktuellen Öffnungszeiten sowie exakte Anfahrtsbeschreibungen mit den öffentlichen Verkehrsmitteln empfehlen wir den Blick auf unseren Google Maps Eintrag.</p>
+                    </div>
+                    <div>
+                        <div style="font-size: 0.9rem; color: #D1CBC5; margin-bottom: 1.5rem;">
+                            <strong>Adresse:</strong><br>
+                            Pasedagpl. 3-4, 13088 Berlin-Berlin-Pankow
+                        </div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Cosmetic%20by%20Natali%20-%20Kosmetikstudio%20Berlin&query_place_id=ChIJk5iu8KtNqEcRlz3Vu441nqY" target="_blank" rel="noopener noreferrer" class="btn-maps-link">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <span>Aktuelle Öffnungszeiten & Route auf Google Maps</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
         </div>
+    </section>
+
+    <!-- Footer Note -->
+    <footer class="footer-note">
+        <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
     </footer>
 
     <!-- Mobile Bottom Action Bar -->
     <div class="mobile-bottom-bar">
-        <a href="tel:+4917665170280" class="mobile-btn">
-            <span>📞</span> Anrufen
+        <a href="tel:+4917665170280" class="mobile-bar-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Anrufen</span>
         </a>
-        <a href="https://wa.me/4917665170280" target="_blank" rel="noopener noreferrer" class="mobile-btn primary">
-            <span>💬</span> WhatsApp
+        <a href="https://wa.me/4917665170280" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 1 1-7.6-10.6 8.38 8.38 0 0 1 3.8.9L21 3l-1.9 5.7z"/></svg>
+            <span>WhatsApp</span>
         </a>
-        <a href="https://www.google.com/maps/search/?api=1&query=Cosmetic%20by%20Natali%20-%20Kosmetikstudio%20Berlin&query_place_id=ChIJk5iu8KtNqEcRlz3Vu441nqY" target="_blank" rel="noopener noreferrer" class="mobile-btn">
-            <span>🗺️</span> Route
+        <a href="https://www.google.com/maps/search/?api=1&query=Cosmetic%20by%20Natali%20-%20Kosmetikstudio%20Berlin&query_place_id=ChIJk5iu8KtNqEcRlz3Vu441nqY" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Route</span>
         </a>
     </div>
 
-    <!-- Inline Script for Interactions & Animations -->
+    <!-- Script Interactions -->
     <script>
-        // Set current year dynamically
-        document.getElementById('current-year').textContent = new Date().getFullYear();
+        // Reading Progress Bar
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrollPercent = (scrollTop / docHeight) * 100;
+            document.getElementById('progressBar').style.width = scrollPercent + '%';
+        }, { passive: true });
 
-        // Cursor spotlight for service cards
-        const cards = document.querySelectorAll('.service-card');
-        cards.forEach(card => {
-            card.addEventListener('pointermove', e => {
-                const rect = card.getBoundingClientRect();
-                const x = e.clientX - rect.left;
-                const y = e.clientY - rect.top;
-                card.style.setProperty('--mx', `${x}px`);
-                card.style.setProperty('--my', `${y}px`);
+        // Copy Address to Clipboard with Toast
+        const copyBtn = document.getElementById('copyAddressBtn');
+        const toast = document.getElementById('toastPopup');
+        
+        copyBtn.addEventListener('click', () => {
+            const addressText = "Pasedagpl. 3-4, 13088 Berlin-Berlin-Pankow";
+            navigator.clipboard.writeText(addressText).then(() => {
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2200);
+            }).catch(err => {
+                console.error('Copy failed', err);
             });
         });
 
-        // Animated Number Ticker for Rating and Reviews
-        const ratingTarget = 5.0;
-        const reviewsTarget = 28;
-        let animated = false;
+        // 3D Tilt Effect on Desktop Pointer Move
+        const wrapper = document.getElementById('hero3DWrapper');
+        const card = document.getElementById('monolithCard');
 
-        const ratingEl = document.getElementById('rating-number');
-        const reviewsEl = document.getElementById('reviews-number');
-
-        function animateNumbers() {
-            if (animated) return;
-            animated = true;
-
-            let startTime = null;
-            const duration = 1200; // 1.2s
-
-            function step(timestamp) {
-                if (!startTime) startTime = timestamp;
-                const progress = Math.min((timestamp - startTime) / duration, 1);
+        if (window.matchMedia('(min-width: 1024px)').matches && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+            wrapper.addEventListener('mousemove', (e) => {
+                const rect = wrapper.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
                 
-                // Ease out expo
-                const easeProgress = progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress);
-
-                const currentRating = (ratingTarget * easeProgress).toFixed(1);
-                const currentReviews = Math.floor(reviewsTarget * easeProgress);
-
-                if (ratingEl) ratingEl.textContent = currentRating;
-                if (reviewsEl) reviewsEl.textContent = currentReviews;
-
-                if (progress < 1) {
-                    requestAnimationFrame(step);
-                } else {
-                    if (ratingEl) ratingEl.textContent = ratingTarget.toFixed(1);
-                    if (reviewsEl) reviewsEl.textContent = reviewsTarget;
-                }
-            }
-
-            requestAnimationFrame(step);
-        }
-
-        // Trigger ticker when showcase dock is visible
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    animateNumbers();
-                    observer.unobserve(entry.target);
-                }
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                
+                const rotateX = ((y - centerY) / centerY) * -7 + 5;
+                const rotateY = ((x - centerX) / centerX) * 7 - 10;
+                
+                card.style.transform = `rotateY(${rotateY}deg) rotateX(${rotateX}deg)`;
+                
+                const percentX = (x / rect.width) * 100;
+                const percentY = (y / rect.height) * 100;
+                card.style.setProperty('--mx', `${percentX}%`);
+                card.style.setProperty('--my', `${percentY}%`);
             });
-        }, { threshold: 0.3 });
 
-        const dock = document.querySelector('.showcase-dock');
-        if (dock) {
-            observer.observe(dock);
+            wrapper.addEventListener('mouseleave', () => {
+                card.style.transform = 'rotateY(-10deg) rotateX(5deg)';
+            });
         }
+
+        // Kinetic Typography Scroll Sync via rAF
+        const track = document.getElementById('kineticTrack');
+        let currentScroll = window.pageYOffset;
+        let targetScroll = window.pageYOffset;
+        let kineticX = 0;
+
+        window.addEventListener('scroll', () => {
+            targetScroll = window.pageYOffset;
+        }, { passive: true });
+
+        function updateKinetic() {
+            currentScroll += (targetScroll - currentScroll) * 0.1;
+            kineticX = -(currentScroll * 0.25) % 500;
+            track.style.transform = `translateX(${kineticX}px)`;
+            requestAnimationFrame(updateKinetic);
+        }
+        requestAnimationFrame(updateKinetic);
     </script>
 </body>
 </html>
