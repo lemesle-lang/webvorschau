@@ -1,1266 +1,1054 @@
 <!DOCTYPE html>
-<html lang="de" class="no-js">
+<html lang="de">
 <head>
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
-  <meta property="og:title" content="Salon Nour — Hair salon in Berlin">
-  <meta property="og:description" content="Salon Nour in Berlin. Bewertet mit 5★ (65 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta name="description" content="Salon Nour in Berlin. Bewertet mit 5★ (65 Google-Bewertungen).">
+  <meta property="og:title" content="Salon Nour — Friseursalon in Berlin">
+  <meta property="og:description" content="Salon Nour in Berlin. Bewertet mit 5★ (65 Google-Bewertungen).">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ES%3C%2Ftext%3E%3C%2Fsvg%3E">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Salon Nour Berlin | Meisterhafte Haarkunst & Präzision</title>
-  <meta name="description" content="Salon Nour in Berlin – Ihr exklusiver Friseursalon für präzise Schnitte, individuelle Farbberatung und maßgeschneiderte Haarkunst in der Prinzenallee 29." />
-  <link rel="stylesheet" href="../fonts/fonts.css">
-  <style>
-    /* ==========================================================================
-       Awwwards 9.5/10 Architectural Design System & CSS 3D Monolith Engine
-       ========================================================================== */
-    :root {
-      --bg-dark: #100F0E;
-      --surface-dark: #191715;
-      --bg-light: #F5F0E8;
-      --surface-light: #EBE5DD;
-      --text-dark: #F5F0E8;
-      --text-light: #141210;
-      --muted-dark: #A9A094;
-      --muted-light: #6A6258;
-      --hairline-dark: rgba(245, 240, 232, 0.12);
-      --hairline-light: rgba(20, 18, 16, 0.12);
-      --accent: #D4A459;
-      --accent-glow: rgba(212, 164, 89, 0.24);
-      --font-serif: "Cormorant Garamond", Georgia, serif;
-      --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
-      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
-      --transition-base: 0.4s var(--ease-out-expo);
-    }
-
-    /* Reset & Box Sizing */
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      font-size: 16
-px;
-    }
-
-    body {
-      background-color: var(--bg-dark);
-      color: var(--text-dark);
-      font-family: var(--font-sans);
-      line-height: 1.6;
-      overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      padding-bottom: env(safe-area-inset-bottom);
-    }
-
-    /* Accessibility */
-    .sr-only {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
-    }
-
-    :focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 4px;
-    }
-
-    /* Reading Progress Bar */
-    .reading-progress {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 0%;
-      height: 2px;
-      background-color: var(--accent);
-      z-index: 1000;
-      transition: width 0.1s linear;
-    }
-
-    /* Typography Defaults for Dark vs Light Sections */
-    h1, h2, h3 {
-      font-family: var(--font-serif);
-      font-weight: 600;
-      letter-spacing: -0.02em;
-    }
-
-    /* Dark Band Heading Guarantee (>= 10:1 Contrast) */
-    .dark-section h1,
-    .dark-section h2,
-    .dark-section h3 {
-      color: #F4F2ED !important;
-    }
-    .dark-section .eyebrow,
-    .dark-section .muted-text {
-      color: var(--muted-dark) !important;
-    }
-
-    /* Light Band Heading & Text Styling */
-    .light-section {
-      background-color: var(--bg-light);
-      color: var(--text-light);
-    }
-    .light-section h1,
-    .light-section h2,
-    .light-section h3 {
-      color: var(--text-light) !important;
-    }
-    .light-section .eyebrow,
-    .light-section .muted-text {
-      color: var(--muted-light) !important;
-    }
-
-    /* Vignetted Grid Backgrounds */
-    .vignette-grid-dark {
-      background-image: 
-        linear-gradient(to right, var(--hairline-dark) 1px, transparent 1px),
-        linear-gradient(to bottom, var(--hairline-dark) 1px, transparent 1px);
-      background-size: 64px 64px;
-      mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
-      -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
-    }
-
-    .vignette-grid-light {
-      background-image: 
-        linear-gradient(to right, var(--hairline-light) 1px, transparent 1px),
-        linear-gradient(to bottom, var(--hairline-light) 1px, transparent 1px);
-      background-size: 64px 64px;
-      mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
-      -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
-    }
-
-    /* ==========================================================================
-       Sticky Navigation Bar
-       ========================================================================== */
-    .site-nav {
-      position: fixed;
-      top: 2px; /* just below progress bar */
-      left: 0;
-      width: 100%;
-      z-index: 900;
-      background: rgba(16, 15, 14, 0.85);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--hairline-dark);
-      transition: background var(--transition-base);
-    }
-
-    .nav-container {
-      max-width: 1320px;
-      margin: 0 auto;
-      padding: 1rem 2rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .brand-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.85rem;
-      text-decoration: none;
-      color: var(--text-dark);
-    }
-
-    .brand-monogram {
-      width: 38px;
-      height: 38px;
-      background: var(--surface-dark);
-      border: 1px solid var(--hairline-dark);
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--accent);
-      font-family: var(--font-serif);
-      font-size: 1.25rem;
-      font-weight: 700;
-    }
-
-    .brand-name {
-      font-family: var(--font-serif);
-      font-size: 1.25rem;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-    }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 1.5rem;
-    }
-
-    .nav-links {
-      display: none;
-      gap: 2rem;
-      list-style: none;
-    }
-
-    .nav-links a {
-      color: var(--muted-dark);
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 500;
-      transition: color var(--transition-base);
-    }
-
-    .nav-links a:hover {
-      color: var(--accent);
-    }
-
-    @media (min-width: 768px) {
-      .nav-links {
-        display: flex;
-      }
-    }
-
-    /* Buttons & Pills */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.5rem;
-      padding: 0.75rem 1.5rem;
-      border-radius: 9999px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-      transition: transform var(--transition-base), background-color var(--transition-base), border-color var(--transition-base), color var(--transition-base);
-      border: 1px solid transparent;
-      min-height: 44px;
-      min-width: 44px;
-    }
-
-    .btn:active {
-      transform: scale(0.98);
-    }
-
-    .btn-primary {
-      background-color: var(--accent);
-      color: #100F0E;
-      border-color: var(--accent);
-    }
-
-    .btn-primary:hover {
-      background-color: #e0b368;
-      border-color: #e0b368;
-    }
-
-    .btn-outline-dark {
-      background-color: transparent;
-      color: var(--text-dark);
-      border-color: var(--hairline-dark);
-    }
-
-    .btn-outline-dark:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    .btn-outline-light {
-      background-color: transparent;
-      color: var(--text-light);
-      border-color: var(--hairline-light);
-    }
-
-    .btn-outline-light:hover {
-      border-color: var(--text-light);
-    }
-
-    .badge-pill {
-      display: inline-flex;
-      width: fit-content;
-      max-width: 100%;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.35rem 1rem;
-      background: rgba(212, 164, 89, 0.1);
-      border: 1px solid rgba(212, 164, 89, 0.3);
-      border-radius: 9999px;
-      color: var(--accent);
-      font-size: 0.8rem;
-      font-weight: 600;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-    }
-
-    /* ==========================================================================
-       Hero Section & CSS 3D Monolith Stack
-       ========================================================================== */
-    .hero-section {
-      position: relative;
-      padding: 9rem 2rem 5rem 2rem;
-      overflow: visible; /* CRITICAL FOR 3D MONOLITH */
-    }
-
-    .hero-container {
-      max-width: 1320px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 3.5rem;
-    }
-
-    .hero-header {
-      max-width: 840px;
-    }
-
-    .hero-title {
-      font-size: clamp(2.7rem, 6vw, 5.2rem);
-      line-height: 1.05;
-      font-weight: 600;
-      margin-top: 1.25rem;
-      margin-bottom: 1.5rem;
-      letter-spacing: -0.03em;
-    }
-
-    .hero-subtitle {
-      font-size: clamp(1rem, 1.5vw, 1.25rem);
-      color: var(--muted-dark);
-      max-width: 62ch;
-      margin-bottom: 2rem;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1rem;
-      align-items: center;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 4rem;
-      align-items: center;
-    }
-
-    @media (min-width: 992px) {
-      .hero-grid {
-        grid-template-columns: 1.1fr 0.9fr;
-      }
-    }
-
-    /* 3D Monolith Stack Container */
-    .monolith-wrapper {
-      perspective: 1200px;
-      width: 100%;
-      display: flex;
-      justify-content: center;
-      padding: 2rem 0;
-      overflow: visible;
-    }
-
-    .monolith-card {
-      position: relative;
-      width: 100%;
-      max-width: 480px;
-      background: var(--surface-dark);
-      border: 1px solid var(--hairline-dark);
-      border-radius: 20px;
-      padding: 2.5rem;
-      transform-style: preserve-3d;
-      transform: rotateY(-10deg) rotateX(5deg);
-      transition: transform 0.1s ease-out, box-shadow 0.3s ease;
-      box-shadow: 
-        0 20px 40px rgba(0, 0, 0, 0.4),
-        0 0 0 1px rgba(255, 255, 255, 0.03) inset;
-      will-change: transform;
-      overflow: visible; /* ANTI-CLIPPING FOR CORNER BADGE */
-    }
-
-    /* Recessed back wireframe plane layer (translateZ -24px) */
-    .monolith-back-plane {
-      position: absolute;
-      inset: -12px;
-      border: 1px dashed var(--hairline-dark);
-      border-radius: 26px;
-      transform: translateZ(-24px);
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    /* Elevated unified surface layer (translateZ 0) */
-    .monolith-content {
-      position: relative;
-      transform: translateZ(0);
-      z-index: 1;
-      display: flex;
-      flex-direction: column;
-      gap: 1.75rem;
-    }
-
-    /* Overlapping floating corner badge (translateZ 48px) */
-    .floating-corner-badge {
-      position: absolute;
-      top: -24px;
-      right: -24px;
-      background: var(--accent);
-      color: #100F0E;
-      padding: 0.75rem 1.25rem;
-      border-radius: 12px;
-      font-family: var(--font-serif);
-      font-weight: 700;
-      font-size: 0.95rem;
-      box-shadow: 0 12px 30px rgba(212, 164, 89, 0.35);
-      transform: translateZ(48px);
-      z-index: 10;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      pointer-events: none;
-    }
-
-    .rating-block {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      padding-bottom: 1.25rem;
-      border-bottom: 1px solid var(--hairline-dark);
-    }
-
-    .stars-svg {
-      display: flex;
-      gap: 4px;
-      color: var(--accent);
-    }
-
-    .rating-number {
-      font-family: var(--font-serif);
-      font-size: 2rem;
-      font-weight: 700;
-      color: var(--text-dark);
-      line-height: 1;
-    }
-
-    .rating-meta {
-      font-size: 0.85rem;
-      color: var(--muted-dark);
-    }
-
-    .address-block {
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-
-    .address-label {
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted-dark);
-    }
-
-    .address-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      background: rgba(0, 0, 0, 0.2);
-      padding: 0.85rem 1rem;
-      border-radius: 10px;
-      border: 1px solid var(--hairline-dark);
-    }
-
-    .address-text {
-      font-size: 0.95rem;
-      font-weight: 500;
-      color: var(--text-dark);
-    }
-
-    .copy-btn {
-      background: transparent;
-      border: 1px solid var(--hairline-dark);
-      color: var(--accent);
-      padding: 0.4rem 0.8rem;
-      border-radius: 6px;
-      font-size: 0.75rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background var(--transition-base), color var(--transition-base);
-      white-space: nowrap;
-    }
-
-    .copy-btn:hover {
-      background: var(--accent);
-      color: #100F0E;
-    }
-
-    /* Toast Notification */
-    .toast-notification {
-      position: absolute;
-      bottom: -45px;
-      left: 50%;
-      transform: translateX(-50%) translateY(10px);
-      background: var(--accent);
-      color: #100F0E;
-      padding: 0.4rem 1rem;
-      border-radius: 6px;
-      font-size: 0.75rem;
-      font-weight: 700;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.3s ease, transform 0.3s ease;
-      z-index: 20;
-    }
-
-    .toast-notification.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
-
-    /* ==========================================================================
-       Kinetic Statement Strip
-       ========================================================================== */
-    .kinetic-strip-wrapper {
-      position: relative;
-      background: var(--surface-dark);
-      border-top: 1px solid var(--hairline-dark);
-      border-bottom: 1px solid var(--hairline-dark);
-      padding: 1.75rem 0;
-      overflow: hidden;
-      white-space: nowrap;
-    }
-
-    .kinetic-track {
-      display: inline-block;
-      white-space: nowrap;
-      will-change: transform;
-    }
-
-    .kinetic-text {
-      font-family: var(--font-serif);
-      font-size: clamp(2.2rem, 4.8vw, 4rem);
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: -0.02em;
-    }
-
-    .kinetic-text span.solid {
-      color: var(--text-dark);
-      margin-right: 1.5rem;
-    }
-
-    .kinetic-text span.outline {
-      color: transparent;
-      -webkit-text-stroke: 1px var(--muted-dark);
-      margin-right: 1.5rem;
-    }
-
-    /* ==========================================================================
-       Mandatory Contrast Flip Section: Editorial Showcase (Light Band)
-       ========================================================================== */
-    .showcase-section {
-      padding: 7rem 2rem;
-      position: relative;
-    }
-
-    .container {
-      max-width: 1320px;
-      margin: 0 auto;
-    }
-
-    .section-header-centered {
-      text-align: center;
-      max-width: 700px;
-      margin: 0 auto 5rem auto;
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-      align-items: center;
-    }
-
-    .section-title {
-      font-size: clamp(2.2rem, 4vw, 3.5rem);
-      line-height: 1.1;
-    }
-
-    .showcase-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 2rem;
-    }
-
-    @media (min-width: 992px) {
-      .showcase-grid {
-        grid-template-columns: repeat(4, 1fr);
-      }
-    }
-
-    .showcase-card {
-      background: var(--surface-light);
-      border: 1px solid var(--hairline-light);
-      border-radius: 16px;
-      padding: 2.5rem 2rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 2rem;
-      transition: transform var(--transition-base), box-shadow var(--transition-base);
-    }
-
-    .showcase-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 16px 32px rgba(20, 18, 16, 0.08);
-    }
-
-    .showcase-card.highlight-panel {
-      background: var(--text-light);
-      color: var(--bg-light);
-      border-color: var(--text-light);
-    }
-
-    .showcase-card.highlight-panel h3,
-    .showcase-card.highlight-panel p {
-      color: var(--bg-light) !important;
-    }
-
-    .showcase-number {
-      font-family: var(--font-serif);
-      font-size: 1.1rem;
-      font-weight: 600;
-      color: var(--accent);
-      letter-spacing: 0.05em;
-    }
-
-    .showcase-content {
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-    }
-
-    .showcase-content h3 {
-      font-size: 1.5rem;
-      line-height: 1.2;
-    }
-
-    .showcase-content p {
-      font-size: 0.95rem;
-      color: var(--muted-light);
-    }
-
-    .highlight-panel .showcase-content p {
-      color: rgba(245, 240, 232, 0.8) !important;
-    }
-
-    /* ==========================================================================
-       Opposite-Contrast "Why Locals Recommend Us" Split Band (Dark Band)
-       ========================================================================== */
-    .split-band-section {
-      padding: 7rem 2rem;
-      position: relative;
-    }
-
-    .split-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 4rem;
-      align-items: center;
-    }
-
-    @media (min-width: 992px) {
-      .split-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    .split-content {
-      display: flex;
-      flex-direction: column;
-      gap: 1.75rem;
-    }
-
-    .features-list {
-      display: flex;
-      flex-direction: column;
-      gap: 1.5rem;
-      list-style: none;
-    }
-
-    .feature-item {
-      display: flex;
-      gap: 1.25rem;
-      align-items: flex-start;
-      padding-bottom: 1.5rem;
-      border-bottom: 1px solid var(--hairline-dark);
-    }
-
-    .feature-icon-box {
-      width: 40px;
-      height: 40px;
-      background: var(--surface-dark);
-      border: 1px solid var(--hairline-dark);
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--accent);
-      flex-shrink: 0;
-    }
-
-    .feature-text h4 {
-      font-family: var(--font-serif);
-      font-size: 1.25rem;
-      margin-bottom: 0.35rem;
-    }
-
-    .feature-text p {
-      font-size: 0.9rem;
-      color: var(--muted-dark);
-    }
-
-    /* Architectural Geometric Line-Art Panel */
-    .architectural-art-panel {
-      position: relative;
-      background: var(--surface-dark);
-      border: 1px solid var(--hairline-dark);
-      border-radius: 20px;
-      padding: 3rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      min-height: 400px;
-      overflow: hidden;
-    }
-
-    .architectural-art-panel svg {
-      width: 100%;
-      max-width: 320px;
-      height: auto;
-      stroke: var(--accent);
-      opacity: 0.85;
-    }
-
-    .art-caption {
-      margin-top: 2rem;
-      font-family: var(--font-serif);
-      font-size: 1.1rem;
-      font-style: italic;
-      color: var(--muted-dark);
-      text-align: center;
-    }
-
-    /* ==========================================================================
-       High-Contrast Direct Contact & Google Maps Band (Light Band)
-       ========================================================================== */
-    .contact-band-section {
-      padding: 7rem 2rem;
-      position: relative;
-    }
-
-    .contact-box {
-      background: var(--surface-light);
-      border: 1px solid var(--hairline-light);
-      border-radius: 24px;
-      padding: 4rem 2rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      gap: 2.5rem;
-      max-width: 900px;
-      margin: 0 auto;
-      box-shadow: 0 20px 40px rgba(20, 18, 16, 0.04);
-    }
-
-    .hours-note {
-      font-size: 1.1rem;
-      max-width: 55ch;
-      color: var(--muted-light);
-      line-height: 1.6;
-    }
-
-    .contact-buttons-group {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 1rem;
-    }
-
-    /* ==========================================================================
-       Footer & Mobile Action Bar
-       ========================================================================== */
-    .site-footer {
-      background: var(--bg-dark);
-      border-top: 1px solid var(--hairline-dark);
-      padding: 3rem 2rem 6rem 2rem; /* extra bottom padding for mobile bar */
-      text-align: center;
-    }
-
-    @media (min-width: 769px) {
-      .site-footer {
-        padding-bottom: 3rem;
-      }
-    }
-
-    .footer-content {
-      max-width: 800px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-
-    .footer-brand {
-      font-family: var(--font-serif);
-      font-size: 1.25rem;
-      color: var(--text-dark);
-      font-weight: 600;
-    }
-
-    .footer-disclaimer {
-      font-size: 0.85rem;
-      color: var(--muted-dark);
-      line-height: 1.5;
-    }
-
-    /* Mobile Bottom Action Bar */
-    .mobile-bottom-bar {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      background: rgba(16, 15, 14, 0.92);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-top: 1px solid var(--hairline-dark);
-      padding: 0.75rem 1rem;
-      display: flex;
-      justify-content: space-around;
-      align-items: center;
-      z-index: 950;
-    }
-
-    @media (min-width: 769px) {
-      .mobile-bottom-bar {
-        display: none;
-      }
-    }
-
-    .mobile-bar-btn {
-      flex: 1;
-      display: inline-flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 0.2rem;
-      color: var(--text-dark);
-      text-decoration: none;
-      font-size: 0.7rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      padding: 0.4rem;
-      min-height: 44px;
-    }
-
-    .mobile-bar-btn svg {
-      width: 18px;
-      height: 18px;
-      stroke: var(--accent);
-    }
-  </style>
-
-  <style id="v9-pixel-polish">
-    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
-    h1, h2, h3 { text-wrap: balance; }
-    p { text-wrap: pretty; }
-    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
-    ::selection { background: #D4A459; color: #FAF9F6; }
-    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 9998;
-      opacity: 0.028;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-      background-repeat: repeat;
-    }
-    @media (max-width: 768px) {
-      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
-        padding-bottom: max(12px, env(safe-area-inset-bottom));
-      }
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salon Nour — Friseursalon & Styling in Berlin</title>
+    
+    <!-- LOKAL GEHOSTETE TYPOGRAFIE (DSGVO-konform) -->
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    
+    <style>
+        /* === DESIGN SYSTEM & PALETTE === */
+        :root {
+            --color-dark-ground: #181412;
+            --color-dark-surface: #231D1A;
+            --color-light-ground: #F8F5F0;
+            --color-light-surface: #EFE9E0;
+            --color-accent: #D8A87A;
+            --color-accent-hover: #C59467;
+            --color-bright-ink: #F5F3EE;
+            --color-dark-ink: #15181F;
+            --color-muted: #9E968F;
+            
+            --font-serif: "Cormorant Garamond", Georgia, serif;
+            --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+            
+            --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--color-dark-ground);
+            color: var(--color-bright-ink);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            overflow-x: hidden;
+        }
+
+        /* === FLOATING NAVBAR ===_*/
+        .navbar-container {
+            position: fixed;
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1280px);
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.85rem 1.75rem;
+            background: rgba(24, 20, 18, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(216, 168, 122, 0.15);
+            border-radius: 999px;
+        }
+
+        .nav-brand {
+            font-family: var(--font-serif);
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: var(--color-bright-ink);
+            text-decoration: none;
+            letter-spacing: -0.02em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--color-bright-ink);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 400;
+            opacity: 0.85;
+            transition: opacity 0.3s var(--transition-smooth);
+        }
+
+        .nav-links a:hover {
+            opacity: 1;
+            color: var(--color-accent);
+        }
+
+        .nav-cta {
+            background: var(--color-accent);
+            color: var(--color-dark-ground);
+            padding: 0.6rem 1.25rem;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-decoration: none;
+            transition: background 0.3s var(--transition-smooth), transform 0.3s var(--transition-smooth);
+        }
+
+        .nav-cta:hover {
+            background: var(--color-accent-hover);
+            transform: translateY(-1px);
+        }
+
+        /* === HERO SECTION === */
+        header.hero {
+            position: relative;
+            min-height: auto;
+            padding: clamp(6rem, 8.5vw, 8rem) 5% clamp(3rem, 5vw, 4.5rem);
+            display: flex;
+            align-items: center;
+            background-color: var(--color-dark-ground);
+            overflow: visible;
+        }
+
+        /* Pipeline-Hook für Branchenfoto */
+        header.hero[data-hero-bg="true"]::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, rgba(24, 20, 18, 0.7), rgba(24, 20, 18, 0.92));
+            z-index: 1;
+        }
+
+        .hero-inner {
+            position: relative;
+            z-index: 2;
+            width: min(100%, 1280px);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        /* Hero Left Staggered Entrance */
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        .city-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--color-accent);
+            opacity: 0;
+            animation: fadeInStagger 0.8s var(--transition-smooth) forwards 0ms;
+        }
+
+        h1.hero-title {
+            font-family: var(--font-serif);
+            font-size: clamp(3rem, 5.5vw, 5rem);
+            font-weight: 600;
+            line-height: 1.05;
+            letter-spacing: -0.02em;
+            color: var(--color-bright-ink);
+            opacity: 0;
+            animation: fadeInStagger 0.8s var(--transition-smooth) forwards 120ms;
+        }
+
+        .hero-promise {
+            font-size: clamp(1.05rem, 1.2vw, 1.25rem);
+            line-height: 1.6;
+            color: var(--color-bright-ink);
+            opacity: 0.85;
+            max-width: 540px;
+            opacity: 0;
+            animation: fadeInStagger 0.8s var(--transition-smooth) forwards 200ms;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 0.5rem;
+            opacity: 0;
+            animation: fadeInStagger 0.8s var(--transition-smooth) forwards 280ms;
+        }
+
+        .btn-primary {
+            background: var(--color-accent);
+            color: var(--color-dark-ground);
+            padding: 0.9rem 2rem;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: all 0.3s var(--transition-smooth);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: 1px solid var(--color-accent);
+        }
+
+        .btn-primary:hover {
+            background: var(--color-accent-hover);
+            border-color: var(--color-accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary-glass {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--color-bright-ink);
+            padding: 0.9rem 2rem;
+            border-radius: 999px;
+            font-weight: 500;
+            font-size: 0.95rem;
+            text-decoration: none;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(245, 243, 238, 0.15);
+            transition: all 0.3s var(--transition-smooth);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-secondary-glass:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(245, 243, 238, 0.3);
+            transform: translateY(-2px);
+        }
+
+        @keyframes fadeInStagger {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Hero Right 3D Monolith */
+        .hero-stage-right {
+            perspective: 1200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem 0;
+        }
+
+        .monolith-card {
+            position: relative;
+            width: 100%;
+            max-width: 440px;
+            background: rgba(20, 22, 26, 0.78);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(216, 168, 122, 0.2);
+            border-radius: 28px;
+            padding: 2.5rem;
+            transform: rotateY(-9deg) rotateX(4deg);
+            transform-style: preserve-3d;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+            overflow: visible;
+        }
+
+        .floating-corner-badge {
+            position: absolute;
+            top: -18px;
+            right: 24px;
+            background: var(--color-accent);
+            color: var(--color-dark-ground);
+            padding: 0.5rem 1rem;
+            border-radius: 999px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            transform: translateZ(48px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        /* Trade Visual Slot */
+        [data-trade-visual="true"] {
+            width: 100%;
+            height: 120px;
+            margin-bottom: 1.5rem;
+            border-radius: 16px;
+            background: rgba(216, 168, 122, 0.05);
+            border: 1px dashed rgba(216, 168, 122, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        [data-trade-visual="true"]::after {
+            content: 'Salon Nour Studio';
+            font-family: var(--font-serif);
+            font-size: 1.1rem;
+            color: var(--color-accent);
+            opacity: 0.8;
+            letter-spacing: 0.05em;
+        }
+
+        .monolith-rating {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(245, 243, 238, 0.1);
+        }
+
+        .stars {
+            color: var(--color-accent);
+            letter-spacing: 2px;
+            font-size: 1.1rem;
+        }
+
+        .rating-text {
+            font-size: 0.9rem;
+            color: var(--color-bright-ink);
+            opacity: 0.9;
+        }
+
+        .monolith-address {
+            margin-bottom: 1.5rem;
+        }
+
+        .address-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--color-muted);
+            margin-bottom: 0.4rem;
+        }
+
+        .address-value {
+            font-size: 1.05rem;
+            color: var(--color-bright-ink);
+            font-weight: 500;
+            margin-bottom: 0.8rem;
+        }
+
+        .address-actions {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .btn-copy, .btn-map {
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--color-bright-ink);
+            border: 1px solid rgba(245, 243, 238, 0.12);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .btn-copy:hover, .btn-map:hover {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: var(--color-accent);
+            color: var(--color-accent);
+        }
+
+        /* Toast Feedback */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--color-accent);
+            color: var(--color-dark-ground);
+            padding: 0.75rem 1.5rem;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.4s var(--transition-smooth);
+            z-index: 1000;
+        }
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+
+        /* === KINETIC TYPOGRAPHY BAND === */
+        .kinetic-band {
+            background: var(--color-dark-surface);
+            padding: 2.5rem 0;
+            border-top: 1px solid rgba(245, 243, 238, 0.08);
+            border-bottom: 1px solid rgba(245, 243, 238, 0.08);
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            z-index: 2;
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: marquee 35s linear infinite;
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--color-bright-ink);
+            opacity: 0.85;
+            letter-spacing: -0.01em;
+        }
+
+        .kinetic-track span {
+            margin-right: 3rem;
+            color: var(--color-accent);
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+
+        /* === SECTION 2: CRISP LIGHT ARCHITECTURAL CANVAS === */
+        .sculpted-light-section {
+            background-color: var(--color-light-ground);
+            color: var(--color-dark-ink);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            padding: clamp(5rem, 8vw, 8rem) 5%;
+        }
+
+        .section-container {
+            width: min(100%, 1280px);
+            margin: 0 auto;
+        }
+
+        .section-header-wrap {
+            max-width: 680px;
+            margin-bottom: 4rem;
+        }
+
+        .section-subtag {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #8C7865;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(2.5rem, 4.5vw, 4rem);
+            font-weight: 600;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            color: var(--color-dark-ink);
+        }
+
+        /* Asymmetric Bento / Editorial Layout */
+        .editorial-bento {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 2rem;
+        }
+
+        .featured-card {
+            background: var(--color-dark-surface);
+            color: var(--color-bright-ink);
+            border-radius: 24px;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(21, 24, 31, 0.08);
+        }
+
+        .featured-card h3 {
+            font-family: var(--font-serif);
+            font-size: 2.2rem;
+            font-weight: 600;
+            margin-bottom: 1.25rem;
+            color: var(--color-bright-ink);
+        }
+
+        .featured-card p {
+            font-size: 1.05rem;
+            line-height: 1.6;
+            opacity: 0.85;
+            margin-bottom: 2rem;
+            color: var(--color-bright-ink);
+        }
+
+        .services-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .service-block {
+            background: var(--color-light-surface);
+            border-radius: 20px;
+            padding: 2rem;
+            border: 1px solid rgba(21, 24, 31, 0.06);
+            transition: transform 0.3s var(--transition-smooth), border-color 0.3s ease;
+        }
+
+        .service-block:hover {
+            transform: translateY(-3px);
+            border-color: var(--color-accent);
+        }
+
+        .service-block h4 {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--color-dark-ink);
+            margin-bottom: 0.5rem;
+        }
+
+        .service-block p {
+            font-size: 0.95rem;
+            line-height: 1.5;
+            color: var(--color-dark-ink);
+            opacity: 0.75;
+        }
+
+
+        /* === DARK WHY-US & FAQ SECTION === */
+        .dark-details-section {
+            background-color: var(--color-dark-ground);
+            color: var(--color-bright-ink);
+            padding: clamp(5rem, 8vw, 8rem) 5%;
+            position: relative;
+            z-index: 3;
+            border-top: 1px solid rgba(245, 243, 238, 0.08);
+        }
+
+        .faq-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .faq-intro h2 {
+            font-family: var(--font-serif);
+            font-size: clamp(2.5rem, 4vw, 3.5rem);
+            font-weight: 600;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            color: var(--color-bright-ink);
+        }
+
+        .faq-intro p {
+            font-size: 1.05rem;
+            line-height: 1.6;
+            color: var(--color-bright-ink);
+            opacity: 0.8;
+        }
+
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details {
+            background: var(--color-dark-surface);
+            border: 1px solid rgba(245, 243, 238, 0.1);
+            border-radius: 16px;
+            padding: 1.5rem 2rem;
+            transition: border-color 0.3s ease;
+        }
+
+        details[open] {
+            border-color: var(--color-accent);
+        }
+
+        summary {
+            font-family: var(--font-serif);
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: var(--color-bright-ink);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '+';
+            font-family: var(--font-sans);
+            font-size: 1.5rem;
+            color: var(--color-accent);
+            transition: transform 0.3s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        details p {
+            margin-top: 1rem;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: var(--color-bright-ink);
+            opacity: 0.8;
+        }
+
+
+        /* === CONTACT & FOOTER BAND === */
+        .contact-footer-band {
+            background-color: var(--color-dark-ground);
+            color: var(--color-bright-ink);
+            padding: clamp(4rem, 6vw, 6rem) 5% 3rem;
+            border-top: 1px solid rgba(245, 243, 238, 0.08);
+            position: relative;
+            z-index: 3;
+            text-align: center;
+        }
+
+        .contact-box {
+            max-width: 800px;
+            margin: 0 auto 5rem;
+            background: var(--color-dark-surface);
+            border: 1px solid rgba(216, 168, 122, 0.2);
+            border-radius: 32px;
+            padding: 4rem 2rem;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+        }
+
+        .contact-box h2 {
+            font-family: var(--font-serif);
+            font-size: clamp(2.2rem, 4vw, 3.2rem);
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--color-bright-ink);
+        }
+
+        .contact-box p {
+            font-size: 1.05rem;
+            color: var(--color-bright-ink);
+            opacity: 0.8;
+            margin-bottom: 2.5rem;
+        }
+
+        .action-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .map-note {
+            font-size: 0.9rem;
+            color: var(--color-muted);
+            margin-top: 1.5rem;
+        }
+
+        .map-note a {
+            color: var(--color-accent);
+            text-decoration: underline;
+        }
+
+        .footer-legal {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 0.85rem;
+            color: var(--color-muted);
+            line-height: 1.5;
+            border-top: 1px solid rgba(245, 243, 238, 0.06);
+            padding-top: 2rem;
+        }
+
+
+        /* === MOBILE BOTTOM BAR === */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(24, 20, 18, 0.95);
+            backdrop-filter: blur(14px);
+            border-top: 1px solid rgba(216, 168, 122, 0.2);
+            padding: 0.75rem 1rem;
+            z-index: 1000;
+            justify-content: space-around;
+            gap: 0.5rem;
+        }
+
+        .mobile-bottom-bar a {
+            flex: 1;
+            text-align: center;
+            padding: 0.6rem 0;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.3rem;
+        }
+
+        .mob-call {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--color-bright-ink);
+            border: 1px solid rgba(245, 243, 238, 0.15);
+        }
+
+        .mob-whatsapp {
+            background: #25D366;
+            color: #FFFFFF;
+        }
+
+        .mob-route {
+            background: var(--color-accent);
+            color: var(--color-dark-ground);
+        }
+
+        /* === RESPONSIVE BREAKPOINTS === */
+        @media(max-width: 968px) {
+            .hero-inner {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            .hero-stage-right {
+                justify-content: flex-start;
+            }
+            .editorial-bento {
+                grid-template-columns: 1fr;
+            }
+            .faq-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+
+        @media(max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 70px;
+            }
+            .navbar-container {
+                width: 92%;
+                padding: 0.75rem 1.25rem;
+            }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#D8A87A;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#181412!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/hair-salon.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#181412 68%,transparent) 0%,color-mix(in srgb,#181412 58%,transparent) 46%,color-mix(in srgb,#181412 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#D8A87A;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#D8A87A 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
   </style>
 </head>
 <body>
 
-  <!-- Reading Progress Bar -->
-  <div class="reading-progress" id="readingProgress"></div>
-
-  <!-- Sticky Navigation Bar -->
-  <header class="site-nav">
-    <div class="nav-container">
-      <a href="#" class="brand-link">
-        <div class="brand-monogram">N</div>
-        <span class="brand-name">Salon Nour</span>
-      </a>
-      <nav aria-label="Hauptnavigation">
+    <!-- FLOATING NAVBAR -->
+    <nav class="navbar-container">
+        <a href="#" class="nav-brand">Salon Nour</a>
         <ul class="nav-links">
-          <li><a href="#leistung">Leistungen</a></li>
-          <li><a href="#philosophie">Philosophie</a></li>
-          <li><a href="#kontakt">Kontakt & Route</a></li>
+            <li><a href="#leistungen">Leistungen</a></li>
+            <li><a href="#philosophie">Philosophie</a></li>
+            <li><a href="#kontakt">Kontakt & Route</a></li>
         </ul>
-      </nav>
-      <div class="nav-actions">
-        <a href="tel:+491729598951" class="btn btn-primary">Jetzt anrufen</a>
-      </div>
+        <a href="tel:+491729598951" class="nav-cta">Jetzt anrufen</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero" data-hero-bg="true">
+        <div class="hero-inner">
+            <!-- Left Column -->
+            <div class="hero-content">
+                <span class="city-tag">Friseursalon & Styling · Berlin-Wedding</span>
+                <h1 class="hero-title">Präzision im Schnitt. Harmonie in Farbe.</h1>
+                <p class="hero-promise">Willkommen im Salon Nour in der Prinzenallee. Erleben Sie typgerechte Beratung, meisterhaftes Handwerk und eine entspannte Auszeit für Ihr Haar.</p>
+                
+                <div class="hero-cta-group">
+                    <a href="https://wa.me/491729598951" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                        Per WhatsApp schreiben
+                    </a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Salon%20Nour&query_place_id=ChIJZVnAsgBTqEcRpNLAKHOm72s" target="_blank" rel="noopener noreferrer" class="btn-secondary-glass">
+                        Route starten
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Column: 3D Monolith -->
+            <div class="hero-stage-right">
+                <div class="monolith-card">
+                    <div class="floating-corner-badge">Top-Bewertet</div>
+                    
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Friseursalon &amp; Styling">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="26" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 4" stroke-opacity="0.35"/><g class="tv10-snip-top"><line x1="21" y1="22" x2="50" y2="39" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="17" cy="20" r="5" stroke="currentColor" stroke-width="1.9"/></g><g class="tv10-snip-bot"><line x1="21" y1="42" x2="50" y2="25" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="17" cy="44" r="5" stroke="currentColor" stroke-width="1.9"/></g><circle cx="34.5" cy="32" r="2.6" fill="#D8A87A"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Friseursalon &amp; Styling</span>
+      <span class="tv10-sub">Schnitt · Farbe · Beratung</span>
     </div>
-  </header>
+  </div>
 
-  <main id="main-content">
-    
-    <!-- Hero Section with CSS 3D Monolith Stack -->
-    <section class="hero-section vignette-grid-dark dark-section">
-      <div class="hero-container">
-        
-        <div class="hero-header">
-          <div class="badge-pill">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-            Prinzenallee 29, Berlin
-          </div>
-          <h1 class="hero-title">Meisterhafte Haarkunst & Präzision in Berlin</h1>
-          <p class="hero-subtitle">Erleben Sie individuelles Styling, erstklassige Farbberatung und makellose Handwerkskunst in einer entspannten, professionellen Atmosphäre im Herzen von Berlin.</p>
-          <div class="hero-actions">
-            <a href="tel:+491729598951" class="btn btn-primary">Jetzt anrufen</a>
-            <a href="https://wa.me/491729598951" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">Per WhatsApp schreiben</a>
-          </div>
-        </div>
-
-        <div class="hero-grid">
-          <div>
-            <p class="muted-text" style="font-size: 1.05rem; line-height: 1.7; max-width: 58ch;">
-              Jeder Haarschnitt ist bei Salon Nour ein maßgeschneiderter Prozess. Durch fundierte Beratung und präzise Schnitttechniken unterstreichen wir Ihren individuellen Charakter – kompromisslos in Qualität und Ausführung.
-            </p>
-          </div>
-
-          <!-- 3D Monolith Card (Resting 3D Depth Stack) -->
-          <div class="monolith-wrapper">
-            <div class="monolith-card" id="monolithCard">
-              
-              <!-- Recessed Back Wireframe Plane -->
-              <div class="monolith-back-plane"></div>
-
-              <!-- Overlapping Floating Corner Badge (translateZ 48px) -->
-              <div class="floating-corner-badge">
-                <span>★ 5.0</span>
-              </div>
-
-              <!-- Unified Elevated Content Surface (translateZ 0) -->
-              <div class="monolith-content">
-                <div class="rating-block">
-                  <div class="rating-number">5.0</div>
-                  <div>
-                    <div class="stars-svg" aria-label="5 von 5 Sternen">
-                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                    <div class="monolith-rating">
+                        <div class="stars">★★★★★</div>
+                        <div class="rating-text"><strong>5 / 5</strong> · 65 Bewertungen auf Google</div>
                     </div>
-                    <div class="rating-meta" style="margin-top: 4px;">Basierend auf 65 verifizierten Google-Bewertungen</div>
-                  </div>
+
+                    <div class="monolith-address">
+                        <div class="address-label">Standort</div>
+                        <div class="address-value" id="salonAddress">Prinzenallee 29, 13359 Berlin</div>
+                        <div class="address-actions">
+                            <button class="btn-copy" onclick="copyAddressText()">Adresse kopieren</button>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Salon%20Nour&query_place_id=ChIJZVnAsgBTqEcRpNLAKHOm72s" target="_blank" rel="noopener noreferrer" class="btn-map">Google Maps</a>
+                        </div>
+                    </div>
                 </div>
-
-                <div class="address-block">
-                  <span class="address-label">Standort Berlin</span>
-                  <div class="address-row">
-                    <span class="address-text" id="addressText">Prinzenallee 29, 13359 Berlin</span>
-                    <button class="copy-btn" id="copyAddressBtn" type="button">Adresse kopieren</button>
-                  </div>
-                </div>
-
-                <a href="https://www.google.com/maps/search/?api=1&query=Salon%20Nour&query_place_id=ChIJZVnAsgBTqEcRpNLAKHOm72s" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark" style="width: 100%; justify-content: center; margin-top: 0.5rem;">
-                  Google Maps Routenplaner öffnen
-                </a>
-              </div>
-
-              <!-- Toast Notification -->
-              <div class="toast-notification" id="copyToast">Kopiert ✓</div>
-
             </div>
-          </div>
-
         </div>
+    </header>
 
-      </div>
-    </section>
-
-    <!-- Oversized Scroll-Linked Kinetic Typography Band -->
-    <div class="kinetic-strip-wrapper">
-      <div class="kinetic-track" id="kineticTrack">
-        <span class="kinetic-text">
-          <span class="solid">Salon Nour Berlin</span>
-          <span class="outline">Präzision</span>
-          <span class="solid">Haarkunst</span>
-          <span class="outline">Beratung</span>
-          <span class="solid">Salon Nour Berlin</span>
-          <span class="outline">Präzision</span>
-          <span class="solid">Haarkunst</span>
-          <span class="outline">Beratung</span>
-        </span>
-      </div>
+    <!-- KINETIC TYPOGRAPHY BAND -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            <span>Salon Nour Berlin</span> ✦ <span>Haarschnitt & Styling</span> ✦ <span>Farbveredelung</span> ✦ <span>Individuelle Beratung</span> ✦ <span>Salon Nour Berlin</span> ✦ <span>Haarschnitt & Styling</span> ✦ <span>Farbveredelung</span> ✦ <span>Individuelle Beratung</span>
+        </div>
     </div>
 
-    <!-- MANDATORY CONTRAST FLIP SECTION: Editorial Numbered Showcase (Light Band) -->
-    <section class="showcase-section vignette-grid-light light-section" id="leistung">
-      <div class="container">
-        <div class="section-header-centered">
-          <span class="badge-pill" style="background: rgba(20, 18, 16, 0.08); border-color: rgba(20, 18, 16, 0.15); color: var(--text-light);">Unsere Expertise</span>
-          <h2 class="section-title">Handwerkskunst auf höchstem Niveau</h2>
-          <p class="muted-text">Maßgeschneiderte Friseurdienstleistungen in Berlin, ausgeführt mit Blick für Symmetrie, Haarstruktur und individuelle Ästhetik.</p>
+    <!-- SECTION 2: CRISP LIGHT ARCHITECTURAL CANVAS -->
+    <section class="sculpted-light-section" id="leistungen">
+        <div class="section-container">
+            <div class="section-header-wrap">
+                <span class="section-subtag">Handwerkskunst & Ästhetik</span>
+                <h2 class="section-title">Maßgeschneiderte Services für Ihren individuellen Ausdruck.</h2>
+            </div>
+
+            <div class="editorial-bento">
+                <!-- Featured Card -->
+                <div class="featured-card">
+                    <div>
+                        <h3>Individuelle Farb- & Schnittphilosophie</h3>
+                        <p>Jedes Haar ist einzigartig. Im Salon Nour nehmen wir uns die Zeit, Ihre Wünsche zu verstehen und sie harmonisch mit Ihrer natürlichen Haarstruktur und Ihrem Typ in Einklang zu bringen.</p>
+                    </div>
+                    <a href="https://wa.me/491729598951" target="_blank" rel="noopener noreferrer" class="btn-primary" style="align-self: flex-start;">Termin anfragen</a>
+                </div>
+
+                <!-- Services Stack -->
+                <div class="services-stack">
+                    <div class="service-block">
+                        <h4>Haarschnitt & Styling</h4>
+                        <p>Präzise Schnitte, die perfekt fallen, pflegeleicht im Alltag sind und Ihre Persönlichkeit unterstreichen.</p>
+                    </div>
+
+                    <div class="service-block" id="philosophie">
+                        <h4>Farb- & Strähnentechniken</h4>
+                        <p>Von sanften Reflexen bis zu ausdrucksstarken Farbnuancen – wir arbeiten mit schonenden, hochwertigen Produkten.</p>
+                    </div>
+
+                    <div class="service-block">
+                        <h4>Pflege & Veredelung</h4>
+                        <p>Intensive Treatments für Glanz, Feuchtigkeit und spürbare Vitalität bis in die Spitzen.</p>
+                    </div>
+                </div>
+            </div>
         </div>
-
-        <div class="showcase-grid">
-          
-          <div class="showcase-card">
-            <span class="showcase-number">01</span>
-            <div class="showcase-content">
-              <h3>Präzisionshaarschnitt</h3>
-              <p>Individuell auf Ihre Kopfform und Haarstruktur abgestimmte Schnitte für Damen und Herren mit langanhaltender Passform.</p>
-            </div>
-            <div class="muted-text" style="font-size: 0.85rem; font-weight: 600;">Sorgfältige Analyse</div>
-          </div>
-
-          <div class="showcase-card">
-            <span class="showcase-number">02</span>
-            <div class="showcase-content">
-              <h3>Farbkunst & Nuancen</h3>
-              <p>Perfekt abgestimmte Colorationen, Strähnen-Techniken und schonende Glanzveredelungen für lebendige Reflexe.</p>
-            </div>
-            <div class="muted-text" style="font-size: 0.85rem; font-weight: 600;">Schonende Pflege</div>
-          </div>
-
-          <div class="showcase-card">
-            <span class="showcase-number">03</span>
-            <div class="showcase-content">
-              <h3>Styling & Anlass</h3>
-              <p>Elegante Hochsteckfrisuren, moderne Föhnen-Looks und typgerechtes Styling für Ihren besonderen Tag oder Auftritt.</p>
-            </div>
-            <div class="muted-text" style="font-size: 0.85rem; font-weight: 600;">Ausdrucksstark</div>
-          </div>
-
-          <div class="showcase-card highlight-panel">
-            <span class="showcase-number" style="color: var(--accent);">04</span>
-            <div class="showcase-content">
-              <h3>Persönliche Beratung</h3>
-              <p>Jeder Termin beginnt mit einem ausführlichen Beratungsgespräch, um Ihre Wünsche exakt zu verstehen und umzusetzen.</p>
-            </div>
-            <div style="font-size: 0.85rem; font-weight: 600; color: var(--accent);">Individuell & Ehrlich</div>
-          </div>
-
-        </div>
-      </div>
     </section>
 
-    <!-- Opposite-Contrast "Why Locals Recommend Us" Split Band (Dark Band) -->
-    <section class="split-band-section vignette-grid-dark dark-section" id="philosophie">
-      <div class="container">
-        <div class="split-grid">
-          
-          <div class="split-content">
-            <span class="badge-pill">Warum Berlin uns schätzt</span>
-            <h2 class="section-title">Vertrauen durch exakte Handwerkskunst</h2>
-            <p class="muted-text" style="font-size: 1.05rem;">
-              Bei Salon Nour steht der Mensch im Mittelpunkt. Wir verbinden jahrelange Erfahrung mit einem feinen Gespür für moderne Trends und zeitlose Eleganz.
-            </p>
-
-            <ul class="features-list">
-              <li class="feature-item">
-                <div class="feature-icon-box">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+    <!-- DARK WHY-US & FAQ SECTION -->
+    <section class="dark-details-section">
+        <div class="section-container">
+            <div class="faq-grid">
+                <div class="faq-intro">
+                    <h2>Häufige Fragen & Antworten</h2>
+                    <p>Erfahren Sie mehr über unseren Salon, die Anfahrt und wie Sie unkompliziert mit uns in Kontakt treten können.</p>
                 </div>
-                <div class="feature-text">
-                  <h4>5-Sterne Qualität</h4>
-                  <p>Mit 65 Bestwertungen auf Google spiegeln wir die Zufriedenheit und Treue unserer Kundschaft wider.</p>
-                </div>
-              </li>
 
-              <li class="feature-item">
-                <div class="feature-icon-box">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
-                </div>
-                <div class="feature-text">
-                  <h4>Zentrale Erreichbarkeit</h4>
-                  <p>Günstig gelegen in der Prinzenallee 29 in Berlin, schnell und unkompliziert erreichbar.</p>
-                </div>
-              </li>
-            </ul>
-          </div>
+                <div class="faq-list">
+                    <details>
+                        <summary>Wie vereinbare ich am besten einen Termin?</summary>
+                        <p>Sie erreichen uns ganz unkompliziert telefonisch oder direkt per WhatsApp unter +49 172 9598951, um Ihren Wunschtermin zu besprechen.</p>
+                    </details>
 
-          <!-- Architectural Geometric Line-Art Panel -->
-          <div class="architectural-art-panel">
-            <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="100" cy="100" r="85" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/>
-              <circle cx="100" cy="100" r="60" stroke="currentColor" stroke-width="1"/>
-              <path d="M100 15V185" stroke="currentColor" stroke-width="1" opacity="0.5"/>
-              <path d="M15 100H185" stroke="currentColor" stroke-width="1" opacity="0.5"/>
-              <rect x="55" y="55" width="90" height="90" rx="4" stroke="currentColor" stroke-width="1" transform="rotate(45 100 100)"/>
-              <circle cx="100" cy="100" r="8" fill="currentColor"/>
-            </svg>
-            <div class="art-caption">Salon Nour — Geometrische Präzision im Schnitt</div>
-          </div>
+                    <details>
+                        <summary>Wo befindet sich der Salon Nour?</summary>
+                        <p>Unser Salon liegt zentral in der Prinzenallee 29 in 13359 Berlin (Wedding). Öffentliche Verkehrsmittel sowie Parkmöglichkeiten befinden sich in direkter Umgebung.</p>
+                    </details>
 
+                    <details>
+                        <summary>Welche Zahlungsmöglichkeiten gibt es?</summary>
+                        <p>Sie können vor Ort bequem bar oder mit gängigen unbaren Zahlungsmethoden bezahlen.</p>
+                    </details>
+                </div>
+            </div>
         </div>
-      </div>
     </section>
 
-    <!-- High-Contrast Direct Contact & Google Maps Band (Light Band) -->
-    <section class="contact-band-section vignette-grid-light light-section" id="kontakt">
-      <div class="container">
-        
-        <div class="contact-box">
-          <span class="badge-pill" style="background: rgba(20, 18, 16, 0.08); border-color: rgba(20, 18, 16, 0.15); color: var(--text-light);">Direkter Kontakt</span>
-          <h2 class="section-title">Besuchen Sie Salon Nour in Berlin</h2>
-          
-          <!-- Strict Hours Note without forbidden weekday tables -->
-          <p class="hours-note">
-            Für tagesaktuelle Öffnungszeiten, Terminvereinbarungen und Anfahrtsdetails orientieren Sie sich bitte direkt an unserem Google-Maps-Eintrag oder kontaktieren Sie uns telefonisch.
-          </p>
+    <!-- CONTACT & FOOTER BAND -->
+    <section class="contact-footer-band" id="kontakt">
+        <div class="section-container">
+            <div class="contact-box">
+                <h2>Bereit für eine frische Ausstrahlung?</h2>
+                <p>Besuchen Sie uns in Berlin-Wedding oder vereinbaren Sie direkt Ihren persönlichen Termin.</p>
+                
+                <div class="action-buttons">
+                    <a href="tel:+491729598951" class="btn-primary">Jetzt anrufen</a>
+                    <a href="https://wa.me/491729598951" target="_blank" rel="noopener noreferrer" class="btn-secondary-glass">Per WhatsApp schreiben</a>
+                </div>
 
-          <div class="contact-buttons-group">
-            <a href="tel:+491729598951" class="btn btn-primary">Jetzt anrufen</a>
-            <a href="https://wa.me/491729598951" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">Per WhatsApp schreiben</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=Salon%20Nour&query_place_id=ChIJZVnAsgBTqEcRpNLAKHOm72s" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
-          </div>
+                <div class="map-note">
+                    Hinweis: <a href="https://www.google.com/maps/search/?api=1&query=Salon%20Nour&query_place_id=ChIJZVnAsgBTqEcRpNLAKHOm72s" target="_blank" rel="noopener noreferrer">Aktuelle Öffnungszeiten & Route auf Google Maps ansehen</a>
+                </div>
+            </div>
+
+            <div class="footer-legal">
+                Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+            </div>
         </div>
-
-      </div>
     </section>
 
-  </main>
-
-  <!-- Site Footer -->
-  <footer class="site-footer">
-    <div class="footer-content">
-      <div class="footer-brand">Salon Nour</div>
-      <p class="footer-disclaimer">
-        Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
-      </p>
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+491729598951" class="mob-call">Anrufen</a>
+        <a href="https://wa.me/491729598951" target="_blank" rel="noopener noreferrer" class="mob-whatsapp">WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Salon%20Nour&query_place_id=ChIJZVnAsgBTqEcRpNLAKHOm72s" target="_blank" rel="noopener noreferrer" class="mob-route">Route</a>
     </div>
-  </footer>
 
-  <!-- Mobile Bottom Action Bar -->
-  <nav class="mobile-bottom-bar" aria-label="Mobile Schnellstart-Leiste">
-    <a href="tel:+491729598951" class="mobile-bar-btn">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-      Anrufen
-    </a>
-    <a href="https://wa.me/491729598951" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-      WhatsApp
-    </a>
-    <a href="https://www.google.com/maps/search/?api=1&query=Salon%20Nour&query_place_id=ChIJZVnAsgBTqEcRpNLAKHOm72s" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-      Route
-    </a>
-  </nav>
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast" id="toastNotification">Adresse in die Zwischenablage kopiert!</div>
 
-  <!-- JavaScript for Reading Progress, Kinetic Ticker, 3D Tilt & Copy Toast -->
-  <script>
-    document.documentElement.classList.remove('no-js');
-
-    // 1. Reading Progress Bar
-    window.addEventListener('scroll', () => {
-      const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
-      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-      const scrolled = (winScroll / height) * 100;
-      document.getElementById('readingProgress').style.width = scrolled + '%';
-    }, { passive: true });
-
-    // 2. Oversized Scroll-Linked Kinetic Typography Band (rAF optimized)
-    const kineticTrack = document.getElementById('kineticTrack');
-    let lastScrollY = window.pageYOffset;
-    let kineticOffset = 0;
-    let ticking = false;
-
-    function updateKineticScroll() {
-      const currentScrollY = window.pageYOffset;
-      const delta = currentScrollY - lastScrollY;
-      lastScrollY = currentScrollY;
-      
-      kineticOffset -= delta * 0.25;
-      if (kineticOffset < -600) kineticOffset = 0;
-      if (kineticOffset > 0) kineticOffset = -600;
-
-      kineticTrack.style.transform = `translateX(${kineticOffset}px)`;
-      ticking = false;
-    }
-
-    window.addEventListener('scroll', () => {
-      if (!ticking) {
-        window.requestAnimationFrame(updateKineticScroll);
-        ticking = true;
-      }
-    }, { passive: true });
-
-    // 3. CSS 3D Monolith Card Tilt Effect & Ambient Float on Mobile
-    const monolithCard = document.getElementById('monolithCard');
-    const heroSection = document.querySelector('.hero-section');
-    const isTouchDevice = ('ontouchstart' in window) || (navigator.maxTouchPoints > 0);
-
-    if (!isTouchDevice) {
-      heroSection.addEventListener('mousemove', (e) => {
-        const rect = monolithCard.getBoundingClientRect();
-        const x = e.clientX - rect.left - rect.width / 2;
-        const y = e.clientY - rect.top - rect.height / 2;
-        
-        const rotateXBase = 5;
-        const rotateYBase = -10;
-        
-        const rotateX = rotateXBase - (y / rect.height) * 10;
-        const rotateY = rotateYBase + (x / rect.width) * 10;
-        
-        monolithCard.style.transform = `rotateY(${rotateY}deg) rotateX(${rotateX}deg)`;
-      });
-
-      heroSection.addEventListener('mouseleave', () => {
-        monolithCard.style.transform = 'rotateY(-10deg) rotateX(5deg)';
-      });
-    } else {
-      // Gentle ambient float for touch devices
-      monolithCard.style.animation = 'ambientFloat 6s ease-in-out infinite';
-      const styleSheet = document.styleSheets[0];
-      styleSheet.insertRule(`
-        @keyframes ambientFloat {
-          0%, 100% { transform: rotateY(-10deg) rotateX(5deg) translateY(0px); }
-          50% { transform: rotateY(-8deg) rotateX(7deg) translateY(-8px); }
+    <script>
+        function copyAddressText() {
+            const addressText = document.getElementById('salonAddress').innerText;
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toastNotification');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 3000);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
+            });
         }
-      `, styleSheet.cssRules.length);
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
     }
-
-    // 4. Address Copy Micro-Interaction & Toast Confirmation
-    const copyBtn = document.getElementById('copyAddressBtn');
-    const addressText = document.getElementById('addressText').textContent;
-    const copyToast = document.getElementById('copyToast');
-
-    copyBtn.addEventListener('click', () => {
-      navigator.clipboard.writeText(addressText).then(() => {
-        copyToast.classList.add('show');
-        setTimeout(() => {
-          copyToast.classList.remove('show');
-        }, 2000);
-      }).catch(err => {
-        console.error('Fehler beim Kopieren: ', err);
-      });
-    });
-  </script>
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
 </body>
 </html>
