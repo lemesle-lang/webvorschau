@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Araiza Kosmetikstudio — Kosmetikstudio in Stuttgart">
+  <meta property="og:description" content="Araiza Kosmetikstudio in Stuttgart. Bewertet mit 5★ (10 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EA%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Araiza Kosmetikstudio — Stuttgart Heumaden</title>
+    <meta name="description" content="Professionelle Kosmetik & Hautpflege in Stuttgart-Heumaden. Erleben Sie wohltuende Gesichtsbehandlungen und individuelle Hautpflege in ruhiger Atmosphäre.">
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        /* Fallback Font Imports in case local is missing, adhering strictly to specification */
+        
+
+        :root {
+            --bg-dark: #181412;
+            --surface-dark: #241E1B;
+            --text-light: #F5F3EE;
+            --text-muted: #B8B0A6;
+            
+            --bg-light: #FAF6F2;
+            --surface-light: #F1E9E1;
+            --text-dark: #15181F;
+            --text-dark-muted: #5A606C;
+            
+            --accent: #D7A484;
+            --accent-hover: #C59272;
+            
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(21, 24, 31, 0.1);
+            
+            --font-serif: 'Fraunces', Georgia, serif;
+            --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .serif {
+            font-family: var(--font-serif);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        /* Floating Navbar */
+        .nav-glass {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            background: rgba(24, 20, 18, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 9999px;
+            padding: 12px 28px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            z-index: 1000;
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+
+        .nav-logo {
+            font-family: var(--font-serif);
+            font-size: 1.1rem;
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-light);
+        }
+
+        .nav-cta {
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 8px 18px;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            background: var(--accent-hover);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 92vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 140px 20px 80px 20px;
+            background-color: var(--bg-dark);
+            overflow: hidden;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .trust-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-dark);
+            padding: 6px 16px;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            color: var(--text-light);
+            opacity: 0;
+            transform: translateY(20px);
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            line-height: 1.1;
+            color: var(--text-light);
+            opacity: 0;
+            transform: translateY(20px);
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.12s forwards;
+        }
+
+        .hero p {
+            font-size: clamp(1rem, 1.5vw, 1.15rem);
+            color: var(--text-muted);
+            max-width: 58ch;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 0.5rem;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.28s forwards;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 14px 28px;
+            border-radius: 9999px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-light);
+            border: 1px solid var(--border-dark);
+            padding: 14px 28px;
+            border-radius: 9999px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            backdrop-filter: blur(10px);
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+        }
+
+        /* Hero 3D Dock */
+        .hero-dock {
+            width: min(92%, 1000px);
+            margin-top: 4rem;
+            background: rgba(36, 30, 27, 0.6);
+            border: 1px solid var(--border-dark);
+            border-radius: 24px;
+            padding: 24px 32px;
+            display: grid;
+            grid-template-columns: 1fr auto auto;
+            gap: 2rem;
+            align-items: center;
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            perspective: 1400px;
+            transform: rotateX(5deg);
+            transition: transform 0.5s ease;
+            opacity: 0;
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.36s forwards;
+            position: relative;
+            z-index: 3;
+        }
+
+        .hero-dock:hover {
+            transform: rotateX(0deg);
+        }
+
+        .dock-col {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .dock-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-muted);
+        }
+
+        .dock-value {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text-light);
+        }
+
+        .address-action {
+            background: none;
+            border: none;
+            color: var(--accent);
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.9rem;
+            padding: 0;
+            text-align: left;
+            text-decoration: underline;
+            transition: color 0.2s;
+        }
+        .address-action:hover {
+            color: var(--text-light);
+        }
+
+        /* Trade Visual Slot */
+        [data-trade-visual="true"] {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: rgba(215, 164, 132, 0.15);
+            border: 1px solid var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        [data-trade-visual="true"]::after {
+            content: '';
+            width: 16px;
+            height: 16px;
+            background: var(--accent);
+            border-radius: 50%;
+            box-shadow: 0 0 15px var(--accent);
+            animation: pulseVisual 2s infinite ease-in-out;
+        }
+
+        @keyframes pulseVisual {
+            0%, 100% { transform: scale(0.8); opacity: 0.6; }
+            50% { transform: scale(1.2); opacity: 1; }
+        }
+
+        @keyframes heroStagger {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Sculpted Light Section 2 */
+        .section-light {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            padding: 100px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            max-width: 600px;
+            margin-bottom: 4rem;
+        }
+
+        .section-tag {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--text-dark-muted);
+            margin-bottom: 0.75rem;
+            display: block;
+            font-weight: 600;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 3.5vw, 3rem);
+            color: var(--text-dark);
+            line-height: 1.15;
+        }
+
+        /* Interactive Service Switcher */
+        .service-switcher {
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .service-tabs {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            border-left: 1px solid var(--border-light);
+            padding-left: 1.5rem;
+        }
+
+        .service-tab {
+            background: none;
+            border: none;
+            text-align: left;
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            color: var(--text-dark-muted);
+            cursor: pointer;
+            padding: 10px 0;
+            transition: color 0.2s, transform 0.2s;
+        }
+
+        .service-tab.active {
+            color: var(--text-dark);
+            transform: translateX(10px);
+            font-weight: 700;
+        }
+
+        .service-panels {
+            background: var(--surface-light);
+            border-radius: 20px;
+            padding: 40px;
+            border: 1px solid var(--border-light);
+            min-height: 320px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .service-panel {
+            display: none;
+            animation: fadeIn 0.4s ease forwards;
+        }
+
+        .service-panel.active {
+            display: block;
+        }
+
+        .service-panel h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .service-panel p {
+            color: var(--text-dark-muted);
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: 2rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background: var(--bg-dark);
+            color: var(--text-light);
+            padding: 60px 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: scrollBand 25s linear infinite;
+            font-family: var(--font-serif);
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            font-weight: 600;
+            color: rgba(245, 243, 238, 0.85);
+        }
+
+        .kinetic-track span {
+            padding-right: 3rem;
+        }
+        .kinetic-track span::after {
+            content: "•";
+            color: var(--accent);
+            padding-left: 3rem;
+        }
+
+        @keyframes scrollBand {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Light Practical Info & FAQ Section */
+        .practical-section {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            padding: 120px 20px;
+        }
+
+        .practical-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .info-card {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            padding: 40px;
+        }
+
+        .info-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .info-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .info-list li {
+            display: flex;
+            justify-content: space-between;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border-light);
+            font-size: 0.95rem;
+        }
+
+        .info-list li span:last-child {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .faq-accordion {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .faq-item {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            padding: 20px 24px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .faq-item:hover {
+            background: #eae2d8;
+        }
+
+        .faq-question {
+            font-weight: 600;
+            font-size: 1.05rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-answer {
+            color: var(--text-dark-muted);
+            font-size: 0.95rem;
+            margin-top: 0.75rem;
+            display: none;
+        }
+
+        .faq-item.open .faq-answer {
+            display: block;
+        }
+
+        /* Deep Dark Contact & Maps Band */
+        .contact-band {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            padding: 120px 20px;
+            border-top: 1px solid var(--border-dark);
+            text-align: center;
+        }
+
+        .contact-container {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .contact-container h2 {
+            font-size: clamp(2.5rem, 4vw, 3.5rem);
+            color: var(--text-light);
+        }
+
+        .contact-container p {
+            color: var(--text-muted);
+            max-width: 50ch;
+            font-size: 1.1rem;
+        }
+
+        .contact-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--bg-dark);
+            color: var(--text-muted);
+            padding: 40px 20px 100px 20px;
+            border-top: 1px solid var(--border-dark);
+            text-align: center;
+            font-size: 0.85rem;
+        }
+
+        footer p {
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.5;
+        }
+
+        /* Mobile Bottom Bar */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(24, 20, 18, 0.95);
+            backdrop-filter: blur(12px);
+            border-top: 1px solid var(--border-dark);
+            padding: 12px 20px;
+            z-index: 1000;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .mobile-bottom-bar a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2px;
+        }
+
+        .mobile-bottom-bar a span {
+            font-size: 0.7rem;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        /* Responsive Breakpoints */
+        @media(max-width: 968px) {
+            .service-switcher {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .service-tabs {
+                flex-direction: row;
+                overflow-x: auto;
+                border-left: none;
+                border-bottom: 1px solid var(--border-light);
+                padding-left: 0;
+                padding-bottom: 1rem;
+            }
+            .service-tab.active {
+                transform: translateY(4px);
+            }
+            .practical-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero-dock {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+
+        @media(max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 70px;
+            }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#D7A484;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#181412!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/beauty-spa.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#181412 68%,transparent) 0%,color-mix(in srgb,#181412 58%,transparent) 46%,color-mix(in srgb,#181412 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#D7A484;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#D7A484 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- Floating Navbar -->
+    <header>
+        <nav class="nav-glass">
+            <a href="#" class="nav-logo">Araiza Kosmetikstudio</a>
+            <ul class="nav-links">
+                <li><a href="#leistungen">Leistungen</a></li>
+                <li><a href="#philosophie">Philosophie</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+            <a href="https://wa.me/4915226483128" target="_blank" rel="noopener noreferrer" class="nav-cta">Termin anfragen</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="trust-pill">
+                <span>Stuttgart-Heumaden</span>
+                <span>•</span>
+                <span>5,0 Google Bewertung (10 Bewertungen)</span>
+            </div>
+            <h1>Professionelle Hautpflege in ruhiger Atmosphäre</h1>
+            <p>Willkommen im Araiza Kosmetikstudio in Stuttgart. Erleben Sie individuelle Gesichtsbehandlungen und fachkundige Kosmetik für Ihre natürliche Ausstrahlung.</p>
+            <div class="hero-actions">
+                <a href="tel:+4915226483128" class="btn-primary">Jetzt anrufen</a>
+                <a href="https://wa.me/4915226483128" target="_blank" rel="noopener noreferrer" class="btn-secondary">Per WhatsApp schreiben</a>
+            </div>
+        </div>
+
+        <!-- Hero 3D Dock -->
+        <div class="hero-dock">
+            <div style="display: flex; align-items: center; gap: 1.5rem;">
+                <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Kosmetik &amp; Hautpflege">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.28" class="tv10-ripple-1"/><circle cx="32" cy="32" r="17" stroke="#D7A484" stroke-width="1.4" stroke-opacity="0.55" class="tv10-ripple-2"/><path d="M32 18 C39 24, 41 34, 32 45 C23 34, 25 24, 32 18 Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><line x1="32" y1="23" x2="32" y2="45" stroke="#D7A484" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Kosmetik &amp; Hautpflege</span>
+      <span class="tv10-sub">Gesichtspflege · Ruhe · Regeneration</span>
+    </div>
+  </div>
+                <div class="dock-col">
+                    <span class="dock-label">Standort</span>
+                    <span class="dock-value">Mannspergerstraße 13A, 70619 Stuttgart</span>
+                    <button class="address-action" onclick="copyAddress()">Adresse kopieren</button>
+                </div>
+            </div>
+            <div class="dock-col">
+                <span class="dock-label">Google Auszeichnung</span>
+                <span class="dock-value">5.0 von 5 Sternen (10 Bewertungen)</span>
+            </div>
+            <div class="dock-col">
+                <span class="dock-label">Navigation</span>
+                <a href="https://www.google.com/maps/search/?api=1&query=Araiza%20Kosmetikstudio&query_place_id=ChIJO-MtXNTDmUcR1scYcYYNIek" target="_blank" rel="noopener noreferrer" class="dock-value" style="color: var(--accent); text-decoration: underline;">Route starten</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sculpted Light Section 2 -->
+    <section class="section-light" id="leistungen">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Fachbereich Kosmetik & Hautpflege</span>
+                <h2>Individuelle Behandlungen für Ihre Hautgesundheit</h2>
+            </div>
+
+            <!-- Interactive Service Switcher -->
+            <div class="service-switcher">
+                <div class="service-tabs">
+                    <button class="service-tab active" onclick="switchService(0)">Gesichtsbehandlung</button>
+                    <button class="service-tab" onclick="switchService(1)">Hautanalyse</button>
+                    <button class="service-tab" onclick="switchService(2)">Intensive Pflege</button>
+                    <button class="service-tab" onclick="switchService(3)">Entspannung</button>
+                </div>
+                <div class="service-panels">
+                    <div class="service-panel active">
+                        <h3>Klassische Gesichtsbehandlung</h3>
+                        <p>Eine auf Ihren persönlichen Hauttyp abgestimmte Behandlung, die sanft reinigt, pflegt und das natürliche Gleichgewicht Ihrer Haut wiederherstellt.</p>
+                        <a href="https://wa.me/4915226483128" target="_blank" rel="noopener noreferrer" class="btn-primary" style="background: var(--text-dark); color: var(--bg-light);">Termin anfragen</a>
+                    </div>
+                    <div class="service-panel">
+                        <h3>Detaillierte Hautanalyse</h3>
+                        <p>Wir bestimmen den exakten Zustand Ihrer Haut, um Wirkstoffe und Pflegeprodukte optimal auf Ihre individuellen Bedürfnisse abzustimmen.</p>
+                        <a href="https://wa.me/4915226483128" target="_blank" rel="noopener noreferrer" class="btn-primary" style="background: var(--text-dark); color: var(--bg-light);">Termin anfragen</a>
+                    </div>
+                    <div class="service-panel">
+                        <h3>Intensive Wirkstoffpflege</h3>
+                        <p>Hochwertige Seren und spezialisierte Techniken versorgen tiefere Hautschichten mit wertvollen Nährstoffen für einen strahlenden Teint.</p>
+                        <a href="https://wa.me/4915226483128" target="_blank" rel="noopener noreferrer" class="btn-primary" style="background: var(--text-dark); color: var(--bg-light);">Termin anfragen</a>
+                    </div>
+                    <div class="service-panel">
+                        <h3>Entspannende Wellness-Momente</h3>
+                        <p>Genießen Sie eine Auszeit vom Alltag in ruhiger Umgebung. Sanfte Berührungen und beruhigende Düfte bringen Körper und Geist in Einklang.</p>
+                        <a href="https://wa.me/4915226483128" target="_blank" rel="noopener noreferrer" class="btn-primary" style="background: var(--text-dark); color: var(--bg-light);">Termin anfragen</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full-Width Dark Scroll-Linked Kinetic Typography Band -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            <span>Araiza Kosmetikstudio Stuttgart</span>
+            <span>Hautpflege auf höchstem Niveau</span>
+            <span>Individuelle Beratung</span>
+            <span>Entspannung für Ihre Haut</span>
+            <span>Araiza Kosmetikstudio Stuttgart</span>
+            <span>Hautpflege auf höchstem Niveau</span>
+            <span>Individuelle Beratung</span>
+            <span>Entspannung für Ihre Haut</span>
+        </div>
+    </div>
+
+    <!-- Practical Info & FAQ Section -->
+    <section class="practical-section" id="philosophie">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Wichtige Hinweise</span>
+                <h2>Informationen & Häufige Fragen</h2>
+            </div>
+
+            <div class="practical-grid">
+                <div class="info-card">
+                    <h3>Besucherinformationen</h3>
+                    <ul class="info-list">
+                        <li>
+                            <span>Adresse</span>
+                            <span>Mannspergerstraße 13A, 70619 Stuttgart</span>
+                        </li>
+                        <li>
+                            <span>Telefon</span>
+                            <span>+49 1522 6483128</span>
+                        </li>
+                        <li>
+                            <span>Bewertung</span>
+                            <span>5.0 / 5 Sterne (10 Google-Bewertungen)</span>
+                        </li>
+                        <li>
+                            <span>Terminvereinbarung</span>
+                            <span>Vorab per Telefon oder WhatsApp erbeten</span>
+                        </li>
+                    </ul>
+                    <div style="margin-top: 2rem;">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Araiza%20Kosmetikstudio&query_place_id=ChIJO-MtXNTDmUcR1scYcYYNIek" target="_blank" rel="noopener noreferrer" class="btn-primary" style="background: var(--text-dark); color: var(--bg-light); width: 100%; justify-content: center;">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                    </div>
+                </div>
+
+                <div class="faq-accordion">
+                    <div class="faq-item" onclick="toggleFaq(this)">
+                        <div class="faq-question">
+                            <span>Wie vereinbare ich am besten einen Termin?</span>
+                            <span>+</span>
+                        </div>
+                        <div class="faq-answer">
+                            Sie erreichen uns ganz unkompliziert telefonisch oder über den direkten WhatsApp-Chat, um Ihren Wunschtermin abzustimmen.
+                        </div>
+                    </div>
+                    <div class="faq-item" onclick="toggleFaq(this)">
+                        <div class="faq-question">
+                            <span>Wo befindet sich das Studio genau?</span>
+                            <span>+</span>
+                        </div>
+                        <div class="faq-answer">
+                            Das Araiza Kosmetikstudio befindet sich in der Mannspergerstraße 13A in 70619 Stuttgart. Eine detaillierte Routenführung finden Sie direkt über Google Maps.
+                        </div>
+                    </div>
+                    <div class="faq-item" onclick="toggleFaq(this)">
+                        <div class="faq-question">
+                            <span>Welche Behandlungen werden angeboten?</span>
+                            <span>+</span>
+                        </div>
+                        <div class="faq-answer">
+                            Wir bieten maßgeschneiderte Gesichtsbehandlungen, professionelle Hautanalysen sowie tiefenwirksame Pflegeanwendungen an, die individuell auf Ihren Hauttyp abgestimmt sind.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deep Dark Direct Contact & Google Maps Band -->
+    <section class="contact-band" id="kontakt">
+        <div class="contact-container">
+            <span class="section-tag" style="color: var(--accent);">Direkter Kontakt</span>
+            <h2>Bereuen Sie sich und Ihrer Haut eine bewusste Auszeit.</h2>
+            <p>Kontaktieren Sie uns jetzt unkompliziert für eine persönliche Terminabsprache in Stuttgart-Heumaden.</p>
+            <div class="contact-actions">
+                <a href="tel:+4915226483128" class="btn-primary" style="color: var(--bg-dark);">Jetzt anrufen</a>
+                <a href="https://wa.me/4915226483128" target="_blank" rel="noopener noreferrer" class="btn-secondary">Per WhatsApp schreiben</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Araiza%20Kosmetikstudio&query_place_id=ChIJO-MtXNTDmUcR1scYcYYNIek" target="_blank" rel="noopener noreferrer" class="btn-secondary">Route starten</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.<br><br>&copy; Araiza Kosmetikstudio, Stuttgart. Alle Rechte vorbehalten.</p>
+    </footer>
+
+    <!-- Mobile Bottom Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+4915226483128">
+            Anrufen
+            <span>Telefon</span>
+        </a>
+        <a href="https://wa.me/4915226483128" target="_blank" rel="noopener noreferrer">
+            WhatsApp
+            <span>Chatten</span>
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Araiza%20Kosmetikstudio&query_place_id=ChIJO-MtXNTDmUcR1scYcYYNIek" target="_blank" rel="noopener noreferrer">
+            Maps
+            <span>Route</span>
+        </a>
+    </div>
+
+    <!-- Script Interactions -->
+    <script>
+        function copyAddress() {
+            const address = "Mannspergerstraße 13A, 70619 Stuttgart";
+            navigator.clipboard.writeText(address).then(() => {
+                const btn = document.querySelector('.address-action');
+                const originalText = btn.innerText;
+                btn.innerText = "Adresse kopiert!";
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                }, 2000);
+            });
+        }
+
+        function switchService(index) {
+            const tabs = document.querySelectorAll('.service-tab');
+            const panels = document.querySelectorAll('.service-panel');
+
+            tabs.forEach(tab => tab.classList.remove('active'));
+            panels.forEach(panel => panel.classList.remove('active'));
+
+            tabs[index].classList.add('active');
+            panels[index].classList.add('active');
+        }
+
+        function toggleFaq(element) {
+            element.classList.toggle('open');
+            const sign = element.querySelector('.faq-question span:last-child');
+            sign.innerText = element.classList.contains('open') ? '–' : '+';
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
