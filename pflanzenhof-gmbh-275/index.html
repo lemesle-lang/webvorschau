@@ -1,0 +1,1656 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Pflanzenhof GmbH — Gärtnerei &amp; Pflanzenhof in Frankfurt am Main West">
+  <meta property="og:description" content="Pflanzenhof GmbH in Frankfurt am Main West. Bewertet mit 4.5★ (14 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EP%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pflanzenhof GmbH | Gärtnerei & Pflanzenhof in Frankfurt am Main West</title>
+  <meta name="description" content="Pflanzenhof GmbH in Frankfurt am Main West (Farbenstraße 101): Gesunde Pflanzen, Freiland- und Blütenvielfalt sowie bodenständige Fachberatung für Ihren Garten und Balkon.">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <style>
+    /* -------------------------------------------------------------
+       CSS RESET & VARIABLES
+       ------------------------------------------------------------- */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg-dark: #161A14;
+      --surface-dark: #21271E;
+      --surface-dark-glass: rgba(22, 26, 20, 0.82);
+      --border-dark: rgba(245, 243, 238, 0.14);
+      --border-dark-subtle: rgba(245, 243, 238, 0.08);
+      --ink-bright: #F5F3EE;
+      --ink-bright-muted: #B8B5AD;
+      
+      --bg-light: #F8F6F0;
+      --surface-light: #EDE9DF;
+      --border-light: rgba(21, 24, 31, 0.1);
+      --ink-dark: #15181F;
+      --ink-dark-muted: #555A63;
+      
+      --accent: #CFA063;
+      --accent-hover: #DFB175;
+      --accent-ink: #161A14;
+
+      --font-serif: "Fraunces", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --transition-smooth: 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-dark);
+      color: var(--ink-bright);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      overflow-x: hidden;
+      line-height: 1.6;
+      font-size: 1rem;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: color var(--transition-smooth), opacity var(--transition-smooth);
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    /* -------------------------------------------------------------
+       NAVBAR (Dark Glass Floating Pill)
+       ------------------------------------------------------------- */
+    .nav-wrapper {
+      position: fixed;
+      top: 1.25rem;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: center;
+      padding: 0 1rem;
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      width: 100%;
+      max-width: 1140px;
+      padding: 0.75rem 1.5rem;
+      background: rgba(22, 26, 20, 0.75);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border-dark);
+      border-radius: 999px;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1.2rem;
+      letter-spacing: -0.02em;
+      color: var(--ink-bright);
+    }
+
+    .brand-icon {
+      width: 24px;
+      height: 24px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+      list-style: none;
+    }
+
+    .nav-link {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--ink-bright-muted);
+    }
+
+    .nav-link:hover {
+      color: var(--ink-bright);
+    }
+
+    .nav-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.2rem;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 600;
+      font-size: 0.875rem;
+      border-radius: 999px;
+      transition: background-color var(--transition-smooth), transform var(--transition-smooth);
+    }
+
+    .nav-cta-btn:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    @media (max-width: 860px) {
+      .nav-links {
+        display: none;
+      }
+    }
+
+    /* -------------------------------------------------------------
+       HERO SECTION (Dark Atmospheric 3D Stage)
+       ------------------------------------------------------------- */
+    .hero-section {
+      position: relative;
+      background-color: var(--bg-dark);
+      color: var(--ink-bright);
+      padding-top: clamp(6.5rem, 10vw, 8.5rem);
+      padding-bottom: clamp(4rem, 6.5vw, 6rem);
+      overflow: hidden;
+      min-height: auto;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: clamp(2rem, 4vw, 4.5rem);
+      align-items: center;
+    }
+
+    /* Left Column & Entrance Stagger */
+    .hero-left {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      z-index: 2;
+    }
+
+    .city-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      background: rgba(245, 243, 238, 0.06);
+      border: 1px solid var(--border-dark);
+      font-size: 0.825rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.5rem;
+      opacity: 0;
+      animation: entranceFade 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards 0ms;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.4rem, 4.2vw, 4rem);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      color: var(--ink-bright);
+      margin-bottom: 1.5rem;
+      opacity: 0;
+      animation: entranceFade 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards 120ms;
+    }
+
+    .hero-description {
+      font-size: clamp(1.025rem, 1.2vw, 1.15rem);
+      color: var(--ink-bright-muted);
+      line-height: 1.65;
+      max-width: 540px;
+      margin-bottom: 2.25rem;
+      opacity: 0;
+      animation: entranceFade 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards 190ms;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem;
+      opacity: 0;
+      animation: entranceFade 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards 260ms;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.95rem 1.85rem;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 600;
+      font-size: 0.95rem;
+      border-radius: 999px;
+      box-shadow: 0 8px 24px rgba(207, 160, 99, 0.28);
+      transition: background-color var(--transition-smooth), transform var(--transition-smooth), box-shadow var(--transition-smooth);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(207, 160, 99, 0.38);
+    }
+
+    .btn-glass {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.95rem 1.85rem;
+      background: rgba(245, 243, 238, 0.05);
+      color: var(--ink-bright);
+      font-weight: 600;
+      font-size: 0.95rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-dark);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      transition: background-color var(--transition-smooth), border-color var(--transition-smooth), transform var(--transition-smooth);
+    }
+
+    .btn-glass:hover {
+      background: rgba(245, 243, 238, 0.12);
+      border-color: rgba(245, 243, 238, 0.3);
+      transform: translateY(-2px);
+    }
+
+    /* Right Column: 3D Stage Monolith */
+    .hero-right {
+      position: relative;
+      perspective: 1200px;
+      z-index: 2;
+    }
+
+    .monolith-card {
+      position: relative;
+      background: var(--surface-dark-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border-dark);
+      border-radius: 24px;
+      padding: clamp(1.75rem, 3vw, 2.25rem);
+      transform: rotateY(-9deg) rotateX(4deg);
+      transform-style: preserve-3d;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(245, 243, 238, 0.05);
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .monolith-card:hover {
+      transform: rotateY(-4deg) rotateX(2deg);
+    }
+
+    .floating-badge {
+      position: absolute;
+      top: -14px;
+      right: -14px;
+      transform: translateZ(48px);
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      font-size: 0.775rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    /* Animated trade visual slot (Pipeline Hook) */
+    [data-trade-visual="true"] {
+      width: 100%;
+      min-height: 110px;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .monolith-rating-block {
+      display: flex;
+      align-items: baseline;
+      gap: 0.85rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border-dark-subtle);
+      margin-bottom: 1.25rem;
+    }
+
+    .rating-number {
+      font-family: var(--font-serif);
+      font-size: 2.75rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--ink-bright);
+    }
+
+    .rating-details {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .stars-row {
+      display: flex;
+      gap: 0.2rem;
+      color: var(--accent);
+    }
+
+    .stars-row svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .rating-count {
+      font-size: 0.85rem;
+      color: var(--ink-bright-muted);
+    }
+
+    .monolith-info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+    }
+
+    .info-item-icon {
+      width: 20px;
+      height: 20px;
+      color: var(--accent);
+      margin-top: 0.2rem;
+      flex-shrink: 0;
+    }
+
+    .info-item-text {
+      font-size: 0.925rem;
+      color: var(--ink-bright);
+      line-height: 1.5;
+    }
+
+    .info-item-sub {
+      font-size: 0.8rem;
+      color: var(--ink-bright-muted);
+    }
+
+    .address-copy-row {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 0.35rem;
+    }
+
+    .btn-copy-address {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.775rem;
+      color: var(--accent);
+      padding: 0.25rem 0.55rem;
+      background: rgba(207, 160, 99, 0.1);
+      border: 1px solid rgba(207, 160, 99, 0.25);
+      border-radius: 6px;
+      transition: background-color var(--transition-smooth);
+    }
+
+    .btn-copy-address:hover {
+      background: rgba(207, 160, 99, 0.2);
+    }
+
+    .monolith-action {
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-dark-subtle);
+    }
+
+    .btn-monolith-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      width: 100%;
+      padding: 0.75rem;
+      background: rgba(245, 243, 238, 0.08);
+      border: 1px solid var(--border-dark);
+      border-radius: 12px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--ink-bright);
+      transition: background var(--transition-smooth), border-color var(--transition-smooth);
+    }
+
+    .btn-monolith-link:hover {
+      background: rgba(245, 243, 238, 0.16);
+      border-color: rgba(245, 243, 238, 0.3);
+    }
+
+    @keyframes entranceFade {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 992px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+        padding-top: 2rem;
+      }
+      .hero-right {
+        max-width: 520px;
+        margin: 0 auto;
+        width: 100%;
+      }
+      .monolith-card {
+        transform: none;
+      }
+      .monolith-card:hover {
+        transform: none;
+      }
+    }
+
+    /* -------------------------------------------------------------
+       KINETIC TICKER BAND (Dark Scroll Strip)
+       ------------------------------------------------------------- */
+    .ticker-band {
+      background-color: #121510;
+      border-top: 1px solid var(--border-dark-subtle);
+      border-bottom: 1px solid var(--border-dark-subtle);
+      padding: 1.25rem 0;
+      overflow: hidden;
+      white-space: nowrap;
+      position: relative;
+      z-index: 2;
+    }
+
+    .ticker-track {
+      display: inline-flex;
+      animation: tickerRun 28s linear infinite;
+    }
+
+    .ticker-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.75rem;
+      padding-right: 1.75rem;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--ink-bright-muted);
+    }
+
+    .ticker-separator {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    @keyframes tickerRun {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* -------------------------------------------------------------
+       SCULPTED LIGHT SECTION 2 (Architectural Canvas)
+       ------------------------------------------------------------- */
+    .section-light {
+      background-color: var(--bg-light);
+      color: var(--ink-dark);
+      border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+      position: relative;
+      z-index: 3;
+      margin-top: -24px;
+      padding: clamp(4.5rem, 8vw, 7rem) 1.5rem;
+    }
+
+    .section-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      margin-bottom: clamp(2.5rem, 5vw, 4rem);
+      max-width: 680px;
+    }
+
+    .section-kicker {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #9E7438;
+      margin-bottom: 0.75rem;
+      display: block;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 3.2vw, 3rem);
+      font-weight: 600;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: var(--ink-dark);
+      margin-bottom: 1rem;
+    }
+
+    .section-subtext {
+      font-size: 1.05rem;
+      color: var(--ink-dark-muted);
+      line-height: 1.65;
+    }
+
+    /* Bento Grid */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .bento-card {
+      border-radius: 20px;
+      padding: clamp(2rem, 3vw, 2.75rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+    }
+
+    .bento-card:hover {
+      transform: translateY(-3px);
+    }
+
+    /* Dark Featured Card inside light section */
+    .bento-card-dark {
+      background-color: var(--surface-dark);
+      color: var(--ink-bright);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.12);
+      border: 1px solid rgba(245, 243, 238, 0.08);
+      grid-row: span 2;
+    }
+
+    .bento-card-dark .card-title {
+      color: var(--ink-bright);
+    }
+
+    .bento-card-dark .card-body {
+      color: var(--ink-bright-muted);
+    }
+
+    .bento-card-light {
+      background-color: var(--surface-light);
+      color: var(--ink-dark);
+      border: 1px solid var(--border-light);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    .bento-card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+      background: rgba(207, 160, 99, 0.15);
+      color: var(--accent);
+    }
+
+    .bento-card-dark .bento-card-icon {
+      background: rgba(207, 160, 99, 0.2);
+    }
+
+    .card-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.35rem, 1.8vw, 1.65rem);
+      font-weight: 600;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+      margin-bottom: 0.85rem;
+    }
+
+    .card-body {
+      font-size: 0.975rem;
+      line-height: 1.65;
+      margin-bottom: 1.5rem;
+    }
+
+    .card-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      margin-top: auto;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(21, 24, 31, 0.08);
+    }
+
+    .bento-card-dark .card-list {
+      border-top: 1px solid rgba(245, 243, 238, 0.1);
+    }
+
+    .card-list-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .card-list-item svg {
+      width: 16px;
+      height: 16px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 900px) {
+      .bento-grid {
+        grid-template-columns: 1fr;
+      }
+      .bento-card-dark {
+        grid-row: auto;
+      }
+    }
+
+    /* -------------------------------------------------------------
+       DARK SECTION: QUALITÄT & HÄUFIGE FRAGEN (FAQ)
+       ------------------------------------------------------------- */
+    .section-dark {
+      background-color: var(--bg-dark);
+      color: var(--ink-bright);
+      padding: clamp(4.5rem, 8vw, 7rem) 1.5rem;
+      border-top: 1px solid var(--border-dark-subtle);
+    }
+
+    .section-dark .section-title {
+      color: var(--ink-bright);
+    }
+
+    .section-dark .section-subtext {
+      color: var(--ink-bright-muted);
+    }
+
+    .dark-pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-bottom: 4.5rem;
+    }
+
+    .pillar-card {
+      background: var(--surface-dark);
+      border: 1px solid var(--border-dark);
+      border-radius: 18px;
+      padding: 2rem;
+    }
+
+    .pillar-number {
+      font-family: var(--font-serif);
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+
+    .pillar-heading {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--ink-bright);
+      margin-bottom: 0.65rem;
+    }
+
+    .pillar-desc {
+      font-size: 0.925rem;
+      color: var(--ink-bright-muted);
+      line-height: 1.6;
+    }
+
+    @media (max-width: 860px) {
+      .dark-pillars-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* FAQ Details/Summary Accordion */
+    .faq-container {
+      max-width: 840px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .faq-item:first-of-type {
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .faq-summary {
+      padding: 1.5rem 0;
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--ink-bright);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      list-style: none;
+      transition: color var(--transition-smooth);
+    }
+
+    .faq-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-summary:hover {
+      color: var(--accent);
+    }
+
+    .faq-icon {
+      width: 20px;
+      height: 20px;
+      transition: transform var(--transition-smooth);
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    details[open] .faq-icon {
+      transform: rotate(180deg);
+    }
+
+    .faq-content {
+      padding-bottom: 1.5rem;
+      font-size: 0.975rem;
+      color: var(--ink-bright-muted);
+      line-height: 1.65;
+    }
+
+    /* -------------------------------------------------------------
+       SECTION: STANDORT & KONTAKT
+       ------------------------------------------------------------- */
+    .section-contact {
+      background-color: #11140F;
+      color: var(--ink-bright);
+      padding: clamp(4.5rem, 8vw, 6.5rem) 1.5rem;
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      background: var(--surface-dark);
+      border: 1px solid var(--border-dark);
+      border-radius: 24px;
+      padding: clamp(2rem, 4vw, 3.5rem);
+    }
+
+    .contact-col-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .contact-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.8rem, 2.5vw, 2.4rem);
+      font-weight: 600;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+      color: var(--ink-bright);
+    }
+
+    .contact-note {
+      font-size: 0.95rem;
+      color: var(--ink-bright-muted);
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+
+    .contact-data-card {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      background: rgba(22, 26, 20, 0.6);
+      border: 1px solid var(--border-dark-subtle);
+      border-radius: 16px;
+      padding: 1.5rem;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+    }
+
+    .contact-row svg {
+      width: 22px;
+      height: 22px;
+      color: var(--accent);
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+
+    .contact-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-bright-muted);
+      margin-bottom: 0.2rem;
+    }
+
+    .contact-value {
+      font-size: 1.05rem;
+      color: var(--ink-bright);
+      font-weight: 500;
+    }
+
+    .contact-col-right {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 1.5rem;
+      background: rgba(22, 26, 20, 0.4);
+      border: 1px solid var(--border-dark-subtle);
+      border-radius: 16px;
+      padding: clamp(1.5rem, 3vw, 2.25rem);
+    }
+
+    .hours-info-box {
+      font-size: 0.95rem;
+      color: var(--ink-bright-muted);
+      line-height: 1.6;
+    }
+
+    .hours-info-box strong {
+      color: var(--ink-bright);
+    }
+
+    .contact-cta-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    @media (max-width: 860px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* -------------------------------------------------------------
+       FOOTER
+       ------------------------------------------------------------- */
+    .site-footer {
+      background-color: #0E100D;
+      color: var(--ink-bright-muted);
+      padding: 3rem 1.5rem 6.5rem; /* extra space for mobile bottom bar */
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border-dark-subtle);
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.75rem;
+    }
+
+    .footer-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border-dark-subtle);
+    }
+
+    .footer-brand {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--ink-bright);
+    }
+
+    .footer-disclaimer {
+      font-size: 0.825rem;
+      line-height: 1.6;
+      color: #8C8982;
+      max-width: 780px;
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.8rem;
+    }
+
+    /* -------------------------------------------------------------
+       MOBILE FIXED BOTTOM ACTION BAR
+       ------------------------------------------------------------- */
+    .mobile-bottom-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 99;
+      background: rgba(22, 26, 20, 0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-top: 1px solid var(--border-dark);
+      padding: 0.75rem 1rem;
+      gap: 0.75rem;
+    }
+
+    .mobile-bar-btn {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .mobile-bar-call {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .mobile-bar-route {
+      background: rgba(245, 243, 238, 0.1);
+      color: var(--ink-bright);
+      border: 1px solid var(--border-dark);
+    }
+
+    @media (max-width: 768px) {
+      .mobile-bottom-bar {
+        display: flex;
+      }
+    }
+
+    /* -------------------------------------------------------------
+       COPY TOAST NOTIFICATION
+       ------------------------------------------------------------- */
+    .toast-notice {
+      position: fixed;
+      bottom: 5.5rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(30px);
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 600;
+      font-size: 0.875rem;
+      padding: 0.65rem 1.25rem;
+      border-radius: 999px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+      z-index: 999;
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .toast-notice.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+  </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#CFA063;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#161A14!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/farm-greenhouse.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#161A14 68%,transparent) 0%,color-mix(in srgb,#161A14 58%,transparent) 46%,color-mix(in srgb,#161A14 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#CFA063;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#CFA063 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+  <!-- FLOATING NAVBAR -->
+  <header class="nav-wrapper">
+    <nav class="navbar" aria-label="Hauptnavigation">
+      <a href="#" class="brand" aria-label="Pflanzenhof GmbH Startseite">
+        <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22v-9"/>
+          <path d="M9 10C9 5.5 12 3 12 3s3 2.5 3 7c0 2-1 3.5-3 3.5S9 12 9 10z"/>
+          <path d="M4 14c2.5-1 4.5 0 5 2-1.5 2-4 2-5 0z"/>
+          <path d="M20 14c-2.5-1-4.5 0-5 2 1.5 2 4 2 5 0z"/>
+        </svg>
+        <span>Pflanzenhof GmbH</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#sortiment" class="nav-link">Sortiment</a></li>
+        <li><a href="#pflanzenhof" class="nav-link">Über uns</a></li>
+        <li><a href="#fragen" class="nav-link">Fragen & Antworten</a></li>
+        <li><a href="#kontakt" class="nav-link">Standort</a></li>
+      </ul>
+
+      <a href="tel:+496937002331" class="nav-cta-btn" aria-label="Jetzt anrufen unter +49 69 37002331">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        <span>Jetzt anrufen</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section" data-hero-bg="true">
+    <div class="hero-container">
+      
+      <!-- Left Column -->
+      <div class="hero-left">
+        <div class="city-badge">
+          Gärtnerei &amp; Pflanzenhof · Frankfurt am Main West
+        </div>
+        <h1 class="hero-title">
+          Kräftiges Grün &amp; gesunde Pflanzen für Ihr Zuhause.
+        </h1>
+        <p class="hero-description">
+          Ihr lokaler Pflanzenhof an der Farbenstraße in Frankfurt am Main West. Wir bieten Ihnen sorgfältig kultivierte Gartenpflanzen, saisonale Blütenpracht und fundierte Beratung direkt vom Fachpersonal vor Ort.
+        </p>
+        <div class="hero-actions">
+          <a href="tel:+496937002331" class="btn-primary">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>Jetzt anrufen</span>
+          </a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Pflanzenhof%20GmbH%20Farbenstra%C3%9Fe%20101%2C%2065931%20Frankfurt%20am%20Main%20West" target="_blank" rel="noopener noreferrer" class="btn-glass">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="3 11 22 2 13 21 11 13 3 11"/>
+            </svg>
+            <span>Route starten</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column: 3D Stage Card -->
+      <div class="hero-right">
+        <div class="monolith-card">
+          <div class="floating-badge">Gärtnerei vor Ort</div>
+          
+          <!-- Exact Required Tag for Pipeline SVG Graphic -->
+          <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Gärtnerei &amp; Pflanzenhof">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M13 50 V31 A19 19 0 0 1 51 31 V50 Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><line x1="32" y1="12" x2="32" y2="50" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.4"/><line x1="13" y1="32" x2="51" y2="32" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.4"/><g class="tv10-sway"><path d="M32 45 C32 36, 25 32, 22 33 C22 39, 27 43, 32 45 Z" stroke="#CFA063" stroke-width="1.8" stroke-linejoin="round"/><path d="M32 45 C32 35, 39 30, 42 31 C42 38, 37 42, 32 45 Z" stroke="#CFA063" stroke-width="1.8" stroke-linejoin="round"/></g></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Gärtnerei &amp; Pflanzenhof</span>
+      <span class="tv10-sub">Pflanzen · Frische · Beratung</span>
+    </div>
+  </div>
+
+          <div class="monolith-rating-block">
+            <span class="rating-number">4.5</span>
+            <div class="rating-details">
+              <div class="stars-row" aria-label="Bewertung 4.5 von 5 Sternen">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+              </div>
+              <span class="rating-count">14 Google-Bewertungen</span>
+            </div>
+          </div>
+
+          <div class="monolith-info-list">
+            <div class="info-item">
+              <svg class="info-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <div>
+                <p class="info-item-text" id="address-text">Farbenstraße 101, 65931 Frankfurt am Main West</p>
+                <div class="address-copy-row">
+                  <span class="info-item-sub">Standort Frankfurt-Sindlingen</span>
+                  <button type="button" class="btn-copy-address" id="copy-btn" aria-label="Adresse in die Zwischenablage kopieren">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                    </svg>
+                    <span>Adresse kopieren</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <svg class="info-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <div>
+                <a href="tel:+496937002331" class="info-item-text" style="font-weight: 600;">+49 69 37002331</a>
+                <p class="info-item-sub">Telefonischer Kundenservice</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="monolith-action">
+            <a href="https://www.google.com/maps/search/?api=1&query=Pflanzenhof%20GmbH%20Farbenstra%C3%9Fe%20101%2C%2065931%20Frankfurt%20am%20Main%20West" target="_blank" rel="noopener noreferrer" class="btn-monolith-link">
+              <span>Google Maps Profil aufrufen</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15 3 21 3 21 9"/>
+                <line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- KINETIC SCROLL BAND (Dark hairlines, zero white fade) -->
+  <div class="ticker-band" aria-hidden="true">
+    <div class="ticker-track">
+      <div class="ticker-item">Gärtnerei &amp; Pflanzenhof<span class="ticker-separator"></span></div>
+      <div class="ticker-item">Freiland- &amp; Balkonpflanzen<span class="ticker-separator"></span></div>
+      <div class="ticker-item">Saisonale Blütenpracht<span class="ticker-separator"></span></div>
+      <div class="ticker-item">Farbenstraße 101, Frankfurt West<span class="ticker-separator"></span></div>
+      <div class="ticker-item">Fachkundige Pflanzberatung<span class="ticker-separator"></span></div>
+      <div class="ticker-item">Qualität direkt vom Hof<span class="ticker-separator"></span></div>
+      <!-- Duplicate for seamless scroll -->
+      <div class="ticker-item">Gärtnerei &amp; Pflanzenhof<span class="ticker-separator"></span></div>
+      <div class="ticker-item">Freiland- &amp; Balkonpflanzen<span class="ticker-separator"></span></div>
+      <div class="ticker-item">Saisonale Blütenpracht<span class="ticker-separator"></span></div>
+      <div class="ticker-item">Farbenstraße 101, Frankfurt West<span class="ticker-separator"></span></div>
+      <div class="ticker-item">Fachkundige Pflanzberatung<span class="ticker-separator"></span></div>
+      <div class="ticker-item">Qualität direkt vom Hof<span class="ticker-separator"></span></div>
+    </div>
+  </div>
+
+  <!-- SCULPTED LIGHT SECTION 2: BENTO / SORTIMENT -->
+  <section class="section-light" id="sortiment">
+    <div class="section-container">
+      
+      <div class="section-header">
+        <span class="section-kicker">Botanische Vielfalt vor Ort</span>
+        <h2 class="section-title">Frische Pflanzenkulturen mit Wurzeln in Frankfurt.</h2>
+        <p class="section-subtext">
+          Ob Sie Ihren Garten neu anlegen, den Stadtbalkon bepflanzen oder nach langlebigen Stauden suchen: Auf unserem Pflanzenhof finden Sie gesunde Bestände und echte gärtnerische Unterstützung.
+        </p>
+      </div>
+
+      <div class="bento-grid">
+        
+        <!-- Dark Featured Bento Card -->
+        <div class="bento-card bento-card-dark">
+          <div>
+            <div class="bento-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <h3 class="card-title">Garten- &amp; Freilandpflanzen</h3>
+            <p class="card-body">
+              Robuste Stauden, Gehölze und Gräser, die für unser regionales Klima optimal vorbereitet sind. Unsere Pflanzen wachsen unter besten Bedingungen heran, um in Ihrem Garten kräftig weiterzuwachsen.
+            </p>
+          </div>
+          <ul class="card-list">
+            <li class="card-list-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Winterharte Stauden &amp; Ziergehölze</span>
+            </li>
+            <li class="card-list-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Hecken- und Solitärpflanzen</span>
+            </li>
+            <li class="card-list-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Kräftig ausgebildetes Wurzelwerk</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Light Bento Card 1 -->
+        <div class="bento-card bento-card-light">
+          <div>
+            <div class="bento-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M12 8v8"/>
+                <path d="M8 12h8"/>
+              </svg>
+            </div>
+            <h3 class="card-title">Saisonblumen &amp; Balkonbepflanzung</h3>
+            <p class="card-body">
+              Farbenfrohe Saisonbepflanzung im Jahresverlauf – von Frühjahrsblühern über sommerliche Blütenmeere bis hin zu herbstlichen Akzenten.
+            </p>
+          </div>
+          <ul class="card-list">
+            <li class="card-list-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Frische Saisonware im direkten Verkauf</span>
+            </li>
+            <li class="card-list-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Reiche Blütenstände &amp; widerstandsfähige Sorten</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Light Bento Card 2 -->
+        <div class="bento-card bento-card-light">
+          <div>
+            <div class="bento-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+              </svg>
+            </div>
+            <h3 class="card-title">Pflanzerden, Nährstoffe &amp; Zubehör</h3>
+            <p class="card-body">
+              Die Grundlage für jedes gesunde Wachstum: Hochwertige Substrate, organische Düngemittel und passende Pflanzgefäße für beste Einwurzelergebnisse.
+            </p>
+          </div>
+          <ul class="card-list">
+            <li class="card-list-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Strukturstabile Qualitäts-Substrate</span>
+            </li>
+            <li class="card-list-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Gezielte Nährstoffberatung für Ihre Beete</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DARK ATMOSPHERIC SECTION: PHILOSOPHIE & FAQ -->
+  <section class="section-dark" id="pflanzenhof">
+    <div class="section-container">
+      
+      <div class="section-header">
+        <span class="section-kicker">Gärtnerisches Handeln</span>
+        <h2 class="section-title">Verlässlichkeit, Pflanzengesundheit und Kundennähe.</h2>
+        <p class="section-subtext">
+          Als inhabergeführte Pflanzenhof GmbH in Frankfurt am Main West setzen wir auf ehrliche Qualität, gesunde Aufzucht und verlässlichen Rat für jede Gartengröße.
+        </p>
+      </div>
+
+      <!-- 3 Dark Pillars -->
+      <div class="dark-pillars-grid">
+        <div class="pillar-card">
+          <div class="pillar-number">01</div>
+          <h3 class="pillar-heading">Gepflegtes Sortiment</h3>
+          <p class="pillar-desc">
+            Wir achten penibel auf vitale Wurzelballen, schädlingsfreie Triebe und standsichere Töpfe. So gedeiht jede Pflanze nach dem Einsetzen zuverlässig.
+          </p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-number">02</div>
+          <h3 class="pillar-heading">Fachkundiger Rat</h3>
+          <p class="pillar-desc">
+            Fragen zum optimalen Standort, Bodenverhältnissen oder Rückschnitt? Bei uns erhalten Sie praxiserprobte Antworten direkt vor Ort.
+          </p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-number">03</div>
+          <h3 class="pillar-heading">Regionale Anbindung</h3>
+          <p class="pillar-desc">
+            Bequem erreichbar im Frankfurter Westen über die Farbenstraße mit Parkmöglichkeiten für einen unkomplizierten Einkauf und Transport.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ Section -->
+      <div class="faq-container" id="fragen">
+        <div class="section-header" style="margin-bottom: 2rem;">
+          <span class="section-kicker">Wissenswertes</span>
+          <h3 class="section-title" style="font-size: 1.85rem;">Häufige Fragen zu unserem Pflanzenhof</h3>
+        </div>
+
+        <div class="faq-item">
+          <details>
+            <summary class="faq-summary">
+              <span>Bieten Sie Pflanzen für schattige Gartenbereiche und Nordbalkone an?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </summary>
+            <div class="faq-content">
+              Ja, wir führen verschiedene schattenverträgliche Stauden, Farne, Gräser und Blühpflanzen, die auch ohne direkte Sonneneinstrahlung hervorragend gedeihen. Sprechen Sie uns bei Ihrem Besuch gerne darauf an.
+            </div>
+          </details>
+        </div>
+
+        <div class="faq-item">
+          <details>
+            <summary class="faq-summary">
+              <span>Kann ich telefonisch erfragen, ob bestimmte Pflanzensorten vorrätig sind?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </summary>
+            <div class="faq-content">
+              Selbstverständlich. Rufen Sie uns unter <a href="tel:+496937002331" style="color: var(--accent); text-decoration: underline;">+49 69 37002331</a> an, um tagesaktuelle Verfügbarkeiten bestimmter Arten oder Stückzahlen direkt mit unserem Team abzuklären.
+            </div>
+          </details>
+        </div>
+
+        <div class="faq-item">
+          <details>
+            <summary class="faq-summary">
+              <span>Gibt es vor Ort Parkmöglichkeiten für den Pflanzentransport?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </summary>
+            <div class="faq-content">
+              Ja, an unserem Standort in der Farbenstraße 101 in 65931 Frankfurt am Main West können Sie bequem heranfahren, um Erden, Gefäße und größere Pflanzen direkt in Ihr Fahrzeug zu verladen.
+            </div>
+          </details>
+        </div>
+
+        <div class="faq-item">
+          <details>
+            <summary class="faq-summary">
+              <span>Wo finde ich die aktuellen Öffnungszeiten des Pflanzenhofs?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </summary>
+            <div class="faq-content">
+              Da sich Öffnungszeiten in Gärtnereien nach den Jahreszeiten richten können, pflegen wir die tagesaktuellen Angaben direkt in unserem Unternehmensprofil auf Google Maps.
+            </div>
+          </details>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION: STANDORT & KONTAKT -->
+  <section class="section-contact" id="kontakt">
+    <div class="section-container">
+      
+      <div class="contact-grid">
+        
+        <div class="contact-col-left">
+          <div>
+            <span class="section-kicker">Ihr Weg zu uns</span>
+            <h2 class="contact-title">Besuchen Sie die Pflanzenhof GmbH in Frankfurt am Main West.</h2>
+            <p class="contact-note">
+              Erleben Sie unser pflanzliches Sortiment persönlich vor Ort. Bei Fragen zur Auswahl oder Vorbestellungen stehen wir Ihnen gerne telefonisch zur Seite.
+            </p>
+          </div>
+
+          <div class="contact-data-card">
+            <div class="contact-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <div>
+                <div class="contact-label">Adresse</div>
+                <div class="contact-value">Farbenstraße 101, 65931 Frankfurt am Main West</div>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <div>
+                <div class="contact-label">Telefonische Auskunft</div>
+                <div class="contact-value"><a href="tel:+496937002331">+49 69 37002331</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-col-right">
+          <div class="hours-info-box">
+            <p style="margin-bottom: 0.75rem;">
+              <strong>Öffnungszeiten &amp; Saisonzeiten:</strong>
+            </p>
+            <p>
+              Tagesaktuelle Öffnungszeiten sowie saisonale Anpassungen entnehmen Sie bitte direkt unserem verifizierten Profil auf Google Maps oder erfragen diese kurz telefonisch.
+            </p>
+          </div>
+
+          <div class="contact-cta-group">
+            <a href="https://www.google.com/maps/search/?api=1&query=Pflanzenhof%20GmbH%20Farbenstra%C3%9Fe%20101%2C%2065931%20Frankfurt%20am%20Main%20West" target="_blank" rel="noopener noreferrer" class="btn-primary" style="justify-content: center;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="3 11 22 2 13 21 11 13 3 11"/>
+              </svg>
+              <span>Aktuelle Öffnungszeiten &amp; Route auf Google Maps</span>
+            </a>
+            
+            <a href="tel:+496937002331" class="btn-glass" style="justify-content: center;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>Telefonisch Kontakt aufnehmen</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">Pflanzenhof GmbH</div>
+        <p style="font-size: 0.85rem; color: var(--ink-bright-muted);">
+          Gärtnerei &amp; Pflanzenhof in Frankfurt am Main West
+        </p>
+      </div>
+
+      <div class="footer-disclaimer">
+        Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum &amp; Datenschutz werden bei Live-Schaltung ergänzt.
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; Pflanzenhof GmbH · Farbenstraße 101, 65931 Frankfurt am Main West</div>
+        <div>Telefon: +49 69 37002331</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY ACTION BAR -->
+  <aside class="mobile-bottom-bar" aria-label="Schnellzugriff Kontakte">
+    <a href="tel:+496937002331" class="mobile-bar-btn mobile-bar-call">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span>Jetzt anrufen</span>
+    </a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Pflanzenhof%20GmbH%20Farbenstra%C3%9Fe%20101%2C%2065931%20Frankfurt%20am%20Main%20West" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn mobile-bar-route">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="3 11 22 2 13 21 11 13 3 11"/>
+      </svg>
+      <span>Route starten</span>
+    </a>
+  </aside>
+
+  <!-- ADDRESS COPY TOAST -->
+  <div class="toast-notice" id="copy-toast" role="status" aria-live="polite">
+    Adresse in die Zwischenablage kopiert!
+  </div>
+
+  <script>
+    // 1-Click Copy Address with Visual Feedback
+    const copyBtn = document.getElementById('copy-btn');
+    const toast = document.getElementById('copy-toast');
+    const addressToCopy = "Farbenstraße 101, 65931 Frankfurt am Main West";
+
+    if (copyBtn && toast) {
+      copyBtn.addEventListener('click', function() {
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(addressToCopy).then(showToast);
+        } else {
+          // Fallback
+          const textArea = document.createElement("textarea");
+          textArea.value = addressToCopy;
+          textArea.style.position = "fixed";
+          textArea.style.opacity = "0";
+          document.body.appendChild(textArea);
+          textArea.focus();
+          textArea.select();
+          try {
+            document.execCommand('copy');
+            showToast();
+          } catch (err) {
+            console.error('Kopieren fehlgeschlagen', err);
+          }
+          document.body.removeChild(textArea);
+        }
+      });
+    }
+
+    function showToast() {
+      toast.classList.add('show');
+      setTimeout(function() {
+        toast.classList.remove('show');
+      }, 2500);
+    }
+  </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
