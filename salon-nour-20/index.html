@@ -1,1071 +1,354 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="description" content="Salon Nour in Berlin. Bewertet mit 5★ (65 Google-Bewertungen).">
-  <meta property="og:title" content="Salon Nour — Friseursalon in Berlin">
-  <meta property="og:description" content="Salon Nour in Berlin. Bewertet mit 5★ (65 Google-Bewertungen).">
+  <title>Salon Nour — Friseursalon (Berlin)</title>
+  <meta name="description" content="Salon Nour in Berlin. 5 von 5 Sternen (65 Google-Bewertungen).">
+  <meta property="og:title" content="Salon Nour — Friseursalon (Berlin)">
+  <meta property="og:description" content="Salon Nour in Berlin. 5 von 5 Sternen (65 Google-Bewertungen).">
   <meta property="og:type" content="website">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ES%3C%2Ftext%3E%3C%2Fsvg%3E">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Salon Nour — Friseursalon & Styling in Berlin</title>
-    
-    <!-- LOKAL GEHOSTETE TYPOGRAFIE (DSGVO-konform) -->
-    <link rel="stylesheet" href="../fonts/fonts.css">
-    
-    <style>
-        /* === DESIGN SYSTEM & PALETTE === */
-        :root {
-            --color-dark-ground: #181412;
-            --color-dark-surface: #231D1A;
-            --color-light-ground: #F8F5F0;
-            --color-light-surface: #EFE9E0;
-            --color-accent: #D8A87A;
-            --color-accent-hover: #C59467;
-            --color-bright-ink: #F5F3EE;
-            --color-dark-ink: #15181F;
-            --color-muted: #9E968F;
-            
-            --font-serif: "Cormorant Garamond", Georgia, serif;
-            --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
-            
-            --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
-        }
-
-        *, *::before, *::after {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        html {
-            scroll-behavior: smooth;
-            background-color: var(--color-dark-ground);
-            color: var(--color-bright-ink);
-            font-family: var(--font-sans);
-            font-size: 16px;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        body {
-            overflow-x: hidden;
-        }
-
-        /* === FLOATING NAVBAR ===_*/
-        .navbar-container {
-            position: fixed;
-            top: 1.5rem;
-            left: 50%;
-            transform: translateX(-50%);
-            width: min(92%, 1280px);
-            z-index: 100;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0.85rem 1.75rem;
-            background: rgba(24, 20, 18, 0.75);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border: 1px solid rgba(216, 168, 122, 0.15);
-            border-radius: 999px;
-        }
-
-        .nav-brand {
-            font-family: var(--font-serif);
-            font-size: 1.4rem;
-            font-weight: 600;
-            color: var(--color-bright-ink);
-            text-decoration: none;
-            letter-spacing: -0.02em;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2rem;
-            list-style: none;
-            align-items: center;
-        }
-
-        .nav-links a {
-            color: var(--color-bright-ink);
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 400;
-            opacity: 0.85;
-            transition: opacity 0.3s var(--transition-smooth);
-        }
-
-        .nav-links a:hover {
-            opacity: 1;
-            color: var(--color-accent);
-        }
-
-        .nav-cta {
-            background: var(--color-accent);
-            color: var(--color-dark-ground);
-            padding: 0.6rem 1.25rem;
-            border-radius: 999px;
-            font-weight: 600;
-            font-size: 0.85rem;
-            text-decoration: none;
-            transition: background 0.3s var(--transition-smooth), transform 0.3s var(--transition-smooth);
-        }
-
-        .nav-cta:hover {
-            background: var(--color-accent-hover);
-            transform: translateY(-1px);
-        }
-
-        /* === HERO SECTION === */
-        header.hero {
-            position: relative;
-            min-height: auto;
-            padding: clamp(6rem, 8.5vw, 8rem) 5% clamp(3rem, 5vw, 4.5rem);
-            display: flex;
-            align-items: center;
-            background-color: var(--color-dark-ground);
-            overflow: visible;
-        }
-
-        /* Pipeline-Hook für Branchenfoto */
-        header.hero[data-hero-bg="true"]::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(to bottom, rgba(24, 20, 18, 0.7), rgba(24, 20, 18, 0.92));
-            z-index: 1;
-        }
-
-        .hero-inner {
-            position: relative;
-            z-index: 2;
-            width: min(100%, 1280px);
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1.1fr 0.9fr;
-            gap: 4rem;
-            align-items: center;
-        }
-
-        /* Hero Left Staggered Entrance */
-        .hero-content {
-            display: flex;
-            flex-direction: column;
-            gap: 1.75rem;
-        }
-
-        .city-tag {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            font-size: 0.85rem;
-            font-weight: 500;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: var(--color-accent);
-            opacity: 0;
-            animation: fadeInStagger 0.8s var(--transition-smooth) forwards 0ms;
-        }
-
-        h1.hero-title {
-            font-family: var(--font-serif);
-            font-size: clamp(3rem, 5.5vw, 5rem);
-            font-weight: 600;
-            line-height: 1.05;
-            letter-spacing: -0.02em;
-            color: var(--color-bright-ink);
-            opacity: 0;
-            animation: fadeInStagger 0.8s var(--transition-smooth) forwards 120ms;
-        }
-
-        .hero-promise {
-            font-size: clamp(1.05rem, 1.2vw, 1.25rem);
-            line-height: 1.6;
-            color: var(--color-bright-ink);
-            opacity: 0.85;
-            max-width: 540px;
-            opacity: 0;
-            animation: fadeInStagger 0.8s var(--transition-smooth) forwards 200ms;
-        }
-
-        .hero-cta-group {
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-            margin-top: 0.5rem;
-            opacity: 0;
-            animation: fadeInStagger 0.8s var(--transition-smooth) forwards 280ms;
-        }
-
-        .btn-primary {
-            background: var(--color-accent);
-            color: var(--color-dark-ground);
-            padding: 0.9rem 2rem;
-            border-radius: 999px;
-            font-weight: 600;
-            font-size: 0.95rem;
-            text-decoration: none;
-            transition: all 0.3s var(--transition-smooth);
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            border: 1px solid var(--color-accent);
-        }
-
-        .btn-primary:hover {
-            background: var(--color-accent-hover);
-            border-color: var(--color-accent-hover);
-            transform: translateY(-2px);
-        }
-
-        .btn-secondary-glass {
-            background: rgba(255, 255, 255, 0.05);
-            color: var(--color-bright-ink);
-            padding: 0.9rem 2rem;
-            border-radius: 999px;
-            font-weight: 500;
-            font-size: 0.95rem;
-            text-decoration: none;
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(245, 243, 238, 0.15);
-            transition: all 0.3s var(--transition-smooth);
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        .btn-secondary-glass:hover {
-            background: rgba(255, 255, 255, 0.1);
-            border-color: rgba(245, 243, 238, 0.3);
-            transform: translateY(-2px);
-        }
-
-        @keyframes fadeInStagger {
-            from {
-                opacity: 0;
-                transform: translateY(20px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        /* Hero Right 3D Monolith */
-        .hero-stage-right {
-            perspective: 1200px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 2rem 0;
-        }
-
-        .monolith-card {
-            position: relative;
-            width: 100%;
-            max-width: 440px;
-            background: rgba(20, 22, 26, 0.78);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(216, 168, 122, 0.2);
-            border-radius: 28px;
-            padding: 2.5rem;
-            transform: rotateY(-9deg) rotateX(4deg);
-            transform-style: preserve-3d;
-            box-shadow: 0 30px 60px rgba(0,0,0,0.5);
-            overflow: visible;
-        }
-
-        .floating-corner-badge {
-            position: absolute;
-            top: -18px;
-            right: 24px;
-            background: var(--color-accent);
-            color: var(--color-dark-ground);
-            padding: 0.5rem 1rem;
-            border-radius: 999px;
-            font-size: 0.75rem;
-            font-weight: 700;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-            transform: translateZ(48px);
-            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
-        }
-
-        /* Trade Visual Slot */
-        [data-trade-visual="true"] {
-            width: 100%;
-            height: 120px;
-            margin-bottom: 1.5rem;
-            border-radius: 16px;
-            background: rgba(216, 168, 122, 0.05);
-            border: 1px dashed rgba(216, 168, 122, 0.3);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            position: relative;
-            overflow: hidden;
-        }
-        [data-trade-visual="true"]::after {
-            content: 'Salon Nour Studio';
-            font-family: var(--font-serif);
-            font-size: 1.1rem;
-            color: var(--color-accent);
-            opacity: 0.8;
-            letter-spacing: 0.05em;
-        }
-
-        .monolith-rating {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            margin-bottom: 1.5rem;
-            padding-bottom: 1.5rem;
-            border-bottom: 1px solid rgba(245, 243, 238, 0.1);
-        }
-
-        .stars {
-            color: var(--color-accent);
-            letter-spacing: 2px;
-            font-size: 1.1rem;
-        }
-
-        .rating-text {
-            font-size: 0.9rem;
-            color: var(--color-bright-ink);
-            opacity: 0.9;
-        }
-
-        .monolith-address {
-            margin-bottom: 1.5rem;
-        }
-
-        .address-label {
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: var(--color-muted);
-            margin-bottom: 0.4rem;
-        }
-
-        .address-value {
-            font-size: 1.05rem;
-            color: var(--color-bright-ink);
-            font-weight: 500;
-            margin-bottom: 0.8rem;
-        }
-
-        .address-actions {
-            display: flex;
-            gap: 0.75rem;
-        }
-
-        .btn-copy, .btn-map {
-            background: rgba(255, 255, 255, 0.06);
-            color: var(--color-bright-ink);
-            border: 1px solid rgba(245, 243, 238, 0.12);
-            padding: 0.5rem 1rem;
-            border-radius: 8px;
-            font-size: 0.85rem;
-            cursor: pointer;
-            text-decoration: none;
-            transition: all 0.2s ease;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-        }
-
-        .btn-copy:hover, .btn-map:hover {
-            background: rgba(255, 255, 255, 0.12);
-            border-color: var(--color-accent);
-            color: var(--color-accent);
-        }
-
-        /* Toast Feedback */
-        .toast {
-            position: fixed;
-            bottom: 2rem;
-            left: 50%;
-            transform: translateX(-50%) translateY(100px);
-            background: var(--color-accent);
-            color: var(--color-dark-ground);
-            padding: 0.75rem 1.5rem;
-            border-radius: 999px;
-            font-weight: 600;
-            font-size: 0.9rem;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-            transition: transform 0.4s var(--transition-smooth);
-            z-index: 1000;
-        }
-        .toast.show {
-            transform: translateX(-50%) translateY(0);
-        }
-
-
-        /* === KINETIC TYPOGRAPHY BAND === */
-        .kinetic-band {
-            background: var(--color-dark-surface);
-            padding: 2.5rem 0;
-            border-top: 1px solid rgba(245, 243, 238, 0.08);
-            border-bottom: 1px solid rgba(245, 243, 238, 0.08);
-            overflow: hidden;
-            white-space: nowrap;
-            position: relative;
-            z-index: 2;
-        }
-
-        .kinetic-track {
-            display: inline-block;
-            animation: marquee 35s linear infinite;
-            font-family: var(--font-serif);
-            font-size: 2rem;
-            font-weight: 600;
-            color: var(--color-bright-ink);
-            opacity: 0.85;
-            letter-spacing: -0.01em;
-        }
-
-        .kinetic-track span {
-            margin-right: 3rem;
-            color: var(--color-accent);
-        }
-
-        @keyframes marquee {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
-        }
-
-
-        /* === SECTION 2: CRISP LIGHT ARCHITECTURAL CANVAS === */
-        .sculpted-light-section {
-            background-color: var(--color-light-ground);
-            color: var(--color-dark-ink);
-            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
-            position: relative;
-            z-index: 3;
-            margin-top: -24px;
-            padding: clamp(5rem, 8vw, 8rem) 5%;
-        }
-
-        .section-container {
-            width: min(100%, 1280px);
-            margin: 0 auto;
-        }
-
-        .section-header-wrap {
-            max-width: 680px;
-            margin-bottom: 4rem;
-        }
-
-        .section-subtag {
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: #8C7865;
-            font-weight: 600;
-            margin-bottom: 1rem;
-            display: block;
-        }
-
-        .section-title {
-            font-family: var(--font-serif);
-            font-size: clamp(2.5rem, 4.5vw, 4rem);
-            font-weight: 600;
-            line-height: 1.1;
-            letter-spacing: -0.02em;
-            color: var(--color-dark-ink);
-        }
-
-        /* Asymmetric Bento / Editorial Layout */
-        .editorial-bento {
-            display: grid;
-            grid-template-columns: 1.2fr 1fr;
-            gap: 2rem;
-        }
-
-        .featured-card {
-            background: var(--color-dark-surface);
-            color: var(--color-bright-ink);
-            border-radius: 24px;
-            padding: 3rem;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            position: relative;
-            overflow: hidden;
-            box-shadow: 0 20px 40px rgba(21, 24, 31, 0.08);
-        }
-
-        .featured-card h3 {
-            font-family: var(--font-serif);
-            font-size: 2.2rem;
-            font-weight: 600;
-            margin-bottom: 1.25rem;
-            color: var(--color-bright-ink);
-        }
-
-        .featured-card p {
-            font-size: 1.05rem;
-            line-height: 1.6;
-            opacity: 0.85;
-            margin-bottom: 2rem;
-            color: var(--color-bright-ink);
-        }
-
-        .services-stack {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-        }
-
-        .service-block {
-            background: var(--color-light-surface);
-            border-radius: 20px;
-            padding: 2rem;
-            border: 1px solid rgba(21, 24, 31, 0.06);
-            transition: transform 0.3s var(--transition-smooth), border-color 0.3s ease;
-        }
-
-        .service-block:hover {
-            transform: translateY(-3px);
-            border-color: var(--color-accent);
-        }
-
-        .service-block h4 {
-            font-family: var(--font-serif);
-            font-size: 1.5rem;
-            font-weight: 600;
-            color: var(--color-dark-ink);
-            margin-bottom: 0.5rem;
-        }
-
-        .service-block p {
-            font-size: 0.95rem;
-            line-height: 1.5;
-            color: var(--color-dark-ink);
-            opacity: 0.75;
-        }
-
-
-        /* === DARK WHY-US & FAQ SECTION === */
-        .dark-details-section {
-            background-color: var(--color-dark-ground);
-            color: var(--color-bright-ink);
-            padding: clamp(5rem, 8vw, 8rem) 5%;
-            position: relative;
-            z-index: 3;
-            border-top: 1px solid rgba(245, 243, 238, 0.08);
-        }
-
-        .faq-grid {
-            display: grid;
-            grid-template-columns: 1fr 1.2fr;
-            gap: 4rem;
-            align-items: start;
-        }
-
-        .faq-intro h2 {
-            font-family: var(--font-serif);
-            font-size: clamp(2.5rem, 4vw, 3.5rem);
-            font-weight: 600;
-            line-height: 1.1;
-            margin-bottom: 1.5rem;
-            color: var(--color-bright-ink);
-        }
-
-        .faq-intro p {
-            font-size: 1.05rem;
-            line-height: 1.6;
-            color: var(--color-bright-ink);
-            opacity: 0.8;
-        }
-
-        .faq-list {
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-        }
-
-        details {
-            background: var(--color-dark-surface);
-            border: 1px solid rgba(245, 243, 238, 0.1);
-            border-radius: 16px;
-            padding: 1.5rem 2rem;
-            transition: border-color 0.3s ease;
-        }
-
-        details[open] {
-            border-color: var(--color-accent);
-        }
-
-        summary {
-            font-family: var(--font-serif);
-            font-size: 1.35rem;
-            font-weight: 600;
-            color: var(--color-bright-ink);
-            cursor: pointer;
-            list-style: none;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        summary::-webkit-details-marker {
-            display: none;
-        }
-
-        summary::after {
-            content: '+';
-            font-family: var(--font-sans);
-            font-size: 1.5rem;
-            color: var(--color-accent);
-            transition: transform 0.3s ease;
-        }
-
-        details[open] summary::after {
-            transform: rotate(45deg);
-        }
-
-        details p {
-            margin-top: 1rem;
-            font-size: 0.95rem;
-            line-height: 1.6;
-            color: var(--color-bright-ink);
-            opacity: 0.8;
-        }
-
-
-        /* === CONTACT & FOOTER BAND === */
-        .contact-footer-band {
-            background-color: var(--color-dark-ground);
-            color: var(--color-bright-ink);
-            padding: clamp(4rem, 6vw, 6rem) 5% 3rem;
-            border-top: 1px solid rgba(245, 243, 238, 0.08);
-            position: relative;
-            z-index: 3;
-            text-align: center;
-        }
-
-        .contact-box {
-            max-width: 800px;
-            margin: 0 auto 5rem;
-            background: var(--color-dark-surface);
-            border: 1px solid rgba(216, 168, 122, 0.2);
-            border-radius: 32px;
-            padding: 4rem 2rem;
-            box-shadow: 0 30px 60px rgba(0,0,0,0.4);
-        }
-
-        .contact-box h2 {
-            font-family: var(--font-serif);
-            font-size: clamp(2.2rem, 4vw, 3.2rem);
-            font-weight: 600;
-            margin-bottom: 1rem;
-            color: var(--color-bright-ink);
-        }
-
-        .contact-box p {
-            font-size: 1.05rem;
-            color: var(--color-bright-ink);
-            opacity: 0.8;
-            margin-bottom: 2.5rem;
-        }
-
-        .action-buttons {
-            display: flex;
-            justify-content: center;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        .map-note {
-            font-size: 0.9rem;
-            color: var(--color-muted);
-            margin-top: 1.5rem;
-        }
-
-        .map-note a {
-            color: var(--color-accent);
-            text-decoration: underline;
-        }
-
-        .footer-legal {
-            max-width: 700px;
-            margin: 0 auto;
-            font-size: 0.85rem;
-            color: var(--color-muted);
-            line-height: 1.5;
-            border-top: 1px solid rgba(245, 243, 238, 0.06);
-            padding-top: 2rem;
-        }
-
-
-        /* === MOBILE BOTTOM BAR === */
-        .mobile-bottom-bar {
-            display: none;
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            background: rgba(24, 20, 18, 0.95);
-            backdrop-filter: blur(14px);
-            border-top: 1px solid rgba(216, 168, 122, 0.2);
-            padding: 0.75rem 1rem;
-            z-index: 1000;
-            justify-content: space-around;
-            gap: 0.5rem;
-        }
-
-        .mobile-bottom-bar a {
-            flex: 1;
-            text-align: center;
-            padding: 0.6rem 0;
-            border-radius: 8px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.3rem;
-        }
-
-        .mob-call {
-            background: rgba(255, 255, 255, 0.08);
-            color: var(--color-bright-ink);
-            border: 1px solid rgba(245, 243, 238, 0.15);
-        }
-
-        .mob-whatsapp {
-            background: #25D366;
-            color: #FFFFFF;
-        }
-
-        .mob-route {
-            background: var(--color-accent);
-            color: var(--color-dark-ground);
-        }
-
-        /* === RESPONSIVE BREAKPOINTS === */
-        @media(max-width: 968px) {
-            .hero-inner {
-                grid-template-columns: 1fr;
-                gap: 3rem;
-            }
-            .hero-stage-right {
-                justify-content: flex-start;
-            }
-            .editorial-bento {
-                grid-template-columns: 1fr;
-            }
-            .faq-grid {
-                grid-template-columns: 1fr;
-                gap: 2.5rem;
-            }
-            .nav-links {
-                display: none;
-            }
-        }
-
-        @media(max-width: 768px) {
-            .mobile-bottom-bar {
-                display: flex;
-            }
-            body {
-                padding-bottom: 70px;
-            }
-            .navbar-container {
-                width: 92%;
-                padding: 0.75rem 1.25rem;
-            }
-        }
-    </style>
-<style id="v10-crisp-polish">
-    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
-    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
-    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
-    ::selection{background:#D8A87A;color:#141518;}
-    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
-    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
-    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
-    
-    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
-    
-    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
-    .tv10-stage:hover{border-bottom-color:#D8A87A;}
-    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#D8A87A 14%,transparent);}
-    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
-    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
-    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
-    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
-    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
-    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
-    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
-    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
-    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
-    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
-    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
-    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
-    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
-    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
-    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
-    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
-    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
-    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
-    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
-    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
-    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
-    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
-    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
-    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
-    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
-    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
-    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
-    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
-    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
-    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
-  
-
-    
-
-
-    /*v10.8-mobilefix*/
-    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"],[class*="mobile-cta"],[class*="bottom-cta"],[class*="sticky-cta"],[class*="action-bar"],[class*="fixed-cta"]{display:none!important;}body{padding-bottom:0!important;}header,nav,.navbar,[class*="nav-wrap"],[class*="navbar"]{position:relative!important;top:auto!important;}}
-
-
-    /*v10.8-mobilefix2*/
-    [id*="toast"]:not(.show):not(.visible):not(.active):not(.open):not(.is-visible):not(.is-open),[class*="toast"]:not(.show):not(.visible):not(.active):not(.open):not(.is-visible):not(.is-open){opacity:0!important;visibility:hidden!important;pointer-events:none!important;}
-    @media(max-width:768px){*,*::before,*::after{box-sizing:border-box!important;}html,body,main,section,body{padding-bottom:0!important;}section>div,main>div,[class*="grid"],[class*="bento"],[class*="dock"],[class*="split"],[class*="hero-inner"],[class*="hero-content"],[class*="hero-layout"],[class*="hero-wrap"],[class*="hero-container"]{grid-template-columns:minmax(0,1fr)!important;max-width:100%!important;width:100%!important;min-width:0!important;margin-left:auto!important;margin-right:auto!important;}[class*="hero-grid"],[class*="hero-inner"],[class*="hero-layout"],[class*="hero-content"],[class*="dock"],[class*="split"]{flex-direction:column!important;}[class*="card"],[class*="monolith"],[class*="perspective"],[class*="3d"],[class*="dock"]{transform:none!important;perspective:none!important;max-width:100%!important;min-width:0!important;margin-left:0!important;margin-right:0!important;}[class*="float"],[class*="corner"]{right:12px!important;left:auto!important;transform:none!important;max-width:calc(100% - 24px)!important;}[class*="actions"],[class*="btns"],[class*="buttons"],[class*="cta"]{flex-wrap:wrap!important;max-width:100%!important;}h1,h2,h3,p,a,li{overflow-wrap:break-word!important;}.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"],[class*="mobile-cta"],[class*="bottom-cta"],[class*="sticky-cta"],[class*="action-bar"],[class*="fixed-cta"]{display:none!important;}header,nav,.navbar,[class*="nav-wrap"],[class*="navbar"]{position:relative!important;top:auto!important;max-width:100%!important;}}
-
-
-    /*v10.8-mobilefix3*/
-    [id*="toast"]:not(.show):not(.visible):not(.active):not(.open):not(.is-visible):not(.is-open),[class*="toast"]:not(.show):not(.visible):not(.active):not(.open):not(.is-visible):not(.is-open){opacity:0!important;visibility:hidden!important;pointer-events:none!important;}
-    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background:transparent!important;overflow:visible!important;border-radius:0!important;}
-    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;top:0!important;bottom:0!important;left:50%!important;right:auto!important;width:100vw!important;transform:translateX(-50%)!important;z-index:0!important;pointer-events:none!important;background-color:#1A1316!important;background-image:linear-gradient(180deg,color-mix(in srgb,#1A1316 82%,transparent) 0%,color-mix(in srgb,#1A1316 74%,transparent) 46%,color-mix(in srgb,#1A1316 95%,transparent) 100%),url("../assets/hair-salon.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:1!important;filter:none!important;}
-    [data-hero-bg="true"]::after{content:none!important;display:none!important;}
-    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
-    @media(max-width:768px){*,*::before,*::after{box-sizing:border-box!important;}html,body,main,section,[data-hero-bg="true"]{overflow-x:clip!important;max-width:100%!important;}body{padding-bottom:0!important;}section div:not([class*="marquee"]):not([class*="ticker"]):not([class*="track"]),section article,section aside,main div:not([class*="marquee"]):not([class*="ticker"]):not([class*="track"]),main article{min-width:0!important;max-width:100%!important;}section>div,main>div,[class*="grid"],[class*="bento"],[class*="dock"],[class*="split"],[class*="hero-inner"],[class*="hero-content"],[class*="hero-layout"],[class*="hero-wrap"],[class*="hero-container"]{grid-template-columns:minmax(0,1fr)!important;width:100%!important;margin-left:auto!important;margin-right:auto!important;}[class*="hero-grid"],[class*="hero-inner"],[class*="hero-layout"],[class*="hero-content"],[class*="dock"],[class*="split"]{flex-direction:column!important;}[class*="card"],[class*="panel"],[class*="tab-content"],[class*="monolith"],[class*="perspective"],[class*="3d"],[class*="dock"]{transform:none!important;perspective:none!important;max-width:100%!important;min-width:0!important;margin-left:0!important;margin-right:0!important;}[class*="panel"],[class*="tab-content"]{padding-left:20px!important;padding-right:20px!important;}[class*="float"],[class*="corner"]{right:12px!important;left:auto!important;transform:none!important;max-width:calc(100% - 24px)!important;}[class*="actions"],[class*="btns"],[class*="buttons"],[class*="cta"]{flex-wrap:wrap!important;max-width:100%!important;}h1{font-size:clamp(1.75rem,8vw,2.45rem)!important;}h2{font-size:clamp(1.35rem,6vw,1.9rem)!important;}h3{font-size:clamp(1.18rem,5.4vw,1.6rem)!important;}h1,h2,h3,p,a,li{overflow-wrap:anywhere!important;hyphens:auto!important;-webkit-hyphens:auto!important;}.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"],[class*="mobile-cta"],[class*="bottom-cta"],[class*="sticky-cta"],[class*="action-bar"],[class*="fixed-cta"]{display:none!important;}header,nav,.navbar,[class*="nav-wrap"],[class*="navbar"]{position:relative!important;top:auto!important;max-width:100%!important;}}
-</style>
-</head>
-<body>
-
-    <!-- FLOATING NAVBAR -->
-    <nav class="navbar-container">
-        <a href="#" class="nav-brand">Salon Nour</a>
-        <ul class="nav-links">
-            <li><a href="#leistungen">Leistungen</a></li>
-            <li><a href="#philosophie">Philosophie</a></li>
-            <li><a href="#kontakt">Kontakt & Route</a></li>
-        </ul>
-        <a href="tel:+491729598951" class="nav-cta">Jetzt anrufen</a>
-    </nav>
-
-    <!-- HERO SECTION -->
-    <header class="hero" data-hero-bg="true">
-        <div class="hero-inner">
-            <!-- Left Column -->
-            <div class="hero-content">
-                <span class="city-tag">Friseursalon & Styling · Berlin-Wedding</span>
-                <h1 class="hero-title">Präzision im Schnitt. Harmonie in Farbe.</h1>
-                <p class="hero-promise">Willkommen im Salon Nour in der Prinzenallee. Erleben Sie typgerechte Beratung, meisterhaftes Handwerk und eine entspannte Auszeit für Ihr Haar.</p>
-                
-                <div class="hero-cta-group">
-                    <a href="https://wa.me/491729598951" target="_blank" rel="noopener noreferrer" class="btn-primary">
-                        Per WhatsApp schreiben
-                    </a>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Salon%20Nour&query_place_id=ChIJZVnAsgBTqEcRpNLAKHOm72s" target="_blank" rel="noopener noreferrer" class="btn-secondary-glass">
-                        Route starten
-                    </a>
-                </div>
-            </div>
-
-            <!-- Right Column: 3D Monolith -->
-            <div class="hero-stage-right">
-                <div class="monolith-card">
-                    <div class="floating-corner-badge">Top-Bewertet</div>
-                    
-                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Friseursalon &amp; Styling">
-    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="26" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 4" stroke-opacity="0.35"/><g class="tv10-snip-top"><line x1="21" y1="22" x2="50" y2="39" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="17" cy="20" r="5" stroke="currentColor" stroke-width="1.9"/></g><g class="tv10-snip-bot"><line x1="21" y1="42" x2="50" y2="25" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="17" cy="44" r="5" stroke="currentColor" stroke-width="1.9"/></g><circle cx="34.5" cy="32" r="2.6" fill="#D8A87A"/></svg></div>
-    <div class="tv10-meta">
-      <span class="tv10-kicker">Friseursalon &amp; Styling</span>
-      <span class="tv10-sub">Schnitt · Farbe · Beratung</span>
-    </div>
-  </div>
-
-                    <div class="monolith-rating">
-                        <div class="stars">★★★★★</div>
-                        <div class="rating-text"><strong>5 / 5</strong> · 65 Bewertungen auf Google</div>
-                    </div>
-
-                    <div class="monolith-address">
-                        <div class="address-label">Standort</div>
-                        <div class="address-value" id="salonAddress">Prinzenallee 29, 13359 Berlin</div>
-                        <div class="address-actions">
-                            <button class="btn-copy" onclick="copyAddressText()">Adresse kopieren</button>
-                            <a href="https://www.google.com/maps/search/?api=1&query=Salon%20Nour&query_place_id=ChIJZVnAsgBTqEcRpNLAKHOm72s" target="_blank" rel="noopener noreferrer" class="btn-map">Google Maps</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!-- KINETIC TYPOGRAPHY BAND -->
-    <div class="kinetic-band">
-        <div class="kinetic-track">
-            <span>Salon Nour Berlin</span> ✦ <span>Haarschnitt & Styling</span> ✦ <span>Farbveredelung</span> ✦ <span>Individuelle Beratung</span> ✦ <span>Salon Nour Berlin</span> ✦ <span>Haarschnitt & Styling</span> ✦ <span>Farbveredelung</span> ✦ <span>Individuelle Beratung</span>
-        </div>
-    </div>
-
-    <!-- SECTION 2: CRISP LIGHT ARCHITECTURAL CANVAS -->
-    <section class="sculpted-light-section" id="leistungen">
-        <div class="section-container">
-            <div class="section-header-wrap">
-                <span class="section-subtag">Handwerkskunst & Ästhetik</span>
-                <h2 class="section-title">Maßgeschneiderte Services für Ihren individuellen Ausdruck.</h2>
-            </div>
-
-            <div class="editorial-bento">
-                <!-- Featured Card -->
-                <div class="featured-card">
-                    <div>
-                        <h3>Individuelle Farb- & Schnittphilosophie</h3>
-                        <p>Jedes Haar ist einzigartig. Im Salon Nour nehmen wir uns die Zeit, Ihre Wünsche zu verstehen und sie harmonisch mit Ihrer natürlichen Haarstruktur und Ihrem Typ in Einklang zu bringen.</p>
-                    </div>
-                    <a href="https://wa.me/491729598951" target="_blank" rel="noopener noreferrer" class="btn-primary" style="align-self: flex-start;">Termin anfragen</a>
-                </div>
-
-                <!-- Services Stack -->
-                <div class="services-stack">
-                    <div class="service-block">
-                        <h4>Haarschnitt & Styling</h4>
-                        <p>Präzise Schnitte, die perfekt fallen, pflegeleicht im Alltag sind und Ihre Persönlichkeit unterstreichen.</p>
-                    </div>
-
-                    <div class="service-block" id="philosophie">
-                        <h4>Farb- & Strähnentechniken</h4>
-                        <p>Von sanften Reflexen bis zu ausdrucksstarken Farbnuancen – wir arbeiten mit schonenden, hochwertigen Produkten.</p>
-                    </div>
-
-                    <div class="service-block">
-                        <h4>Pflege & Veredelung</h4>
-                        <p>Intensive Treatments für Glanz, Feuchtigkeit und spürbare Vitalität bis in die Spitzen.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- DARK WHY-US & FAQ SECTION -->
-    <section class="dark-details-section">
-        <div class="section-container">
-            <div class="faq-grid">
-                <div class="faq-intro">
-                    <h2>Häufige Fragen & Antworten</h2>
-                    <p>Erfahren Sie mehr über unseren Salon, die Anfahrt und wie Sie unkompliziert mit uns in Kontakt treten können.</p>
-                </div>
-
-                <div class="faq-list">
-                    <details>
-                        <summary>Wie vereinbare ich am besten einen Termin?</summary>
-                        <p>Sie erreichen uns ganz unkompliziert telefonisch oder direkt per WhatsApp unter +49 172 9598951, um Ihren Wunschtermin zu besprechen.</p>
-                    </details>
-
-                    <details>
-                        <summary>Wo befindet sich der Salon Nour?</summary>
-                        <p>Unser Salon liegt zentral in der Prinzenallee 29 in 13359 Berlin (Wedding). Öffentliche Verkehrsmittel sowie Parkmöglichkeiten befinden sich in direkter Umgebung.</p>
-                    </details>
-
-                    <details>
-                        <summary>Welche Zahlungsmöglichkeiten gibt es?</summary>
-                        <p>Sie können vor Ort bequem bar oder mit gängigen unbaren Zahlungsmethoden bezahlen.</p>
-                    </details>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT & FOOTER BAND -->
-    <section class="contact-footer-band" id="kontakt">
-        <div class="section-container">
-            <div class="contact-box">
-                <h2>Bereit für eine frische Ausstrahlung?</h2>
-                <p>Besuchen Sie uns in Berlin-Wedding oder vereinbaren Sie direkt Ihren persönlichen Termin.</p>
-                
-                <div class="action-buttons">
-                    <a href="tel:+491729598951" class="btn-primary">Jetzt anrufen</a>
-                    <a href="https://wa.me/491729598951" target="_blank" rel="noopener noreferrer" class="btn-secondary-glass">Per WhatsApp schreiben</a>
-                </div>
-
-                <div class="map-note">
-                    Hinweis: <a href="https://www.google.com/maps/search/?api=1&query=Salon%20Nour&query_place_id=ChIJZVnAsgBTqEcRpNLAKHOm72s" target="_blank" rel="noopener noreferrer">Aktuelle Öffnungszeiten & Route auf Google Maps ansehen</a>
-                </div>
-            </div>
-
-            <div class="footer-legal">
-                Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
-            </div>
-        </div>
-    </section>
-
-    <!-- MOBILE BOTTOM BAR -->
-    <div class="mobile-bottom-bar">
-        <a href="tel:+491729598951" class="mob-call">Anrufen</a>
-        <a href="https://wa.me/491729598951" target="_blank" rel="noopener noreferrer" class="mob-whatsapp">WhatsApp</a>
-        <a href="https://www.google.com/maps/search/?api=1&query=Salon%20Nour&query_place_id=ChIJZVnAsgBTqEcRpNLAKHOm72s" target="_blank" rel="noopener noreferrer" class="mob-route">Route</a>
-    </div>
-
-    <!-- TOAST NOTIFICATION -->
-    <div class="toast" id="toastNotification">Adresse in die Zwischenablage kopiert!</div>
-
-    <script>
-        function copyAddressText() {
-            const addressText = document.getElementById('salonAddress').innerText;
-            navigator.clipboard.writeText(addressText).then(() => {
-                const toast = document.getElementById('toastNotification');
-                toast.classList.add('show');
-                setTimeout(() => {
-                    toast.classList.remove('show');
-                }, 3000);
-            }).catch(err => {
-                console.error('Fehler beim Kopieren: ', err);
-            });
-        }
-    </script>
-<script id="v10-contrast-guard">
-(function(){
-  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
-  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
-  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
-  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
-  function run(){
-    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
-    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
-    for(var i=0;i<ns.length;i++){
-      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
-      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
-      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
-      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
-      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
-      if(cr(fg,bg)<min){
-        var light=cr(w,bg)>=cr(d,bg);
-        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
-        if(el.tagName==='A'||el.tagName==='BUTTON'){
-          var ob=p(cs.backgroundColor);
-          if(!ob||ob.a<0.5){
-            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
-            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
-          }
-        }
-      }
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23181412%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23D8A87A%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ES%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <style>
+    /* v11.0-locked-mobile-first */
+    :root{
+      --hero-bg:#181412;
+      --dark-surf:#231D1A;
+      --light-bg:#F8F5F0;
+      --light-surf:#EFE9E0;
+      --accent:#D8A87A;
+      --accent-ink:#121418;
+      --ink-light:#F5F3EE;
+      --ink-light-muted:rgba(245,243,238,.76);
+      --ink-dark:#151820;
+      --ink-dark-muted:#4F5563;
+      --line-dark:rgba(245,243,238,.14);
+      --line-light:rgba(21,24,32,.11);
+      --font-display:"Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --font-body:"Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --ease:cubic-bezier(0.16,1,0.3,1);
     }
-  }
-  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
-})();
-</script>
+    *,*::before,*::after{box-sizing:border-box;}
+    html{scroll-behavior:smooth;overflow-x:clip;max-width:100%;}
+    body{margin:0;padding:0;overflow-x:clip;max-width:100%;background:var(--hero-bg);color:var(--ink-dark);font-family:var(--font-body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    img,svg{display:block;max-width:100%;}
+    a{color:inherit;text-decoration:none;}
+    button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;}
+    :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px;}
+    ::selection{background:var(--accent);color:var(--accent-ink);}
+    .num{font-variant-numeric:tabular-nums;}
+    .wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px;}
+
+    /* HERO PLEIN ÉCRAN (IMG OBJECT-FIT: ZERO BANDE NOIRE, ZERO OVERFLOW) */
+    .hero{position:relative;width:100%;overflow:hidden;background:var(--hero-bg);color:var(--ink-light);padding:16px 0 56px;}
+    .hero-bg-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0;opacity:.34;filter:saturate(.82) contrast(1.05);pointer-events:none;}
+    .hero-scrim{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,color-mix(in srgb,var(--hero-bg) 76%,transparent) 0%,color-mix(in srgb,var(--hero-bg) 68%,transparent) 45%,color-mix(in srgb,var(--hero-bg) 96%,transparent) 100%);}
+    .hero-inner{position:relative;z-index:2;}
+
+    /* NAVBAR STATIQUE PROPRE (NE FLOTTE JAMAIS SUR LES TITRES SUR IPHONE) */
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-radius:18px;background:rgba(16,18,22,.62);border:1px solid var(--line-dark);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);margin-bottom:32px;}
+    .brand{display:flex;align-items:center;gap:10px;min-width:0;flex:1 1 auto;}
+    .brand-mark{width:34px;height:34px;flex:0 0 34px;border-radius:10px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-family:var(--font-display);font-weight:700;font-size:1rem;}
+    .brand-name{font-weight:600;font-size:.94rem;line-height:1.25;color:var(--ink-light);overflow-wrap:break-word;min-width:0;}
+    .nav-links{display:none;align-items:center;gap:22px;font-size:.9rem;color:var(--ink-light-muted);}
+    .nav-links a:hover{color:var(--ink-light);}
+    .nav-cta{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:40px;padding:8px 14px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:600;font-size:.84rem;white-space:nowrap;transition:transform 160ms var(--ease);}
+    .nav-cta:active{transform:scale(.97);}
+
+    /* HERO CONTENU MOBILE-FIRST */
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:center;}
+    .hero-copy{min-width:0;}
+    .rating-pill{display:inline-flex;align-items:center;flex-wrap:wrap;gap:8px;max-width:100%;padding:7px 13px;border-radius:999px;background:rgba(245,243,238,.08);border:1px solid var(--line-dark);font-size:.82rem;font-weight:500;color:var(--ink-light);margin-bottom:18px;}
+    .stars{display:inline-flex;gap:2px;color:var(--accent);}
+    .stars svg{width:14px;height:14px;fill:currentColor;}
+    h1{margin:0 0 14px;font-family:var(--font-display);font-weight:700;font-size:clamp(1.9rem,7.2vw,3.45rem);line-height:1.08;letter-spacing:-.025em;color:var(--ink-light);overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto;text-wrap:balance;}
+    .hero-lead{margin:0 0 24px;font-size:clamp(.98rem,3.6vw,1.12rem);line-height:1.58;color:var(--ink-light-muted);max-width:60ch;overflow-wrap:break-word;}
+    .cta-row{display:flex;flex-wrap:wrap;gap:10px;width:100%;}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:999px;font-weight:600;font-size:.94rem;line-height:1.2;text-align:center;max-width:100%;transition:transform 180ms var(--ease),background-color 180ms var(--ease),border-color 180ms var(--ease);}
+    .btn svg{width:17px;height:17px;flex:0 0 17px;}
+    .btn:active{transform:scale(.98);}
+    .btn-primary{background:var(--accent);color:var(--accent-ink);}
+    .btn-ghost{background:rgba(245,243,238,.08);color:var(--ink-light);border:1px solid rgba(245,243,238,.28);}
+    .btn-ghost:hover{background:rgba(245,243,238,.15);}
+    .btn-dark{background:var(--hero-bg);color:var(--ink-light);}
+    .hero .cta-row .btn{flex:1 1 160px;}
+
+    /* DOCK / CARTE MÉTIER + INFOS (ZERO 3D QUI DÉBORDE) */
+    .info-dock{background:rgba(18,20,25,.78);border:1px solid var(--line-dark);border-radius:20px;padding:18px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:grid;grid-template-columns:minmax(0,1fr);gap:16px;min-width:0;}
+    .trade-box{display:flex;align-items:center;gap:14px;min-width:0;}
+    .tv-wrap{width:56px;height:56px;flex:0 0 56px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--ink-light);}
+    .tv-wrap svg{width:46px;height:46px;}
+    .tv-meta{min-width:0;display:flex;flex-direction:column;gap:2px;}
+    .tv-title{font-weight:700;font-size:.92rem;color:var(--ink-light);line-height:1.25;overflow-wrap:break-word;}
+    .tv-sub{font-size:.8rem;color:var(--ink-light-muted);line-height:1.35;overflow-wrap:break-word;}
+    .dock-cell{border-top:1px solid var(--line-dark);padding-top:14px;min-width:0;}
+    .dock-label{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:4px;}
+    .dock-val{font-size:.92rem;color:var(--ink-light);line-height:1.4;overflow-wrap:break-word;margin-bottom:8px;}
+    .dock-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
+    .text-link{display:inline-flex;align-items:center;gap:6px;min-height:36px;font-size:.86rem;font-weight:600;color:var(--accent);padding:4px 0;}
+    .text-link:hover{text-decoration:underline;text-underline-offset:4px;}
+    .copy-inline{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 12px;border-radius:999px;border:1px solid var(--line-dark);background:rgba(245,243,238,.06);color:var(--ink-light);font-size:.82rem;font-weight:600;transition:background-color 160ms var(--ease),color 160ms var(--ease);}
+    .copy-inline.copied{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);}
+
+    /* SECTION 2 CLAIRE SCULPTÉE (ARRONDIS HAUT, MARGES SYMÉTRIQUES) */
+    .band-light{position:relative;z-index:3;background:var(--light-bg);color:var(--ink-dark);padding:52px 0;border-radius:26px 26px 0 0;margin-top:-24px;}
+    .band-light-flat{background:var(--light-bg);color:var(--ink-dark);padding:52px 0;}
+    .sec-head{margin-bottom:28px;max-width:64ch;}
+    .sec-kicker{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-dark-muted);margin-bottom:8px;}
+    h2{margin:0 0 10px;font-family:var(--font-display);font-weight:700;font-size:clamp(1.5rem,6vw,2.45rem);line-height:1.14;letter-spacing:-.02em;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto;text-wrap:balance;}
+    .sec-lead{margin:0;color:var(--ink-dark-muted);font-size:.98rem;max-width:62ch;overflow-wrap:break-word;}
+
+    /* VARIANTE 0 : LISTE ÉDITORIALE À FILETS (ZERO BOÎTES LOURDES) */
+    .ed-list{border-top:1px solid var(--line-light);}
+    .ed-item{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:22px 0;border-bottom:1px solid var(--line-light);min-width:0;}
+    .ed-item.is-featured{background:var(--hero-bg);color:var(--ink-light);border-radius:18px;padding:22px 20px;margin:16px 0;border-bottom:0;}
+    .ed-item.is-featured .ed-num{color:var(--accent);}
+    .ed-item.is-featured .ed-desc{color:var(--ink-light-muted);}
+    .ed-num{font-size:.82rem;font-weight:700;letter-spacing:.06em;color:var(--ink-dark-muted);}
+    .ed-title{margin:0 0 6px;font-family:var(--font-display);font-weight:700;font-size:clamp(1.18rem,4.6vw,1.5rem);line-height:1.22;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto;}
+    .ed-desc{margin:0;color:var(--ink-dark-muted);font-size:.95rem;max-width:62ch;overflow-wrap:break-word;}
+
+    /* VARIANTE 1 : BENTO ASYMÉTRIQUE */
+    .bento-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;}
+    .bento-card{background:var(--light-surf);border:1px solid var(--line-light);border-radius:18px;padding:22px 20px;min-width:0;}
+    .bento-card.is-featured{background:var(--hero-bg);color:var(--ink-light);border-color:transparent;}
+    .bento-card.is-featured .ed-num{color:var(--accent);}
+    .bento-card.is-featured .ed-desc{color:var(--ink-light-muted);}
+
+    /* VARIANTE 2 : ONGLETS INTERACTIFS PROPRES (100 % CENTRÉS SUR IPHONE) */
+    .tabs-bar{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:18px;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
+    .tabs-bar::-webkit-scrollbar{display:none;}
+    .tab-btn{flex:0 0 auto;min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid var(--line-light);background:var(--light-surf);color:var(--ink-dark);font-size:.88rem;font-weight:600;white-space:nowrap;transition:background-color 180ms var(--ease),color 180ms var(--ease);}
+    .tab-btn[aria-selected="true"]{background:var(--hero-bg);color:var(--ink-light);border-color:var(--hero-bg);}
+    .tab-panel{background:var(--light-surf);border:1px solid var(--line-light);border-radius:20px;padding:22px 20px;min-width:0;width:100%;}
+    .tab-panel[hidden]{display:none;}
+    .tab-points{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px;}
+    .tab-points li{display:flex;align-items:flex-start;gap:10px;font-size:.94rem;color:var(--ink-dark);overflow-wrap:break-word;min-width:0;}
+    .tab-points svg{width:18px;height:18px;flex:0 0 18px;margin-top:3px;color:var(--hero-bg);}
+
+    /* BANDEAU DÉFILANT 100 % SAFE IOS SAFARI (ZERO OVERFLOW, ZERO VOILE BLANC) */
+    .marquee{width:100%;overflow:hidden;background:var(--hero-bg);color:var(--ink-light);padding:20px 0;border-top:1px solid var(--line-dark);border-bottom:1px solid var(--line-dark);}
+    .marquee-track{display:flex;width:max-content;align-items:center;gap:28px;animation:v11Marquee 26s linear infinite;will-change:transform;}
+    .marquee-item{flex:0 0 auto;white-space:nowrap;font-family:var(--font-display);font-weight:700;font-size:clamp(1.05rem,4vw,1.35rem);letter-spacing:.04em;text-transform:uppercase;display:inline-flex;align-items:center;gap:28px;}
+    .marquee-dot{width:6px;height:6px;border-radius:50%;background:var(--accent);display:inline-block;}
+    @keyframes v11Marquee{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+
+    /* BLOC 3 ÉTAPES (ABLAUF) */
+    .steps-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;}
+    .step-card{background:var(--light-surf);border:1px solid var(--line-light);border-radius:18px;padding:20px;min-width:0;}
+    .step-num{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:10px;background:var(--hero-bg);color:var(--ink-light);font-weight:700;font-size:.82rem;margin-bottom:12px;}
+    .step-title{margin:0 0 6px;font-family:var(--font-display);font-weight:700;font-size:1.12rem;line-height:1.25;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto;}
+    .step-desc{margin:0;color:var(--ink-dark-muted);font-size:.93rem;overflow-wrap:break-word;}
+
+    /* FAQ COMPACTE */
+    .faq-list{border-top:1px solid var(--line-light);margin-top:20px;}
+    .faq-item{border-bottom:1px solid var(--line-light);}
+    .faq-item summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:54px;padding:16px 0;font-weight:600;font-size:.98rem;cursor:pointer;overflow-wrap:break-word;}
+    .faq-item summary::-webkit-details-marker{display:none;}
+    .faq-plus{width:20px;height:20px;flex:0 0 20px;transition:transform 220ms var(--ease);}
+    .faq-item[open] .faq-plus{transform:rotate(45deg);}
+    .faq-body{padding:0 0 18px;color:var(--ink-dark-muted);font-size:.94rem;max-width:65ch;overflow-wrap:break-word;}
+
+    /* BANDE CONTACT FINALE SOMBRE + FOOTER */
+    .band-dark{background:var(--hero-bg);color:var(--ink-light);padding:56px 0 36px;}
+    .band-dark h2{color:var(--ink-light);}
+    .band-dark .sec-lead{color:var(--ink-light-muted);}
+    .contact-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;margin-top:24px;}
+    .contact-card{background:var(--dark-surf);border:1px solid var(--line-dark);border-radius:20px;padding:22px 20px;min-width:0;}
+    .hours-note{margin:14px 0 0;padding-top:14px;border-top:1px solid var(--line-dark);font-size:.88rem;color:var(--ink-light-muted);overflow-wrap:break-word;}
+    .footer{margin-top:40px;padding-top:22px;border-top:1px solid var(--line-dark);font-size:.8rem;color:var(--ink-light-muted);line-height:1.55;overflow-wrap:break-word;}
+
+    /* MICRO-ANIMATIONS SVG MÉTIER */
+    .tv-spin{transform-box:fill-box;transform-origin:center;animation:tvSpin 11s linear infinite;}
+    .tv-sway{transform-box:fill-box;transform-origin:center;animation:tvSway 4.2s ease-in-out infinite;}
+    .tv-pulse{transform-box:fill-box;transform-origin:center;animation:tvPulse 2.4s ease-in-out infinite;}
+    .tv-breathe{transform-box:fill-box;transform-origin:center;animation:tvBreathe 4s ease-in-out infinite;}
+    .tv-swing{transform-box:view-box;transform-origin:32px 29px;animation:tvSwing 3.8s ease-in-out infinite;}
+    .tv-snip-t{transform-box:view-box;transform-origin:34.5px 32px;animation:tvSnipT 3.2s ease-in-out infinite;}
+    .tv-snip-b{transform-box:view-box;transform-origin:34.5px 32px;animation:tvSnipB 3.2s ease-in-out infinite;}
+    .tv-pole{animation:tvPole 2.6s linear infinite;}
+    @keyframes tvSpin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+    @keyframes tvSway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tvPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tvBreathe{0%,100%{transform:scale(.95);opacity:.38}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tvSwing{0%,100%{transform:rotate(-16deg)}50%{transform:rotate(14deg)}}
+    @keyframes tvSnipT{0%,100%{transform:rotate(0)}50%{transform:rotate(-10deg)}}
+    @keyframes tvSnipB{0%,100%{transform:rotate(0)}50%{transform:rotate(10deg)}}
+    @keyframes tvPole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+
+    /* ENHANCEMENT DESKTOP (>= 820px) — MOBILE NE SUBIT JAMAIS CES RÈGLES */
+    @media(min-width:820px){
+      .wrap{padding:0 32px;}
+      .hero{padding:24px 0 76px;}
+      .nav{padding:10px 18px;border-radius:999px;margin-bottom:54px;}
+      .nav-links{display:flex;}
+      .hero .cta-row .btn{flex:0 0 auto;}
+      .layout-0 .hero-copy{text-align:center;max-width:780px;margin:0 auto;}
+      .layout-0 .hero-lead{margin-left:auto;margin-right:auto;}
+      .layout-0 .cta-row{justify-content:center;}
+      .layout-0 .info-dock,.layout-2 .info-dock{grid-template-columns:1.25fr 1fr 1fr;gap:24px;padding:22px 26px;align-items:center;}
+      .layout-0 .dock-cell,.layout-2 .dock-cell{border-top:0;border-left:1px solid var(--line-dark);padding-top:0;padding-left:22px;}
+      .layout-1 .hero-grid{grid-template-columns:1.2fr .85fr;gap:48px;}
+      .band-light,.band-light-flat{padding:76px 0;}
+      .band-light{border-radius:36px 36px 0 0;margin-top:-32px;}
+      .ed-item{grid-template-columns:72px 1fr 1.35fr;gap:24px;align-items:baseline;padding:26px 0;}
+      .ed-item.is-featured{padding:28px 28px;}
+      .bento-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
+      .bento-card.is-featured{grid-column:span 3;display:grid;grid-template-columns:1fr 1.3fr;gap:28px;align-items:center;padding:32px;}
+      .tab-panel{padding:32px 34px;}
+      .steps-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
+      .contact-grid{grid-template-columns:1.15fr .85fr;gap:28px;align-items:stretch;}
+      .btn:hover{transform:translateY(-2px);}
+    }
+    @media(prefers-reduced-motion:reduce){
+      *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}
+    }
+  </style>
+</head>
+<body class="layout-2">
+  <section class="hero">
+    <img class="hero-bg-img" src="../assets/hair-salon.jpg" alt="" aria-hidden="true" fetchpriority="high">
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <header class="nav">
+        <a class="brand" href="#top" id="top">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span class="brand-name">Salon Nour</span>
+        </a>
+        <nav class="nav-links" aria-label="Navigation">
+          <a href="#services">Leistungen</a>
+          <a href="#process">Ablauf</a>
+          <a href="#contact">Kontakt</a>
+        </nav>
+        <a class="nav-cta" href="https://wa.me/491729598951" target="_blank" rel="noopener noreferrer">Termin anfragen</a>
+      </header>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="rating-pill num">
+            <span class="stars" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8 4.8 17.5l1-5.8-4.2-4.1 5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8 4.8 17.5l1-5.8-4.2-4.1 5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8 4.8 17.5l1-5.8-4.2-4.1 5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8 4.8 17.5l1-5.8-4.2-4.1 5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8 4.8 17.5l1-5.8-4.2-4.1 5.8-.8z"/></svg></span>
+            <span>5 von 5 Sternen (65 Google-Bewertungen)</span>
+          </div>
+          <h1>Ihr Friseursalon für präzises Styling in Berlin</h1>
+          <p class="hero-lead">Wir stehen für individuelle Haarschnitte und harmonische Farbkonzepte. Genießen Sie eine entspannte Atmosphäre bei Ihrem nächsten Besuch im Salon Nour.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://wa.me/491729598951" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>Termin anfragen</span></a>
+            <a class="btn btn-ghost" href="tel:+491729598951"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Jetzt anrufen</span></a>
+          </div>
+        </div>
+        
+    <div class="info-dock">
+      <div class="trade-box">
+        <div class="tv-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="26" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 4" stroke-opacity="0.35"/><g class="tv-snip-t"><line x1="21" y1="22" x2="50" y2="39" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="17" cy="20" r="5" stroke="currentColor" stroke-width="1.9"/></g><g class="tv-snip-b"><line x1="21" y1="42" x2="50" y2="25" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="17" cy="44" r="5" stroke="currentColor" stroke-width="1.9"/></g><circle cx="34.5" cy="32" r="2.6" fill="#D8A87A"/></svg></div>
+        <div class="tv-meta">
+          <span class="tv-title">Friseursalon &amp; Styling</span>
+          <span class="tv-sub">Schnitt · Farbe · Beratung</span>
+        </div>
+      </div>
+      <div class="dock-cell">
+        <div class="dock-label">Standort Berlin</div>
+        <div class="dock-val">Prinzenallee 29, 13359 Berlin</div>
+        <div class="dock-actions">
+          <button type="button" class="copy-inline" data-copy="Prinzenallee 29, 13359 Berlin" data-label="Adresse kopieren" data-done="Kopiert ✓">Adresse kopieren</button>
+          <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Salon%20Nour&amp;query_place_id=ChIJZVnAsgBTqEcRpNLAKHOm72s" target="_blank" rel="noopener noreferrer">Route starten →</a>
+        </div>
+      </div>
+      <div class="dock-cell">
+        <div class="dock-label">Direktkontakt</div>
+        <div class="dock-val num">+49 172 9598951</div>
+        <div class="dock-actions">
+          <a class="text-link" href="tel:+491729598951">Jetzt anrufen →</a>
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="band-light" id="services">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="sec-kicker">Leistungen &amp; Schwerpunkte</div>
+          <h2>Unsere Leistungen für Ihr Haar</h2>
+          <p class="sec-lead">Wir konzentrieren uns auf handwerkliche Präzision und eine typgerechte Beratung für Ihr persönliches Erscheinungsbild.</p>
+        </div>
+        <div class="tabs-bar" role="tablist"><button type="button" class="tab-btn" role="tab" aria-selected="true" data-tab="0">Haarschnitt</button><button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="1">Farbe</button><button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="2">Styling</button><button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="3">Beratung</button></div><div class="tab-panel" role="tabpanel" data-panel="0"><div class="ed-num num">01</div><h3 class="ed-title">Präzisionshaarschnitt</h3><p class="ed-desc">Wir gestalten Ihren Haarschnitt passend zu Ihrer Haarstruktur und Ihrem persönlichen Stil. Der Fokus liegt auf einer Form, die auch im Alltag überzeugt.</p><ul class="tab-points"><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 10.5 8 14.5 16 6"/></svg><span>Klassische Schnitte</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 10.5 8 14.5 16 6"/></svg><span>Moderne Texturen</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 10.5 8 14.5 16 6"/></svg><span>Individuelle Beratung</span></li></ul></div><div class="tab-panel" role="tabpanel" data-panel="1" hidden><div class="ed-num num">02</div><h3 class="ed-title">Farbharmonie &amp; Coloration</h3><p class="ed-desc">Ob natürliche Reflexe oder ausdrucksstarke Nuancen, wir setzen auf eine sorgfältige Farbauswahl. Wir stimmen die Töne auf Ihren Hauttyp ab.</p><ul class="tab-points"><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 10.5 8 14.5 16 6"/></svg><span>Sanfte Tönungen</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 10.5 8 14.5 16 6"/></svg><span>Gezielte Strähnchen</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 10.5 8 14.5 16 6"/></svg><span>Gleichmäßige Farbergebnisse</span></li></ul></div><div class="tab-panel" role="tabpanel" data-panel="2" hidden><div class="ed-num num">03</div><h3 class="ed-title">Individuelles Styling</h3><p class="ed-desc">Für den Alltag oder besondere Anlässe finden wir das passende Finish. Wir zeigen Ihnen, wie Sie Ihren Look zu Hause selbst pflegen.</p><ul class="tab-points"><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 10.5 8 14.5 16 6"/></svg><span>Föhnstyling</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 10.5 8 14.5 16 6"/></svg><span>Event-Frisuren</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 10.5 8 14.5 16 6"/></svg><span>Pflegeberatung</span></li></ul></div><div class="tab-panel" role="tabpanel" data-panel="3" hidden><div class="ed-num num">04</div><h3 class="ed-title">Persönliche Typberatung</h3><p class="ed-desc">Vor jeder Behandlung nehmen wir uns Zeit für ein Gespräch. Wir analysieren gemeinsam, was Ihr Haar benötigt und welcher Look zu Ihnen passt.</p><ul class="tab-points"><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 10.5 8 14.5 16 6"/></svg><span>Strukturanalyse</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 10.5 8 14.5 16 6"/></svg><span>Gesichtsformberatung</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 10.5 8 14.5 16 6"/></svg><span>Stilfindung</span></li></ul></div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track"><span class="marquee-item"><span>Präzision</span><span class="marquee-dot"></span></span><span class="marquee-item"><span>Harmonie</span><span class="marquee-dot"></span></span><span class="marquee-item"><span>Entspannung</span><span class="marquee-dot"></span></span><span class="marquee-item"><span>Stil</span><span class="marquee-dot"></span></span><span class="marquee-item"><span>Berlin</span><span class="marquee-dot"></span></span><span class="marquee-item"><span>Präzision</span><span class="marquee-dot"></span></span><span class="marquee-item"><span>Harmonie</span><span class="marquee-dot"></span></span><span class="marquee-item"><span>Entspannung</span><span class="marquee-dot"></span></span><span class="marquee-item"><span>Stil</span><span class="marquee-dot"></span></span><span class="marquee-item"><span>Berlin</span><span class="marquee-dot"></span></span></div>
+    </div>
+
+    <section class="band-light-flat" id="process">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="sec-kicker">So einfach läuft es ab</div>
+          <h2>Ihr Weg zu neuem Haar</h2>
+        </div>
+        <div class="steps-grid"><article class="step-card"><div class="step-num num">01</div><h3 class="step-title">Terminvereinbarung</h3><p class="step-desc">Kontaktieren Sie uns bequem telefonisch oder digital für Ihren Wunschtermin.</p></article><article class="step-card"><div class="step-num num">02</div><h3 class="step-title">Typberatung</h3><p class="step-desc">Wir besprechen Ihre Vorstellungen und die Möglichkeiten für Ihren neuen Look.</p></article><article class="step-card"><div class="step-num num">03</div><h3 class="step-title">Umsetzung</h3><p class="step-desc">Wir setzen Ihr Styling mit Fokus auf Sorgfalt und handwerkliche Qualität um.</p></article></div>
+
+        <div class="sec-head" style="margin-top:52px;">
+          <div class="sec-kicker">Häufige Fragen</div>
+        </div>
+        <div class="faq-list"><details class="faq-item" open><summary><span>Wie vereinbare ich am besten einen Termin?</span><svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></summary><div class="faq-body">Bitte kontaktieren Sie uns direkt telefonisch oder über die gängigen digitalen Wege.</div></details><details class="faq-item"><summary><span>Bieten Sie auch Beratung für neue Haarfarben an?</span><svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></summary><div class="faq-body">Ja, eine individuelle Farbanalyse ist fester Bestandteil unseres Beratungsgesprächs.</div></details><details class="faq-item"><summary><span>Wo finde ich aktuelle Öffnungszeiten und Anfahrt?</span><svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></summary><div class="faq-body">Die tagesaktuellen Angaben zu unseren Zeiten und den Standort finden Sie jederzeit auf Google Maps.</div></details></div>
+      </div>
+    </section>
+
+    <section class="band-dark" id="contact">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Vereinbaren Sie Ihren Termin bei Salon Nour</h2>
+          <p class="sec-lead">Wir freuen uns darauf, Sie in unserem Berliner Salon begrüßen zu dürfen.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="dock-label">Salon Nour</div>
+            <div class="dock-val" style="font-size:1.05rem;">Prinzenallee 29, 13359 Berlin</div>
+            <div class="dock-val num" style="font-weight:700;font-size:1.1rem;">+49 172 9598951</div>
+            <div class="dock-actions" style="margin-top:12px;">
+              <button type="button" class="copy-inline" data-copy="Prinzenallee 29, 13359 Berlin" data-label="Adresse kopieren" data-done="Kopiert ✓">Adresse kopieren</button>
+            </div>
+            <p class="hours-note">Aktuelle Öffnungszeiten und die direkte Anfahrt finden Sie jederzeit tagesaktuell auf Google Maps.</p>
+          </div>
+          <div class="contact-card" style="display:flex;flex-direction:column;justify-content:center;gap:12px;">
+            <a class="btn btn-primary" href="https://wa.me/491729598951" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>Termin anfragen</span></a>
+            <a class="btn btn-ghost" href="tel:+491729598951"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Jetzt anrufen</span></a>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Salon%20Nour&amp;query_place_id=ChIJZVnAsgBTqEcRpNLAKHOm72s" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Aktuelle Öffnungszeiten &amp; Route auf Google Maps</span></a>
+          </div>
+        </div>
+        <footer class="footer">Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum &amp; Datenschutz werden bei Live-Schaltung ergänzt.</footer>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function(){
+      document.querySelectorAll('[data-copy]').forEach(function(btn){
+        btn.addEventListener('click',function(){
+          var txt=btn.getAttribute('data-copy')||'';
+          var done=btn.getAttribute('data-done')||'OK';
+          var orig=btn.getAttribute('data-label')||btn.textContent;
+          var ok=function(){btn.textContent=done;btn.classList.add('copied');setTimeout(function(){btn.textContent=orig;btn.classList.remove('copied');},2200);};
+          if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(ok).catch(ok);}else{ok();}
+        });
+      });
+      var tabs=document.querySelectorAll('.tab-btn');
+      if(tabs.length){
+        tabs.forEach(function(b){
+          b.addEventListener('click',function(){
+            var id=b.getAttribute('data-tab');
+            tabs.forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false');});
+            document.querySelectorAll('.tab-panel').forEach(function(p){p.hidden=p.getAttribute('data-panel')!==id;});
+          });
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
