@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Denis Popovic KFZ-Fachwerkstatt — KFZ-Werkstatt in Frankfurt am Main">
+  <meta property="og:description" content="Denis Popovic KFZ-Fachwerkstatt in Frankfurt am Main. Bewertet mit 4.8★ (110 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ED%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Denis Popovic KFZ-Fachwerkstatt — Frankfurt am Main</title>
+    <meta name="description" content="Ihre professionelle KFZ-Fachwerkstatt in Frankfurt am Main. Präzise Diagnose, Wartung und Reparatur für Ihr Fahrzeug in der Lenaustraße 47.">
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        /* CSS RESET & CUSTOM PROPERTIES */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --color-dark-bg: #0F141E;
+            --color-dark-surface: #171F2E;
+            --color-light-bg: #F4F6F9;
+            --color-light-surface: #E7ECF3;
+            --color-accent: #4C84D4;
+            --color-accent-hover: #3b6fb8;
+            --color-text-light: #F5F3EE;
+            --color-text-dark: #15181F;
+            --color-text-muted-dark: #8c96a8;
+            --color-text-muted-light: #5a6475;
+            --color-border-dark: rgba(245, 243, 238, 0.12);
+            --color-border-light: rgba(21, 24, 31, 0.12);
+            
+            --font-heading: "Space Grotesk", system-ui, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            
+            --radius-card: clamp(16px, 2vw, 24px);
+            --radius-section: clamp(24px, 3vw, 40px);
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--color-dark-bg);
+            color: var(--color-text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+        }
+
+        /* NAVIGATION */
+        .nav-wrapper {
+            position: fixed;
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.85rem 1.5rem;
+            background: rgba(23, 31, 46, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--color-border-dark);
+            border-radius: 9999px;
+        }
+
+        .nav-brand {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--color-text-light);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-brand span {
+            color: var(--color-accent);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--color-text-light);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            opacity: 0.8;
+            transition: opacity 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            opacity: 1;
+        }
+
+        .nav-cta {
+            background-color: var(--color-accent);
+            color: var(--color-text-light);
+            padding: 0.5rem 1.25rem;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background-color 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            background-color: var(--color-accent-hover);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            position: relative;
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 8rem 1rem 4rem;
+            background-color: var(--color-dark-bg);
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(15,20,30,0.6) 0%, rgba(15,20,30,0.85) 70%, rgba(15,20,30,0.95) 100%);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .hero-trust-pill {
+            align-self: flex-start;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.5rem 1rem;
+            background: rgba(23, 31, 46, 0.8);
+            border: 1px solid var(--color-border-dark);
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--color-text-light);
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards 0ms;
+        }
+
+        .hero-trust-pill svg {
+            color: #fbbf24;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            font-weight: 700;
+            line-height: 1.1;
+            color: var(--color-text-light);
+            max-width: 20ch;
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards 120ms;
+        }
+
+        .hero p {
+            font-size: clamp(1rem, 1.2vw, 1.25rem);
+            color: rgba(245, 243, 238, 0.8);
+            max-width: 62ch;
+            line-height: 1.5;
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards 200ms;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards 280ms;
+        }
+
+        .btn-primary {
+            background-color: var(--color-accent);
+            color: var(--color-text-light);
+            padding: 0.85rem 1.75rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(23, 31, 46, 0.6);
+            color: var(--color-text-light);
+            border: 1px solid var(--color-border-dark);
+            padding: 0.85rem 1.75rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            backdrop-filter: blur(10px);
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(23, 31, 46, 0.9);
+            transform: translateY(-2px);
+        }
+
+        /* HERO DOCK */
+        .hero-dock {
+            margin-top: 2rem;
+            background: rgba(23, 31, 46, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--color-border-dark);
+            border-radius: var(--radius-card);
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 2rem;
+            align-items: center;
+            transform-style: preserve-3d;
+            perspective: 1400px;
+            transform: rotateX(5deg);
+            transition: transform 0.5s ease;
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards 360ms;
+        }
+
+        .hero-dock:hover {
+            transform: rotateX(0deg);
+        }
+
+        .dock-col {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .dock-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--color-text-muted-dark);
+            font-weight: 600;
+        }
+
+        .dock-value {
+            font-size: 0.95rem;
+            color: var(--color-text-light);
+            font-weight: 500;
+        }
+
+        .copy-address-btn {
+            background: none;
+            border: none;
+            color: var(--color-accent);
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.85rem;
+            padding: 0;
+            text-align: left;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            margin-top: 0.25rem;
+        }
+
+        .copy-address-btn:hover {
+            text-decoration: underline;
+        }
+
+        /* SECTION 2: SCULPTED LIGHT */
+        .section-light {
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            background-color: var(--color-light-bg);
+            color: var(--color-text-dark);
+            border-radius: var(--radius-section) var(--radius-section) 0 0;
+            padding: 6rem 1rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .section-header {
+            margin-bottom: 4rem;
+        }
+
+        .section-subtitle {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--color-accent);
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            display: block;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 3.5vw, 3rem);
+            color: var(--color-text-dark);
+            max-width: 24ch;
+        }
+
+        /* SERVICE SWITCHER TABS */
+        .service-tabs-container {
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 3rem;
+            background: #ffffff;
+            border: 1px solid var(--color-border-light);
+            border-radius: var(--radius-card);
+            padding: 2.5rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+        }
+
+        .service-tab-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            border-right: 1px solid var(--color-border-light);
+            padding-right: 2rem;
+        }
+
+        .service-tab-btn {
+            background: none;
+            border: none;
+            text-align: left;
+            padding: 1.25rem 1.5rem;
+            border-radius: 12px;
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--color-text-muted-light);
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .service-tab-btn span {
+            font-size: 0.8rem;
+            font-family: var(--font-body);
+            color: var(--color-text-muted-light);
+        }
+
+        .service-tab-btn:hover {
+            background: var(--color-light-bg);
+            color: var(--color-text-dark);
+        }
+
+        .service-tab-btn.active {
+            background: var(--color-light-surface);
+            color: var(--color-text-dark);
+            border-left: 4px solid var(--color-accent);
+        }
+
+        .service-panel-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+
+        .service-panel {
+            display: none;
+            animation: fadeIn 0.4s ease forwards;
+        }
+
+        .service-panel.active {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .service-panel h3 {
+            font-size: 2rem;
+            color: var(--color-text-dark);
+        }
+
+        .service-panel p {
+            color: var(--color-text-muted-light);
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+
+        .service-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .service-feature-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 500;
+            font-size: 0.95rem;
+            color: var(--color-text-dark);
+        }
+
+        .service-feature-item svg {
+            color: var(--color-accent);
+            flex-shrink: 0;
+        }
+
+        /* KINETIC TYPOGRAPHY BAND */
+        .kinetic-band {
+            background-color: var(--color-dark-surface);
+            color: var(--color-text-light);
+            padding: 4rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            border-top: 1px solid var(--color-border-dark);
+            border-bottom: 1px solid var(--color-border-dark);
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: scrollText 25s linear infinite;
+            font-family: var(--font-heading);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+            color: rgba(245, 243, 238, 0.85);
+        }
+
+        .kinetic-track span {
+            color: var(--color-accent);
+            margin: 0 1.5rem;
+        }
+
+        @keyframes scrollText {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* PRACTICAL INFO & FAQ */
+        .info-section {
+            padding: 6rem 1rem;
+            background-color: var(--color-dark-bg);
+            color: var(--color-text-light);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .info-card {
+            background: var(--color-dark-surface);
+            border: 1px solid var(--color-border-dark);
+            border-radius: var(--radius-card);
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .info-card h3 {
+            font-size: 1.75rem;
+            color: var(--color-text-light);
+        }
+
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--color-border-dark);
+            padding-bottom: 1.5rem;
+        }
+
+        .faq-question {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--color-text-light);
+            margin-bottom: 0.5rem;
+        }
+
+        .faq-answer {
+            color: rgba(245, 243, 238, 0.7);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* CONTACT & MAP BAND */
+        .contact-band {
+            padding: 6rem 1rem;
+            background-color: var(--color-dark-surface);
+            border-top: 1px solid var(--color-border-dark);
+            color: var(--color-text-light);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .contact-info h2 {
+            font-size: clamp(2rem, 3vw, 2.5rem);
+            color: var(--color-text-light);
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .contact-row {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+
+        .contact-row .label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--color-text-muted-dark);
+            font-weight: 600;
+        }
+
+        .contact-row .value {
+            font-size: 1.1rem;
+            color: var(--color-text-light);
+            font-weight: 500;
+        }
+
+        .contact-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .map-wrapper {
+            width: 100%;
+            height: 400px;
+            border-radius: var(--radius-card);
+            overflow: hidden;
+            border: 1px solid var(--color-border-dark);
+            position: relative;
+            background: var(--color-dark-bg);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+            gap: 1.5rem;
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 3rem 1rem;
+            background-color: var(--color-dark-bg);
+            border-top: 1px solid var(--color-border-dark);
+            text-align: center;
+            color: rgba(245, 243, 238, 0.5);
+            font-size: 0.85rem;
+        }
+
+        /* MOBILE BOTTOM BAR */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(23, 31, 46, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--color-border-dark);
+            padding: 0.75rem 1rem;
+            z-index: 1000;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .mobile-bottom-bar a {
+            color: var(--color-text-light);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            background: var(--color-accent);
+        }
+
+        .mobile-bottom-bar a.whatsapp {
+            background: #25d366;
+        }
+
+        /* TOAST NOTIFICATION */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--color-text-light);
+            color: var(--color-text-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+            z-index: 2000;
+            pointer-events: none;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* RESPONSIVE STYLES */
+        @media (max-width: 968px) {
+            .nav-links, .nav-cta {
+                display: none;
+            }
+            .hero-dock {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            .service-tabs-container {
+                grid-template-columns: 1fr;
+                padding: 1.5rem;
+            }
+            .service-tab-list {
+                border-right: none;
+                border-bottom: 1px solid var(--color-border-light);
+                padding-right: 0;
+                padding-bottom: 1.5rem;
+            }
+            .service-features {
+                grid-template-columns: 1fr;
+            }
+            .info-grid, .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 4rem;
+            }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#4C84D4;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#0F141E!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/auto-repair.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#0F141E 68%,transparent) 0%,color-mix(in srgb,#0F141E 58%,transparent) 46%,color-mix(in srgb,#0F141E 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#4C84D4;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#4C84D4 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="nav-wrapper">
+        <a href="#" class="nav-brand">Denis Popovic <span>KFZ-Fachwerkstatt</span></a>
+        <ul class="nav-links">
+            <li><a href="#leistungen">Leistungen</a></li>
+            <li><a href="#info">Über uns</a></li>
+            <li><a href="#kontakt">Kontakt & Anfahrt</a></li>
+        </ul>
+        <a href="tel:+4917680112708" class="nav-cta">Jetzt anrufen</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="hero-trust-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                Frankfurt am Main &bull; 4.8 / 5 (110 Bewertungen)
+            </div>
+
+            <h1>Präzise KFZ-Diagnose & Fachservice in Frankfurt</h1>
+            
+            <p>Willkommen in Ihrer zuverlässigen KFZ-Fachwerkstatt im Herzen von Frankfurt am Main. Wir bieten Ihnen professionelle Inspektion, modernste Diagnose und kompetenten Service direkt in der Lenaustraße.</p>
+
+            <div class="hero-actions">
+                <a href="tel:+4917680112708" class="btn-primary">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    Jetzt anrufen
+                </a>
+                <a href="https://wa.me/4917680112708" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                    Per WhatsApp schreiben
+                </a>
+            </div>
+
+            <!-- HERO DOCK -->
+            <div class="hero-dock">
+                <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="KFZ-Werkstatt &amp; Service">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 4" stroke-opacity="0.38"/><g class="tv10-sway"><path d="M41.5 18.5a9.5 9.5 0 0 0-12.1 11.4L17 42.3a3.2 3.2 0 1 0 4.5 4.5l12.4-12.4a9.5 9.5 0 0 0 11.4-12.1l-5 5-3.8-3.8 5-5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></g><circle cx="20" cy="44" r="2" fill="#4C84D4" class="tv10-pulse"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">KFZ-Werkstatt &amp; Service</span>
+      <span class="tv10-sub">Diagnose · Wartung · Reparatur</span>
+    </div>
+  </div>
+                <div class="dock-col">
+                    <span class="dock-label">Standort Frankfurt</span>
+                    <span class="dock-value">Lenaustraße 47</span>
+                    <button class="copy-address-btn" onclick="copyAddress()">
+                        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                        Adresse kopieren
+                    </button>
+                </div>
+                <div class="dock-col">
+                    <span class="dock-label">Direktverbindung</span>
+                    <span class="dock-value">+49 176 80112708</span>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Denis%20Popovic%20KFZ-Fachwerkstatt%20Lenaustra%C3%9Fe%2047%2C%2060318%20Frankfurt%20am%20Main" target="_blank" rel="noopener noreferrer" class="copy-address-btn" style="text-decoration:none;">
+                        Route starten &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: SCULPTED LIGHT & SERVICES -->
+    <section class="section-light" id="leistungen">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Fachkompetenz</span>
+                <h2 class="section-title">Präzise Werkstattleistungen für Ihr Fahrzeug</h2>
+            </div>
+
+            <div class="service-tabs-container">
+                <div class="service-tab-list">
+                    <button class="service-tab-btn active" onclick="switchService(0)">
+                        01. Diagnose <span>Elektronik</span>
+                    </button>
+                    <button class="service-tab-btn" onclick="switchService(1)">
+                        02. Inspektion <span>Wartung</span>
+                    </button>
+                    <button class="service-tab-btn" onclick="switchService(2)">
+                        03. Reparatur <span>Mechanik</span>
+                    </button>
+                    <button class="service-tab-btn" onclick="switchService(3)">
+                        04. Bremsen & Reifen <span>Sicherheit</span>
+                    </button>
+                </div>
+
+                <div class="service-panel-content">
+                    <div class="service-panel active">
+                        <h3>01. Professionelle Fahrzeugdiagnose</h3>
+                        <p>Modernste Diagnosetechnik ermöglicht es uns, Fehlerquellen präzise und schnell zu lokalisieren. Wir prüfen Steuergeräte, Motorelektronik und alle relevanten Bordsysteme.</p>
+                        <div class="service-features">
+                            <div class="service-feature-item">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                                Fehlercode-Auslesung
+                            </div>
+                            <div class="service-feature-item">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                                Elektronik-Check
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-panel">
+                        <h3>02. Fachgerechte Inspektion & Wartung</h3>
+                        <p>Regelmäßige Wartung erhält den Wert und die Zuverlässigkeit Ihres Fahrzeugs. Wir arbeiten herstellerkonform und verwenden hochwertige Ersatzteile.</p>
+                        <div class="service-features">
+                            <div class="service-feature-item">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                                Ölwechsel & Filtertausch
+                            </div>
+                            <div class="service-feature-item">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                                Flüssigkeitskontrolle
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-panel">
+                        <h3>03. Mechanische Reparaturen</h3>
+                        <p>Von Motorinstandsetzung bis zum Auspuffwechsel: Unser erfahrenes Team führt sämtliche mechanischen Reparaturen mit höchster Sorgfalt durch.</p>
+                        <div class="service-features">
+                            <div class="service-feature-item">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                                Motor & Getriebe
+                            </div>
+                            <div class="service-feature-item">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                                Fahrwerk & Lenkung
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-panel">
+                        <h3>04. Bremsen & Reifenservice</h3>
+                        <p>Ihre Sicherheit steht an erster Stelle. Wir prüfen und erneuern Bremsanlagen und sorgen für den richtigen Grip auf der Straße.</p>
+                        <div class="service-features">
+                            <div class="service-feature-item">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                                Bremsscheiben & Beläge
+                            </div>
+                            <div class="service-feature-item">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                                Reifenwechsel & Wuchten
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KINETIC TYPOGRAPHY BAND -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            KFZ-Fachwerkstatt Frankfurt am Main <span>&bull;</span> Präzision & Zuverlässigkeit <span>&bull;</span> Denis Popovic <span>&bull;</span> KFZ-Fachwerkstatt Frankfurt am Main <span>&bull;</span> Präzision & Zuverlässigkeit <span>&bull;</span> Denis Popovic <span>&bull;</span>
+        </div>
+    </div>
+
+    <!-- PRACTICAL INFO & FAQ -->
+    <section class="info-section" id="info">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Wichtige Hinweise für Ihren Besuch</h3>
+                    <p>Wir legen großen Wert auf transparente Kommunikation und effiziente Abläufe. Um Wartezeiten zu vermeiden und Ihnen eine individuelle Betreuung zu garantieren, bitten wir um vorherige Kontaktaufnahme per Telefon oder WhatsApp.</p>
+                    <p>Besuchen Sie uns direkt in der Lenaustraße in Frankfurt. Unser Team nimmt sich Zeit für Ihr Anliegen und bespricht alle erforderlichen Arbeitsschritte im Vorfeld mit Ihnen.</p>
+                    <div style="margin-top: 1rem;">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Denis%20Popovic%20KFZ-Fachwerkstatt%20Lenaustra%C3%9Fe%2047%2C%2060318%20Frankfurt%20am%20Main" target="_blank" rel="noopener noreferrer" class="btn-secondary">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <h3>Häufig gestellte Fragen</h3>
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <div class="faq-question">Muss ich vorab einen Termin vereinbaren?</div>
+                            <div class="faq-answer">Ja, um eine reibungslose Diagnose und schnelle Bearbeitung sicherzustellen, empfehlen wir eine vorherige Absprache per Telefon oder WhatsApp.</div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">Welche Zahlungsarten werden akzeptiert?</div>
+                            <div class="faq-answer">Sie können vor Ort bequem bar oder per EC-Karte bezahlen. Details besprechen wir gerne persönlich bei der Auftragsannahme.</div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">Wo befindet sich die Werkstatt genau?</div>
+                            <div class="faq-answer">Unsere Werkstatt liegt zentral in Frankfurt am Main in der Lenaustraße 47, 60318 Frankfurt am Main.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEEP DARK CONTACT & MAP BAND -->
+    <section class="contact-band" id="kontakt">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="info-card" style="background: var(--color-dark-bg);">
+                    <h2>Direkter Kontakt zu Ihrer Werkstatt</h2>
+                    <div class="contact-details">
+                        <div class="contact-row">
+                            <span class="label">Unternehmen</span>
+                            <span class="value">Denis Popovic KFZ-Fachwerkstatt</span>
+                        </div>
+                        <div class="contact-row">
+                            <span class="label">Anschrift</span>
+                            <span class="value">Lenaustraße 47, 60318 Frankfurt am Main</span>
+                        </div>
+                        <div class="contact-row">
+                            <span class="label">Telefon</span>
+                            <span class="value">+49 176 80112708</span>
+                        </div>
+                    </div>
+                    <div class="contact-actions">
+                        <a href="tel:+4917680112708" class="btn-primary">Jetzt anrufen</a>
+                        <a href="https://wa.me/4917680112708" target="_blank" rel="noopener noreferrer" class="btn-secondary">Per WhatsApp schreiben</a>
+                    </div>
+                </div>
+
+                <div class="map-wrapper">
+                    <svg width="48" height="48" fill="none" stroke="var(--color-accent)" stroke-width="1.5" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <div>
+                        <h3 style="font-size: 1.25rem; color: var(--color-text-light); margin-bottom: 0.5rem;">Standort in Frankfurt am Main</h3>
+                        <p style="color: var(--color-text-muted-dark); font-size: 0.9rem; margin-bottom: 1.5rem;">Lenaustraße 47, 60318 Frankfurt am Main</p>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Denis%20Popovic%20KFZ-Fachwerkstatt%20Lenaustra%C3%9Fe%2047%2C%2060318%20Frankfurt%20am%20Main" target="_blank" rel="noopener noreferrer" class="btn-secondary">Route auf Google Maps öffnen</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>&copy; Denis Popovic KFZ-Fachwerkstatt, Frankfurt am Main. Alle Rechte vorbehalten.</p>
+            <p style="margin-top: 0.5rem;">Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+        </div>
+    </footer>
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+4917680112708">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Anrufen
+        </a>
+        <a href="https://wa.me/4917680112708" target="_blank" rel="noopener noreferrer" class="whatsapp">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+            WhatsApp
+        </a>
+    </div>
+
+    <!-- TOAST ELEMENT -->
+    <div class="toast" id="toast">Adresse in die Zwischenablage kopiert!</div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        function copyAddress() {
+            const addressText = "Lenaustraße 47, 60318 Frankfurt am Main";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
+            });
+        }
+
+        function switchService(index) {
+            const buttons = document.querySelectorAll('.service-tab-btn');
+            const panels = document.querySelectorAll('.service-panel');
+
+            buttons.forEach((btn, idx) => {
+                if (idx === index) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+
+            panels.forEach((panel, idx) => {
+                if (idx === index) {
+                    panel.classList.add('active');
+                } else {
+                    panel.classList.remove('active');
+                }
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>

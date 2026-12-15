@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Tip Top Autopflege — Fahrzeugaufbereitung in München">
+  <meta property="og:description" content="Tip Top Autopflege in München. Bewertet mit 4.9★ (21 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ET%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip Top Autopflege München | Präzise Fahrzeugaufbereitung</title>
+    <meta name="description" content="Professionelle Fahrzeugaufbereitung in München (Wasserburger Landstraße 215). Hochwertiger Lackschutz, Innenraumreinigung und Oberflächenveredelung mit 4.9 Sternen bewertet.">
+    
+    <!-- Lokale DSGVO-konforme Typografie -->
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    
+    <style>
+        :root {
+            --bg-dark: #0F1013;
+            --surface-dark: #181B21;
+            --surface-dark-glass: rgba(24, 27, 33, 0.75);
+            --ink-bright: #F5F3EE;
+            --ink-muted: #9BA1A6;
+            
+            --bg-light: #F5F4F0;
+            --surface-light: #EBE9E2;
+            --ink-dark: #15181F;
+            --ink-dark-muted: #525866;
+            
+            --accent: #D4A14E;
+            --accent-hover: #E2B05F;
+            --accent-glow: rgba(212, 161, 78, 0.15);
+            
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(21, 24, 31, 0.12);
+            
+            --font-heading: "Space Grotesk", system-ui, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            
+            --radius-card: clamp(24px, 3vw, 40px);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-dark);
+            color: var(--ink-bright);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            letter-spacing: -0.03em;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* --- Floating Navbar --- */
+        .nav-wrapper {
+            position: fixed;
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.85rem 1.75rem;
+            background: rgba(15, 16, 19, 0.82);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 100px;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.05rem;
+            letter-spacing: -0.02em;
+        }
+
+        .brand-monogram {
+            width: 32px;
+            height: 32px;
+            background: var(--accent);
+            color: var(--bg-dark);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 0.9rem;
+            font-weight: 700;
+        }
+
+        .nav-links {
+            display: none;
+            gap: 2rem;
+            font-size: 0.92rem;
+            color: var(--ink-muted);
+            font-weight: 500;
+        }
+
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+        }
+
+        .nav-links a:hover {
+            color: var(--ink-bright);
+        }
+
+        .btn-accent {
+            background-color: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.65rem 1.4rem;
+            border-radius: 100px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-accent:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-dark-glass {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--ink-bright);
+            padding: 0.65rem 1.4rem;
+            border-radius: 100px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            border: 1px solid var(--border-dark);
+            backdrop-filter: blur(10px);
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            cursor: pointer;
+        }
+
+        .btn-dark-glass:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(245, 243, 238, 0.3);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            position: relative;
+            min-height: auto;
+            padding: clamp(7rem, 11vw, 9rem) 1.5rem clamp(3rem, 5vw, 4.5rem);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            background-color: var(--bg-dark);
+        }
+
+        .hero-inner {
+            width: 100%;
+            max-width: 1100px;
+            margin: auto;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.75rem;
+        }
+
+        .rating-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.4rem 1rem;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border-dark);
+            border-radius: 100px;
+            font-size: 0.88rem;
+            color: var(--ink-bright);
+            font-weight: 500;
+            animation: fadeIn 0.8s ease forwards;
+        }
+
+        .rating-badge svg {
+            fill: var(--accent);
+            width: 15px;
+            height: 15px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 6.5vw, 5rem);
+            line-height: 1.05;
+            letter-spacing: -0.04em;
+            color: var(--ink-bright);
+            max-width: 900px;
+            animation: fadeIn 0.8s ease 0.12s forwards;
+            opacity: 0;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.05rem, 2vw, 1.25rem);
+            color: var(--ink-muted);
+            max-width: 640px;
+            line-height: 1.5;
+            animation: fadeIn 0.8s ease 0.2s forwards;
+            opacity: 0;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 0.5rem;
+            animation: fadeIn 0.8s ease 0.28s forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* --- Hero Info Dock --- */
+        .hero-dock {
+            width: 100%;
+            max-width: 1100px;
+            margin-top: 4rem;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1px;
+            background: var(--border-dark);
+            border: 1px solid var(--border-dark);
+            border-radius: 20px;
+            overflow: hidden;
+            backdrop-filter: blur(14px);
+            background-color: var(--surface-dark-glass);
+            animation: fadeIn 0.8s ease 0.36s forwards;
+            opacity: 0;
+        }
+
+        @media (min-width: 900px) {
+            .hero-dock {
+                grid-template-columns: 1.2fr 1fr 1fr;
+            }
+        }
+
+        .dock-cell {
+            padding: 1.5rem;
+            background: var(--surface-dark);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 0.5rem;
+            text-align: left;
+        }
+
+        .dock-cell-title {
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--ink-muted);
+            font-weight: 600;
+        }
+
+        .dock-cell-content {
+            font-size: 0.95rem;
+            color: var(--ink-bright);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .copy-btn {
+            background: none;
+            border: 1px solid var(--border-dark);
+            color: var(--ink-muted);
+            padding: 0.3rem 0.6rem;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .copy-btn:hover {
+            color: var(--ink-bright);
+            border-color: var(--ink-bright);
+        }
+
+        /* --- Light Architectural Section 2 --- */
+        .section-light {
+            background-color: var(--bg-light);
+            color: var(--ink-dark);
+            border-radius: var(--radius-card) var(--radius-card) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            padding: clamp(5rem, 9vw, 8rem) 1.5rem;
+            box-shadow: 0 -20px 52px rgba(0,0,0,0.28);
+        }
+
+        .section-container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            margin-bottom: 4rem;
+            max-width: 700px;
+        }
+
+        .section-tag {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #8C6D33;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 4.5vw, 3.5rem);
+            line-height: 1.1;
+            color: var(--ink-dark);
+            letter-spacing: -0.03em;
+        }
+
+        /* --- Asymmetric Service Showcase --- */
+        .service-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0;
+            border-top: 1px solid var(--border-light);
+        }
+
+        @media (min-width: 768px) {
+            .service-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .service-card {
+            padding: 3rem 2.5rem;
+            border-bottom: 1px solid var(--border-light);
+            border-right: 1px solid var(--border-light);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 3rem;
+            transition: background-color 0.2s ease;
+        }
+
+        .service-card:hover {
+            background-color: rgba(0,0,0,0.02);
+        }
+
+        .service-card.highlight {
+            background-color: var(--surface-light);
+            border-radius: 16px;
+            border: 1px solid var(--border-light);
+            margin: 1rem 0;
+        }
+
+        .service-number {
+            font-family: var(--font-heading);
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--ink-dark-muted);
+        }
+
+        .service-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: var(--ink-dark);
+        }
+
+        .service-content p {
+            color: var(--ink-dark-muted);
+            font-size: 0.98rem;
+            line-height: 1.6;
+        }
+
+        /* --- Kinetic Typography Band --- */
+        .kinetic-band {
+            background: var(--bg-dark);
+            color: var(--ink-bright);
+            padding: 4rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            margin: 6rem calc(-50vw + 50%);
+            width: 100vw;
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: scrollText 25s linear infinite;
+            font-family: var(--font-heading);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+            color: rgba(245, 243, 238, 0.85);
+        }
+
+        .kinetic-track span {
+            color: var(--accent);
+            margin: 0 1.5rem;
+        }
+
+        @keyframes scrollText {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* --- Practical Info & FAQ --- */
+        .info-faq-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+            margin-top: 6rem;
+        }
+
+        @media (min-width: 900px) {
+            .info-faq-grid {
+                grid-template-columns: 1fr 1.2fr;
+                gap: 6rem;
+            }
+        }
+
+        .info-box {
+            background: var(--surface-light);
+            padding: 3rem;
+            border-radius: 20px;
+            border: 1px solid var(--border-light);
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .info-box h3 {
+            font-size: 1.75rem;
+            color: var(--ink-dark);
+        }
+
+        .info-row {
+            display: flex;
+            flex-direction: column;
+            gap: 0.3rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .info-row:last-of-type {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .info-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--ink-dark-muted);
+            font-weight: 700;
+        }
+
+        .info-val {
+            font-size: 1.05rem;
+            color: var(--ink-dark);
+            font-weight: 500;
+        }
+
+        /* --- Accordion FAQ --- */
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 14px;
+            padding: 1.5rem 2rem;
+            transition: background-color 0.2s ease;
+        }
+
+        details[open] {
+            background: #E3E0D8;
+        }
+
+        summary {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--ink-dark);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: "+";
+            font-size: 1.4rem;
+            font-weight: 400;
+            color: var(--ink-dark-muted);
+            transition: transform 0.2s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        details p {
+            margin-top: 1rem;
+            color: var(--ink-dark-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* --- Deep Dark Closing Band --- */
+        .closing-band {
+            background-color: var(--bg-dark);
+            color: var(--ink-bright);
+            padding: clamp(6rem, 10vw, 9rem) 1.5rem;
+            text-align: center;
+            position: relative;
+            z-index: 3;
+        }
+
+        .closing-container {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .closing-container h2 {
+            font-size: clamp(2.25rem, 5vw, 4rem);
+            line-height: 1.1;
+            color: var(--ink-bright);
+        }
+
+        .closing-container p {
+            color: var(--ink-muted);
+            font-size: 1.1rem;
+            max-width: 600px;
+        }
+
+        .closing-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        /* --- Footer & Mobile Bar --- */
+        footer {
+            background: #0B0C0E;
+            color: var(--ink-muted);
+            padding: 3rem 1.5rem 6rem;
+            text-align: center;
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        @media (min-width: 768px) {
+            footer {
+                padding-bottom: 3rem;
+            }
+        }
+
+        .footer-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        .mobile-bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(15, 16, 19, 0.95);
+            backdrop-filter: blur(12px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.85rem 1.5rem;
+            display: flex;
+            gap: 1rem;
+            z-index: 101;
+        }
+
+        @media (min-width: 769px) {
+            .mobile-bottom-bar {
+                display: none;
+            }
+        }
+
+        .mobile-bottom-bar a {
+            flex: 1;
+            padding: 0.75rem;
+            border-radius: 100px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .mobile-btn-primary {
+            background-color: var(--accent);
+            color: var(--bg-dark);
+        }
+
+        .mobile-btn-secondary {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--ink-bright);
+            border: 1px solid var(--border-dark);
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 5rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            background: var(--ink-bright);
+            color: var(--bg-dark);
+            padding: 0.6rem 1.25rem;
+            border-radius: 100px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            opacity: 0;
+            transition: all 0.3s ease;
+            z-index: 1000;
+            pointer-events: none;
+        }
+
+        .toast.show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#D4A14E;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#0F1013!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/auto-detailing.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#0F1013 68%,transparent) 0%,color-mix(in srgb,#0F1013 58%,transparent) 46%,color-mix(in srgb,#0F1013 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#D4A14E;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#D4A14E 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- Floating Navbar -->
+    <header class="nav-wrapper">
+        <a href="#" class="nav-brand">
+            <span class="brand-monogram">T</span>
+            Tip Top Autopflege
+        </a>
+        <nav class="nav-links">
+            <a href="#leistungen">Leistungen</a>
+            <a href="#standort">Standort</a>
+            <a href="#faq">Fragen</a>
+        </nav>
+        <a href="tel:+491786392211" class="btn-accent">Jetzt anrufen</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-inner">
+            <div class="rating-badge">
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <span>4.9 / 5.0 basierend auf 21 Google-Bewertungen</span>
+            </div>
+
+            <h1>Makellose Präzision für Ihr <span>Fahrzeug</span></h1>
+            
+            <p class="hero-subtitle">
+                Erstklassige Fahrzeugaufbereitung in München. Höchste Sorgfalt bei Lack, Oberflächen und Werterhalt.
+            </p>
+
+            <div class="hero-cta-group">
+                <a href="https://wa.me/491786392211" target="_blank" rel="noopener noreferrer" class="btn-accent">
+                    Per WhatsApp schreiben
+                </a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Tip%20Top%20Autopflege&query_place_id=ChIJDfAUIt13nkcRxF2Lh4689aY" target="_blank" rel="noopener noreferrer" class="btn-dark-glass">
+                    Route starten
+                </a>
+            </div>
+        </div>
+
+        <!-- Hero Dock (mit gefordertem Trade Visual Platzhalter) -->
+        <div class="hero-dock">
+            <div class="dock-cell">
+                <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Fahrzeugaufbereitung">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><defs><clipPath id="tv10-car-clip"><path d="M7 39 L13 33 L24 24 L43 24 L53 33 L58 36 L58 42 L7 42 Z"/></clipPath></defs><path d="M7 40 L12 34 L23 24.5 L42.5 24.5 L52 33 L57 35.5 L57 41.5 L50 41.5 M39 41.5 L23 41.5 M13 41.5 L7 41.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18" cy="41.5" r="5" stroke="currentColor" stroke-width="2"/><circle cx="44.5" cy="41.5" r="5" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="41.5" r="1.8" fill="#D4A14E"/><circle cx="44.5" cy="41.5" r="1.8" fill="#D4A14E"/><g clip-path="url(#tv10-car-clip)"><rect x="-18" y="18" width="12" height="32" transform="skewX(-24)" fill="#D4A14E" fill-opacity="0.4" class="tv10-sheen"/></g><path d="M47 13 L48.3 16.7 L52 18 L48.3 19.3 L47 23 L45.7 19.3 L42 18 L45.7 16.7 Z" fill="#D4A14E" class="tv10-pulse"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Fahrzeugaufbereitung</span>
+      <span class="tv10-sub">Lackpflege · Innenraum · Finish</span>
+    </div>
+  </div>
+                <span class="dock-cell-title">Fachbereich</span>
+                <div class="dock-cell-content">Fahrzeugaufbereitung auf höchstem Niveau</div>
+            </div>
+            <div class="dock-cell">
+                <span class="dock-cell-title">Standort München</span>
+                <div class="dock-cell-content">
+                    <span id="address-text">Wasserburger Landstraße 215</span>
+                    <button class="copy-btn" onclick="copyAddress()">Kopieren</button>
+                </div>
+            </div>
+            <div class="dock-cell">
+                <span class="dock-cell-title">Direktkontakt</span>
+                <div class="dock-cell-content">
+                    <a href="tel:+491786392211" style="color: var(--ink-bright); text-decoration: underline;">+49 178 6392211</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Light Architectural Section 2 -->
+    <main class="section-light" id="leistungen">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Kompetenzen</span>
+                <h2>Sorgfalt bis ins kleinste Detail.</h2>
+            </div>
+
+            <!-- Asymmetric Service Showcase -->
+            <div class="service-grid">
+                <div class="service-card">
+                    <span class="service-number">01</span>
+                    <div class="service-content">
+                        <h3>Lackaufbereitung & Politur</h3>
+                        <p>Mehrstufige Lackkorrektur zur Beseitigung von Kratzern, Hologrammen und Umwelteinflüssen für spiegelnden Tiefenglanz.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-number">02</span>
+                    <div class="service-content">
+                        <h3>Innenraum-Intensivreinigung</h3>
+                        <p>Gründliche Reinigung und Pflege aller Materialien im Interieur – von empfindlichen Ledersitzen bis zu schwer zugänglichen Fugen.</p>
+                    </div>
+                </div>
+
+                <div class="service-card highlight">
+                    <span class="service-number">03</span>
+                    <div class="service-content">
+                        <h3>Oberflächenveredelung</h3>
+                        <p>Nachhaltiger Schutz für Lack, Glas und Felgen. Schützt vor Neuverschmutzung und erleichtert die künftige Autowäsche erheblich.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-number">04</span>
+                    <div class="service-content">
+                        <h3>Werterhalt & Leasingcheck</h3>
+                        <p>Gezielte Aufbereitung zur optimalen Vorbereitung für die Fahrzeugrückgabe oder den werterhaltenden Verkauf.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kinetic Typography Band -->
+        <div class="kinetic-band">
+            <div class="kinetic-track">
+                <span>Fahrzeugaufbereitung München</span> <span>Lackschutz</span> <span>Innenraumreinigung</span> <span>Präzision</span> <span>Tip Top Autopflege</span> <span>Fahrzeugaufbereitung München</span> <span>Lackschutz</span> <span>Innenraumreinigung</span> <span>Präzision</span> <span>Tip Top Autopflege</span>
+            </div>
+        </div>
+
+        <!-- Practical Info & FAQ -->
+        <div class="section-container" id="standort">
+            <div class="info-faq-grid">
+                
+                <!-- Info Box -->
+                <div class="info-box">
+                    <h3>Standort & Anfahrt</h3>
+                    
+                    <div class="info-row">
+                        <span class="info-label">Adresse</span>
+                        <span class="info-val">Wasserburger Landstraße 215<br>81827 München</span>
+                    </div>
+
+                    <div class="info-row">
+                        <span class="info-label">Telefon</span>
+                        <a href="tel:+491786392211" class="info-val" style="color: var(--ink-dark); text-decoration: underline;">+49 178 6392211</a>
+                    </div>
+
+                    <div class="info-row">
+                        <span class="info-label">Hinweis zu Öffnungszeiten</span>
+                        <span class="info-val">Bitte vereinbaren Sie vorab telefonisch oder per WhatsApp einen persönlichen Termin.</span>
+                    </div>
+
+                    <a href="https://www.google.com/maps/search/?api=1&query=Tip%20Top%20Autopflege&query_place_id=ChIJDfAUIt13nkcRxF2Lh4689aY" target="_blank" rel="noopener noreferrer" class="btn-accent" style="justify-content: center; margin-top: 0.5rem;">
+                        Aktuelle Öffnungszeiten & Route auf Google Maps
+                    </a>
+                </div>
+
+                <!-- FAQ Accordion -->
+                <div class="faq-list" id="faq">
+                    <div class="section-header" style="margin-bottom: 1.5rem;">
+                        <span class="section-tag">FAQ</span>
+                        <h2>Häufige Fragen</h2>
+                    </div>
+
+                    <details>
+                        <summary>Wie vereinbare ich am besten einen Termin?</summary>
+                        <p>Am schnellsten erreichen Sie uns telefonisch unter +49 178 6392211 oder direkt über unseren WhatsApp-Direktchat. So können wir Ihr Anliegen und den Zustand Ihres Fahrzeugs direkt besprechen.</p>
+                    </details>
+
+                    <details>
+                        <summary>Wie lange dauert eine professionelle Aufbereitung?</summary>
+                        <p>Die Dauer hängt vom gewählten Leistungsumfang und dem Zustand des Fahrzeugs ab. Nach einer kurzen Begutachtung vor Ort oder anhand von Fotos nennen wir Ihnen den genauen Zeitrahmen.</p>
+                    </details>
+
+                    <details>
+                        <summary>Wo befindet sich genau der Betrieb?</summary>
+                        <p>Unser Standort befindet sich in der Wasserburger Landstraße 215, 81827 München. Über den Google-Maps-Link können Sie sich direkt dorthin navigieren lassen.</p>
+                    </details>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Deep Dark Closing Contact Band -->
+    <section class="closing-band">
+        <div class="closing-container">
+            <h2>Bereit für neuen Glanz?</h2>
+            <p>Kontaktieren Sie uns jetzt für eine persönliche Beratung oder vereinbaren Sie direkt Ihren Termin in München.</p>
+            <div class="closing-cta-group">
+                <a href="tel:+491786392211" class="btn-accent">Jetzt anrufen</a>
+                <a href="https://wa.me/491786392211" target="_blank" rel="noopener noreferrer" class="btn-dark-glass">Per WhatsApp schreiben</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p><strong>Tip Top Autopflege</strong> &bull; Wasserburger Landstraße 215, 81827 München</p>
+            <p>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+491786392211" class="mobile-btn-secondary">Anrufen</a>
+        <a href="https://wa.me/491786392211" target="_blank" rel="noopener noreferrer" class="mobile-btn-primary">WhatsApp</a>
+    </div>
+
+    <!-- Toast Popup -->
+    <div id="toast" class="toast">Adresse in die Zwischenablage kopiert</div>
+
+    <script>
+        function copyAddress() {
+            const addressText = "Wasserburger Landstraße 215, 81827 München";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
