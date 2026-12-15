@@ -701,10 +701,6 @@
     header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
     .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
     
-    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#101217!important;overflow:clip!important;}
-    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/auto-repair.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
-    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#101217 68%,transparent) 0%,color-mix(in srgb,#101217 58%,transparent) 46%,color-mix(in srgb,#101217 94%,transparent) 100%)!important;}
-    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
     body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
     
     .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
@@ -741,7 +737,14 @@
     @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
     @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
-  </style>
+  
+
+    /*v10.8-fullbleed*/
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background:transparent!important;overflow:visible!important;border-radius:0!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;top:0!important;bottom:0!important;left:50%!important;right:auto!important;width:100vw!important;transform:translateX(-50%)!important;z-index:0!important;pointer-events:none!important;background-color:#0F141E!important;background-image:linear-gradient(180deg,color-mix(in srgb,#0F141E 82%,transparent) 0%,color-mix(in srgb,#0F141E 74%,transparent) 46%,color-mix(in srgb,#0F141E 95%,transparent) 100%),url("../assets/auto-repair.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:1!important;filter:none!important;}
+    [data-hero-bg="true"]::after{content:none!important;display:none!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+</style>
 </head>
 <body>
 
