@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Grindstone BBQ in Medway, ME. Rated 5★ (58 Google reviews).">
+  <meta property="og:title" content="Grindstone BBQ — Takeout Restaurant in Medway, ME">
+  <meta property="og:description" content="Grindstone BBQ in Medway, ME. Rated 5★ (58 Google reviews).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EG%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grindstone BBQ — Takeout Restaurant in Medway, ME</title>
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <style>
+    :root {
+      --bg-dark: #151914;
+      --surface-dark: #20261E;
+      --text-light: #F5F3EE;
+      --text-muted: #D1CEC7;
+      
+      --bg-light: #F7F5EE;
+      --surface-light: #EBE7DA;
+      --text-dark: #15181F;
+      --text-dark-muted: #4A4E57;
+      
+      --accent: #C6B472;
+      --accent-hover: #D7C684;
+      
+      --font-serif: "Fraunces", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+      
+      --radius-sm: 12px;
+      --radius-md: 20px;
+      --radius-lg: 32px;
+      
+      --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+    }
+
+    body {
+      font-family: var(--font-sans);
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    /* Floating Navbar */
+    .nav-header {
+      position: fixed;
+      top: 1.25rem;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(92%, 1200px);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.85rem 1.75rem;
+      background: rgba(21, 25, 20, 0.78);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(245, 243, 238, 0.12);
+      border-radius: var(--radius-lg);
+    }
+
+    .brand-logo {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-light);
+      letter-spacing: -0.01em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      transition: color 0.3s var(--transition-smooth);
+    }
+
+    .nav-links a:hover {
+      color: var(--text-light);
+    }
+
+    .nav-cta {
+      display: flex;
+      gap: 0.75rem;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      position: relative;
+      min-height: auto;
+      padding: clamp(4rem, 6.5vw, 5.5rem) 1.5rem clamp(3rem, 5vw, 4.5rem);
+      display: flex;
+      align-items: center;
+      background-color: var(--bg-dark);
+      background-image: radial-gradient(circle at 80% 20%, rgba(198, 180, 114, 0.08) 0%, transparent 50%),
+                        radial-gradient(circle at 10% 80%, rgba(32, 38, 30, 0.6) 0%, transparent 60%);
+      overflow: hidden;
+    }
+
+    .hero-container {
+      width: min(100%, 1280px);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: clamp(3rem, 5vw, 5rem);
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.75rem;
+    }
+
+    .city-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      padding: 0.5rem 1rem;
+      background: rgba(198, 180, 114, 0.1);
+      border-radius: var(--radius-sm);
+      width: fit-content;
+      border: 1px solid rgba(198, 180, 114, 0.2);
+    }
+
+    .hero-title {
+      font-size: clamp(2.75rem, 5vw, 4.5rem);
+      line-height: 1.05;
+      color: var(--text-light);
+      opacity: 0;
+      transform: translateY(20px);
+      animation: heroEntrance 0.8s var(--transition-smooth) forwards;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+      line-height: 1.6;
+      color: var(--text-muted);
+      max-width: 520px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: heroEntrance 0.8s var(--transition-smooth) 0.12s forwards;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-top: 0.5rem;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: heroEntrance 0.8s var(--transition-smooth) 0.24s forwards;
+    }
+
+    @keyframes heroEntrance {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--bg-dark);
+      padding: 0.95rem 2rem;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      transition: background 0.3s var(--transition-smooth), transform 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: rgba(245, 243, 238, 0.06);
+      color: var(--text-light);
+      padding: 0.95rem 2rem;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid rgba(245, 243, 238, 0.15);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      backdrop-filter: blur(8px);
+      transition: background 0.3s var(--transition-smooth), transform 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(245, 243, 238, 0.12);
+      transform: translateY(-2px);
+    }
+
+    /* 3D Monolith Card */
+    .monolith-wrapper {
+      perspective: 1200px;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      padding: 2rem 0;
+    }
+
+    .monolith-card {
+      position: relative;
+      width: min(100%, 440px);
+      background: rgba(20, 22, 26, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(245, 243, 238, 0.14);
+      border-radius: var(--radius-md);
+      padding: 2.25rem;
+      transform: rotateY(-9deg) rotateX(4deg);
+      transform-style: preserve-3d;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(245, 243, 238, 0.1);
+    }
+
+    .floating-badge {
+      position: absolute;
+      top: -1.25rem;
+      right: 1.5rem;
+      background: var(--accent);
+      color: var(--bg-dark);
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      transform: translateZ(48px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+
+    [data-trade-visual="true"] {
+      width: 100%;
+      height: 180px;
+      background: linear-gradient(135deg, rgba(32, 38, 30, 0.9) 0%, rgba(21, 25, 20, 0.95) 100%);
+      border-radius: var(--radius-sm);
+      margin-bottom: 1.75rem;
+      border: 1px solid rgba(245, 243, 238, 0.08);
+      background-image: radial-gradient(circle at 50% 50%, rgba(198, 180, 114, 0.15) 0%, transparent 70%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    [data-trade-visual="true"]::after {
+      content: "Grindstone BBQ Kitchen";
+      position: absolute;
+      bottom: 1rem;
+      left: 1rem;
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      color: var(--text-light);
+      font-weight: 600;
+    }
+
+    .monolith-stats {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .rating-number {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--text-light);
+      line-height: 1;
+    }
+
+    .rating-details {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+
+    .stars {
+      color: var(--accent);
+      font-size: 1rem;
+      letter-spacing: 2px;
+    }
+
+    .review-count {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .monolith-address-box {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(245, 243, 238, 0.08);
+      padding: 1rem;
+      border-radius: var(--radius-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .address-text {
+      font-size: 0.95rem;
+      color: var(--text-light);
+      line-height: 1.4;
+    }
+
+    .address-actions {
+      display: flex;
+      gap: 0.75rem;
+    }
+
+    .btn-action {
+      background: rgba(245, 243, 238, 0.08);
+      color: var(--text-light);
+      font-size: 0.85rem;
+      padding: 0.5rem 0.85rem;
+      border-radius: 8px;
+      font-weight: 500;
+      border: 1px solid rgba(245, 243, 238, 0.1);
+      transition: background 0.2s ease;
+    }
+
+    .btn-action:hover {
+      background: rgba(245, 243, 238, 0.15);
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--accent);
+      color: var(--bg-dark);
+      padding: 0.75rem 1.5rem;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.9rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      transition: transform 0.3s var(--transition-smooth);
+      z-index: 1000;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Kinetic Marquee Band */
+    .marquee-band {
+      background: var(--surface-dark);
+      border-top: 1px solid rgba(245, 243, 238, 0.08);
+      border-bottom: 1px solid rgba(245, 243, 238, 0.08);
+      padding: 1.25rem 0;
+      overflow: hidden;
+      white-space: nowrap;
+      position: relative;
+      z-index: 2;
+    }
+
+    .marquee-track {
+      display: inline-block;
+      animation: marquee 25s linear infinite;
+    }
+
+    .marquee-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 2rem;
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      color: var(--text-light);
+      padding: 0 1.5rem;
+      opacity: 0.85;
+    }
+
+    .marquee-item span {
+      color: var(--accent);
+      font-size: 0.8rem;
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Sculpted Light Section 2 */
+    .light-section {
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+      position: relative;
+      z-index: 3;
+      margin-top: -24px;
+      padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+    }
+
+    .section-container {
+      width: min(100%, 1200px);
+      margin: 0 auto;
+    }
+
+    .section-header {
+      max-width: 700px;
+      margin-bottom: 4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .section-tag {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #7A6928;
+    }
+
+    .section-title {
+      font-size: clamp(2.25rem, 4vw, 3.5rem);
+      line-height: 1.1;
+      color: var(--text-dark);
+    }
+
+    .section-desc {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: var(--text-dark-muted);
+    }
+
+    /* Asymmetric Bento / Editorial Layout */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 2rem;
+    }
+
+    .bento-card-featured {
+      background: var(--surface-light);
+      border-radius: var(--radius-md);
+      padding: 3rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid rgba(21, 24, 31, 0.08);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bento-card-featured h3 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: var(--text-dark);
+    }
+
+    .bento-card-featured p {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      color: var(--text-dark-muted);
+    }
+
+    .bento-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .bento-subcard {
+      background: var(--surface-light);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      border: 1px solid rgba(21, 24, 31, 0.08);
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      transition: transform 0.3s var(--transition-smooth);
+    }
+
+    .bento-subcard:hover {
+      transform: translateY(-4px);
+    }
+
+    .bento-subcard h4 {
+      font-size: 1.35rem;
+      color: var(--text-dark);
+    }
+
+    .bento-subcard p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: var(--text-dark-muted);
+    }
+
+    /* Dark Why-Us & FAQ Section */
+    .dark-faq-section {
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .faq-intro h2 {
+      font-size: clamp(2.25rem, 4vw, 3.5rem);
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+      color: var(--text-light);
+    }
+
+    .faq-intro p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: var(--text-muted);
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .faq-item {
+      background: var(--surface-dark);
+      border: 1px solid rgba(245, 243, 238, 0.1);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      transition: border-color 0.3s ease;
+    }
+
+    .faq-item:hover {
+      border-color: rgba(198, 180, 114, 0.4);
+    }
+
+    .faq-summary {
+      padding: 1.5rem;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--text-light);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      list-style: none;
+    }
+
+    .faq-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-summary::after {
+      content: "+";
+      font-size: 1.5rem;
+      color: var(--accent);
+      font-family: var(--font-sans);
+      font-weight: 400;
+      transition: transform 0.3s ease;
+    }
+
+    details[open] .faq-summary::after {
+      transform: rotate(45deg);
+    }
+
+    .faq-content {
+      padding: 0 1.5rem 1.5rem;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: var(--text-muted);
+    }
+
+    /* Contact & Google Maps Footer Band */
+    .contact-footer-band {
+      background-color: var(--surface-dark);
+      color: var(--text-light);
+      padding: clamp(5rem, 8vw, 7rem) 1.5rem 3rem;
+      border-top: 1px solid rgba(245, 243, 238, 0.08);
+      position: relative;
+      z-index: 2;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      margin-bottom: 5rem;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .contact-info h2 {
+      font-size: clamp(2.25rem, 4vw, 3.25rem);
+      line-height: 1.1;
+      color: var(--text-light);
+    }
+
+    .contact-info p {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      color: var(--text-muted);
+    }
+
+    .contact-details-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .contact-detail-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .contact-label {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .contact-value {
+      font-size: 1.15rem;
+      color: var(--text-light);
+      font-family: var(--font-serif);
+    }
+
+    .map-container {
+      width: 100%;
+      height: 400px;
+      background: var(--bg-dark);
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(245, 243, 238, 0.12);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+      gap: 1.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .map-container::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 50%, rgba(198, 180, 114, 0.1) 0%, transparent 70%);
+    }
+
+    .map-container h3 {
+      font-size: 1.5rem;
+      color: var(--text-light);
+      position: relative;
+    }
+
+    .map-container p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      max-width: 340px;
+      position: relative;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(245, 243, 238, 0.08);
+      padding-top: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .footer-legal {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      max-width: 600px;
+      line-height: 1.5;
+    }
+
+    .footer-brand {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--text-light);
+    }
+
+    /* Mobile Bottom Bar */
+    .mobile-bottom-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(21, 25, 20, 0.95);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid rgba(245, 243, 238, 0.12);
+      padding: 0.85rem 1rem;
+      z-index: 999;
+      justify-content: space-around;
+      align-items: center;
+    }
+
+    .mobile-bar-btn {
+      flex: 1;
+      text-align: center;
+      padding: 0.6rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-light);
+      background: rgba(245, 243, 238, 0.06);
+      border-radius: 8px;
+      border: 1px solid rgba(245, 243, 238, 0.1);
+      margin: 0 0.25rem;
+    }
+
+    .mobile-bar-btn.primary {
+      background: var(--accent);
+      color: var(--bg-dark);
+      border: none;
+    }
+
+    @media (max-width: 968px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+      .bento-grid, .faq-grid, .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+      .nav-links, .nav-cta {
+        display: none;
+      }
+      .nav-header {
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .mobile-bottom-bar {
+        display: flex;
+      }
+      body {
+        padding-bottom: 70px;
+      }
+    }
+  </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#C6B472;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#151914!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/restaurant.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#151914 68%,transparent) 0%,color-mix(in srgb,#151914 58%,transparent) 46%,color-mix(in srgb,#151914 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#C6B472;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#C6B472 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+  <!-- Floating Navigation -->
+  <header class="nav-header">
+    <a href="#" class="brand-logo">Grindstone BBQ</a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Kitchen</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:+12077468218" class="btn-primary" style="padding: 0.6rem 1.25rem; font-size: 0.85rem;">Call Now</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" data-hero-bg="true">
+    <div class="hero-container">
+      
+      <!-- Left Column -->
+      <div class="hero-content">
+        <div class="city-badge">
+          Medway, Maine
+        </div>
+        <h1 class="hero-title">Authentic Barbecue & Kitchen in Medway</h1>
+        <p class="hero-subtitle">Experience genuine hospitality and exceptionally prepared local takeout favorites crafted with top-grade ingredients, right here in the heart of Maine.</p>
+        <div class="hero-ctas">
+          <a href="tel:+12077468218" class="btn-primary">
+            Call Now
+          </a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Grindstone%20BBQ&query_place_id=ChIJ-9jIHEdPpUwR4O1rk_OP_IM" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+            Get Directions
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column: 3D Monolith -->
+      <div class="monolith-wrapper">
+        <div class="monolith-card">
+          <div class="floating-badge">5.0 Star Rating</div>
+          
+          <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Local Restaurant &amp; Kitchen">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M25 22 C24 18, 27 16, 25 12" stroke="#C6B472" stroke-width="1.7" stroke-linecap="round" class="tv10-steam-1"/><path d="M39 22 C38 18, 41 16, 39 12" stroke="#C6B472" stroke-width="1.7" stroke-linecap="round" class="tv10-steam-3"/><path d="M14 44 A18 18 0 0 1 50 44 Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="32" cy="23" r="2.8" stroke="#C6B472" stroke-width="1.9"/><line x1="10" y1="49" x2="54" y2="49" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Local Restaurant &amp; Kitchen</span>
+      <span class="tv10-sub">Freshly Prepared · Hospitality</span>
+    </div>
+  </div>
+
+          <div class="monolith-stats">
+            <div class="rating-number">5.0</div>
+            <div class="rating-details">
+              <div class="stars">★★★★★</div>
+              <div class="review-count">Based on 58 verified reviews</div>
+            </div>
+          </div>
+
+          <div class="monolith-address-box">
+            <div class="address-text" id="business-address">5 Grindstone Rd, Medway, ME 04460</div>
+            <div class="address-actions">
+              <button class="btn-action" onclick="copyAddress()">Copy Address</button>
+              <a href="https://www.google.com/maps/search/?api=1&query=Grindstone%20BBQ&query_place_id=ChIJ-9jIHEdPpUwR4O1rk_OP_IM" target="_blank" rel="noopener noreferrer" class="btn-action">Open Maps</a>
+            </div>
+          </div>
+
+          <a href="tel:+12077468218" class="btn-primary" style="width: 100%; justify-content: center;">
+            Order / Inquire Now
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Kinetic Marquee Band -->
+  <div class="marquee-band">
+    <div class="marquee-track">
+      <div class="marquee-item">Authentic Barbecue <span>✦</span></div>
+      <div class="marquee-item">Medway Maine <span>✦</span></div>
+      <div class="marquee-item">Takeout Restaurant <span>✦</span></div>
+      <div class="marquee-item">Fresh Ingredients <span>✦</span></div>
+      <div class="marquee-item">Authentic Barbecue <span>✦</span></div>
+      <div class="marquee-item">Medway Maine <span>✦</span></div>
+      <div class="marquee-item">Takeout Restaurant <span>✦</span></div>
+      <div class="marquee-item">Fresh Ingredients <span>✦</span></div>
+    </div>
+  </div>
+
+  <!-- Sculpted Light Section 2 -->
+  <section class="light-section" id="menu">
+    <div class="section-container">
+      
+      <div class="section-header">
+        <span class="section-tag">Culinary Craftsmanship</span>
+        <h2 class="section-title">Designed for flavor, prepared with care.</h2>
+        <p class="section-desc">We pride ourselves on offering a welcoming culinary stop for locals and travelers alike. Every order is handled with absolute dedication to quality and taste.</p>
+      </div>
+
+      <div class="bento-grid">
+        <div class="bento-card-featured">
+          <div>
+            <span class="section-tag" style="margin-bottom: 1rem; display: inline-block;">Signature Experience</span>
+            <h3>Locally Loved Barbecue & Comfort Food</h3>
+            <p>From slow-smoked specialties to hearty comforting classics, Grindstone BBQ delivers authentic flavors that keep our community coming back. Stop by our Medway location for a satisfying meal prepared fresh when you order.</p>
+          </div>
+          <div style="margin-top: 2.5rem;">
+            <a href="tel:+12077468218" class="btn-primary" style="background: var(--text-dark); color: var(--text-light);">
+              Call to Order (207) 746-8218
+            </a>
+          </div>
+        </div>
+
+        <div class="bento-stack">
+          <div class="bento-subcard" id="about">
+            <h4>Convenient Takeout</h4>
+            <p>Call ahead or drop by for fast, friendly takeout service designed to fit your busy schedule without compromising on flavor.</p>
+          </div>
+          <div class="bento-subcard">
+            <h4>Community Focused</h4>
+            <p>Proudly situated in Medway, ME, we treat every customer like a neighbor with warm, dependable hospitality.</p>
+          </div>
+          <div class="bento-subcard">
+            <h4>Quality Ingredients</h4>
+            <p>We source dependable ingredients and prepare each dish meticulously to ensure a memorable dining experience every single time.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Dark Why-Us & FAQ Section -->
+  <section class="dark-faq-section" id="faq">
+    <div class="section-container">
+      <div class="faq-grid">
+        
+        <div class="faq-intro">
+          <span class="section-tag">Common Inquiries</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>Everything you need to know about visiting Grindstone BBQ in Medway, Maine.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-summary">Where is Grindstone BBQ located?</summary>
+            <div class="faq-content">
+              We are conveniently located at 5 Grindstone Rd, Medway, ME 04460. Easily accessible for both local residents and travelers passing through the area.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">How can I place a takeout order?</summary>
+            <div class="faq-content">
+              You can easily place your order by calling us directly at (207) 746-8218. Our team will be happy to assist you with current offerings and preparation times.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">How can I check current operating hours and directions?</summary>
+            <div class="faq-content">
+              For up-to-date operating hours, holiday schedules, and precise GPS navigation, please check our official listing on Google Maps using the link provided on this page.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">Do you offer text messaging inquiries?</summary>
+            <div class="faq-content">
+              Yes, you can reach out via SMS at (207) 746-8218 for quick questions regarding our menu and availability.
+            </div>
+          </details>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Google Maps Footer Band -->
+  <section class="contact-footer-band" id="contact">
+    <div class="section-container">
+      
+      <div class="contact-grid">
+        
+        <div class="contact-info">
+          <div>
+            <span class="section-tag" style="margin-bottom: 1rem; display: inline-block;">Get in Touch</span>
+            <h2>Visit or Contact Us Today</h2>
+            <p>We are always delighted to serve our community and visitors. Reach out by phone, text, or stop by our Medway location.</p>
+          </div>
+
+          <div class="contact-details-list">
+            <div class="contact-detail-item">
+              <span class="contact-label">Address</span>
+              <span class="contact-value">5 Grindstone Rd, Medway, ME 04460</span>
+            </div>
+            <div class="contact-detail-item">
+              <span class="contact-label">Phone & Text</span>
+              <a href="tel:+12077468218" class="contact-value">(207) 746-8218</a>
+            </div>
+            <div class="contact-detail-item">
+              <span class="contact-label">Ratings</span>
+              <span class="contact-value">5.0 / 5.0 (58 Google Reviews)</span>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="tel:+12077468218" class="btn-primary">Call Now</a>
+            <a href="sms:+12077468218" class="btn-secondary">Text Us</a>
+          </div>
+        </div>
+
+        <div class="map-container">
+          <h3>Find Us on Google Maps</h3>
+          <p>Get instant turn-by-turn directions to our Medway kitchen.</p>
+          <a href="https://www.google.com/maps/search/?api=1&query=Grindstone%20BBQ&query_place_id=ChIJ-9jIHEdPpUwR4O1rk_OP_IM" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            View Current Hours & Directions on Google Maps
+          </a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-brand">Grindstone BBQ</div>
+        <div class="footer-legal">
+          Complimentary website preview — built from publicly available Google Maps information. Privacy Policy & Terms added upon launch.
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Mobile Bottom Bar -->
+  <div class="mobile-bottom-bar">
+    <a href="tel:+12077468218" class="mobile-bar-btn primary">Call Now</a>
+    <a href="sms:+12077468218" class="mobile-bar-btn">Text Us</a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Grindstone%20BBQ&query_place_id=ChIJ-9jIHEdPpUwR4O1rk_OP_IM" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">Directions</a>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">Address copied to clipboard!</div>
+
+  <script>
+    function copyAddress() {
+      const addressText = "5 Grindstone Rd, Medway, ME 04460";
+      navigator.clipboard.writeText(addressText).then(() => {
+        const toast = document.getElementById('toast');
+        toast.classList.add('show');
+        setTimeout(() => {
+          toast.classList.remove('show');
+        }, 3000);
+      }).catch(err => {
+        console.error('Failed to copy address: ', err);
+      });
+    }
+  </script>
+
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
