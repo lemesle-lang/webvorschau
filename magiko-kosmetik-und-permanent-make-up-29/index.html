@@ -4,31 +4,38 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="description" content="Magiko - Kosmetik und Permanent Make-Up in Berlin-Lichtenberg. Bewertet mit 5★ (41 Google-Bewertungen). Direkt anrufen oder Route starten.">
-  <meta property="og:title" content="Magiko - Kosmetik und Permanent Make-Up — Nail salon in Berlin-Lichtenberg">
-  <meta property="og:description" content="Magiko - Kosmetik und Permanent Make-Up in Berlin-Lichtenberg. Bewertet mit 5★ (41 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta name="description" content="Magiko - Kosmetik und Permanent Make-Up in Berlin-Lichtenberg. Bewertet mit 5★ (41 Google-Bewertungen).">
+  <meta property="og:title" content="Magiko - Kosmetik und Permanent Make-Up — Nagelstudio in Berlin-Lichtenberg">
+  <meta property="og:description" content="Magiko - Kosmetik und Permanent Make-Up in Berlin-Lichtenberg. Bewertet mit 5★ (41 Google-Bewertungen).">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Magiko - Kosmetik und Permanent Make-Up | Berlin-Lichtenberg</title>
+    <title>Magiko - Kosmetik und Permanent Make-Up | Nagelstudio & Maniküre Berlin-Lichtenberg</title>
+    
     <link rel="stylesheet" href="../fonts/fonts.css">
+    
     <style>
         :root {
-            --canvas: #F5F7F4;
-            --surface: #EAEFE8;
-            --pine-showcase: #121C17;
-            --ink: #18231D;
-            --muted: #526259;
-            --hairline: rgba(24, 35, 29, 0.10);
-            --hairline-dark: rgba(244, 242, 237, 0.12);
-            --accent: #366D55;
-            --accent-hover: #2B5743;
-            --specular: rgba(54, 109, 85, 0.22);
-            --light-heading: #F4F2ED;
-            --light-muted: #A3B1A8;
+            --color-bg-dark: #191614;
+            --color-surface-dark: #25201D;
+            --color-text-light: #F5F3EE;
+            --color-muted-light: #C5BDB5;
+            
+            --color-bg-light: #FAF7F2;
+            --color-surface-light: #F0E8DF;
+            --color-text-dark: #15181F;
+            --color-muted-dark: #5A606D;
+            
+            --color-accent: #D9A77E;
+            --color-accent-hover: #C5936B;
+            --color-border-dark: rgba(245, 243, 238, 0.12);
+            --color-border-light: rgba(21, 24, 31, 0.12);
+            
             --font-heading: "Fraunces", Georgia, serif;
-            --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            
             --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
         }
 
@@ -40,921 +47,829 @@
 
         html {
             scroll-behavior: smooth;
-            font-size: 16px;
+            background-color: var(--color-bg-dark);
+            color: var(--color-text-light);
+            font-family: var(--font-body);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
         }
 
         body {
-            font-family: var(--font-sans);
-            background-color: var(--canvas);
-            color: var(--ink);
-            line-height: 1.6;
             overflow-x: hidden;
-            -webkit-font-smoothing: antialiased;
-            padding-bottom: 72px; /* space for mobile bottom bar */
+            background-color: var(--color-bg-dark);
         }
 
-        @media (min-width: 769px) {
-            body {
-                padding-bottom: 0;
-            }
-        }
-
-        /* Reading Progress Bar */
-        .progress-bar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            height: 2px;
-            background-color: var(--accent);
-            width: 0%;
-            z-index: 1000;
-            transition: width 0.1s linear;
-        }
-
-        /* Typography */
-        h1, h2, h3, h4 {
+        /* TYPOGRAPHY */
+        h1, h2, h3, h4, .font-heading {
             font-family: var(--font-heading);
             font-weight: 600;
             letter-spacing: -0.02em;
         }
 
-        .section-dark h1,
-        .section-dark h2,
-        .section-dark h3,
-        .section-dark h4 {
-            color: var(--light-heading);
-        }
-
-        .eyebrow {
-            display: inline-flex;
-            width: fit-content;
-            max-width: 100%;
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 0.12em;
-            font-weight: 600;
-            color: var(--accent);
-            background: var(--surface);
-            padding: 0.35rem 0.8rem;
-            border-radius: 50px;
-            margin-bottom: 1rem;
-            border: 1px solid var(--hairline);
-        }
-
-        .section-dark .eyebrow {
-            color: #8EBAA6;
-            background: rgba(255, 255, 255, 0.05);
-            border-color: var(--hairline-dark);
-        }
-
-        /* Sticky Navigation */
-        .nav-sticky {
+        /* NAVIGATION */
+        .navbar-container {
             position: fixed;
-            top: 2px;
-            left: 0;
-            right: 0;
-            z-index: 900;
-            background: rgba(245, 247, 244, 0.85);
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            z-index: 100;
+            background: rgba(25, 22, 20, 0.75);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--hairline);
-            transition: all 0.3s var(--transition-smooth);
-        }
-
-        .nav-container {
-            max-width: 1300px;
-            margin: 0 auto;
-            padding: 0.85rem 1.5rem;
+            border: 1px solid var(--color-border-dark);
+            border-radius: 999px;
+            padding: 0.85rem 1.75rem;
             display: flex;
             align-items: center;
             justify-content: space-between;
+            transition: transform 0.4s var(--transition-smooth), background 0.4s var(--transition-smooth);
         }
 
         .nav-brand {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
+            font-family: var(--font-heading);
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--color-text-light);
             text-decoration: none;
-            color: var(--ink);
-            font-weight: 600;
-            font-size: 0.95rem;
+            letter-spacing: -0.01em;
         }
 
-        .nav-logo-icon {
-            width: 32px;
-            height: 32px;
-            background: var(--accent);
-            border-radius: 8px;
+        .nav-links {
             display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--color-muted-light);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--color-text-light);
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 0.75rem;
+            align-items: center;
+        }
+
+        /* BUTTONS */
+        .btn {
+            display: inline-flex;
             align-items: center;
             justify-content: center;
-            color: white;
-            font-family: var(--font-heading);
-            font-size: 1.1rem;
-        }
-
-        .nav-cta {
-            display: inline-flex;
-            align-items: center;
             gap: 0.5rem;
-            background: var(--accent);
-            color: white;
-            padding: 0.6rem 1.25rem;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 500;
+            padding: 0.75rem 1.35rem;
+            border-radius: 999px;
             font-size: 0.9rem;
-            transition: background 0.2s ease, transform 0.2s ease;
-            box-shadow: 0 4px 12px rgba(54, 109, 85, 0.25);
-        }
-
-        .nav-cta:hover {
-            background: var(--accent-hover);
-            transform: translateY(-1px);
-        }
-
-        .nav-cta:active {
-            transform: scale(0.98);
-        }
-
-        /* Hero Section */
-        .hero {
-            padding-top: calc(80px + 3rem);
-            padding-bottom: 4rem;
-            position: relative;
-            background-image: radial-gradient(ellipse at center, rgba(54, 109, 85, 0.05) 0%, transparent 70%);
-        }
-
-        .hero-container {
-            max-width: 1300px;
-            margin: 0 auto;
-            padding: 0 1.5rem;
-        }
-
-        .location-badge {
-            display: inline-flex;
-            width: fit-content;
-            max-width: 100%;
-            align-items: center;
-            gap: 0.5rem;
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            padding: 0.4rem 0.9rem;
-            border-radius: 50px;
-            font-size: 0.85rem;
-            color: var(--muted);
-            margin-bottom: 1.5rem;
-        }
-
-        .hero-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 3rem;
-            align-items: center;
-        }
-
-        @media (min-width: 992px) {
-            .hero-grid {
-                grid-template-columns: 1.1fr 0.9fr;
-                gap: 4rem;
-            }
-        }
-
-        .hero-content h1 {
-            font-size: clamp(2.5rem, 5vw, 4.2rem);
-            line-height: 1.05;
-            color: var(--ink);
-            margin-bottom: 1.5rem;
-            font-weight: 700;
-        }
-
-        .hero-content p {
-            font-size: clamp(1.05rem, 1.5vw, 1.2rem);
-            color: var(--muted);
-            max-width: 60ch;
-            margin-bottom: 2.5rem;
-        }
-
-        .hero-actions {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            align-items: center;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.3s var(--transition-smooth);
+            border: 1px solid transparent;
+            white-space: nowrap;
         }
 
         .btn-primary {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.75rem;
-            background: var(--accent);
-            color: white;
-            padding: 0.85rem 1.75rem;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 1rem;
-            transition: all 0.25s var(--transition-smooth);
-            box-shadow: 0 6px 20px rgba(54, 109, 85, 0.3);
+            background-color: var(--color-accent);
+            color: var(--color-bg-dark);
+            border-color: var(--color-accent);
         }
 
         .btn-primary:hover {
-            background: var(--accent-hover);
+            background-color: var(--color-accent-hover);
+            border-color: var(--color-accent-hover);
             transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(54, 109, 85, 0.4);
         }
 
-        .btn-secondary {
+        .btn-secondary-dark {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--color-text-light);
+            border-color: var(--color-border-dark);
+            backdrop-filter: blur(8px);
+        }
+
+        .btn-secondary-dark:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(245, 243, 238, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary-light {
+            background: rgba(21, 24, 31, 0.04);
+            color: var(--color-text-dark);
+            border-color: var(--color-border-light);
+        }
+
+        .btn-secondary-light:hover {
+            background: rgba(21, 24, 31, 0.08);
+            transform: translateY(-2px);
+        }
+
+        /* HERO SECTION */
+        .hero-section {
+            position: relative;
+            min-height: auto;
+            padding: clamp(6rem, 8vw, 8rem) 0 clamp(4rem, 6vw, 6rem);
+            display: flex;
+            align-items: center;
+            background-color: var(--color-bg-dark);
+            color: var(--color-text-light);
+            overflow: hidden;
+        }
+
+        .hero-section[data-hero-bg="true"]::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, rgba(25, 22, 20, 0.7), rgba(25, 22, 20, 0.92));
+            z-index: 1;
+        }
+
+        .hero-container {
+            position: relative;
+            z-index: 2;
+            width: min(92%, 1200px);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        .city-tag {
             display: inline-flex;
             align-items: center;
-            gap: 0.75rem;
-            background: transparent;
-            color: var(--ink);
-            padding: 0.85rem 1.75rem;
-            border-radius: 50px;
-            text-decoration: none;
+            gap: 0.6rem;
+            font-size: 0.85rem;
             font-weight: 600;
-            font-size: 1rem;
-            border: 1px solid var(--hairline);
-            transition: all 0.25s var(--transition-smooth);
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--color-accent);
+            padding: 0.4rem 1rem;
+            background: rgba(217, 167, 126, 0.08);
+            border: 1px solid rgba(217, 167, 126, 0.2);
+            border-radius: 999px;
+            width: fit-content;
+            animation: fadeIn 0.8s var(--transition-smooth) forwards;
         }
 
-        .btn-secondary:hover {
-            background: var(--surface);
-            border-color: var(--muted);
-            transform: translateY(-2px);
+        .hero-title {
+            font-size: clamp(2.75rem, 5vw, 4.25rem);
+            line-height: 1.08;
+            color: var(--color-text-light);
+            animation: fadeIn 0.8s 0.12s var(--transition-smooth) backwards;
         }
 
-        .btn-primary:active, .btn-secondary:active, .nav-cta:active {
-            transform: scale(0.98);
+        .hero-title span {
+            color: var(--color-accent);
+            font-style: italic;
         }
 
-        /* 3D Monolith Card Stack */
-        .card-3d-wrapper {
+        .hero-copy {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: var(--color-muted-light);
+            max-width: 520px;
+            animation: fadeIn 0.8s 0.24s var(--transition-smooth) backwards;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 0.5rem;
+            animation: fadeIn 0.8s 0.36s var(--transition-smooth) backwards;
+        }
+
+        /* 3D MONOLITH CARD */
+        .monolith-wrapper {
             perspective: 1200px;
-            padding: 2rem 0;
             display: flex;
             justify-content: center;
-            align-items: center;
+            animation: fadeIn 1s 0.3s var(--transition-smooth) backwards;
         }
 
-        .card-3d-container {
-            position: relative;
+        .monolith-card {
             width: 100%;
             max-width: 440px;
+            background: rgba(20, 22, 26, 0.78);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--color-border-dark);
+            border-radius: 24px;
+            padding: 2.25rem;
+            transform: rotateY(-9deg) rotateX(4deg);
             transform-style: preserve-3d;
-            transform: rotateY(-10deg) rotateX(5deg);
-            transition: transform 0.5s var(--transition-smooth);
-            cursor: pointer;
-        }
-
-        .card-back-plane {
-            position: absolute;
-            inset: 0;
-            background: var(--surface);
-            border-radius: 24px;
-            transform: translateZ(-24px);
-            border: 1px dashed var(--hairline);
-            opacity: 0.7;
-        }
-
-        .card-elevated-surface {
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5), inset 0 1px 0 rgba(245,243,238,0.1);
             position: relative;
-            background: #FFFFFF;
-            border-radius: 24px;
-            padding: 2.2rem;
-            box-shadow: 0 30px 60px rgba(24, 35, 29, 0.12), 0 10px 20px rgba(54, 109, 85, 0.08);
-            transform: translateZ(0);
-            border: 1px solid var(--hairline);
-            overflow: visible; /* CRITICAL ANTI-CLIPPING */
         }
 
-        .card-inner-sheen {
+        .floating-badge {
             position: absolute;
-            inset: 0;
-            border-radius: 24px;
-            background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), var(--specular) 0%, transparent 70%);
-            pointer-events: none;
-            overflow: hidden;
+            top: -1.25rem;
+            right: 2rem;
+            background: var(--color-accent);
+            color: var(--color-bg-dark);
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 0.5rem 1rem;
+            border-radius: 999px;
+            transform: translateZ(48px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .monolith-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            transform: translateZ(20px);
         }
 
         .rating-box {
             display: flex;
             align-items: center;
             gap: 1rem;
-            margin-bottom: 1.5rem;
             padding-bottom: 1.25rem;
-            border-bottom: 1px solid var(--hairline);
+            border-bottom: 1px solid var(--color-border-dark);
+        }
+
+        .rating-score {
+            font-family: var(--font-heading);
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: var(--color-text-light);
+            line-height: 1;
+        }
+
+        .rating-details {
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
         }
 
         .stars {
-            color: #D97706;
-            letter-spacing: 2px;
-            font-size: 1.1rem;
+            display: flex;
+            gap: 0.2rem;
+            color: var(--color-accent);
         }
 
-        .rating-number {
-            font-weight: 700;
-            font-size: 1.25rem;
-            color: var(--ink);
-        }
-
-        .rating-reviews {
+        .rating-count {
             font-size: 0.85rem;
-            color: var(--muted);
+            color: var(--color-muted-light);
         }
 
         .address-box {
-            margin-bottom: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
         }
 
-        .company-name-exact {
-            font-family: var(--font-heading);
-            font-size: 1.3rem;
+        .address-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--color-muted-light);
             font-weight: 600;
-            color: var(--ink);
-            margin-bottom: 0.5rem;
         }
 
         .address-text {
             font-size: 0.95rem;
-            color: var(--muted);
-            margin-bottom: 0.75rem;
-            line-height: 1.5;
+            color: var(--color-text-light);
+            line-height: 1.4;
         }
 
-        .copy-address-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            padding: 0.4rem 0.8rem;
-            border-radius: 8px;
-            font-size: 0.85rem;
-            color: var(--ink);
-            cursor: pointer;
-            transition: background 0.2s ease;
+        .monolith-actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.75rem;
+            margin-top: 0.5rem;
         }
 
-        .copy-address-btn:hover {
-            background: #dde4db;
-        }
-
-        .toast {
-            position: absolute;
-            bottom: -45px;
-            left: 50%;
-            transform: translateX(-50%) translateY(10px);
-            background: var(--pine-showcase);
-            color: white;
-            padding: 0.4rem 1rem;
-            border-radius: 6px;
-            font-size: 0.8rem;
-            opacity: 0;
-            transition: all 0.3s var(--transition-smooth);
-            pointer-events: none;
-            white-space: nowrap;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-        }
-
-        .toast.show {
-            opacity: 1;
-            transform: translateX(-50%) translateY(0);
-        }
-
-        .maps-action-btn {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.5rem;
-            width: 100%;
-            background: var(--surface);
-            color: var(--ink);
-            padding: 0.75rem;
-            border-radius: 12px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.9rem;
-            border: 1px solid var(--hairline);
-            transition: background 0.2s ease;
-        }
-
-        .maps-action-btn:hover {
-            background: #dde4db;
-        }
-
-        .floating-badge {
-            position: absolute;
-            top: -20px;
-            right: -20px;
-            background: var(--pine-showcase);
-            color: #F4F2ED;
-            padding: 0.75rem 1.25rem;
-            border-radius: 50px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            box-shadow: 0 15px 35px rgba(18, 28, 23, 0.25);
-            transform: translateZ(48px);
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            border: 1px solid rgba(255,255,255,0.1);
-            white-space: nowrap;
-            z-index: 10;
-        }
-
-        .dot-live {
-            width: 8px;
-            height: 8px;
-            background: #4ADE80;
-            border-radius: 50%;
-            box-shadow: 0 0 8px #4ADE80;
-        }
-
-        /* Kinetic Typography Band */
-        .kinetic-band {
-            background: var(--pine-showcase);
-            color: var(--light-heading);
-            padding: 2.5rem 0;
+        /* TICKER BAND */
+        .ticker-section {
+            background-color: var(--color-surface-dark);
+            border-top: 1px solid var(--color-border-dark);
+            border-bottom: 1px solid var(--color-border-dark);
+            padding: 1.25rem 0;
             overflow: hidden;
-            white-space: nowrap;
-            position: relative;
-            border-top: 1px solid rgba(255,255,255,0.05);
-            border-bottom: 1px solid rgba(255,255,255,0.05);
-        }
-
-        .kinetic-track {
-            display: inline-flex;
-            gap: 3rem;
-            will-change: transform;
-        }
-
-        .kinetic-item {
-            font-size: clamp(2.2rem, 4.8vw, 4rem);
-            font-weight: 700;
-            font-family: var(--font-heading);
-            text-transform: uppercase;
-            letter-spacing: -0.02em;
-        }
-
-        .kinetic-item.solid {
-            color: var(--light-heading);
-        }
-
-        .kinetic-item.outline {
-            color: transparent;
-            -webkit-text-stroke: 1px rgba(244, 242, 237, 0.4);
-        }
-
-        /* Showcase Band (Dark) */
-        .section-dark {
-            background-color: var(--pine-showcase);
-            color: var(--light-heading);
-            padding: 7rem 0;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .bg-grid {
-            position: absolute;
-            inset: 0;
-            background-image: 
-                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-            background-size: 60px 60px;
-            mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
-            -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
-            pointer-events: none;
-        }
-
-        .container {
-            max-width: 1300px;
-            margin: 0 auto;
-            padding: 0 1.5rem;
             position: relative;
             z-index: 2;
         }
 
-        .section-header {
-            max-width: 700px;
-            margin-bottom: 4rem;
-        }
-
-        .section-header h2 {
-            font-size: clamp(2.2rem, 4vw, 3.5rem);
-            line-height: 1.1;
-            margin-bottom: 1rem;
-            color: var(--light-heading);
-        }
-
-        .section-header p {
-            color: var(--light-muted);
-            font-size: 1.1rem;
-        }
-
-        .showcase-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
-        }
-
-        @media (min-width: 992px) {
-            .showcase-grid {
-                grid-template-columns: repeat(4, 1fr);
-                gap: 1.5rem;
-            }
-        }
-
-        .showcase-card {
-            background: rgba(255, 255, 255, 0.02);
-            border: 1px solid var(--hairline-dark);
-            border-radius: 20px;
-            padding: 2.5rem 2rem;
-            transition: all 0.3s var(--transition-smooth);
+        .ticker-track {
             display: flex;
-            flex-direction: column;
-            justify-content: space-between;
+            gap: 3rem;
+            white-space: nowrap;
+            animation: ticker 25s linear infinite;
         }
 
-        .showcase-card:hover {
-            transform: translateY(-5px);
-            background: rgba(255, 255, 255, 0.04);
-            border-color: rgba(142, 186, 166, 0.3);
-        }
-
-        .showcase-number {
+        .ticker-item {
             font-family: var(--font-heading);
             font-size: 1.1rem;
-            color: #8EBAA6;
-            margin-bottom: 2rem;
-            display: block;
-        }
-
-        .showcase-card h3 {
-            font-size: 1.4rem;
-            margin-bottom: 1rem;
-            color: var(--light-heading);
-        }
-
-        .showcase-card p {
-            color: var(--light-muted);
-            font-size: 0.95rem;
-            line-height: 1.6;
-        }
-
-        /* Split Section Light */
-        .section-light {
-            background-color: var(--canvas);
-            color: var(--ink);
-            padding: 7rem 0;
-            position: relative;
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 3rem;
+            color: var(--color-muted-light);
+            display: inline-flex;
             align-items: center;
-        }
-
-        @media (min-width: 992px) {
-            .features-grid {
-                grid-template-columns: 1fr 1fr;
-                gap: 5rem;
-            }
-        }
-
-        .feature-list {
-            display: flex;
-            flex-direction: column;
-            gap: 2rem;
-        }
-
-        .feature-item {
-            display: flex;
-            gap: 1.5rem;
-            align-items: flex-start;
-        }
-
-        .feature-icon-box {
-            width: 48px;
-            height: 48px;
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            border-radius: 14px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-            color: var(--accent);
-        }
-
-        .feature-text h3 {
-            font-size: 1.2rem;
-            margin-bottom: 0.35rem;
-            color: var(--ink);
-        }
-
-        .feature-text p {
-            color: var(--muted);
-            font-size: 0.95rem;
-        }
-
-        /* Architectural line art container */
-        .architectural-panel {
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            border-radius: 24px;
-            padding: 3rem;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .architectural-panel h3 {
-            font-size: 1.8rem;
-            margin-bottom: 1rem;
-            color: var(--ink);
-        }
-
-        .architectural-panel p {
-            color: var(--muted);
-            margin-bottom: 2rem;
-        }
-
-        .line-art-svg {
-            width: 100%;
-            height: auto;
-            opacity: 0.25;
-            margin-top: 1.5rem;
-        }
-
-        /* Contact & Hours Section (Dark) */
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr;
             gap: 3rem;
         }
 
-        @media (min-width: 992px) {
-            .contact-grid {
-                grid-template-columns: 1fr 1fr;
-                gap: 4rem;
-            }
+        .ticker-item span {
+            color: var(--color-accent);
         }
 
-        .contact-card-box {
-            background: rgba(255, 255, 255, 0.02);
-            border: 1px solid var(--hairline-dark);
-            border-radius: 24px;
-            padding: 3rem;
+        @keyframes ticker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
         }
 
-        .contact-card-box h3 {
-            font-size: 1.8rem;
-            margin-bottom: 1rem;
-            color: var(--light-heading);
+        /* SECTION 2: LIGHT ARCHITECTURAL CANVAS */
+        .light-section {
+            background-color: var(--color-bg-light);
+            color: var(--color-text-dark);
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            padding: clamp(5rem, 8vw, 8rem) 0;
+            box-shadow: 0 -20px 40px rgba(0,0,0,0.15);
         }
 
-        .contact-card-box p {
-            color: var(--light-muted);
-            margin-bottom: 2rem;
-            font-size: 1.05rem;
+        .section-container {
+            width: min(92%, 1200px);
+            margin: 0 auto;
         }
 
-        .contact-buttons-stack {
+        .section-header {
+            max-width: 650px;
+            margin-bottom: 4rem;
             display: flex;
             flex-direction: column;
             gap: 1rem;
         }
 
-        .btn-dark-primary {
+        .section-tag {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #A07048;
+        }
+
+        .section-title {
+            font-size: clamp(2.25rem, 4vw, 3.25rem);
+            line-height: 1.15;
+            color: var(--color-text-dark);
+        }
+
+        .section-desc {
+            font-size: 1.05rem;
+            line-height: 1.6;
+            color: var(--color-muted-dark);
+        }
+
+        /* BENTO GRID */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1.5rem;
+        }
+
+        .bento-card-featured {
+            grid-column: span 7;
+            background-color: var(--color-text-dark);
+            color: var(--color-text-light);
+            border-radius: 20px;
+            padding: 3rem;
             display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.75rem;
-            background: #8EBAA6;
-            color: var(--pine-showcase);
-            padding: 1rem 1.5rem;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 1rem;
-            transition: all 0.2s ease;
-            box-shadow: 0 4px 15px rgba(142, 186, 166, 0.2);
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
         }
 
-        .btn-dark-primary:hover {
-            background: #A3B1A8;
-            transform: translateY(-2px);
+        .bento-card-featured h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--color-text-light);
         }
 
-        .btn-dark-secondary {
+        .bento-card-featured p {
+            color: var(--color-muted-light);
+            line-height: 1.6;
+            margin-bottom: 2rem;
+            max-width: 480px;
+        }
+
+        .services-stack {
+            grid-column: span 5;
             display: flex;
-            align-items: center;
-            justify-content: center;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .service-item {
+            background-color: var(--color-surface-light);
+            border: 1px solid var(--color-border-light);
+            border-radius: 16px;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
             gap: 0.75rem;
-            background: transparent;
-            color: var(--light-heading);
-            padding: 1rem 1.5rem;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 1rem;
-            border: 1px solid var(--hairline-dark);
-            transition: all 0.2s ease;
+            transition: transform 0.3s var(--transition-smooth), border-color 0.3s ease;
         }
 
-        .btn-dark-secondary:hover {
-            background: rgba(255, 255, 255, 0.05);
-            border-color: rgba(255, 255, 255, 0.2);
-            transform: translateY(-2px);
+        .service-item:hover {
+            transform: translateY(-4px);
+            border-color: rgba(21, 24, 31, 0.25);
         }
 
-        /* Footer */
-        .footer {
-            background-color: var(--pine-showcase);
-            color: var(--light-muted);
-            padding: 3rem 0;
-            border-top: 1px solid var(--hairline-dark);
-            text-align: center;
-            font-size: 0.85rem;
+        .service-item h4 {
+            font-size: 1.25rem;
+            color: var(--color-text-dark);
         }
 
-        .footer-content {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 0 1.5rem;
+        .service-item p {
+            font-size: 0.95rem;
+            color: var(--color-muted-dark);
+            line-height: 1.5;
         }
 
-        .footer-brand {
+        /* WHY US & FAQ SECTION (DARK) */
+        .dark-details-section {
+            background-color: var(--color-bg-dark);
+            color: var(--color-text-light);
+            padding: clamp(5rem, 8vw, 8rem) 0;
+            position: relative;
+            z-index: 2;
+        }
+
+        .grid-2col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .standards-list {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .standard-item {
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--color-border-dark);
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .standard-item h4 {
+            font-size: 1.25rem;
+            color: var(--color-text-light);
+        }
+
+        .standard-item p {
+            color: var(--color-muted-light);
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .faq-accordion {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details {
+            background: var(--color-surface-dark);
+            border: 1px solid var(--color-border-dark);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: border-color 0.3s ease;
+        }
+
+        details[open] {
+            border-color: rgba(245, 243, 238, 0.25);
+        }
+
+        summary {
+            padding: 1.25rem 1.5rem;
             font-family: var(--font-heading);
             font-size: 1.1rem;
-            color: var(--light-heading);
-            margin-bottom: 0.75rem;
+            font-weight: 600;
+            color: var(--color-text-light);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
         }
 
-        /* Mobile Bottom Bar */
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '+';
+            font-size: 1.25rem;
+            color: var(--color-accent);
+            transition: transform 0.3s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-content {
+            padding: 0 1.5rem 1.25rem 1.5rem;
+            color: var(--color-muted-light);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* FOOTER / CONTACT BAND */
+        .footer-section {
+            background-color: var(--color-surface-dark);
+            color: var(--color-text-light);
+            padding: clamp(5rem, 8vw, 8rem) 0 3rem 0;
+            border-top: 1px solid var(--color-border-dark);
+            position: relative;
+            z-index: 2;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 4rem;
+        }
+
+        .footer-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .footer-info h3 {
+            font-size: 2.25rem;
+            color: var(--color-text-light);
+        }
+
+        .footer-info p {
+            color: var(--color-muted-light);
+            line-height: 1.6;
+            max-width: 450px;
+        }
+
+        .footer-contact-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .legal-notice {
+            padding-top: 2rem;
+            border-top: 1px solid var(--color-border-dark);
+            font-size: 0.8rem;
+            color: var(--color-muted-light);
+            line-height: 1.5;
+            opacity: 0.7;
+        }
+
+        /* TOAST NOTIFICATION */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--color-text-light);
+            color: var(--color-bg-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 999px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            z-index: 1000;
+            transition: transform 0.4s var(--transition-smooth);
+            pointer-events: none;
+        }
+
+        .toast.visible {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* MOBILE BOTTOM BAR */
         .mobile-bottom-bar {
+            display: none;
             position: fixed;
             bottom: 0;
             left: 0;
-            right: 0;
-            background: rgba(18, 28, 23, 0.95);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border-top: 1px solid var(--hairline-dark);
-            display: flex;
+            width: 100%;
+            background: rgba(25, 22, 20, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--color-border-dark);
             padding: 0.75rem 1rem;
-            gap: 0.75rem;
-            z-index: 950;
+            z-index: 99;
+            justify-content: space-around;
+            align-items: center;
         }
 
-        @media (min-width: 769px) {
-            .mobile-bottom-bar {
+        .mobile-bar-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.2rem;
+            color: var(--color-text-light);
+            text-decoration: none;
+            font-size: 0.7rem;
+            font-weight: 500;
+        }
+
+        .mobile-bar-btn svg {
+            width: 20px;
+            height: 20px;
+            stroke: var(--color-accent);
+        }
+
+        /* ANIMATIONS */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* RESPONSIVE BREAKPOINTS */
+        @media (max-width: 968px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            .monolith-wrapper {
+                justify-content: flex-start;
+            }
+            .bento-card-featured {
+                grid-column: span 12;
+            }
+            .services-stack {
+                grid-column: span 12;
+            }
+            .grid-2col {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            .nav-links, .nav-actions .btn-secondary-dark {
                 display: none;
             }
-        }
-
-        .mob-btn {
-            flex: 1;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.5rem;
-            background: rgba(255, 255, 255, 0.08);
-            color: var(--light-heading);
-            padding: 0.75rem;
-            border-radius: 12px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.85rem;
-            border: 1px solid var(--hairline-dark);
-            min-height: 44px;
-        }
-
-        .mob-btn.primary {
-            background: #8EBAA6;
-            color: var(--pine-showcase);
-            border: none;
-        }
-
-        /* Reduced Motion */
-        @media (prefers-reduced-motion: reduce) {
-            html {
-                scroll-behavior: auto;
+            .mobile-bottom-bar {
+                display: flex;
             }
-            .card-3d-container {
-                transform: none !important;
-                transition: none !important;
-            }
-            .kinetic-track {
-                transform: none !important;
+            body {
+                padding-bottom: 60px;
             }
         }
     </style>
-
-  <style id="v9-pixel-polish">
-    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
-    h1, h2, h3 { text-wrap: balance; }
-    p { text-wrap: pretty; }
-    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
-    ::selection { background: #366D55; color: #FAF9F6; }
-    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 9998;
-      opacity: 0.028;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-      background-repeat: repeat;
-    }
-    @media (max-width: 768px) {
-      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
-        padding-bottom: max(12px, env(safe-area-inset-bottom));
-      }
-    }
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#D9A77E;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#191614!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/nail-salon.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#191614 68%,transparent) 0%,color-mix(in srgb,#191614 58%,transparent) 46%,color-mix(in srgb,#191614 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#D9A77E;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#D9A77E 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
   </style>
 </head>
 <body>
 
-    <!-- Top Reading Progress Bar -->
-    <div class="progress-bar" id="progressBar"></div>
-
-    <!-- Sticky Navigation -->
-    <header class="nav-sticky">
-        <div class="nav-container">
-            <a href="#" class="nav-brand">
-                <div class="nav-logo-icon">M</div>
-                <span>Magiko - Kosmetik und Permanent Make-Up</span>
-            </a>
-            <a href="tel:+4916099419770" class="nav-cta">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                <span>Jetzt anrufen</span>
-            </a>
+    <!-- NAVBAR -->
+    <nav class="navbar-container">
+        <a href="#" class="nav-brand">Magiko</a>
+        <ul class="nav-links">
+            <li><a href="#leistungen">Leistungen</a></li>
+            <li><a href="#atelier">Atelier</a></li>
+            <li><a href="#faq">Fragen</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="tel:+4916099419770" class="btn btn-secondary-dark">Jetzt anrufen</a>
+            <a href="https://wa.me/4916099419770" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Termin anfragen</a>
         </div>
-    </header>
+    </nav>
 
-    <!-- Hero Section (Light) -->
-    <section class="hero">
+    <!-- HERO SECTION -->
+    <section class="hero-section" data-hero-bg="true">
         <div class="hero-container">
-            <div class="location-badge">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                <span>Zingster Str. 10, 13051 Berlin-Lichtenberg</span>
+            <div class="hero-content">
+                <div class="city-tag">Berlin-Lichtenberg</div>
+                <h1 class="hero-title">Ästhetik für Ihre Hände. <span>Präzision bis in die Spitzen.</span></h1>
+                <p class="hero-copy">Willkommen im Fachbereich für Nagelstudio & Maniküre bei Magiko. Erleben Sie kompromisslose Detailverliebtheit, makellose Finishes und persönliche Stilberatung in entspannter Atmosphäre.</p>
+                <div class="hero-cta-group">
+                    <a href="https://wa.me/4916099419770" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Per WhatsApp schreiben</a>
+                    <a href="tel:+4916099419770" class="btn btn-secondary-dark">Direkt anrufen</a>
+                </div>
             </div>
 
-            <div class="hero-grid">
-                <div class="hero-content">
-                    <h1>Ästhetische Perfektion für Kosmetik &amp; Permanent Make-Up</h1>
-                    <p>Willkommen bei Magiko in Berlin-Lichtenberg. Erleben Sie professionelle Behandlungen in entspannter, anspruchsvoller Atmosphäre – präzise, individuell und auf höchstem Niveau.</p>
-                    <div class="hero-actions">
-                        <a href="tel:+4916099419770" class="btn-primary">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                            <span>Termin anfragen</span>
-                        </a>
-                        <a href="https://wa.me/4916099419770" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-                            <span>WhatsApp schreiben</span>
-                        </a>
-                    </div>
-                </div>
+            <div class="monolith-wrapper">
+                <div class="monolith-card">
+                    <div class="floating-badge">Top Bewertung</div>
+                    <div class="monolith-content">
+                        <!-- TRADE VISUAL SLOT REQUIRED -->
+                        <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Nagelstudio &amp; Maniküre">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect x="22" y="29" width="20" height="23" rx="5" stroke="currentColor" stroke-width="2"/><rect x="27" y="12" width="10" height="17" rx="2.5" stroke="currentColor" stroke-width="1.8"/><line x1="27" y1="40" x2="37" y2="40" stroke="#D9A77E" stroke-width="2.4" stroke-linecap="round"/><path d="M49 14 L50.5 18.5 L55 20 L50.5 21.5 L49 26 L47.5 21.5 L43 20 L47.5 18.5 Z" fill="#D9A77E" class="tv10-pulse"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Nagelstudio &amp; Maniküre</span>
+      <span class="tv10-sub">Design · Pflege · Feinarbeit</span>
+    </div>
+  </div>
 
-                <!-- 3D Monolith Card Stack -->
-                <div class="card-3d-wrapper">
-                    <div class="card-3d-container" id="card3D">
-                        <div class="card-back-plane"></div>
-                        <div class="card-elevated-surface">
-                            <div class="card-inner-sheen" id="cardSheen"></div>
-                            
-                            <!-- Floating Corner Badge -->
-                            <div class="floating-badge">
-                                <div class="dot-live"></div>
-                                <span>Top-Bewertet in Lichtenberg</span>
-                            </div>
-
-                            <div class="rating-box">
-                                <div class="rating-number">5.0</div>
-                                <div>
-                                    <div class="stars">★★★★★</div>
-                                    <div class="rating-reviews">Aus 41 verifizierten Google-Bewertungen</div>
+                        <div class="rating-box">
+                            <div class="rating-score">5.0</div>
+                            <div class="rating-details">
+                                <div class="stars">
+                                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                                 </div>
+                                <div class="rating-count">Basierend auf 41 Google-Bewertungen</div>
                             </div>
+                        </div>
 
-                            <div class="address-box">
-                                <div class="company-name-exact">Magiko - Kosmetik und Permanent Make-Up</div>
-                                <div class="address-text" id="addressText">Zingster Str. 10<br>13051 Berlin-Lichtenberg</div>
-                                <button class="copy-address-btn" onclick="copyAddress()">
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-                                    <span>Adresse kopieren</span>
-                                </button>
-                                <div class="toast" id="copyToast">Adresse kopiert ✓</div>
-                            </div>
+                        <div class="address-box">
+                            <span class="address-label">Atelier Adresse</span>
+                            <span class="address-text" id="studio-address">Zingster Str. 10, 13051 Berlin-Lichtenberg</span>
+                        </div>
 
-                            <a href="https://www.google.com/maps/search/?api=1&query=Magiko%20-%20Kosmetik%20und%20Permanent%20Make-Up&query_place_id=ChIJo7rQGCzMRoIRRWJfzdVhci0" target="_blank" rel="noopener noreferrer" class="maps-action-btn">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
-                                <span>Route auf Google Maps öffnen</span>
-                            </a>
+                        <div class="monolith-actions">
+                            <button class="btn btn-secondary-dark" onclick="copyAddress()" style="font-size: 0.85rem; padding: 0.6rem 1rem;">Adresse kopieren</button>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Magiko%20-%20Kosmetik%20und%20Permanent%20Make-Up&query_place_id=ChIJo7rQGCzMRoIRRWJfzdVhci0" target="_blank" rel="noopener noreferrer" class="btn btn-secondary-dark" style="font-size: 0.85rem; padding: 0.6rem 1rem;">Auf Google Maps</a>
                         </div>
                     </div>
                 </div>
@@ -962,280 +877,191 @@
         </div>
     </section>
 
-    <!-- Oversized Kinetic Typography Band -->
-    <div class="kinetic-band" aria-hidden="true">
-        <div class="kinetic-track" id="kineticTrack">
-            <span class="kinetic-item solid">Permanent Make-Up</span>
-            <span class="kinetic-item outline">&bull;</span>
-            <span class="kinetic-item solid">Professionelle Kosmetik</span>
-            <span class="kinetic-item outline">&bull;</span>
-            <span class="kinetic-item solid">Nail Design &amp; Care</span>
-            <span class="kinetic-item outline">&bull;</span>
-            <span class="kinetic-item solid">Berlin-Lichtenberg</span>
-            <span class="kinetic-item outline">&bull;</span>
-            <span class="kinetic-item solid">Permanent Make-Up</span>
-            <span class="kinetic-item outline">&bull;</span>
-            <span class="kinetic-item solid">Professionelle Kosmetik</span>
-            <span class="kinetic-item outline">&bull;</span>
-            <span class="kinetic-item solid">Nail Design &amp; Care</span>
-            <span class="kinetic-item outline">&bull;</span>
-            <span class="kinetic-item solid">Berlin-Lichtenberg</span>
-            <span class="kinetic-item outline">&bull;</span>
+    <!-- KINETIC TICKER BAND -->
+    <div class="ticker-section">
+        <div class="ticker-track">
+            <div class="ticker-item">Magiko - Kosmetik und Permanent Make-Up <span>/</span> Nagelstudio <span>/</span> Maniküre <span>/</span> Berlin-Lichtenberg <span>/</span></div>
+            <div class="ticker-item">Magiko - Kosmetik und Permanent Make-Up <span>/</span> Nagelstudio <span>/</span> Maniküre <span>/</span> Berlin-Lichtenberg <span>/</span></div>
         </div>
     </div>
 
-    <!-- Showcase Band (Dark) -->
-    <section class="section-dark">
-        <div class="bg-grid"></div>
-        <div class="container">
+    <!-- SECTION 2: LIGHT ARCHITECTURAL CANVAS -->
+    <section class="light-section" id="leistungen">
+        <div class="section-container">
             <div class="section-header">
-                <span class="eyebrow">Unsere Kernkompetenzen</span>
-                <h2>Ästhetische Behandlungen mit Sinn für Details</h2>
-                <p>Entdecken Sie unser spezialisiertes Leistungsangebot in Berlin-Lichtenberg – abgestimmt auf Ihre individuellen Bedürfnisse.</p>
+                <span class="section-tag">Fachkompetenz</span>
+                <h2 class="section-title">Handwerkskunst trifft auf individuelle Eleganz.</h2>
+                <p class="section-desc">Entdecken Sie unser spezialisiertes Leistungsspektrum für anspruchsvolle Nagelpflege und ästhetische Veredelung in Berlin-Lichtenberg.</p>
             </div>
 
-            <div class="showcase-grid">
-                <div class="showcase-card">
+            <div class="bento-grid">
+                <div class="bento-card-featured">
                     <div>
-                        <span class="showcase-number">01 / DISZIPLIN</span>
-                        <h3>Permanent Make-Up</h3>
-                        <p>Perfekt definierte Konturen für Augenbrauen, Lidstrich und Lippen – für langanhaltende natürliche Ausstrahlung im Alltag.</p>
+                        <span class="section-tag" style="color: var(--color-accent); margin-bottom: 1rem; display: block;">Signature Behandlung</span>
+                    </div>
+                    <div>
+                        <h3>Professionelle Maniküre & Nageldesign</h3>
+                        <p>Jede Behandlung wird individuell auf Ihre Nagelstruktur abgestimmt. Wir verwenden ausschließlich hochwertige Materialien für langlebige Ergebnisse, die im Alltag überzeugen und Ihre natürliche Ausstrahlung unterstreichen.</p>
+                        <a href="https://wa.me/4916099419770" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Termin anfragen</a>
                     </div>
                 </div>
-                <div class="showcase-card">
-                    <div>
-                        <span class="showcase-number">02 / DISZIPLIN</span>
-                        <h3>Professionelle Kosmetik</h3>
-                        <p>Individuelle Gesichtsbehandlungen, die Ihre Haut zum Strahlen bringen, intensiv pflegen und nachhaltig revitalisieren.</p>
+
+                <div class="services-stack">
+                    <div class="service-item">
+                        <h4>Klassische Nagelpflege</h4>
+                        <p>Sorgfältige Kürzung, schonende Nagelhautpflege und perfekte Formgebung für ein gepflegtes Erscheinungsbild.</p>
                     </div>
-                </div>
-                <div class="showcase-card">
-                    <div>
-                        <span class="showcase-number">03 / DISZIPLIN</span>
-                        <h3>Nail Design &amp; Pflege</h3>
-                        <p>Ästhetische Nagelgestaltung und sorgfältige Maniküre für gepflegte Hände und einen glänzenden Auftritt.</p>
+                    <div class="service-item">
+                        <h4>Individuelle Farbgestaltung</h4>
+                        <p>Von zeitlosen Nude-Nuancen bis hin zu trendbasierten Akzenten – präzise aufgetragen für maximale Haltbarkeit.</p>
                     </div>
-                </div>
-                <div class="showcase-card">
-                    <div>
-                        <span class="showcase-number">04 / DISZIPLIN</span>
-                        <h3>Individuelle Beratung</h3>
-                        <p>Ausführliche und ehrliche Fachberatung in ruhiger Atmosphäre, um exakt die Behandlung zu finden, die zu Ihnen passt.</p>
+                    <div class="service-item" id="atelier">
+                        <h4>Ästhetische Detailarbeit</h4>
+                        <p>Feinste Linienführung und langanhaltender Glanz für gepflegte Hände, die bleibende Eindrücke hinterlassen.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Why Locals Recommend Us (Light Band) -->
-    <section class="section-light">
-        <div class="container">
-            <div class="features-grid">
-                <div class="feature-list">
-                    <div>
-                        <span class="eyebrow">Warum Kunden uns vertrauen</span>
-                        <h2 style="font-size: clamp(2rem, 3.5vw, 3rem); margin-bottom: 1.5rem; line-height: 1.1;">Lokale Exzellenz direkt in Lichtenberg</h2>
-                        <p style="color: var(--muted); font-size: 1.05rem; margin-bottom: 2rem;">Unsere Gäste schätzen die Kombination aus handwerklicher Präzision, hochwertigen Produkten und einer absolut entspannten, herzlichen Atmosphäre.</p>
-                    </div>
-
-                    <div class="feature-item">
-                        <div class="feature-icon-box">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
-                        </div>
-                        <div class="feature-text">
-                            <h3>Höchste Qualitätsstandards</h3>
-                            <p>Sorgfältige Arbeitsweise und kompromisslose Hygiene bei jeder Anwendung.</p>
-                        </div>
-                    </div>
-
-                    <div class="feature-item">
-                        <div class="feature-icon-box">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-                        </div>
-                        <div class="feature-text">
-                            <h3>Absolute Zufriedenheit</h3>
-                            <p>Durchgehend mit 5 von 5 Sternen von unseren geschätzten Kundinnen bewertet.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="architectural-panel">
-                    <h3>Besuchen Sie unser Studio</h3>
-                    <p>Zingster Str. 10, 13051 Berlin-Lichtenberg. Gut erreichbar und zentral gelegen.</p>
-                    
-                    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
-                        <a href="tel:+4916099419770" class="btn-primary">Jetzt anrufen</a>
-                        <a href="https://wa.me/4916099419770" target="_blank" rel="noopener noreferrer" class="btn-secondary">WhatsApp</a>
-                    </div>
-
-                    <!-- Bespoke inline architectural line-art SVG -->
-                    <svg class="line-art-svg" viewBox="0 0 400 120" fill="none" stroke="currentColor" stroke-width="1">
-                        <line x1="0" y1="20" x2="400" y2="20" stroke-dasharray="4 4"></line>
-                        <line x1="0" y1="60" x2="400" y2="60"></line>
-                        <line x1="0" y1="100" x2="400" y2="100" stroke-dasharray="4 4"></line>
-                        <circle cx="100" cy="60" r="30"></circle>
-                        <circle cx="300" cy="60" r="15"></circle>
-                        <path d="M100 30 L300 90"></path>
-                    </svg>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Direct Contact & Hours Band (Dark) -->
-    <section class="section-dark">
-        <div class="bg-grid"></div>
-        <div class="container">
+    <!-- WHY US & FAQ SECTION (DARK) -->
+    <section class="dark-details-section" id="faq">
+        <div class="section-container">
             <div class="section-header">
-                <span class="eyebrow">Kontakt &amp; Anfahrt</span>
-                <h2>Wir freuen uns auf Ihren Besuch</h2>
-                <p>Nehmen Sie direkt Kontakt auf oder informieren Sie sich über unsere aktuellen Öffnungszeiten.</p>
+                <span class="section-tag" style="color: var(--color-accent);">Qualitätsanspruch</span>
+                <h2 class="section-title" style="color: var(--color-text-light);">Warum Kundinnen Magiko vertrauen.</h2>
             </div>
 
-            <div class="contact-grid">
-                <div class="contact-card-box">
-                    <h3>Direkter Kontakt</h3>
-                    <p>Für Terminvereinbarungen und persönliche Beratung stehen wir Ihnen telefonisch oder via WhatsApp gerne zur Verfügung.</p>
-                    
-                    <div class="contact-buttons-stack">
-                        <a href="tel:+4916099419770" class="btn-dark-primary">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                            <span>+49 160 99419770 (Anrufen)</span>
-                        </a>
-                        <a href="https://wa.me/4916099419770" target="_blank" rel="noopener noreferrer" class="btn-dark-secondary">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-                            <span>Per WhatsApp schreiben</span>
-                        </a>
+            <div class="grid-2col">
+                <div class="standards-list">
+                    <div class="standard-item">
+                        <h4>Kompromisslose Hygiene</h4>
+                        <p>Wir arbeiten nach strengen Hygienestandards und desinfizieren sämtliche Arbeitsbereiche sowie Werkzeuge nach jeder Anwendung lückenlos.</p>
+                    </div>
+                    <div class="standard-item">
+                        <h4>Hochwertige Materialien</h4>
+                        <p>Sorgfältig ausgewählte Produkte gewährleisten eine hohe Verträglichkeit und schützen Ihre Naturnägel vor Beanspruchung.</p>
+                    </div>
+                    <div class="standard-item">
+                        <h4>Persönliche Wohlfühlatmosphäre</h4>
+                        <p>Genießen Sie Ihre Auszeit in unserem ruhigen Studio in Berlin-Lichtenberg bei individueller Beratung ohne Zeitdruck.</p>
                     </div>
                 </div>
 
-                <div class="contact-card-box">
-                    <h3>Öffnungszeiten &amp; Standort</h3>
-                    <p>Informationen zu tagesaktuellen Öffnungszeiten sowie eine direkte Routenplanung finden Sie unkompliziert auf Google Maps.</p>
-                    
-                    <div style="margin-bottom: 2rem; font-size: 0.95rem; color: var(--light-heading); line-height: 1.6;">
-                        <strong>Magiko - Kosmetik und Permanent Make-Up</strong><br>
-                        Zingster Str. 10, 13051 Berlin-Lichtenberg
-                    </div>
-
-                    <a href="https://www.google.com/maps/search/?api=1&query=Magiko%20-%20Kosmetik%20und%20Permanent%20Make-Up&query_place_id=ChIJo7rQGCzMRoIRRWJfzdVhci0" target="_blank" rel="noopener noreferrer" class="btn-dark-secondary">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
-                        <span>Aktuelle Öffnungszeiten &amp; Route auf Google Maps</span>
-                    </a>
+                <div class="faq-accordion">
+                    <details>
+                        <summary>Wie vereinbare ich am besten einen Termin?</summary>
+                        <div class="faq-content">
+                            Am schnellsten und unkompliziertesten erreichen Sie uns per WhatsApp oder telefonisch unter +49 160 99419770. Wir finden zeitnah einen passenden Termin für Sie.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>Wo befindet sich das Studio genau?</summary>
+                        <div class="faq-content">
+                            Unser Atelier befindet sich in der Zingster Str. 10, 13051 Berlin-Lichtenberg. Eine genaue Routenbeschreibung finden Sie direkt über Google Maps.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>Wie bereite ich mich auf meinen Termin vor?</summary>
+                        <div class="faq-content">
+                            Im Idealfall kommen Sie mit unlackierten Nägeln zu uns. Falls Sie spezielle Wünsche oder Vorstellungen zum Design haben, bringen Sie gerne Beispielbilder mit.
+                        </div>
+                    </details>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-brand">Magiko - Kosmetik und Permanent Make-Up</div>
-            <p style="margin-bottom: 1rem;">Zingster Str. 10, 13051 Berlin-Lichtenberg</p>
-            <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum &amp; Datenschutz werden bei Live-Schaltung ergänzt.</p>
-        </div>
-    </footer>
+    <!-- CONTACT & FOOTER BAND -->
+    <section class="footer-section" id="kontakt">
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <h3>Bereit für gepflegte Hände?</h3>
+                    <p>Kontaktieren Sie uns direkt für eine persönliche Terminabsprache oder besuchen Sie uns direkt vor Ort in Berlin-Lichtenberg.</p>
+                    <div class="footer-contact-actions">
+                        <a href="https://wa.me/4916099419770" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Per WhatsApp schreiben</a>
+                        <a href="tel:+4916099419770" class="btn btn-secondary-dark">Jetzt anrufen: +49 160 99419770</a>
+                    </div>
+                </div>
 
-    <!-- Mobile Bottom Action Bar -->
+                <div class="footer-info">
+                    <h3>Standort & Zeiten</h3>
+                    <p><strong>Magiko - Kosmetik und Permanent Make-Up</strong><br>Zingster Str. 10<br>13051 Berlin-Lichtenberg</p>
+                    <p>Aktuelle Öffnungszeiten sowie detaillierte Wegbeschreibungen finden Sie direkt über unseren Google-Maps-Eintrag.</p>
+                    <div style="margin-top: 0.5rem;">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Magiko%20-%20Kosmetik%20und%20Permanent%20Make-Up&query_place_id=ChIJo7rQGCzMRoIRRWJfzdVhci0" target="_blank" rel="noopener noreferrer" class="btn btn-secondary-dark">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="legal-notice">
+                Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+            </div>
+        </div>
+    </section>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast" id="toast">Adresse in die Zwischenablage kopiert!</div>
+
+    <!-- MOBILE BOTTOM BAR -->
     <div class="mobile-bottom-bar">
-        <a href="tel:+4916099419770" class="mob-btn primary">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-            <span>Anrufen</span>
+        <a href="tel:+4916099419770" class="mobile-bar-btn">
+            <svg fill="none" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            Anrufen
         </a>
-        <a href="https://wa.me/4916099419770" target="_blank" rel="noopener noreferrer" class="mob-btn">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-            <span>WhatsApp</span>
+        <a href="https://wa.me/4916099419770" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
+            <svg fill="none" stroke-width="2" viewBox="0 0 24 24"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+            WhatsApp
         </a>
-        <a href="https://www.google.com/maps/search/?api=1&query=Magiko%20-%20Kosmetik%20und%20Permanent%20Make-Up&query_place_id=ChIJo7rQGCzMRoIRRWJfzdVhci0" target="_blank" rel="noopener noreferrer" class="mob-btn">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
-            <span>Route</span>
+        <a href="https://www.google.com/maps/search/?api=1&query=Magiko%20-%20Kosmetik%20und%20Permanent%20Make-Up&query_place_id=ChIJo7rQGCzMRoIRRWJfzdVhci0" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
+            <svg fill="none" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            Route
         </a>
     </div>
 
-    <!-- JavaScript for Interactions -->
     <script>
-        // Reading Progress Bar
-        window.addEventListener('scroll', () => {
-            const winScroll = document.documentElement.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
-            document.getElementById('progressBar').style.width = scrolled + '%';
-        });
-
-        // Copy Address Function with Toast
         function copyAddress() {
-            const address = "Zingster Str. 10, 13051 Berlin-Lichtenberg";
-            navigator.clipboard.writeText(address).then(() => {
-                const toast = document.getElementById('copyToast');
-                toast.classList.add('show');
+            const addressText = document.getElementById('studio-address').innerText;
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('visible');
                 setTimeout(() => {
-                    toast.classList.remove('show');
-                }, 2000);
+                    toast.classList.remove('visible');
+                }, 3000);
             });
         }
-
-        // 3D Card Interactive Tilt & Specular Sheen
-        const cardContainer = document.getElementById('card3D');
-        const cardSheen = document.getElementById('cardSheen');
-
-        if (cardContainer && window.matchMedia('(min-width: 992px)').matches) {
-            cardContainer.addEventListener('mousemove', (e) => {
-                const rect = cardContainer.getBoundingClientRect();
-                const x = e.clientX - rect.left;
-                const y = e.clientY - rect.top;
-                
-                const centerX = rect.width / 2;
-                const centerY = rect.height / 2;
-                
-                const rotateX = ((y - centerY) / centerY) * -7;
-                const rotateY = ((x - centerX) / centerX) * 7;
-
-                cardContainer.style.transform = `rotateX(${5 + rotateX}deg) rotateY={-10 + rotateY}deg`;
-                cardContainer.style.transform = `rotateX(${5 + rotateX}deg) rotateY(${-10 + rotateY}deg)`;
-                
-                const percentX = (x / rect.width) * 100;
-                const percentY = (y / rect.height) * 100;
-                cardSheen.style.setProperty('--mx', `${percentX}%`);
-                cardSheen.style.setProperty('--my', `${percentY}%`);
-            });
-
-            cardContainer.addEventListener('mouseleave', () => {
-                cardContainer.style.transform = 'rotateY(-10deg) rotateX(5deg)';
-                cardSheen.style.setProperty('--mx', '50%');
-                cardSheen.style.setProperty('--my', '50%');
-            });
-        } else if (cardContainer) {
-            // Gentle ambient float for mobile
-            cardContainer.style.animation = 'floatCard 6s ease-in-out infinite';
-        }
-
-        // Scroll-linked Kinetic Typography Band
-        const kineticTrack = document.getElementById('kineticTrack');
-        let lastScrollY = window.scrollY;
-        let ticking = false;
-
-        function updateKineticScroll() {
-            const scrollDelta = window.scrollY - lastScrollY;
-            lastScrollY = window.scrollY;
-            
-            // Subtle translation speed factor
-            const currentTransform = kineticTrack.style.transform ? parseFloat(kineticTrack.style.transform.replace('translateX(', '').replace('px)', '')) : 0;
-            let newTransform = currentTransform - (scrollDelta * 0.3);
-            
-            // Infinite loop reset bounds
-            if (newTransform < -1200) newTransform = 0;
-            if (newTransform > 0) newTransform = -1200;
-            
-            kineticTrack.style.transform = `translateX(${newTransform}px)`;
-            ticking = false;
-        }
-
-        window.addEventListener('scroll', () => {
-            if (!ticking) {
-                window.requestAnimationFrame(updateKineticScroll);
-                ticking = true;
-            }
-        });
     </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
 </body>
 </html>
