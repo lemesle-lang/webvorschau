@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Restaurant La Capannina — Restaurant in München-Feldmoching-Hasenbergl">
+  <meta property="og:description" content="Restaurant La Capannina in München-Feldmoching-Hasenbergl. Bewertet mit 4.5★ (612 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ER%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant La Capannina — München-Feldmoching-Hasenbergl</title>
+    <meta name="description" content="Willkommen im Restaurant La Capannina in München-Feldmoching-Hasenbergl. Genießen Sie authentische Küche und herzliche Gastfreundschaft.">
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        /* CSS RESET & CUSTOM PROPERTIES */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --bg-dark: #1B1210;
+            --surface-dark: #271B17;
+            --text-light: #F5F3EE;
+            --text-muted-dark: #C2B8B0;
+            --border-dark: rgba(245, 243, 238, 0.12);
+            
+            --bg-light: #FAF5EE;
+            --surface-light: #F0E6DA;
+            --text-dark: #15181F;
+            --text-muted-light: #5A544F;
+            --border-light: rgba(21, 24, 31, 0.1);
+
+            --accent: #DF8E56;
+            --accent-hover: #C97A44;
+
+            --font-heading: "Fraunces", Georgia, serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            
+            --radius-container: clamp(24px, 3vw, 40px);
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        /* TYPOGRAPHY */
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        .tabular-nums {
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* FLOATING NAVBAR */
+        .navbar-container {
+            position: fixed;
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 92%;
+            max-width: 1200px;
+            z-index: 100;
+            background: rgba(27, 18, 16, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 100px;
+            padding: 0.75rem 1.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            transition: background 0.3s ease;
+        }
+
+        .nav-brand {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--text-light);
+            text-decoration: none;
+            letter-spacing: -0.01em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-muted-dark);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-light);
+        }
+
+        .nav-cta {
+            background: var(--accent);
+            color: var(--text-light);
+            padding: 0.5rem 1.25rem;
+            border-radius: 100px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.85rem;
+            transition: background 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            background: var(--accent-hover);
+        }
+
+        /* HERO SECTION */
+        .hero-section {
+            position: relative;
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 8rem 1.5rem 4rem 1.5rem;
+            background-color: var(--bg-dark);
+            overflow: hidden;
+        }
+
+        [data-hero-bg="true"]::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, rgba(27,18,16,0.6), rgba(27,18,16,0.92));
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .trust-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-dark);
+            padding: 0.5rem 1.25rem;
+            border-radius: 100px;
+            font-size: 0.85rem;
+            color: var(--text-muted-dark);
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards 0ms;
+        }
+
+        .trust-pill strong {
+            color: var(--text-light);
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            line-height: 1.1;
+            color: var(--text-light);
+            max-width: 14ch;
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards 120ms;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 1.5vw, 1.2rem);
+            color: var(--text-muted-dark);
+            max-width: 58ch;
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards 200ms;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            margin-top: 0.5rem;
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards 280ms;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--text-light);
+            padding: 0.9rem 2rem;
+            border-radius: 100px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+            border: 1px solid var(--accent);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-light);
+            padding: 0.9rem 2rem;
+            border-radius: 100px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border: 1px solid var(--border-dark);
+            backdrop-filter: blur(10px);
+            transition: all 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(245, 243, 238, 0.3);
+        }
+
+        /* 3D PERSPECTIVE DOCK */
+        .hero-dock-wrapper {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 1000px;
+            margin-top: 4rem;
+            perspective: 1400px;
+            opacity: 0;
+            animation: fadeIn 1s ease forwards 350ms;
+        }
+
+        .hero-dock {
+            background: rgba(39, 27, 23, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--border-dark);
+            border-radius: 24px;
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr 1fr;
+            gap: 2rem;
+            align-items: center;
+            transform: rotateX(5deg);
+            transform-origin: bottom;
+            transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .hero-dock:hover {
+            transform: rotateX(0deg);
+        }
+
+        .dock-col {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .dock-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-muted-dark);
+        }
+
+        .dock-value {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        .copy-address-btn {
+            background: none;
+            border: none;
+            color: var(--accent);
+            cursor: pointer;
+            text-align: left;
+            padding: 0;
+            font: inherit;
+            font-size: 0.85rem;
+            margin-top: 0.25rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35s;
+        }
+        .copy-address-btn:hover {
+            text-decoration: underline;
+        }
+
+        /* SCULPTED LIGHT SECTION 2 */
+        .light-section {
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            border-radius: var(--radius-container) var(--radius-container) 0 0;
+            padding: 6rem 1.5rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin-bottom: 4rem;
+        }
+
+        .section-header span {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--text-muted-light);
+            display: block;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            color: var(--text-dark);
+            line-height: 1.15;
+        }
+
+        /* INTERACTIVE SERVICE SWITCHER */
+        .switcher-container {
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .switcher-tabs {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .switcher-tab {
+            background: transparent;
+            border: none;
+            text-align: left;
+            padding: 1.25rem 1.5rem;
+            border-radius: 16px;
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            color: var(--text-muted-light);
+            cursor: pointer;
+            transition: all 0.2s ease;
+            border: 1px solid transparent;
+        }
+
+        .switcher-tab.active {
+            background: var(--surface-light);
+            color: var(--text-dark);
+            border-color: var(--border-light);
+        }
+
+        .switcher-tab:hover:not(.active) {
+            color: var(--text-dark);
+        }
+
+        .switcher-content-box {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 24px;
+            padding: 3rem;
+            min-height: 320px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .switcher-pane {
+            display: none;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .switcher-pane.active {
+            display: flex;
+        }
+
+        .switcher-pane h3 {
+            font-size: 1.8rem;
+            color: var(--text-dark);
+        }
+
+        .switcher-pane p {
+            color: var(--text-muted-light);
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+
+        /* KINETIC TYPOGRAPHY BAND */
+        .kinetic-band {
+            background: var(--surface-dark);
+            color: var(--text-light);
+            padding: 4rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: scrollText 25s linear infinite;
+            font-family: var(--font-heading);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 600;
+            color: var(--text-light);
+        }
+
+        .kinetic-track span {
+            margin-right: 2rem;
+            color: var(--accent);
+        }
+
+        @keyframes scrollText {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* PRACTICAL INFO & FAQ */
+        .info-section {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            padding: 6rem 1.5rem;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .info-card {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .info-card h3 {
+            font-size: 1.4rem;
+            color: var(--text-dark);
+        }
+
+        .info-card p {
+            color: var(--text-muted-light);
+            font-size: 0.95rem;
+        }
+
+        /* DEEP DARK DIRECT CONTACT & MAPS BAND */
+        .contact-band {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            padding: 6rem 1.5rem;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .contact-info h2 {
+            font-size: clamp(2rem, 3.5vw, 3rem);
+            color: var(--text-light);
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            color: var(--text-muted-dark);
+        }
+
+        .contact-details p {
+            font-size: 1.05rem;
+        }
+
+        .contact-buttons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .map-frame-wrapper {
+            width: 100%;
+            height: 400px;
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid var(--border-dark);
+            background: var(--surface-dark);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+            gap: 1.5rem;
+        }
+
+        .map-frame-wrapper p {
+            color: var(--text-muted-dark);
+            font-size: 0.95rem;
+            max-width: 32ch;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: var(--bg-dark);
+            color: var(--text-muted-dark);
+            padding: 3rem 1.5rem;
+            text-align: center;
+            border-top: 1px solid var(--border-dark);
+            font-size: 0.85rem;
+        }
+
+        /* MOBILE BOTTOM BAR */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(27, 18, 16, 0.95);
+            backdrop-filter: blur(12px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.75rem 1.5rem;
+            z-index: 999;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .mobile-bar-btn {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            border-radius: 100px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid var(--border-dark);
+        }
+
+        .mobile-bar-btn.primary {
+            background: var(--accent);
+            border-color: var(--accent);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 968px) {
+            .nav-links {
+                display: none;
+            }
+            .hero-dock {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            .switcher-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 70px;
+            }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#DF8E56;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#1B1210!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/restaurant.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#1B1210 68%,transparent) 0%,color-mix(in srgb,#1B1210 58%,transparent) 46%,color-mix(in srgb,#1B1210 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#DF8E56;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#DF8E56 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- FLOATING NAVBAR -->
+    <header>
+        <nav class="navbar-container">
+            <a href="#" class="nav-brand">Restaurant La Capannina</a>
+            <ul class="nav-links">
+                <li><a href="#angebot">Angebot</a></li>
+                <li><a href="#info">Informationen</a></li>
+                <li><a href="#kontakt">Kontakt & Anfahrt</a></li>
+            </ul>
+            <a href="tel:+49893143230" class="nav-cta">Jetzt anrufen</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="trust-pill">
+                <span>München-Feldmoching-Hasenbergl</span>
+                <span>•</span>
+                <span>Google Bewertung <strong>4.5 / 5</strong> (612 Bewertungen)</span>
+            </div>
+            
+            <h1 class="hero-title">Authentische Gastlichkeit in München</h1>
+            
+            <p class="hero-subtitle">
+                Erleben Sie kulinarische Momente im Restaurant La Capannina. Frische Zutaten, traditionelle Rezepte und herzlicher Service erwarten Sie im Norden Münchens.
+            </p>
+            
+            <div class="hero-actions">
+                <a href="tel:+49893143230" class="btn-primary">Jetzt anrufen</a>
+                <a href="https://www.google.com/maps/place/Restaurant+La+Capannina/@48.209455999999996,11.5441799,14z/data=!4m8!1m2!2m1!1sRestaurant+La+Capannina!3m4!1s0x479e76cf46e08e31:0x6ff715fd693e9563!8m2!3d48.209455999999996!4d11.5441799" target="_blank" rel="noopener noreferrer" class="btn-secondary">Route starten</a>
+            </div>
+        </div>
+
+        <!-- 3D PERSPECTIVE DOCK -->
+        <div class="hero-dock-wrapper">
+            <div class="hero-dock">
+                <div class="dock-col">
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Restaurant &amp; Küche">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M25 22 C24 18, 27 16, 25 12" stroke="#DF8E56" stroke-width="1.7" stroke-linecap="round" class="tv10-steam-1"/><path d="M39 22 C38 18, 41 16, 39 12" stroke="#DF8E56" stroke-width="1.7" stroke-linecap="round" class="tv10-steam-3"/><path d="M14 44 A18 18 0 0 1 50 44 Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="32" cy="23" r="2.8" stroke="#DF8E56" stroke-width="1.9"/><line x1="10" y1="49" x2="54" y2="49" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Restaurant &amp; Küche</span>
+      <span class="tv10-sub">Frisch zubereitet · Gastfreundschaft</span>
+    </div>
+  </div>
+                    <span class="dock-label">Fachbereich</span>
+                    <span class="dock-value">Restaurant & Küche</span>
+                </div>
+                <div class="dock-col">
+                    <span class="dock-label">Standort</span>
+                    <span class="dock-value">Weitlstraße 142<br>80995 München</span>
+                    <button class="copy-address-btn" onclick="copyAddress()">Adresse kopieren</button>
+                </div>
+                <div class="dock-col">
+                    <span class="dock-label">Direktkontakt</span>
+                    <span class="dock-value tabular-nums">+49 89 3143230</span>
+                    <a href="https://www.google.com/maps/place/Restaurant+La+Capannina/@48.209455999999996,11.5441799,14z/data=!4m8!1m2!2m1!1sRestaurant+La+Capannina!3m4!1s0x479e76cf46e08e31:0x6ff715fd693e9563!8m2!3d48.209455999999996!4d11.5441799" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none; font-size: 0.85rem; margin-top: 0.25rem;">Auf Google Maps ansehen →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCULPTED LIGHT SECTION 2 -->
+    <main>
+        <section id="angebot" class="light-section">
+            <div class="container">
+                <div class="section-header">
+                    <span>Kulinarisches Angebot</span>
+                    <h2>Genuss und handwerkliche Kochkunst</h2>
+                </div>
+
+                <div class="switcher-container">
+                    <div class="switcher-tabs">
+                        <button class="switcher-tab active" onclick="switchTab(0)">Frische Küche</button>
+                        <button class="switcher-tab" onclick="switchTab(1)">Gemütliches Ambiente</button>
+                        <button class="switcher-tab" onclick="switchTab(2)">Gastfreundschaft</button>
+                    </div>
+
+                    <div class="switcher-content-box">
+                        <div class="switcher-pane active">
+                            <h3>Sorgfältig zubereitete Speisen</h3>
+                            <p>In unserer Küche legen wir großen Wert auf frische Produkte und traditionelle Zubereitung. Jedes Gericht wird mit Hingabe für Sie kreiert, um Ihnen einen genussvollen Aufenthalt zu bereiten.</p>
+                            <div style="font-size: 0.9rem; font-weight: 600; color: var(--text-dark);">Tradition trifft auf Qualität</div>
+                        </div>
+                        <div class="switcher-pane">
+                            <h3>Ein Ort zum Wohlfühlen</h3>
+                            <p>Genießen Sie Ihre Mahlzeit in einer einladenden und entspannten Atmosphäre. Ob zum Abendessen mit der Familie oder zum Treffen mit Freunden — bei uns finden Sie den passenden Rahmen.</p>
+                            <div style="font-size: 0.9rem; font-weight: 600; color: var(--text-dark);">Angenehme Umgebung im Münchner Norden</div>
+                        </div>
+                        <div class="switcher-pane">
+                            <h3>Herzlicher Service</h3>
+                            <p>Unser Team empfängt Sie stets mit einem Lächeln und kümmert sich aufmerksam um Ihr Wohlbefinden. Ihr Besuch soll zu einer rundum gelungenen Auszeit vom Alltag werden.</p>
+                            <div style="font-size: 0.9rem; font-weight: 600; color: var(--text-dark);">Persönlich und aufmerksam</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KINETIC TYPOGRAPHY BAND -->
+        <div class="kinetic-band">
+            <div class="kinetic-track">
+                <span>Restaurant La Capannina</span> München-Feldmoching-Hasenbergl <span>Frische Küche</span> Herzliche Gastfreundschaft <span>Restaurant La Capannina</span> München-Feldmoching-Hasenbergl <span>Frische Küche</span> Herzliche Gastfreundschaft
+            </div>
+        </div>
+
+        <!-- PRACTICAL INFO & FAQ -->
+        <section id="info" class="info-section">
+            <div class="container">
+                <div class="section-header">
+                    <span>Wichtige Hinweise</span>
+                    <h2>Häufig gestellte Fragen</h2>
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>Wie erreiche ich das Restaurant telefonisch?</h3>
+                        <p>Sie erreichen uns direkt über unsere Telefonnummer +49 89 3143230 für Reservierungen oder Fragen zu unserem Angebot.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Wo befindet sich das Restaurant?</h3>
+                        <p>Wir befinden uns in der Weitlstraße 142 in 80995 München-Feldmoching-Hasenbergl. Parkmöglichkeiten und die Anbindung sind optimal.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Wie erfahre ich die aktuellen Öffnungszeiten?</h3>
+                        <p>Die aktuell gültigen Öffnungszeiten und Routenplanungen finden Sie direkt über den offiziellen Eintrag auf Google Maps.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DEEP DARK DIRECT CONTACT & MAPS BAND -->
+        <section id="kontakt" class="contact-band">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Besuchen Sie uns in München</h2>
+                        <div class="contact-details">
+                            <p><strong>Restaurant La Capannina</strong><br>Weitlstraße 142<br>80995 München-Feldmoching-Hasenbergl</p>
+                            <p class="tabular-nums">Telefon: +49 89 3143230</p>
+                            <p>Überzeugen Sie sich selbst von unserer Qualität und besuchen Sie uns vor Ort.</p>
+                        </div>
+                        <div class="contact-buttons">
+                            <a href="tel:+49893143230" class="btn-primary">Jetzt anrufen</a>
+                            <a href="https://www.google.com/maps/place/Restaurant+La+Capannina/@48.209455999999996,11.5441799,14z/data=!4m8!1m2!2m1!1sRestaurant+La+Capannina!3m4!1s0x479e76cf46e08e31:0x6ff715fd693e9563!8m2!3d48.209455999999996!4d11.5441799" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="color: var(--text-light); border-color: var(--border-dark);">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                        </div>
+                    </div>
+
+                    <div class="map-frame-wrapper">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <p>Weitlstraße 142, 80995 München-Feldmoching-Hasenbergl</p>
+                        <a href="https://www.google.com/maps/place/Restaurant+La+Capannina/@48.209455999999996,11.5441799,14z/data=!4m8!1m2!2m1!1sRestaurant+La+Capannina!3m4!1s0x479e76cf46e08e31:0x6ff715fd693e9563!8m2!3d48.209455999999996!4d11.5441799" target="_blank" rel="noopener noreferrer" class="btn-primary" style="font-size: 0.85rem; padding: 0.75rem 1.5rem;">Route auf Google Maps öffnen</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>&copy; Restaurant La Capannina, München-Feldmoching-Hasenbergl. Alle Rechte vorbehalten.</p>
+            <p style="margin-top: 0.5rem; opacity: 0.7;">Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+        </div>
+    </footer>
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+49893143230" class="mobile-bar-btn primary">Jetzt anrufen</a>
+        <a href="https://www.google.com/maps/place/Restaurant+La+Capannina/@48.209455999999996,11.5441799,14z/data=!4m8!1m2!2m1!1sRestaurant+La+Capannina!3m4!1s0x479e76cf46e08e31:0x6ff715fd693e9563!8m2!3d48.209455999999996!4d11.5441799" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">Route starten</a>
+    </div>
+
+    <!-- INTERACTIVE JAVASCRIPT -->
+    <script>
+        function copyAddress() {
+            const addressText = "Weitlstraße 142, 80995 München-Feldmoching-Hasenbergl";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const btn = document.querySelector('.copy-address-btn');
+                const originalText = btn.textContent;
+                btn.textContent = "Adresse kopiert!";
+                setTimeout(() => {
+                    btn.textContent = originalText;
+                }, 2000);
+            });
+        }
+
+        function switchTab(index) {
+            const tabs = document.querySelectorAll('.switcher-tab');
+            const panes = document.querySelectorAll('.switcher-pane');
+
+            tabs.forEach((tab, i) => {
+                if (i === index) {
+                    tab.classList.add('active');
+                } else {
+                    tab.classList.remove('active');
+                }
+            });
+
+            panes.forEach((pane, i) => {
+                if (i === index) {
+                    pane.classList.add('active');
+                } else {
+                    pane.classList.remove('active');
+                }
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
