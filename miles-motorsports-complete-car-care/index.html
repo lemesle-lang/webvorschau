@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Miles Motorsports &amp; Complete Car Care — Auto body shop in Hancock, ME">
+  <meta property="og:description" content="Miles Motorsports &amp; Complete Car Care in Hancock, ME. Rated 4★ (59 Google reviews).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miles Motorsports & Complete Car Care | Hancock, ME</title>
+  <meta name="description" content="Dependable auto repair, diagnostics, and routine vehicle care in Hancock, Maine. Located on US-1. Call (207) 667-0004 today.">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <style>
+    :root {
+      --bg-dark: #101217;
+      --surface-dark: #191D26;
+      --surface-dark-glass: rgba(25, 29, 38, 0.75);
+      --ink-bright: #F5F3EE;
+      --ink-muted-dark: #9CA3AF;
+      --bg-light: #F4F5F7;
+      --surface-light: #EAECEF;
+      --ink-dark: #15181F;
+      --ink-muted-light: #525B6C;
+      --accent: #E06D32;
+      --accent-hover: #C95C24;
+      --border-dark: rgba(245, 243, 238, 0.12);
+      --border-light: rgba(21, 24, 31, 0.12);
+      --font-heading: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-dark);
+      color: var(--ink-bright);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    /* Typography Utilities */
+    h1, h2, h3, h4, .font-heading {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+
+    /* Keyframes */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Floating Navbar */
+    .navbar-wrap {
+      position: fixed;
+      top: 1.25rem;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: center;
+      padding: 0 1rem;
+      pointer-events: none;
+    }
+
+    .navbar {
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      width: 100%;
+      max-width: 1100px;
+      padding: 0.75rem 1.25rem;
+      background: var(--surface-dark-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border-dark);
+      border-radius: 9999px;
+    }
+
+    .brand-title {
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--ink-bright);
+      text-decoration: none;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.625rem;
+    }
+
+    /* Button System */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.625rem 1.25rem;
+      border-radius: 9999px;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-secondary-dark {
+      background: rgba(245, 243, 238, 0.08);
+      color: var(--ink-bright);
+      border: 1px solid var(--border-dark);
+    }
+    .btn-secondary-dark:hover {
+      background: rgba(245, 243, 238, 0.16);
+    }
+
+    .btn-secondary-light {
+      background: var(--surface-light);
+      color: var(--ink-dark);
+      border: 1px solid var(--border-light);
+    }
+    .btn-secondary-light:hover {
+      background: #E0E3E8;
+    }
+
+    .btn-dark-outline {
+      background: transparent;
+      color: var(--ink-dark);
+      border: 1px solid var(--ink-dark);
+    }
+    .btn-dark-outline:hover {
+      background: var(--ink-dark);
+      color: var(--ink-bright);
+    }
+
+    /* Hero Section */
+    .hero-section {
+      position: relative;
+      min-height: auto;
+      padding-top: 8.5rem;
+      padding-bottom: 4rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      background-color: var(--bg-dark);
+      overflow: hidden;
+    }
+
+    .hero-content {
+      width: 100%;
+      max-width: 900px;
+      padding: 0 1.5rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 2;
+    }
+
+    .trust-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.85rem;
+      background: rgba(245, 243, 238, 0.06);
+      border: 1px solid var(--border-dark);
+      border-radius: 9999px;
+      font-size: 0.825rem;
+      font-weight: 500;
+      color: var(--ink-bright);
+      margin-bottom: 1.5rem;
+      animation: fadeInUp 0.6s ease forwards;
+    }
+
+    .star-icon {
+      color: #F59E0B;
+    }
+
+    .hero-title {
+      font-size: clamp(2.25rem, 5.5vw, 4rem);
+      color: var(--ink-bright);
+      margin-bottom: 1.25rem;
+      animation: fadeInUp 0.6s ease 0ms forwards;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1rem, 2vw, 1.175rem);
+      color: var(--ink-muted-dark);
+      max-width: 62ch;
+      margin-bottom: 2rem;
+      animation: fadeInUp 0.6s ease 70ms forwards;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      margin-bottom: 3.5rem;
+      animation: fadeInUp 0.6s ease 70ms forwards;
+    }
+
+    /* 3D Perspective Dock */
+    .dock-container {
+      width: 100%;
+      max-width: 1100px;
+      padding: 0 1.5rem;
+      perspective: 1400px;
+      z-index: 2;
+      animation: fadeInUp 0.6s ease 120ms forwards;
+    }
+
+    .dock-3d {
+      background: var(--surface-dark-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border-dark);
+      border-radius: 20px;
+      padding: 1.75rem;
+      transform: rotateX(5deg);
+      transform-origin: top center;
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .dock-3d {
+        grid-template-columns: auto 1fr;
+        align-items: center;
+      }
+    }
+
+    .dock-info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.25rem;
+      width: 100%;
+    }
+
+    .dock-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-dark);
+      border-radius: 12px;
+      padding: 1rem;
+    }
+
+    .dock-card-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted-dark);
+      margin-bottom: 0.35rem;
+      font-weight: 600;
+    }
+
+    .dock-card-value {
+      font-size: 0.95rem;
+      color: var(--ink-bright);
+      font-weight: 500;
+      word-break: break-word;
+    }
+
+    .address-action-row {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 0.5rem;
+    }
+
+    .btn-xs {
+      padding: 0.3rem 0.65rem;
+      font-size: 0.75rem;
+      border-radius: 6px;
+    }
+
+    /* Section 2: Sculpted Light Canvas */
+    .section-sculpted-light {
+      position: relative;
+      z-index: 3;
+      margin-top: -24px;
+      border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+      background-color: var(--bg-light);
+      color: var(--ink-dark);
+      padding: 5rem 1.5rem;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      margin-bottom: 3rem;
+    }
+
+    .section-eyebrow {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+      color: var(--ink-dark);
+    }
+
+    /* Interactive Service Switcher */
+    .switcher-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid var(--border-light);
+      padding-bottom: 1rem;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: 1px solid var(--border-light);
+      padding: 0.65rem 1.25rem;
+      border-radius: 9999px;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink-muted-light);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active, .tab-btn:hover {
+      background-color: var(--ink-dark);
+      color: var(--ink-bright);
+      border-color: var(--ink-dark);
+    }
+
+    .tab-content {
+      display: none;
+      background: var(--surface-light);
+      border: 1px solid var(--border-light);
+      border-radius: 20px;
+      padding: 2rem;
+    }
+
+    .tab-content.active {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      animation: fadeInUp 0.4s ease forwards;
+    }
+
+    @media (min-width: 768px) {
+      .tab-content.active {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .tab-desc h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: var(--ink-dark);
+    }
+
+    .tab-desc p {
+      color: var(--ink-muted-light);
+      margin-bottom: 1.5rem;
+    }
+
+    .service-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .service-list li {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--ink-dark);
+    }
+
+    .check-icon {
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    /* Kinetic Typography Band */
+    .kinetic-band {
+      background-color: var(--bg-dark);
+      color: var(--ink-bright);
+      padding: 2rem 0;
+      overflow: hidden;
+      white-space: nowrap;
+      position: relative;
+      border-top: 1px solid var(--border-dark);
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .kinetic-track {
+      display: inline-flex;
+      animation: marqueeScroll 25s linear infinite;
+    }
+
+    .kinetic-item {
+      font-family: var(--font-heading);
+      font-size: clamp(1.5rem, 3vw, 2.25rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0 2rem;
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .kinetic-dot {
+      width: 8px;
+      height: 8px;
+      background-color: var(--accent);
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    /* Practical Info & FAQ Section */
+    .section-faq {
+      background-color: var(--bg-light);
+      color: var(--ink-dark);
+      padding: 5rem 1.5rem;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    details.faq-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      padding: 1.25rem;
+      transition: all 0.2s ease;
+    }
+
+    details.faq-card[open] {
+      box-shadow: 0 10px 20px rgba(0,0,0,0.03);
+    }
+
+    summary.faq-question {
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--ink-dark);
+    }
+
+    summary.faq-question::-webkit-details-marker {
+      display: none;
+    }
+
+    summary.faq-question::after {
+      content: "+";
+      font-size: 1.4rem;
+      font-weight: 400;
+      color: var(--accent);
+    }
+
+    details[open] summary.faq-question::after {
+      content: "−";
+    }
+
+    .faq-answer {
+      margin-top: 1rem;
+      color: var(--ink-muted-light);
+      font-size: 0.975rem;
+      line-height: 1.6;
+      border-top: 1px solid var(--border-light);
+      padding-top: 0.85rem;
+    }
+
+    /* Deep Dark Contact Section */
+    .section-contact {
+      background-color: var(--bg-dark);
+      color: var(--ink-bright);
+      padding: 5rem 1.5rem;
+      position: relative;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+
+    @media (min-width: 900px) {
+      .contact-grid {
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+      }
+    }
+
+    .contact-card {
+      background: var(--surface-dark);
+      border: 1px solid var(--border-dark);
+      border-radius: 20px;
+      padding: 2.5rem;
+    }
+
+    .contact-card h3 {
+      font-size: 1.75rem;
+      color: var(--ink-bright);
+      margin-bottom: 1rem;
+    }
+
+    .contact-card p {
+      color: var(--ink-muted-dark);
+      margin-bottom: 1.75rem;
+    }
+
+    .contact-meta-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    .contact-meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .contact-meta-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted-dark);
+      font-weight: 600;
+    }
+
+    .contact-meta-value {
+      font-size: 1.1rem;
+      color: var(--ink-bright);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .contact-meta-value:hover {
+      color: var(--accent);
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 5rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--accent);
+      color: #FFFFFF;
+      padding: 0.65rem 1.25rem;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.875rem;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      opacity: 0;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      z-index: 2000;
+      pointer-events: none;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* Mobile Sticky Bottom Bar */
+    .mobile-bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--surface-dark-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-top: 1px solid var(--border-dark);
+      padding: 0.75rem 1rem;
+      display: flex;
+      gap: 0.75rem;
+      z-index: 999;
+    }
+
+    @media (min-width: 769px) {
+      .mobile-bottom-bar {
+        display: none;
+      }
+    }
+
+    .mobile-bottom-bar .btn {
+      flex: 1;
+      padding: 0.75rem;
+      font-size: 0.875rem;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #0A0C0F;
+      color: var(--ink-muted-dark);
+      padding: 2.5rem 1.5rem 6rem;
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border-dark);
+    }
+
+    @media (min-width: 769px) {
+      footer {
+        padding-bottom: 2.5rem;
+      }
+    }
+
+    .footer-content {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+      }
+    }
+  </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#E06D32;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#101217!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/auto-repair.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#101217 68%,transparent) 0%,color-mix(in srgb,#101217 58%,transparent) 46%,color-mix(in srgb,#101217 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#E06D32;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#E06D32 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+  <!-- Floating Pill Navbar -->
+  <div class="navbar-wrap">
+    <header class="navbar">
+      <a href="#" class="brand-title">Miles Motorsports</a>
+      <div class="nav-actions">
+        <a href="sms:+12076670004" class="btn btn-secondary-dark">Text Us</a>
+        <a href="tel:+12076670004" class="btn btn-primary">Call Now</a>
+      </div>
+    </header>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section" data-hero-bg="true">
+    <div class="hero-content">
+      <div class="trust-badge">
+        <span>Hancock, ME</span>
+        <span>•</span>
+        <span class="star-icon">★</span>
+        <span>4.0 (59 Reviews)</span>
+      </div>
+
+      <h1 class="hero-title">Miles Motorsports &amp; Complete Car Care</h1>
+      <p class="hero-subtitle">
+        Dependable auto repair, diagnostic troubleshooting, and complete vehicle maintenance on US-1 in Hancock, Maine.
+      </p>
+
+      <div class="hero-cta-group">
+        <a href="tel:+12076670004" class="btn btn-primary">(207) 667-0004</a>
+        <a href="sms:+12076670004" class="btn btn-secondary-dark">Send Message</a>
+      </div>
+    </div>
+
+    <!-- 3D Perspective Dock -->
+    <div class="dock-container">
+      <div class="dock-3d" id="heroDock">
+        <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Auto Repair &amp; Diagnostics">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 4" stroke-opacity="0.38"/><g class="tv10-sway"><path d="M41.5 18.5a9.5 9.5 0 0 0-12.1 11.4L17 42.3a3.2 3.2 0 1 0 4.5 4.5l12.4-12.4a9.5 9.5 0 0 0 11.4-12.1l-5 5-3.8-3.8 5-5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></g><circle cx="20" cy="44" r="2" fill="#E06D32" class="tv10-pulse"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Auto Repair &amp; Diagnostics</span>
+      <span class="tv10-sub">Diagnostics · Maintenance · Repair</span>
+    </div>
+  </div>
+        <div class="dock-info-grid">
+          <div class="dock-card">
+            <div class="dock-card-label">Workshop Location</div>
+            <div class="dock-card-value">224 US-1, Hancock, ME 04640</div>
+            <div class="address-action-row">
+              <button class="btn btn-secondary-dark btn-xs" onclick="copyAddress()">Copy Address</button>
+              <a href="https://www.google.com/maps/search/?api=1&query=Miles%20Motorsports%20%26%20Complete%20Car%20Care&query_place_id=ChIJITJ_xrv2rkwRLi1xGp4m3Wg" target="_blank" rel="noopener noreferrer" class="btn btn-secondary-dark btn-xs">Directions</a>
+            </div>
+          </div>
+          <div class="dock-card">
+            <div class="dock-card-label">Customer Rating</div>
+            <div class="dock-card-value" style="display: flex; align-items: center; gap: 0.35rem;">
+              <span style="font-size: 1.2rem; font-weight: 700; color: #F59E0B;">4.0</span>
+              <span class="star-icon">★★★★☆</span>
+              <span style="font-size: 0.85rem; color: var(--ink-muted-dark);">(59 Reviews)</span>
+            </div>
+            <div style="margin-top: 0.5rem;">
+              <a href="https://www.google.com/maps/search/?api=1&query=Miles%20Motorsports%20%26%20Complete%20Car%20Care&query_place_id=ChIJITJ_xrv2rkwRLi1xGp4m3Wg" target="_blank" rel="noopener noreferrer" class="btn btn-secondary-dark btn-xs">View Google Reviews</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Sculpted Light Canvas -->
+  <section class="section-sculpted-light">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Comprehensive Services</div>
+        <h2 class="section-title">Professional Diagnostics &amp; Automotive Repairs</h2>
+      </div>
+
+      <!-- Service Switcher -->
+      <div class="switcher-tabs" role="tablist">
+        <button class="tab-btn active" onclick="openTab(event, 'tab-diagnostics')">Diagnostics &amp; Electrical</button>
+        <button class="tab-btn" onclick="openTab(event, 'tab-mechanical')">Brakes &amp; Mechanical</button>
+        <button class="tab-btn" onclick="openTab(event, 'tab-maintenance')">Routine Maintenance</button>
+        <button class="tab-btn" onclick="openTab(event, 'tab-engine')">Engine &amp; Drivetrain</button>
+      </div>
+
+      <!-- Tab Content 1 -->
+      <div id="tab-diagnostics" class="tab-content active">
+        <div class="tab-desc">
+          <h3>Computer Diagnostics &amp; Electrical Systems</h3>
+          <p>Accurate system scans and troubleshooting to pinpoint check engine lights, sensor issues, and complex auto-electrical faults fast.</p>
+          <a href="tel:+12076670004" class="btn btn-secondary-light">Request Diagnostic Check</a>
+        </div>
+        <ul class="service-list">
+          <li><span class="check-icon">✓</span> Check Engine Light Code Reading</li>
+          <li><span class="check-icon">✓</span> Complete Electronic Control Unit Scans</li>
+          <li><span class="check-icon">✓</span> Battery, Alternator &amp; Starter Testing</li>
+          <li><span class="check-icon">✓</span> Wiring &amp; Fuse Circuit Diagnostics</li>
+        </ul>
+      </div>
+
+      <!-- Tab Content 2 -->
+      <div id="tab-mechanical" class="tab-content">
+        <div class="tab-desc">
+          <h3>Brakes, Steering &amp; Mechanical Repairs</h3>
+          <p>Solid mechanical workmanship ensuring safety and responsiveness. From precision brake overhauls to suspension adjustments.</p>
+          <a href="tel:+12076670004" class="btn btn-secondary-light">Schedule Repair</a>
+        </div>
+        <ul class="service-list">
+          <li><span class="check-icon">✓</span> Brake Pad &amp; Rotor Replacement</li>
+          <li><span class="check-icon">✓</span> Steering &amp; Suspension Repairs</li>
+          <li><span class="check-icon">✓</span> Struts, Shocks &amp; Wheel Bearings</li>
+          <li><span class="check-icon">✓</span> Exhaust &amp; Muffler Repair</li>
+        </ul>
+      </div>
+
+      <!-- Tab Content 3 -->
+      <div id="tab-maintenance" class="tab-content">
+        <div class="tab-desc">
+          <h3>Preventative Care &amp; Fluid Service</h3>
+          <p>Keep your vehicle running smoothly year-round with regular preventative maintenance tailored to coastal Maine driving conditions.</p>
+          <a href="tel:+12076670004" class="btn btn-secondary-light">Book Service</a>
+        </div>
+        <ul class="service-list">
+          <li><span class="check-icon">✓</span> Full Synthetic &amp; Conventional Oil Changes</li>
+          <li><span class="check-icon">✓</span> Engine Air &amp; Cabin Filter Replacements</li>
+          <li><span class="check-icon">✓</span> Coolant &amp; Brake Fluid Flushes</li>
+          <li><span class="check-icon">✓</span> Multi-Point Vehicle Inspections</li>
+        </ul>
+      </div>
+
+      <!-- Tab Content 4 -->
+      <div id="tab-engine" class="tab-content">
+        <div class="tab-desc">
+          <h3>Engine &amp; Drivetrain Maintenance</h3>
+          <p>Comprehensive engine component care, drive belt replacements, and drivetrain mechanical service for optimal reliability.</p>
+          <a href="tel:+12076670004" class="btn btn-secondary-light">Inquire About Service</a>
+        </div>
+        <ul class="service-list">
+          <li><span class="check-icon">✓</span> Serpentine &amp; Timing Belt Replacements</li>
+          <li><span class="check-icon">✓</span> Spark Plug &amp; Ignition Service</li>
+          <li><span class="check-icon">✓</span> Radiator &amp; Cooling Hose Repairs</li>
+          <li><span class="check-icon">✓</span> Drivetrain &amp; Axle Service</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Kinetic Scroll Band -->
+  <div class="kinetic-band">
+    <div class="kinetic-track">
+      <div class="kinetic-item">Engine Diagnostics <span class="kinetic-dot"></span></div>
+      <div class="kinetic-item">Brake Service <span class="kinetic-dot"></span></div>
+      <div class="kinetic-item">Suspension &amp; Steering <span class="kinetic-dot"></span></div>
+      <div class="kinetic-item">Preventative Maintenance <span class="kinetic-dot"></span></div>
+      <div class="kinetic-item">Electrical Troubleshooting <span class="kinetic-dot"></span></div>
+      <div class="kinetic-item">Hancock Maine Auto Repair <span class="kinetic-dot"></span></div>
+
+      <!-- Duplicate for seamless loop -->
+      <div class="kinetic-item">Engine Diagnostics <span class="kinetic-dot"></span></div>
+      <div class="kinetic-item">Brake Service <span class="kinetic-dot"></span></div>
+      <div class="kinetic-item">Suspension &amp; Steering <span class="kinetic-dot"></span></div>
+      <div class="kinetic-item">Preventative Maintenance <span class="kinetic-dot"></span></div>
+      <div class="kinetic-item">Electrical Troubleshooting <span class="kinetic-dot"></span></div>
+      <div class="kinetic-item">Hancock Maine Auto Repair <span class="kinetic-dot"></span></div>
+    </div>
+  </div>
+
+  <!-- FAQ Section -->
+  <section class="section-faq">
+    <div class="container">
+      <div class="section-header" style="text-align: center; max-width: 700px; margin: 0 auto 3rem;">
+        <div class="section-eyebrow">Customer Guidance</div>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-grid">
+        <details class="faq-card" open>
+          <summary class="faq-question">How do I schedule vehicle service or request an estimate?</summary>
+          <div class="faq-answer">
+            You can call our workshop directly at <a href="tel:+12076670004" style="color: var(--accent); font-weight: 600;">(207) 667-0004</a> or send us a text message. We will discuss your vehicle’s symptoms and assist with prompt scheduling.
+          </div>
+        </details>
+
+        <details class="faq-card">
+          <summary class="faq-question">What automotive services do you perform?</summary>
+          <div class="faq-answer">
+            Miles Motorsports &amp; Complete Car Care handles full vehicle diagnostics, brake service, steering and suspension repair, engine tune-ups, oil changes, and routine maintenance for foreign and domestic models.
+          </div>
+        </details>
+
+        <details class="faq-card">
+          <summary class="faq-question">Where is the workshop located in Hancock?</summary>
+          <div class="faq-answer">
+            We are conveniently located on US Route 1 in Hancock, ME. Our address is <strong>224 US-1, Hancock, ME 04640</strong>.
+          </div>
+        </details>
+
+        <details class="faq-card">
+          <summary class="faq-question">What are your hours of operation?</summary>
+          <div class="faq-answer">
+            For current operating hours and real-time scheduling information, please check our live Google Maps profile directly.
+            <div style="margin-top: 0.75rem;">
+              <a href="https://www.google.com/maps/search/?api=1&query=Miles%20Motorsports%20%26%20Complete%20Car%20Care&query_place_id=ChIJITJ_xrv2rkwRLi1xGp4m3Wg" target="_blank" rel="noopener noreferrer" class="btn btn-secondary-light btn-xs">View Hours on Google Maps</a>
+            </div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Deep Dark Contact Section -->
+  <section class="section-contact">
+    <div class="container">
+      <div class="contact-grid">
+        
+        <div>
+          <div class="section-eyebrow">Direct Contact</div>
+          <h2 class="section-title" style="color: var(--ink-bright); margin-bottom: 1.5rem;">Get in Touch With Our Team</h2>
+          <p style="color: var(--ink-muted-dark); margin-bottom: 2rem; max-width: 48ch;">
+            Have questions about a check engine light or urgent mechanical issue? Contact us directly by phone or text.
+          </p>
+
+          <div class="contact-meta-list">
+            <div class="contact-meta-item">
+              <span class="contact-meta-label">Phone Support</span>
+              <a href="tel:+12076670004" class="contact-meta-value">(207) 667-0004</a>
+            </div>
+
+            <div class="contact-meta-item">
+              <span class="contact-meta-label">SMS Text Line</span>
+              <a href="sms:+12076670004" class="contact-meta-value">(207) 667-0004</a>
+            </div>
+
+            <div class="contact-meta-item">
+              <span class="contact-meta-label">Physical Address</span>
+              <span class="contact-meta-value" style="font-weight: 400; font-size: 1rem;">224 US-1, Hancock, ME 04640</span>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+            <a href="tel:+12076670004" class="btn btn-primary">Call Now</a>
+            <button onclick="copyAddress()" class="btn btn-secondary-dark">Copy Address</button>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h3>Location &amp; Maps</h3>
+          <p>Easily accessible on US-1 in Hancock. Click below for live directions or to view updated hours.</p>
+
+          <div style="background: rgba(0,0,0,0.3); border: 1px solid var(--border-dark); border-radius: 12px; padding: 1.25rem; margin-bottom: 1.75rem;">
+            <div style="font-weight: 700; color: var(--ink-bright); margin-bottom: 0.25rem;">Miles Motorsports &amp; Complete Car Care</div>
+            <div style="font-size: 0.875rem; color: var(--ink-muted-dark); margin-bottom: 0.75rem;">224 US-1, Hancock, ME 04640</div>
+            <div style="font-size: 0.85rem; color: #F59E0B;">★ 4.0 Rating based on 59 verified reviews</div>
+          </div>
+
+          <a href="https://www.google.com/maps/search/?api=1&query=Miles%20Motorsports%20%26%20Complete%20Car%20Care&query_place_id=ChIJITJ_xrv2rkwRLi1xGp4m3Wg" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%;">
+            View Current Hours &amp; Directions on Google Maps
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="mobile-bottom-bar">
+    <a href="tel:+12076670004" class="btn btn-primary">Call (207) 667-0004</a>
+    <a href="sms:+12076670004" class="btn btn-secondary-dark">Text Us</a>
+  </div>
+
+  <!-- Toast Element -->
+  <div id="toast" class="toast">Address copied to clipboard</div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div>
+        <strong>Miles Motorsports &amp; Complete Car Care</strong><br>
+        224 US-1, Hancock, ME 04640
+      </div>
+      <div>
+        Complimentary website preview — built from publicly available Google Maps information. Privacy Policy &amp; Terms added upon launch.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Tab Switcher Logic
+    function openTab(evt, tabId) {
+      const contents = document.querySelectorAll('.tab-content');
+      contents.forEach(content => content.classList.remove('active'));
+
+      const buttons = document.querySelectorAll('.tab-btn');
+      buttons.forEach(btn => btn.classList.remove('active'));
+
+      document.getElementById(tabId).classList.add('active');
+      evt.currentTarget.classList.add('active');
+    }
+
+    // Copy Address Logic
+    function copyAddress() {
+      const addressText = "224 US-1, Hancock, ME 04640";
+      navigator.clipboard.writeText(addressText).then(() => {
+        showToast();
+      }).catch(() => {
+        // Fallback
+        const textarea = document.createElement('textarea');
+        textarea.value = addressText;
+        document.body.appendChild(textarea);
+        textarea.select();
+        document.execCommand('copy');
+        document.body.removeChild(textarea);
+        showToast();
+      });
+    }
+
+    function showToast() {
+      const toast = document.getElementById('toast');
+      toast.classList.add('show');
+      setTimeout(() => {
+        toast.classList.remove('show');
+      }, 3000);
+    }
+
+    // Scroll effect for 3D dock flattening
+    window.addEventListener('scroll', () => {
+      const dock = document.getElementById('heroDock');
+      if (!dock) return;
+      const scrollY = window.scrollY;
+      const maxScroll = 300;
+      const progress = Math.min(scrollY / maxScroll, 1);
+      const rotateX = 5 * (1 - progress);
+      dock.style.transform = `rotateX(${rotateX}deg)`;
+    });
+  </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>

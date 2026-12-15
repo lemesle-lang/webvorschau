@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Marks Garage — Auto repair shop in Stockton Springs, ME">
+  <meta property="og:description" content="Marks Garage in Stockton Springs, ME. Rated 4★ (54 Google reviews).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marks Garage | Auto Repair & Diagnostics in Stockton Springs, ME</title>
+  <meta name="description" content="Dependable auto repair and master diagnostics in Stockton Springs, ME. Located on US-1. Quality mechanical service, brake repair, and diagnostics. Call (207) 567-3964.">
+  
+  <!-- Self-hosted Fonts -->
+  <link rel="stylesheet" href="../fonts/fonts.css">
+
+  <style>
+    /* RESET & CORE VARIABLES */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --hero-bg: #0F141E;
+      --hero-ink: #F5F3EE;
+      --dark-surface: #171F2E;
+      --dark-surface-hover: #202A3C;
+      --accent-primary: #4C84D4;
+      --accent-hover: #3B6FB8;
+      --light-bg: #F4F6F9;
+      --light-ink: #15181F;
+      --light-surface: #E7ECF3;
+      --light-border: rgba(21, 24, 31, 0.12);
+      --dark-border: rgba(245, 243, 238, 0.12);
+      --font-heading: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--hero-bg);
+      color: var(--hero-ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* TYPOGRAPHY */
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+    }
+
+    /* FLOATING NAVBAR */
+    .nav-wrap {
+      position: fixed;
+      top: 1.25rem;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: center;
+      padding: 0 1rem;
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      max-width: 1100px;
+      background: rgba(15, 20, 30, 0.75);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--dark-border);
+      border-radius: 9999px;
+      padding: 0.6rem 1.25rem;
+    }
+
+    .nav-brand {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--hero-ink);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.65rem 1.25rem;
+      border-radius: 9999px;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      cursor: pointer;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--accent-primary);
+      color: #FFFFFF;
+      border-color: var(--accent-primary);
+    }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-glass {
+      background: rgba(245, 243, 238, 0.08);
+      color: var(--hero-ink);
+      border-color: var(--dark-border);
+    }
+    .btn-glass:hover {
+      background: rgba(245, 243, 238, 0.16);
+      transform: translateY(-1px);
+    }
+
+    .btn-dark {
+      background: var(--light-ink);
+      color: #FFFFFF;
+      border-color: var(--light-ink);
+    }
+    .btn-dark:hover {
+      background: #2D333F;
+      transform: translateY(-1px);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      position: relative;
+      background-color: var(--hero-bg);
+      padding-top: clamp(6.5rem, 10vw, 8.5rem);
+      padding-bottom: clamp(4.5rem, 8vw, 6.5rem);
+      padding-left: clamp(1.25rem, 5vw, 4rem);
+      padding-right: clamp(1.25rem, 5vw, 4rem);
+      min-height: auto;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+
+    .location-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: rgba(76, 132, 212, 0.12);
+      border: 1px solid rgba(76, 132, 212, 0.3);
+      padding: 0.35rem 0.9rem;
+      border-radius: 9999px;
+      font-size: 0.825rem;
+      font-weight: 600;
+      color: #7AAAF0;
+      margin-bottom: 1.25rem;
+      animation: heroFadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 120ms forwards;
+      opacity: 0;
+    }
+
+    .static-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent-primary);
+    }
+
+    .hero-title {
+      font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+      font-weight: 700;
+      color: var(--hero-ink);
+      margin-bottom: 1.25rem;
+      animation: heroFadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0ms forwards;
+      opacity: 0;
+    }
+
+    .hero-desc {
+      font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+      color: rgba(245, 243, 238, 0.8);
+      max-width: 540px;
+      margin-bottom: 2rem;
+      animation: heroFadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 240ms forwards;
+      opacity: 0;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      animation: heroFadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 240ms forwards;
+      opacity: 0;
+    }
+
+    /* 3D STAGE MONOLITH */
+    .hero-right {
+      perspective: 1200px;
+    }
+
+    .monolith-card {
+      transform: rotateY(-9deg) rotateX(4deg);
+      transform-style: preserve-3d;
+      overflow: visible;
+      background: rgba(23, 31, 46, 0.82);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--dark-border);
+      box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.6);
+      border-radius: 24px;
+      padding: 2.25rem;
+      position: relative;
+    }
+
+    .unclipped-badge {
+      position: absolute;
+      top: -14px;
+      right: 24px;
+      transform: translateZ(48px);
+      background: var(--accent-primary);
+      color: #FFFFFF;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.75rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.4rem 1rem;
+      border-radius: 9999px;
+      box-shadow: 0 8px 20px rgba(76, 132, 212, 0.4);
+    }
+
+    .visual-slot {
+      margin-bottom: 1.5rem;
+      width: 100%;
+    }
+
+    .rating-box {
+      background: rgba(15, 20, 30, 0.6);
+      border: 1px solid rgba(245, 243, 238, 0.08);
+      border-radius: 16px;
+      padding: 1.25rem;
+      margin-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .rating-score {
+      font-family: var(--font-heading);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--hero-ink);
+      line-height: 1;
+    }
+
+    .rating-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 0.25rem;
+    }
+
+    .stars-flex {
+      display: flex;
+      gap: 3px;
+      color: #F59E0B;
+    }
+
+    .review-count {
+      font-size: 0.85rem;
+      color: rgba(245, 243, 238, 0.7);
+    }
+
+    .address-card {
+      background: rgba(15, 20, 30, 0.6);
+      border: 1px solid rgba(245, 243, 238, 0.08);
+      border-radius: 16px;
+      padding: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .address-val {
+      font-size: 0.95rem;
+      color: var(--hero-ink);
+      font-weight: 500;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .copy-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      position: relative;
+    }
+
+    .btn-copy {
+      background: rgba(245, 243, 238, 0.1);
+      border: 1px solid rgba(245, 243, 238, 0.15);
+      color: var(--hero-ink);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.4rem 0.85rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+    .btn-copy:hover {
+      background: rgba(245, 243, 238, 0.2);
+    }
+
+    .toast {
+      position: absolute;
+      bottom: -32px;
+      right: 0;
+      background: #10B981;
+      color: #FFFFFF;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      opacity: 0;
+      transform: translateY(4px);
+      transition: all 0.2s ease;
+      pointer-events: none;
+    }
+    .toast.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .maps-direct-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      width: 100%;
+      text-align: center;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: #7AAAF0;
+      padding: 0.6rem;
+      transition: color 0.2s ease;
+    }
+    .maps-direct-link:hover {
+      color: #FFFFFF;
+    }
+
+    /* KINETIC MARQUEE BAND */
+    .kinetic-band {
+      background: #0B0E15;
+      border-top: 1px solid var(--dark-border);
+      border-bottom: 1px solid var(--dark-border);
+      padding: 1.1rem 0;
+      overflow: hidden;
+      white-space: nowrap;
+      position: relative;
+      z-index: 2;
+    }
+
+    .kinetic-track {
+      display: inline-flex;
+      gap: 2rem;
+      animation: marquee 28s linear infinite;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(245, 243, 238, 0.45);
+    }
+
+    .kinetic-track span.highlight {
+      color: var(--hero-ink);
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* SCULPTED OVERLAPPING LIGHT SECTION 2 */
+    .section-light {
+      background-color: var(--light-bg);
+      color: var(--light-ink);
+      border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+      position: relative;
+      z-index: 3;
+      margin-top: -24px;
+      padding: clamp(4rem, 7vw, 6.5rem) clamp(1.25rem, 5vw, 4rem);
+      box-shadow: 0 -20px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    .section-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      margin-bottom: 3.5rem;
+      max-width: 680px;
+    }
+
+    .section-sub {
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-primary);
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 3.5vw, 2.75rem);
+      color: var(--light-ink);
+    }
+
+    /* ASYMMETRIC BENTO GRID */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 1.75rem;
+    }
+
+    .bento-featured {
+      background: var(--hero-bg);
+      color: var(--hero-ink);
+      border-radius: 20px;
+      padding: clamp(2rem, 4vw, 3rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid var(--dark-border);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-num {
+      font-family: var(--font-heading);
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: rgba(245, 243, 238, 0.2);
+      margin-bottom: 1.5rem;
+    }
+
+    .bento-featured .service-num {
+      color: rgba(76, 132, 212, 0.4);
+    }
+
+    .bento-featured h3 {
+      font-size: 1.75rem;
+      margin-bottom: 1rem;
+      color: #F5F3EE;
+    }
+
+    .bento-featured p {
+      color: rgba(245, 243, 238, 0.8);
+      font-size: 1.05rem;
+      margin-bottom: 2rem;
+      max-width: 480px;
+    }
+
+    .bento-side {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .service-card {
+      background: #FFFFFF;
+      border: 1px solid var(--light-border);
+      border-radius: 16px;
+      padding: 1.5rem 1.75rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(21, 24, 31, 0.05);
+    }
+
+    .service-card .service-num {
+      font-size: 1.25rem;
+      color: var(--accent-primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .service-card h3 {
+      font-size: 1.25rem;
+      color: var(--light-ink);
+      margin-bottom: 0.5rem;
+    }
+
+    .service-card p {
+      font-size: 0.95rem;
+      color: #4A5568;
+    }
+
+    /* SECTION 3: DARK WHY-US & FAQ */
+    .section-dark {
+      background-color: var(--hero-bg);
+      color: var(--hero-ink);
+      padding: clamp(4.5rem, 8vw, 7rem) clamp(1.25rem, 5vw, 4rem);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.75rem;
+      margin-top: 3rem;
+      margin-bottom: 5rem;
+    }
+
+    .why-card {
+      background: var(--dark-surface);
+      border: 1px solid var(--dark-border);
+      border-radius: 18px;
+      padding: 2rem;
+    }
+
+    .why-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(76, 132, 212, 0.15);
+      color: var(--accent-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.25rem;
+    }
+
+    .why-card h3 {
+      font-size: 1.25rem;
+      color: #F5F3EE;
+      margin-bottom: 0.75rem;
+    }
+
+    .why-card p {
+      font-size: 0.95rem;
+      color: rgba(245, 243, 238, 0.75);
+    }
+
+    /* FAQ ACCORDION */
+    .faq-wrapper {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .faq-title-wrap {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .faq-title-wrap h2 {
+      font-size: clamp(2rem, 3vw, 2.5rem);
+      color: #F5F3EE;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .faq-item {
+      background: var(--dark-surface);
+      border: 1px solid var(--dark-border);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+    .faq-item[open] {
+      border-color: rgba(76, 132, 212, 0.4);
+    }
+
+    summary {
+      padding: 1.25rem 1.5rem;
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #F5F3EE;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    summary::-webkit-details-marker {
+      display: none;
+    }
+    summary::after {
+      content: "+";
+      font-size: 1.4rem;
+      color: var(--accent-primary);
+      font-weight: 400;
+      transition: transform 0.2s ease;
+    }
+    .faq-item[open] summary::after {
+      transform: rotate(45deg);
+    }
+
+    .faq-content {
+      padding: 0 1.5rem 1.25rem 1.5rem;
+      color: rgba(245, 243, 238, 0.8);
+      font-size: 0.98rem;
+      border-top: 1px solid rgba(245, 243, 238, 0.05);
+      margin-top: 0.25rem;
+      padding-top: 1rem;
+    }
+
+    /* FOOTER BAND */
+    .footer-band {
+      background-color: #0B0E15;
+      border-top: 1px solid var(--dark-border);
+      padding: 4rem clamp(1.25rem, 5vw, 4rem) 2rem clamp(1.25rem, 5vw, 4rem);
+      color: var(--hero-ink);
+    }
+
+    .footer-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr 1fr;
+      gap: 3rem;
+      margin-bottom: 3.5rem;
+    }
+
+    .footer-col h3 {
+      font-size: 1.35rem;
+      margin-bottom: 1rem;
+      color: #F5F3EE;
+    }
+
+    .footer-col h4 {
+      font-size: 1rem;
+      margin-bottom: 1rem;
+      color: #F5F3EE;
+    }
+
+    .address-line {
+      color: rgba(245, 243, 238, 0.75);
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .footer-links a {
+      color: rgba(245, 243, 238, 0.75);
+      font-size: 0.95rem;
+      transition: color 0.2s ease;
+    }
+    .footer-links a:hover {
+      color: #FFFFFF;
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding-top: 2rem;
+      border-top: 1px solid var(--dark-border);
+      text-align: center;
+    }
+
+    .preview-disclaimer {
+      font-size: 0.825rem;
+      color: rgba(245, 243, 238, 0.45);
+      line-height: 1.5;
+    }
+
+    /* MOBILE STICKY BOTTOM BAR */
+    .mobile-dock {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(15, 20, 30, 0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-top: 1px solid var(--dark-border);
+      padding: 0.75rem 1rem;
+      gap: 0.5rem;
+    }
+
+    .dock-btn {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.65rem 0.5rem;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .dock-call {
+      background: var(--accent-primary);
+      color: #FFFFFF;
+    }
+    .dock-text {
+      background: rgba(245, 243, 238, 0.12);
+      color: #F5F3EE;
+      border: 1px solid var(--dark-border);
+    }
+    .dock-map {
+      background: rgba(245, 243, 238, 0.12);
+      color: #F5F3EE;
+      border: 1px solid var(--dark-border);
+    }
+
+    /* ANIMATIONS */
+    @keyframes heroFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* RESPONSIVE MEDIA QUERIES */
+    @media (max-width: 968px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+
+      .hero-right {
+        perspective: none;
+      }
+
+      .monolith-card {
+        transform: none;
+      }
+
+      .bento-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-actions {
+        display: none;
+      }
+
+      .mobile-dock {
+        display: flex;
+      }
+
+      body {
+        padding-bottom: 60px;
+      }
+    }
+  </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#4C84D4;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#0F141E!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/auto-repair.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#0F141E 68%,transparent) 0%,color-mix(in srgb,#0F141E 58%,transparent) 46%,color-mix(in srgb,#0F141E 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#4C84D4;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#4C84D4 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+  <!-- FLOATING DARK GLASS NAVBAR -->
+  <div class="nav-wrap">
+    <nav class="navbar">
+      <div class="nav-brand">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent-primary);">
+          <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+        </svg>
+        Marks Garage
+      </div>
+      <div class="nav-actions">
+        <a href="tel:+12075673964" class="btn btn-primary">Call (207) 567-3964</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Marks%20Garage&query_place_id=ChIJH9HXgcxnrkwRZ0FdVteTLus" target="_blank" rel="noopener noreferrer" class="btn btn-glass">Directions</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero" data-hero-bg="true">
+    <div class="hero-container">
+      
+      <!-- Left Column: Copy & Primary CTAs -->
+      <div class="hero-left">
+        <div class="location-badge">
+          <span class="static-dot"></span>
+          Stockton Springs, Maine
+        </div>
+        <h1 class="hero-title">Precision Auto Repair & Master Diagnostics</h1>
+        <p class="hero-desc">Dependable mechanics delivering honest diagnostics and reliable automotive repairs along US Route 1. Your trusted local garage for complete safety and vehicle performance.</p>
+        <div class="hero-ctas">
+          <a href="tel:+12075673964" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call (207) 567-3964
+          </a>
+          <a href="sms:+12075673964" class="btn btn-glass">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Text Us
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column: 3D Stage Monolith Card -->
+      <div class="hero-right">
+        <div class="monolith-card">
+          <div class="unclipped-badge">US-1 Auto Care</div>
+          
+          <!-- Animated Trade Visual Slot -->
+          <div class="visual-slot">
+            <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Auto Repair &amp; Diagnostics">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 4" stroke-opacity="0.38"/><g class="tv10-sway"><path d="M41.5 18.5a9.5 9.5 0 0 0-12.1 11.4L17 42.3a3.2 3.2 0 1 0 4.5 4.5l12.4-12.4a9.5 9.5 0 0 0 11.4-12.1l-5 5-3.8-3.8 5-5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></g><circle cx="20" cy="44" r="2" fill="#4C84D4" class="tv10-pulse"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Auto Repair &amp; Diagnostics</span>
+      <span class="tv10-sub">Diagnostics · Maintenance · Repair</span>
+    </div>
+  </div>
+          </div>
+
+          <!-- Google Rating Component -->
+          <div class="rating-box">
+            <div class="rating-score">4.0</div>
+            <div class="rating-meta">
+              <div class="stars-flex" aria-label="4 out of 5 stars">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" fill="rgba(245,243,238,0.2)" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <div class="review-count">54 Google Reviews</div>
+            </div>
+          </div>
+
+          <!-- Address & 1-Click Copy -->
+          <div class="address-card">
+            <div class="address-val">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent-primary); flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              578 US-1, Stockton Springs, ME 04981
+            </div>
+            <div class="copy-row">
+              <button type="button" class="btn-copy" onclick="copyAddress('578 US-1, Stockton Springs, ME 04981')">
+                Copy Address
+              </button>
+              <div id="toast" class="toast" aria-live="polite">Address Copied!</div>
+            </div>
+          </div>
+
+          <!-- Google Maps External Link -->
+          <a href="https://www.google.com/maps/search/?api=1&query=Marks%20Garage&query_place_id=ChIJH9HXgcxnrkwRZ0FdVteTLus" target="_blank" rel="noopener noreferrer" class="maps-direct-link">
+            Get Directions on Google Maps &rarr;
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SCROLL-LINKED KINETIC MARQUEE BAND -->
+  <div class="kinetic-band" aria-hidden="true">
+    <div class="kinetic-track">
+      <span class="highlight">AUTO REPAIR</span> • <span>COMPUTER DIAGNOSTICS</span> • <span class="highlight">BRAKE SERVICE</span> • <span>SUSPENSION & STEERING</span> • <span class="highlight">STOCKTON SPRINGS ME</span> • <span>ENGINE REPAIR</span> • <span class="highlight">AUTO REPAIR</span> • <span>COMPUTER DIAGNOSTICS</span> • <span class="highlight">BRAKE SERVICE</span> • <span>SUSPENSION & STEERING</span> • <span class="highlight">STOCKTON SPRINGS ME</span> • <span>ENGINE REPAIR</span>
+    </div>
+  </div>
+
+  <!-- SCULPTED OVERLAPPING LIGHT SECTION 2 -->
+  <section class="section-light" id="services">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-sub">Diagnostic & Mechanical Services</span>
+        <h2 class="section-title">Complete Automotive Service in Stockton Springs</h2>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Featured Service Card (Dark Surface inside Light Section) -->
+        <div class="bento-featured">
+          <div>
+            <div class="service-num">01</div>
+            <h3>Engine & Computer Diagnostics</h3>
+            <p>Advanced electronic diagnostics to pinpoint check engine codes, electrical faults, and engine performance issues quickly and accurately before performing repairs.</p>
+          </div>
+          <div>
+            <a href="tel:+12075673964" class="btn btn-primary">Schedule Diagnostic Call &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Secondary Airy Service Cards -->
+        <div class="bento-side">
+          <div class="service-card">
+            <div class="service-num">02</div>
+            <h3>Brake Systems & Safety Inspection</h3>
+            <p>Complete brake service including pad replacement, rotor machining/replacement, caliper servicing, and fluid flushes for reliable stopping power.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-num">03</div>
+            <h3>Steering & Suspension Repairs</h3>
+            <p>Shocks, struts, ball joints, control arms, and wheel bearings to restore vehicle stability and smooth road handling across Maine highways.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-num">04</div>
+            <h3>Routine Maintenance & Service</h3>
+            <p>Scheduled maintenance, oil changes, filter checks, spark plug replacement, and preventive care to maximize vehicle longevity.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: DARK WHY-US & FAQ -->
+  <section class="section-dark" id="about">
+    <div class="section-container">
+      
+      <div style="text-align: center; max-width: 640px; margin: 0 auto;">
+        <span class="section-sub">Why Marks Garage</span>
+        <h2 style="font-size: clamp(2rem, 3.5vw, 2.75rem); color: #F5F3EE; margin-top: 0.5rem;">Direct, Reliable Mechanic Service</h2>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h3>Transparent Diagnostics</h3>
+          <p>Clear troubleshooting and straightforward explanations of needed repairs without pushy upsells or unnecessary recommendations.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Convenient US-1 Location</h3>
+          <p>Located directly along Route 1 in Stockton Springs, providing easy access for local residents and coastal travelers alike.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <h3>Proven Community Trust</h3>
+          <p>Rated 4.0 stars across 54 reviews from local customers who count on dependable automotive repair.</p>
+        </div>
+      </div>
+
+      <!-- FAQ Accordion -->
+      <div class="faq-wrapper">
+        <div class="faq-title-wrap">
+          <span class="section-sub">Helpful Information</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Where is Marks Garage located?</summary>
+            <div class="faq-content">
+              We are located at 578 US-1, Stockton Springs, ME 04981, directly on Route 1 for convenient access.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How can I schedule a diagnostic check or ask a repair question?</summary>
+            <div class="faq-content">
+              The fastest way to reach us is by calling <a href="tel:+12075673964" style="color: var(--accent-primary); text-decoration: underline;">(207) 567-3964</a> or sending a quick text message to the same line.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What auto repair services do you handle?</summary>
+            <div class="faq-content">
+              We perform computer diagnostics, brake repairs, suspension and steering work, general maintenance, oil changes, and comprehensive mechanical troubleshooting.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What are your current shop hours?</summary>
+            <div class="faq-content">
+              <p style="margin-bottom: 0.75rem;">For real-time holiday schedules and live business hours, please view our updated profile on Google Maps.</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Marks%20Garage&query_place_id=ChIJH9HXgcxnrkwRZ0FdVteTLus" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="font-size: 0.8rem; padding: 0.4rem 0.9rem;">View Current Hours & Directions on Google Maps</a>
+            </div>
+          </details>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER BAND -->
+  <footer class="footer-band">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Marks Garage</h3>
+        <p class="address-line">
+          578 US-1<br>
+          Stockton Springs, ME 04981
+        </p>
+        <p><a href="tel:+12075673964" style="color: #7AAAF0; font-weight: 600;">(207) 567-3964</a></p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Direct Contact</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+12075673964">Call Shop: (207) 567-3964</a></li>
+          <li><a href="sms:+12075673964">Send Text Message</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=Marks%20Garage&query_place_id=ChIJH9HXgcxnrkwRZ0FdVteTLus" target="_blank" rel="noopener noreferrer">Get Route on Google Maps</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Shop Hours & Availability</h4>
+        <p style="font-size: 0.9rem; color: rgba(245, 243, 238, 0.7); margin-bottom: 1rem;">
+          View real-time daily operating hours and seasonal schedules on our official Google Maps profile.
+        </p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Marks%20Garage&query_place_id=ChIJH9HXgcxnrkwRZ0FdVteTLus" target="_blank" rel="noopener noreferrer" class="btn btn-glass" style="font-size: 0.85rem;">Google Maps Profile</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="preview-disclaimer">Complimentary website preview — built from publicly available Google Maps information. Privacy Policy & Terms added upon launch.</p>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY BOTTOM DOCK -->
+  <div class="mobile-dock">
+    <a href="tel:+12075673964" class="dock-btn dock-call">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Call Now
+    </a>
+    <a href="sms:+12075673964" class="dock-btn dock-text">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      Text Us
+    </a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Marks%20Garage&query_place_id=ChIJH9HXgcxnrkwRZ0FdVteTLus" target="_blank" rel="noopener noreferrer" class="dock-btn dock-map">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Directions
+    </a>
+  </div>
+
+  <!-- VANILLA JS INTERACTION SCRIPT -->
+  <script>
+    function copyAddress(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(showToast);
+      } else {
+        var textArea = document.createElement("textarea");
+        textArea.value = text;
+        textArea.style.position = "fixed";
+        textArea.style.left = "-9999px";
+        document.body.appendChild(textArea);
+        textArea.focus();
+        textArea.select();
+        try {
+          document.execCommand('copy');
+          showToast();
+        } catch (err) {}
+        document.body.removeChild(textArea);
+      }
+    }
+
+    function showToast() {
+      var toast = document.getElementById("toast");
+      if (toast) {
+        toast.classList.add("active");
+        setTimeout(function() {
+          toast.classList.remove("active");
+        }, 2500);
+      }
+    }
+  </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
