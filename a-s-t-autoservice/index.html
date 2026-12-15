@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="A.S.T Autoservice in Frankfurt-Nord-West. Bewertet mit 4.5★ (28 Google-Bewertungen).">
+  <meta property="og:title" content="A.S.T Autoservice — KFZ-Werkstatt in Frankfurt-Nord-West">
+  <meta property="og:description" content="A.S.T Autoservice in Frankfurt-Nord-West. Bewertet mit 4.5★ (28 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EA%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A.S.T Autoservice | KFZ-Werkstatt Frankfurt-Nord-West</title>
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-dark: #101217;
+            --surface-dark: #191D26;
+            --surface-dark-glass: rgba(25, 29, 38, 0.78);
+            --ink-light: #F5F3EE;
+            --ink-muted: #9BA1B0;
+            --bg-light: #F4F5F7;
+            --surface-light: #EAECEF;
+            --ink-dark: #15181F;
+            --ink-dark-muted: #525B6C;
+            --accent: #E06D32;
+            --accent-hover: #C95B24;
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(21, 24, 31, 0.12);
+            --font-heading: "Space Grotesk", system-ui, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--ink-light);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            line-height: 1.6;
+            letter-spacing: -0.01em;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            letter-spacing: -0.03em;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* FLOATING GLASS NAVBAR */
+        .nav-container {
+            position: fixed;
+            top: 1.25rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            z-index: 100;
+            background: rgba(16, 18, 23, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 999px;
+            padding: 0.75rem 1.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand-logo {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.15rem;
+            letter-spacing: -0.03em;
+            color: var(--ink-light);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .brand-logo span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--ink-muted);
+        }
+
+        .nav-links a:hover {
+            color: var(--ink-light);
+            transition: color 0.2s ease;
+        }
+
+        .nav-cta-group {
+            display: flex;
+            gap: 0.75rem;
+            align-items: center;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            border-radius: 999px;
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            border: 1px solid transparent;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #FFFFFF;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--ink-light);
+            border-color: var(--border-dark);
+            backdrop-filter: blur(8px);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(245, 243, 238, 0.25);
+            transform: translateY(-1px);
+        }
+
+        /* HERO SECTION */
+        .hero-section {
+            position: relative;
+            padding: clamp(6.5rem, 9vw, 8.5rem) 0 clamp(3rem, 5vw, 4.5rem);
+            min-height: auto;
+            display: flex;
+            align-items: center;
+            overflow: visible;
+        }
+
+        .hero-grid {
+            width: min(92%, 1200px);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        .hero-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--border-dark);
+            padding: 0.35rem 1rem;
+            border-radius: 999px;
+            font-size: 0.85srem;
+            font-weight: 500;
+            color: var(--ink-muted);
+            width: fit-content;
+        }
+
+        .hero-title {
+            font-size: clamp(2.75rem, 5vw, 4.25rem);
+            line-height: 1.05;
+            font-weight: 700;
+            color: var(--ink-light);
+        }
+
+        .hero-title span {
+            color: var(--accent);
+        }
+
+        .hero-description {
+            font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+            color: var(--ink-muted);
+            max-width: 520px;
+            line-height: 1.5;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 0.5rem;
+        }
+
+        /* 3D MONOLITH CARD */
+        .monolith-wrapper {
+            perspective: 1200px;
+            overflow: visible;
+        }
+
+        .monolith-card {
+            background: var(--surface-dark-glass);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--border-dark);
+            border-radius: 2rem;
+            padding: 2.5rem;
+            transform: rotateY(-9deg) rotateX(4deg);
+            transform-style: preserve-3d;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+            position: relative;
+            overflow: visible;
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        .monolith-badge {
+            position: absolute;
+            top: -1.25rem;
+            right: 2rem;
+            background: var(--accent);
+            color: #FFFFFF;
+            padding: 0.5rem 1.25rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transform: translateZ(48px);
+            box-shadow: 0 10px 25px rgba(224, 109, 50, 0.4);
+        }
+
+        .rating-box {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .rating-number {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .stars {
+            color: #E5A93B;
+            display: flex;
+            gap: 0.25rem;
+        }
+
+        .rating-sub {
+            font-size: 0.85rem;
+            color: var(--ink-muted);
+        }
+
+        .address-box {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .address-label {
+            font-size: 0.85rem;
+            color: var(--ink-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .address-value {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--ink-light);
+        }
+
+        .card-actions {
+            display: flex;
+            gap: 0.75rem;
+            margin-top: 0.5rem;
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--surface-dark);
+            color: var(--ink-light);
+            border: 1px solid var(--border-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 999px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 1000;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* KINETIC SCROLL BAND */
+        .ticker-band {
+            background: #0B0D11;
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+            padding: 1.25rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            z-index: 2;
+        }
+
+        .ticker-track {
+            display: inline-flex;
+            gap: 3rem;
+            animation: ticker 25s linear infinite;
+        }
+
+        .ticker-item {
+            font-family: var(--font-heading);
+            font-size: 1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--ink-muted);
+            display: inline-flex;
+            align-items: center;
+            gap: 3rem;
+        }
+
+        .ticker-item span {
+            color: var(--accent);
+        }
+
+        @keyframes ticker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* LIGHT SECTION 2 */
+        .sculpted-light-section {
+            background-color: var(--bg-light);
+            color: var(--ink-dark);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            padding: clamp(5rem, 8vw, 8rem) 0;
+        }
+
+        .section-container {
+            width: min(92%, 1200px);
+            margin: 0 auto;
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin-bottom: 4rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .section-subtitle {
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+        }
+
+        .section-title {
+            font-size: clamp(2.25rem, 4vw, 3.5rem);
+            line-height: 1.1;
+            color: var(--ink-dark);
+        }
+
+        /* BENTO SERVICES LAYOUT */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1.5rem;
+        }
+
+        .bento-card-featured {
+            grid-column: span 12;
+            background: var(--ink-dark);
+            color: var(--ink-light);
+            border-radius: 1.75rem;
+            padding: 3rem;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 3rem;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bento-featured-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .bento-featured-title {
+            font-size: clamp(1.75rem, 3vw, 2.5rem);
+            line-height: 1.15;
+            color: var(--ink-light);
+        }
+
+        .bento-featured-desc {
+            color: var(--ink-muted);
+            font-size: 1.05rem;
+        }
+
+        .service-row-number {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .bento-card-standard {
+            grid-column: span 4;
+            background: #FFFFFF;
+            border: 1px solid var(--border-light);
+            border-radius: 1.75rem;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .bento-card-standard:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+        }
+
+        .bento-standard-title {
+            font-size: 1.35rem;
+            color: var(--ink-dark);
+        }
+
+        .bento-standard-desc {
+            color: var(--ink-dark-muted);
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 968px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            .bento-card-featured {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                padding: 2rem;
+            }
+            .bento-card-standard {
+                grid-column: span 12;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+
+        /* WHY US & FAQ SECTION (DARK) */
+        .dark-details-section {
+            background-color: var(--bg-dark);
+            color: var(--ink-light);
+            padding: clamp(5rem, 8vw, 8rem) 0;
+            position: relative;
+            z-index: 3;
+        }
+
+        .faq-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details {
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            transition: background 0.2s ease;
+        }
+
+        details[open] {
+            background: rgba(25, 29, 38, 0.95);
+            border-color: rgba(245, 243, 238, 0.25);
+        }
+
+        summary {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--ink-light);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: "+";
+            font-size: 1.5rem;
+            color: var(--accent);
+            font-weight: 400;
+            transition: transform 0.2s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            margin-top: 1rem;
+            color: var(--ink-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* CONTACT & MAP FOOTER BAND */
+        .footer-band {
+            background-color: #0B0D11;
+            color: var(--ink-light);
+            padding: clamp(5rem, 8vw, 8rem) 0 3rem;
+            border-top: 1px solid var(--border-dark);
+            position: relative;
+            z-index: 3;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 4rem;
+            margin-bottom: 4rem;
+        }
+
+        .footer-contact-card {
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            border-radius: 2rem;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .footer-info-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .footer-info-label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--ink-muted);
+        }
+
+        .footer-info-value {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--ink-light);
+        }
+
+        .legal-notice {
+            font-size: 0.8rem;
+            color: var(--ink-muted);
+            border-top: 1px solid var(--border-dark);
+            padding-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        /* MOBILE BOTTOM BAR */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(16, 18, 23, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--border-dark);
+            padding: 1rem;
+            z-index: 999;
+            gap: 0.75rem;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 5rem;
+            }
+            .faq-grid, .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#E06D32;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#101217!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/auto-repair.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#101217 68%,transparent) 0%,color-mix(in srgb,#101217 58%,transparent) 46%,color-mix(in srgb,#101217 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#E06D32;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#E06D32 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- FLOATING NAVBAR -->
+    <header>
+        <nav class="nav-container">
+            <a href="#" class="brand-logo">A.S.T <span>Autoservice</span></a>
+            <ul class="nav-links">
+                <li><a href="#leistungen">Leistungen</a></li>
+                <li><a href="#vorteile">Werkstatt</a></li>
+                <li><a href="#kontakt">Kontakt & Route</a></li>
+            </ul>
+            <div class="nav-cta-group">
+                <a href="tel:+491636020640" class="btn btn-primary">Jetzt anrufen</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" data-hero-bg="true">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="hero-tag">
+                    KFZ-Werkstatt & Service · Frankfurt-Nord-West
+                </div>
+                <h1 class="hero-title">
+                    Präzise Diagnose. <span>Zuverlässiger</span> Service.
+                </h1>
+                <p class="hero-description">
+                    Ihr kompetenter Partner für professionelle Fahrzeuginstandhaltung, präzise Fehlersuche und transparente Reparaturen im Herzen von Frankfurt-Nord-West.
+                </p>
+                <div class="hero-actions">
+                    <a href="tel:+491636020640" class="btn btn-primary">Jetzt anrufen</a>
+                    <a href="https://wa.me/491636020640" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Per WhatsApp schreiben</a>
+                </div>
+            </div>
+
+            <!-- 3D MONOLITH CARD -->
+            <div class="monolith-wrapper">
+                <div class="monolith-card">
+                    <div class="monolith-badge">Top-Bewertet in Frankfurt</div>
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="KFZ-Werkstatt &amp; Service">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 4" stroke-opacity="0.38"/><g class="tv10-sway"><path d="M41.5 18.5a9.5 9.5 0 0 0-12.1 11.4L17 42.3a3.2 3.2 0 1 0 4.5 4.5l12.4-12.4a9.5 9.5 0 0 0 11.4-12.1l-5 5-3.8-3.8 5-5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></g><circle cx="20" cy="44" r="2" fill="#E06D32" class="tv10-pulse"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">KFZ-Werkstatt &amp; Service</span>
+      <span class="tv10-sub">Diagnose · Wartung · Reparatur</span>
+    </div>
+  </div>
+                    
+                    <div class="rating-box">
+                        <div class="rating-number">4.5</div>
+                        <div>
+                            <div class="stars">
+                                ★★★★★
+                            </div>
+                            <div class="rating-sub">Basierend auf 28 Google-Bewertungen</div>
+                        </div>
+                    </div>
+
+                    <div class="address-box">
+                        <span class="address-label">Standort</span>
+                        <span class="address-value">Erich-Ollenhauer-Ring 8<br>60439 Frankfurt-Nord-West</span>
+                    </div>
+
+                    <div class="card-actions">
+                        <button class="btn btn-secondary" onclick="copyAddress()" style="flex: 1;">Adresse kopieren</button>
+                        <a href="https://www.google.com/maps/search/?api=1&query=A.S.T%20Autoservice%20Erich-Ollenhauer-Ring%208%2C%2060439%20Frankfurt-Nord-West" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="flex: 1;">Route öffnen</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KINETIC SCROLL BAND -->
+    <div class="ticker-band">
+        <div class="ticker-track">
+            <div class="ticker-item">Präzise Fahrzeugdiagnose <span>/</span></div>
+            <div class="ticker-item">Fachgerechter Service <span>/</span></div>
+            <div class="ticker-item">Transparente Beratung <span>/</span></div>
+            <div class="ticker-item">Moderne Werkstatttechnik <span>/</span></div>
+            <div class="ticker-item">Präzise Fahrzeugdiagnose <span>/</span></div>
+            <div class="ticker-item">Fachgerechter Service <span>/</span></div>
+            <div class="ticker-item">Transparente Beratung <span>/</span></div>
+            <div class="ticker-item">Moderne Werkstatttechnik <span>/</span></div>
+        </div>
+    </div>
+
+    <!-- SCULPTED LIGHT SECTION 2 -->
+    <section id="leistungen" class="sculpted-light-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-subtitle">Fachbereiche & Leistungen</span>
+                <h2 class="section-title">Umfassende Kompetenz für Ihr Fahrzeug.</h2>
+            </div>
+
+            <div class="bento-grid">
+                <!-- FEATURED BENTO CARD -->
+                <div class="bento-card-featured">
+                    <div class="bento-featured-content">
+                        <span class="service-row-number">01</span>
+                        <h3 class="bento-featured-title">Modernste Motordiagnose & Elektronik</h3>
+                        <p class="bento-featured-desc">
+                            Fehler im Steuergerät oder aufleuchtende Warnleuchten erkennen wir schnell und präzise mit modernster Diagnosetechnik. So beheben wir Ursachen zielgerichtet, bevor größere Schäden entstehen.
+                        </p>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--border-dark); border-radius: 1.25rem; padding: 2rem; display: flex; flex-direction: column; gap: 1rem;">
+                        <span style="font-size: 0.85rem; color: var(--accent); font-weight: 600; text-transform: uppercase;">Diagnose-Fokus</span>
+                        <p style="font-size: 0.95rem; color: var(--ink-muted);">Auslesen von Fehlerspeichern, Prüfung elektrischer Komponenten und professionelle Instandsetzung aller Fahrzeugmarken.</p>
+                    </div>
+                </div>
+
+                <!-- STANDARD BENTO CARD 1 -->
+                <div class="bento-card-standard">
+                    <span class="service-row-number">02</span>
+                    <h3 class="bento-standard-title">Inspektion & Wartung</h3>
+                    <p class="bento-standard-desc">
+                        Regelmäßige Pflege nach Herstellervorgaben sichert den Erhalt Ihres Fahrzeugs und bewahrt die Zuverlässigkeit auf jeder Fahrt.
+                    </p>
+                </div>
+
+                <!-- STANDARD BENTO CARD 2 -->
+                <div class="bento-card-standard">
+                    <span class="service-row-number">03</span>
+                    <h3 class="bento-standard-title">Bremsen & Fahrwerk</h3>
+                    <p class="bento-standard-desc">
+                        Sicherheit hat oberste Priorität. Wir prüfen und ersetzen verschlissene Bremsbeläge, Bremsscheiben und Fahrwerksteile mit höchster Sorgfalt.
+                    </p>
+                </div>
+
+                <!-- STANDARD BENTO CARD 3 -->
+                <div class="bento-card-standard">
+                    <span class="service-row-number">04</span>
+                    <h3 class="bento-standard-title">Reparatur & Service</h3>
+                    <p class="bento-standard-desc">
+                        Von mechanischen Instandsetzungen bis hin zum schnellen Komponentenaustausch – wir kümmern uns zuverlässig um Ihr Automobil.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DARK WHY-US & FAQ SECTION -->
+    <section id="vorteile" class="dark-details-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-subtitle" style="color: var(--accent);">Häufige Fragen</span>
+                <h2 class="section-title" style="color: var(--ink-light);">Transparenz und Vertrauen in der Werkstatt.</h2>
+            </div>
+
+            <div class="faq-grid">
+                <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                    <h3 style="font-size: 1.75rem; color: var(--ink-light);">Warum Kunden A.S.T Autoservice vertrauen</h3>
+                    <p style="color: var(--ink-muted); font-size: 1.05rem;">
+                        Wir legen großen Wert auf offene Kommunikation, faire Absprachen und handwerkliche Präzision. Bei uns wissen Sie vor der Reparatur, woran Sie sind.
+                    </p>
+                    <div style="display: flex; gap: 2rem; margin-top: 1rem;">
+                        <div>
+                            <div style="font-family: var(--font-heading); font-size: 2rem; font-weight: 700; color: var(--accent);">28+</div>
+                            <div style="font-size: 0.85rem; color: var(--ink-muted);">Google-Bewertungen</div>
+                        </div>
+                        <div>
+                            <div style="font-family: var(--font-heading); font-size: 2rem; font-weight: 700; color: var(--accent);">4.5</div>
+                            <div style="font-size: 0.85rem; color: var(--ink-muted);">Sterne Durchschnitt</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-list">
+                    <details>
+                        <summary>Wie vereinbare ich am besten einen Termin?</summary>
+                        <div class="faq-answer">
+                            Sie erreichen uns telefonisch direkt unter +49 163 6020640 oder ganz unkompliziert per WhatsApp. Schildern Sie uns Ihr Anliegen, und wir finden zeitnah den passenden Termin.
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary>Welche Automarken werden repariert?</summary>
+                        <div class="faq-answer">
+                            Wir sind markenoffen und betreuen Fahrzeuge verschiedenster Hersteller mit fundiertem Fachwissen und moderner Technik.
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary>Wo befindet sich die Werkstatt genau?</summary>
+                        <div class="faq-answer">
+                            Unser Standort ist im Erich-Ollenhauer-Ring 8 in 60439 Frankfurt-Nord-West. Über den Google-Maps-Link können Sie direkt Ihre Route starten.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT & GOOGLE MAPS FOOTER BAND -->
+    <footer id="kontakt" class="footer-band">
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-contact-card">
+                    <span class="section-subtitle">Direkter Kontakt</span>
+                    <h3 style="font-size: 2rem; color: var(--ink-light);">Sprechen Sie mit Ihrem Experten in Frankfurt.</h3>
+                    
+                    <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                        <div class="footer-info-group">
+                            <span class="footer-info-label">Telefonische Erreichbarkeit</span>
+                            <a href="tel:+491636020640" class="footer-info-value" style="color: var(--accent);">+49 163 6020640</a>
+                        </div>
+                        <div class="footer-info-group">
+                            <span class="footer-info-label">WhatsApp</span>
+                            <a href="https://wa.me/491636020640" target="_blank" rel="noopener noreferrer" class="footer-info-value" style="color: var(--accent);">Nachricht senden</a>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <a href="tel:+491636020640" class="btn btn-primary">Jetzt anrufen</a>
+                        <a href="https://wa.me/491636020640" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">WhatsApp öffnen</a>
+                    </div>
+                </div>
+
+                <div class="footer-contact-card" style="background: var(--bg-dark);">
+                    <span class="section-subtitle">Anschrift & Öffnungszeiten</span>
+                    <h3 style="font-size: 1.75rem; color: var(--ink-light);">A.S.T Autoservice</h3>
+                    
+                    <div class="footer-info-group">
+                        <span class="footer-info-label">Adresse</span>
+                        <span class="footer-info-value">Erich-Ollenhauer-Ring 8<br>60439 Frankfurt-Nord-West</span>
+                    </div>
+
+                    <div class="footer-info-group">
+                        <span class="footer-info-label">Information</span>
+                        <p style="font-size: 0.95rem; color: var(--ink-muted);">Aktuelle Öffnungszeiten sowie detaillierte Routeninformationen entnehmen Sie bitte direkt unserem Google-Maps-Eintrag.</p>
+                    </div>
+
+                    <div style="margin-top: 1rem;">
+                        <a href="https://www.google.com/maps/search/?api=1&query=A.S.T%20Autoservice%20Erich-Ollenhauer-Ring%208%2C%2060439%20Frankfurt-Nord-West" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width: 100%;">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="legal-notice">
+                <div>&copy; A.S.T Autoservice. Alle Rechte vorbehalten.</div>
+                <div>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+491636020640" class="btn btn-primary" style="flex: 1;">Anrufen</a>
+        <a href="https://wa.me/491636020640" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="flex: 1;">WhatsApp</a>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="toast">Adresse in die Zwischenablage kopiert!</div>
+
+    <script>
+        function copyAddress() {
+            const addressText = "Erich-Ollenhauer-Ring 8, 60439 Frankfurt-Nord-West";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 3000);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>

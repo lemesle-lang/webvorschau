@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Gülbeauty Kosmetikinstitut — Kosmetikstudio in Frankfurt am Main">
+  <meta property="og:description" content="Gülbeauty Kosmetikinstitut in Frankfurt am Main. Bewertet mit 4.4★ (13 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EG%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gülbeauty Kosmetikinstitut Frankfurt am Main | Fachbereich Kosmetik & Hautpflege</title>
+    <meta name="description" content="Ihr exklusives Kosmetikinstitut an der Hanauer Landstraße 50 in Frankfurt am Main. Professionelle Hautpflege, beruhigende Atmosphäre und maßgeschneiderte Behandlungen.">
+    
+    <!-- LOKAL GEHOSTETE TYPOGRAFIE (100% DSGVO-konform) -->
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    
+    <style>
+        /* FALLBACK & DESIGN SYSTEM SETUP */
+        :root {
+            --bg-dark: #181412;
+            --surface-dark: #241E1B;
+            --text-dark: #F5F3EE;
+            --text-muted-dark: #B8B0A6;
+            
+            --bg-light: #FAF6F2;
+            --surface-light: #F1E9E1;
+            --text-light: #15181F;
+            --text-muted-light: #5A606D;
+            
+            --accent: #D7A484;
+            --accent-hover: #C59171;
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(21, 24, 31, 0.12);
+            
+            --font-heading: "Fraunces", Georgia, serif;
+            --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-dark);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            letter-spacing: -0.02em;
+            font-weight: 600;
+        }
+
+        /* FLOATING TRANSLUCENT PILL NAVBAR */
+        .nav-container {
+            position: fixed;
+            top: 1.25rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            z-index: 1000;
+            background: rgba(24, 20, 18, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 9999px;
+            padding: 0.75rem 1.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-brand {
+            font-family: var(--font-heading);
+            font-size: 1.125rem;
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text-muted-dark);
+            text-decoration: none;
+            font-size: 0.9375rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-dark);
+        }
+
+        .nav-cta {
+            background-color: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.5rem 1.25rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            text-decoration: none;
+            transition: background-color 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            background-color: var(--accent-hover);
+        }
+
+        /* HERO SECTION */
+        .hero-section {
+            position: relative;
+            min-height: auto;
+            padding: clamp(6rem, 8vw, 8rem) 1.5rem clamp(4rem, 6vw, 6rem);
+            display: flex;
+            align-items: center;
+            background-color: var(--bg-dark);
+            overflow: visible;
+        }
+
+        .hero-grid {
+            width: min(100%, 1280px);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* STAGGERED ENTRANCE */
+        .hero-city-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .hero-title {
+            font-size: clamp(2.75rem, 5vw, 4.5rem);
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            color: var(--text-dark);
+            opacity: 0;
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 120ms forwards;
+        }
+
+        .hero-promise {
+            font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+            color: var(--text-muted-dark);
+            margin-bottom: 2.5rem;
+            max-width: 36rem;
+            opacity: 0;
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 200ms forwards;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            opacity: 0;
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 280ms forwards;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: var(--bg-dark);
+            padding: 1rem 2rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary-glass {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-dark);
+            color: var(--text-dark);
+            padding: 1rem 2rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            backdrop-filter: blur(10px);
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-secondary-glass:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+        }
+
+        /* 3D MONOLITH CARD */
+        .hero-monolith-wrapper {
+            perspective: 1200px;
+            display: flex;
+            justify-content: center;
+            opacity: 0;
+            animation: fadeIn 1s cubic-bezier(0.16, 1, 0.3, 1) 350s forwards;
+        }
+
+        .hero-monolith {
+            width: 100%;
+            max-width: 440px;
+            background: rgba(20, 22, 26, 0.78);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--border-dark);
+            border-radius: 2rem;
+            padding: 2.5rem;
+            transform: rotateY(-9deg) rotateX(4deg);
+            transform-style: preserve-3d;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+            position: relative;
+        }
+
+        .floating-corner-badge {
+            position: absolute;
+            top: -1.5rem;
+            right: -1.5rem;
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.75rem 1.25rem;
+            border-radius: 1rem;
+            font-weight: 700;
+            font-size: 0.875rem;
+            transform: translateZ(48px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        .rating-box {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .stars {
+            color: #E6C594;
+            letter-spacing: 0.1em;
+        }
+
+        .address-box {
+            background: rgba(0,0,0,0.2);
+            padding: 1.25rem;
+            border-radius: 1rem;
+            border: 1px solid var(--border-dark);
+            margin-bottom: 1.5rem;
+        }
+
+        .address-text {
+            color: var(--text-muted-dark);
+            font-size: 0.9375rem;
+            margin-bottom: 1rem;
+        }
+
+        .copy-btn {
+            background: transparent;
+            border: 1px solid var(--border-dark);
+            color: var(--text-dark);
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            font-size: 0.8125rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            width: 100%;
+            font-weight: 600;
+        }
+
+        .copy-btn:hover {
+            background: rgba(255,255,255,0.05);
+            border-color: var(--accent);
+        }
+
+        /* KINETIC TYPOGRAPHY BAND */
+        .ticker-band {
+            background: var(--surface-dark);
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+            padding: 1.5rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .ticker-track {
+            display: inline-block;
+            animation: scrollTicker 25s linear infinite;
+        }
+
+        .ticker-item {
+            display: inline-flex;
+            align-items: center;
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            color: var(--text-dark);
+            margin-right: 3rem;
+            gap: 3rem;
+        }
+
+        .ticker-item span {
+            color: var(--accent);
+        }
+
+        /* SCULPTED OVERLAPPING LIGHT SECTION 2 */
+        .light-section {
+            background-color: var(--bg-light);
+            color: var(--text-light);
+            padding: clamp(6rem, 10vw, 10rem) 1.5rem;
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+        }
+
+        .section-header {
+            max-width: 800px;
+            margin: 0 auto 5rem;
+            text-align: center;
+        }
+
+        .section-subtitle {
+            font-size: 0.875rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #A0785B;
+            margin-bottom: 1rem;
+        }
+
+        .section-title {
+            font-size: clamp(2.25rem, 4vw, 3.5rem);
+            color: var(--text-light);
+            line-height: 1.2;
+        }
+
+        /* BENTO EDITORIAL GRID */
+        .bento-grid {
+            width: min(100%, 1280px);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 2rem;
+        }
+
+        .bento-card-featured {
+            grid-column: span 12;
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 2rem;
+            padding: 3rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        @media (min-width: 900px) {
+            .bento-card-standard {
+                grid-column: span 4;
+            }
+        }
+        @media (max-width: 899px) {
+            .bento-card-standard {
+                grid-column: span 12;
+            }
+            .bento-card-featured {
+                grid-template-columns: 1fr;
+                padding: 2rem;
+            }
+        }
+
+        .bento-card-standard {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 2rem;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .service-number {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            color: #A0785B;
+            opacity: 0.4;
+            margin-bottom: 1.5rem;
+            line-height: 1;
+        }
+
+        .service-title {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        .service-desc {
+            color: var(--text-muted-light);
+            font-size: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        /* DARK WHY-US & FAQ SECTION */
+        .dark-content-section {
+            background-color: var(--bg-dark);
+            color: var(--text-dark);
+            padding: clamp(6rem, 10vw, 10rem) 1.5rem;
+            position: relative;
+            z-index: 3;
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        details {
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            border-radius: 1rem;
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+            transition: background-color 0.2s ease;
+        }
+
+        details[open] {
+            background: rgba(36, 30, 27, 0.9);
+        }
+
+        summary {
+            padding: 1.5rem 2rem;
+            font-size: 1.125rem;
+            font-weight: 600;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--text-dark);
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: "+";
+            font-size: 1.5rem;
+            color: var(--accent);
+            font-weight: 400;
+            transition: transform 0.2s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            padding: 0 2rem 1.5rem;
+            color: var(--text-muted-dark);
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+
+        /* CONTACT & MAPS FOOTER BAND */
+        .footer-band {
+            background-color: #120F0E;
+            color: var(--text-dark);
+            padding: 6rem 1.5rem 3rem;
+            border-top: 1px solid var(--border-dark);
+            position: relative;
+            z-index: 3;
+        }
+
+        .footer-grid {
+            width: min(100%, 1280px);
+            margin: 0 auto 4rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 4rem;
+        }
+
+        .footer-legal-notice {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            padding-top: 3rem;
+            border-top: 1px solid var(--border-dark);
+            font-size: 0.875rem;
+            color: var(--text-muted-dark);
+        }
+
+        /* MOBILE BOTTOM BAR */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(24, 20, 18, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--border-dark);
+            padding: 1rem;
+            z-index: 1000;
+            justify-content: space-around;
+            gap: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            .nav-container {
+                display: none;
+            }
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            .hero-monolith {
+                transform: none !important;
+            }
+        }
+
+        .mobile-btn {
+            flex: 1;
+            text-align: center;
+            padding: 0.75rem;
+            border-radius: 0.75rem;
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .mobile-btn-call {
+            background: var(--accent);
+            color: var(--bg-dark);
+        }
+
+        .mobile-btn-wa {
+            background: rgba(255,255,255,0.08);
+            border: 1px solid var(--border-dark);
+            color: var(--text-dark);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes scrollTicker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#D7A484;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#181412!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/beauty-spa.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#181412 68%,transparent) 0%,color-mix(in srgb,#181412 58%,transparent) 46%,color-mix(in srgb,#181412 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#D7A484;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#D7A484 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- FLOATING NAVBAR -->
+    <header>
+        <nav class="nav-container">
+            <a href="#" class="nav-brand">Gülbeauty Kosmetikinstitut</a>
+            <ul class="nav-links">
+                <li><a href="#leistungen">Behandlungen</a></li>
+                <li><a href="#philosophie">Philosophie</a></li>
+                <li><a href="#kontakt">Kontakt & Standort</a></li>
+            </ul>
+            <a href="tel:+4915206830106" class="nav-cta">Jetzt anrufen</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION (PFLICHT: data-hero-bg="true") -->
+    <section class="hero-section" data-hero-bg="true">
+        <div class="hero-grid">
+            <!-- Left Column -->
+            <div>
+                <div class="hero-city-tag">
+                    Frankfurt am Main · Hanauer Landstraße 50
+                </div>
+                <h1 class="hero-title">Ästhetische Hautpflege & Regeneration</h1>
+                <p class="hero-promise">
+                    Erleben Sie hochwirksame Kosmetik in einer Oase der Ruhe. Wir widmen uns Ihrer Hautgesundheit mit absoluter Aufmerksamkeit und maßgeschneiderten Behandlungen.
+                </p>
+                <div class="hero-cta-group">
+                    <a href="https://wa.me/4915206830106" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                        Per WhatsApp schreiben
+                    </a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=G%C3%BClbeauty%20Kosmetikinstitut%20Hanauer%20Landstra%C3%9Fe%2050%2C%2060314%20Frankfurt%20am%20Main" target="_blank" rel="noopener noreferrer" class="btn-secondary-glass">
+                        Route starten
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Column: 3D Monolith Card -->
+            <div class="hero-monolith-wrapper">
+                <div class="hero-monolith">
+                    <div class="floating-corner-badge">
+                        4.4 / 5 ★
+                    </div>
+                    
+                    <!-- PFLICHT-PLATZHALTER: data-trade-visual="true" -->
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Kosmetik &amp; Hautpflege">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.28" class="tv10-ripple-1"/><circle cx="32" cy="32" r="17" stroke="#D7A484" stroke-width="1.4" stroke-opacity="0.55" class="tv10-ripple-2"/><path d="M32 18 C39 24, 41 34, 32 45 C23 34, 25 24, 32 18 Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><line x1="32" y1="23" x2="32" y2="45" stroke="#D7A484" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Kosmetik &amp; Hautpflege</span>
+      <span class="tv10-sub">Gesichtspflege · Ruhe · Regeneration</span>
+    </div>
+  </div>
+
+                    <div class="rating-box">
+                        <div class="stars">★★★★★</div>
+                        <div>
+                            <div style="font-weight: 600; color: #F5F3EE; font-size: 1rem;">Exzellente Resonanz</div>
+                            <div style="font-size: 0.875rem; color: #B8B0A6;">Basierend auf 13 Google-Bewertungen</div>
+                        </div>
+                    </div>
+
+                    <div class="address-box">
+                        <div class="address-text" id="studio-address">
+                            Hanauer Landstraße 50<br>60314 Frankfurt am Main
+                        </div>
+                        <button class="copy-btn" onclick="copyAddressText()">
+                            Adresse kopieren
+                        </button>
+                    </div>
+
+                    <a href="https://www.google.com/maps/search/?api=1&query=G%C3%BClbeauty%20Kosmetikinstitut%20Hanauer%20Landstra%C3%9Fe%2050%2C%2060314%20Frankfurt%20am%20Main" target="_blank" rel="noopener noreferrer" style="display: block; text-align: center; color: #D7A484; text-decoration: none; font-size: 0.9375rem; font-weight: 600;">
+                        Aktuelle Öffnungszeiten & Route auf Google Maps →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KINETIC TYPOGRAPHY BAND -->
+    <div class="ticker-band">
+        <div class="ticker-track">
+            <div class="ticker-item">Gülbeauty Kosmetikinstitut <span>•</span> Frankfurt am Main <span>•</span> Hautpflege & Ästhetik <span>•</span> Hanauer Landstraße 50 <span>•</span></div>
+            <div class="ticker-item">Gülbeauty Kosmetikinstitut <span>•</span> Frankfurt am Main <span>•</span> Hautpflege & Ästhetik <span>•</span> Hanauer Landstraße 50 <span>•</span></div>
+        </div>
+    </div>
+
+    <!-- SCULPTED OVERLAPPING LIGHT SECTION 2 -->
+    <section class="light-section" id="leistungen">
+        <div class="section-header">
+            <div class="section-subtitle">Unser Fachbereich</div>
+            <h2 class="section-title">Maßgeschneiderte Behandlungen für Ihre Haut</h2>
+        </div>
+
+        <div class="bento-grid">
+            <!-- Featured Bento Card -->
+            <div class="bento-card-featured">
+                <div>
+                    <span style="font-size: 0.875rem; font-weight: 700; color: #A0785B; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 1rem;">Individuelle Analyse</span>
+                    <h3 style="font-size: 2rem; margin-bottom: 1.25rem; color: var(--text-light);">Ganzheitliche Hautpflege</h3>
+                    <p style="color: var(--text-muted-light); font-size: 1.05rem; line-height: 1.7;">
+                        Jede Haut ist einzigartig. Im Gülbeauty Kosmetikinstitut analysieren wir die spezifischen Bedürfnisse Ihres Hautbildes und stimmen jede Anwendung exakt auf Ihre persönlichen Pflegeziele ab.
+                    </p>
+                </div>
+                <div style="background: var(--surface-light); border: 1px solid var(--border-light); border-radius: 1.5rem; padding: 2rem; display: flex; flex-direction: column; justify-content: center; gap: 1rem;">
+                    <div style="font-weight: 600; font-size: 1.125rem;">Unser Qualitätsversprechen</div>
+                    <p style="color: var(--text-muted-light); font-size: 0.95rem;">
+                        Wir verwenden hochwertige Produkte und moderne Methoden, um die natürliche Strahlkraft und Gesundheit Ihrer Haut nachhaltig zu unterstützen.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Standard Bento 1 -->
+            <div class="bento-card-standard">
+                <div>
+                    <div class="service-number">01</div>
+                    <h3 class="service-title">Gesichtsbehandlungen</h3>
+                    <p class="service-desc">Tiefenwirksame Pflege für einen frischen, revitalisierten Teint und spürbar glattere Haut.</p>
+                </div>
+                <a href="https://wa.me/4915206830106" target="_blank" rel="noopener noreferrer" style="color: #15181F; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem;">
+                    Termin anfragen →
+                </a>
+            </div>
+
+            <!-- Standard Bento 2 -->
+            <div class="bento-card-standard">
+                <div>
+                    <div class="service-number">02</div>
+                    <h3 class="service-title">Hautregeneration</h3>
+                    <p class="service-desc">Gezielte Anwendungen zur Unterstützung der natürlichen Hauterneuerung und Beruhigung.</p>
+                </div>
+                <a href="https://wa.me/4915206830106" target="_blank" rel="noopener noreferrer" style="color: #15181F; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem;">
+                    Termin anfragen →
+                </a>
+            </div>
+
+            <!-- Standard Bento 3 -->
+            <div class="bento-card-standard">
+                <div>
+                    <div class="service-number">03</div>
+                    <h3 class="service-title">Pflegeberatung</h3>
+                    <p class="service-desc">Professionelle Empfehlungen für Ihre tägliche Pflegeroutine zu Hause.</p>
+                </div>
+                <a href="https://wa.me/4915206830106" target="_blank" rel="noopener noreferrer" style="color: #15181F; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem;">
+                    Termin anfragen →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- DARK WHY-US & FAQ SECTION -->
+    <section class="dark-content-section" id="philosophie">
+        <div class="section-header">
+            <div class="section-subtitle" style="color: var(--accent);">Häufige Fragen</div>
+            <h2 class="section-title" style="color: var(--text-dark);">Wissenswertes zu Ihrem Besuch</h2>
+        </div>
+
+        <div class="faq-container">
+            <details>
+                <summary>Wie vereinbare ich am besten einen Termin?</summary>
+                <div class="faq-answer">
+                    Sie können uns ganz unkompliziert telefonisch unter +49 1520 6830106 erreichen oder uns direkt per WhatsApp schreiben, um Ihren Wunschtermin abzustimmen.
+                </div>
+            </details>
+
+            <details>
+                <summary>Wo befindet sich das Institut in Frankfurt?</summary>
+                <div class="faq-answer">
+                    Unser Studio liegt zentral an der Hanauer Landstraße 50 in 60314 Frankfurt am Main. Detaillierte Routeninformationen finden Sie direkt über Google Maps.
+                </div>
+            </details>
+
+            <details>
+                <summary>Wie läuft eine Behandlung ab?</summary>
+                <div class="faq-answer">
+                    Vor jeder Behandlung besprechen wir in Ruhe Ihre individuellen Wünsche und analysieren den aktuellen Zustand Ihrer Haut, um die optimalen Pflegeprodukte und Schritte auszuwählen.
+                </div>
+            </details>
+        </div>
+    </section>
+
+    <!-- CONTACT & MAPS FOOTER BAND -->
+    <footer class="footer-band" id="kontakt">
+        <div class="footer-grid">
+            <div>
+                <h3 style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 1rem; color: var(--text-dark);">Gülbeauty Kosmetikinstitut</h3>
+                <p style="color: var(--text-muted-dark); margin-bottom: 1.5rem; font-size: 0.9375rem;">
+                    Ihr Fachbereich für Kosmetik & Hautpflege in Frankfurt am Main.
+                </p>
+                <div style="color: var(--text-dark); font-weight: 600; font-size: 1.05rem;">
+                    Hanauer Landstraße 50<br>60314 Frankfurt am Main
+                </div>
+            </div>
+
+            <div>
+                <h4 style="font-size: 1.125rem; margin-bottom: 1rem; color: var(--text-dark);">Direkter Kontakt</h4>
+                <p style="color: var(--text-muted-dark); margin-bottom: 1rem; font-size: 0.9375rem;">
+                    Telefon: <a href="tel:+4915206830106" style="color: var(--accent); text-decoration: none;">+49 1520 6830106</a>
+                </p>
+                <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+                    <a href="tel:+4915206830106" class="btn-primary" style="padding: 0.75rem 1.5rem; font-size: 0.875rem;">Jetzt anrufen</a>
+                    <a href="https://wa.me/4915206830106" target="_blank" rel="noopener noreferrer" class="btn-secondary-glass" style="padding: 0.75rem 1.5rem; font-size: 0.875rem;">WhatsApp</a>
+                </div>
+            </div>
+
+            <div>
+                <h4 style="font-size: 1.125rem; margin-bottom: 1rem; color: var(--text-dark);">Standort & Route</h4>
+                <p style="color: var(--text-muted-dark); margin-bottom: 1.5rem; font-size: 0.9375rem;">
+                    Informieren Sie sich über die aktuellen Öffnungszeiten und planen Sie Ihre Anfahrt direkt via Google Maps.
+                </p>
+                <a href="https://www.google.com/maps/search/?api=1&query=G%C3%BClbeauty%20Kosmetikinstitut%20Hanauer%20Landstra%C3%9Fe%2050%2C%2060314%20Frankfurt%20am%20Main" target="_blank" rel="noopener noreferrer" style="color: var(--accent); font-weight: 600; text-decoration: none; font-size: 0.9375rem;">
+                    Route auf Google Maps öffnen →
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-legal-notice">
+            Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+        </div>
+    </footer>
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+4915206830106" class="mobile-btn mobile-btn-call">Anrufen</a>
+        <a href="https://wa.me/4915206830106" target="_blank" rel="noopener noreferrer" class="mobile-btn mobile-btn-wa">WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=G%C3%BClbeauty%20Kosmetikinstitut%20Hanauer%20Landstra%C3%9Fe%2050%2C%2060314%20Frankfurt%20am%20Main" target="_blank" rel="noopener noreferrer" class="mobile-btn mobile-btn-wa">Route</a>
+    </div>
+
+    <!-- SCRIPT FOR COPYING ADDRESS -->
+    <script>
+        function copyAddressText() {
+            const addressText = "Hanauer Landstraße 50, 60314 Frankfurt am Main";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const btn = document.querySelector('.copy-btn');
+                const originalText = btn.innerText;
+                btn.innerText = "Adresse kopiert!";
+                btn.style.borderColor = "#D7A484";
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                    btn.style.borderColor = "";
+                }, 2000);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
