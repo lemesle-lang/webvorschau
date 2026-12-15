@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="MARY KOSMETIK — Kosmetikstudio in Süd">
+  <meta property="og:description" content="MARY KOSMETIK in Süd. Bewertet mit 5★ (13 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARY KOSMETIK | Exklusive Kosmetik & Hautpflege in Süd</title>
+    <meta name="description" content="Professionelle Kosmetik und individuelle Hautpflege bei MARY KOSMETIK in Süd. Erleben Sie wohltuende Gesichtsbehandlungen in ruhiger Atmosphäre.">
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-dark: #181412;
+            --surface-dark: #241E1B;
+            --ink-bright: #F5F3EE;
+            --bg-light: #FAF6F2;
+            --surface-light: #F1E9E1;
+            --ink-dark: #15181F;
+            --accent: #D7A484;
+            --accent-hover: #c49271;
+            --font-serif: "Fraunces", Georgia, serif;
+            --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+            --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-dark);
+            color: var(--ink-bright);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-serif);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+            border: none;
+            background: none;
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--surface-dark);
+            color: var(--ink-bright);
+            border: 1px solid rgba(215, 164, 132, 0.3);
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            transition: transform 0.4s var(--transition-smooth), opacity 0.4s var(--transition-smooth);
+            opacity: 0;
+            z-index: 1000;
+            pointer-events: none;
+        }
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        /* Floating Navbar */
+        .nav-container {
+            position: fixed;
+            top: 1.25rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90%;
+            max-width: 1200px;
+            z-index: 50;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(24, 20, 18, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(245, 243, 238, 0.1);
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .nav-brand {
+            font-family: var(--font-serif);
+            font-size: 1.125rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            color: var(--ink-bright);
+        }
+
+        .nav-links {
+            display: none;
+            gap: 2rem;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: rgba(245, 243, 238, 0.8);
+        }
+
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+            transition: color 0.2s ease;
+        }
+
+        .nav-cta {
+            background-color: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.5rem 1.25rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: auto;
+            padding-top: clamp(6.5rem, 10vw, 8.5rem);
+            padding-bottom: clamp(3rem, 5vw, 4.5rem);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            width: 90%;
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .rating-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(245, 243, 238, 0.12);
+            padding: 0.375rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.8125rem;
+            font-weight: 500;
+            margin-bottom: 2rem;
+            opacity: 0;
+            animation: fadeIn 0.8s var(--transition-smooth) forwards;
+        }
+
+        .stars {
+            color: #E6C594;
+            letter-spacing: 0.1em;
+        }
+
+        h1 {
+            font-size: clamp(2.75rem, 6vw, 5.5rem);
+            line-height: 1.05;
+            margin-bottom: 1.5rem;
+            color: var(--ink-bright);
+            opacity: 0;
+            animation: slideUp 0.8s 0.1s var(--transition-smooth) forwards;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 1.5vw, 1.25rem);
+            color: rgba(245, 243, 238, 0.8);
+            max-width: 600px;
+            margin-bottom: 2.5rem;
+            line-height: 1.5;
+            opacity: 0;
+            animation: slideUp 0.8s 0.2s var(--transition-smooth) forwards;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-bottom: 4rem;
+            opacity: 0;
+            animation: slideUp 0.8s 0.3s var(--transition-smooth) forwards;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.875rem 2rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.9375rem;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 20px rgba(215, 164, 132, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(24, 20, 18, 0.6);
+            backdrop-filter: blur(10px);
+            color: var(--ink-bright);
+            border: 1px solid rgba(245, 243, 238, 0.2);
+            padding: 0.875rem 2rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.9375rem;
+            transition: all 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(36, 30, 27, 0.8);
+            border-color: rgba(245, 243, 238, 0.4);
+            transform: translateY(-2px);
+        }
+
+        /* Info Dock */
+        .info-dock {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto;
+            background: rgba(24, 20, 18, 0.7);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(245, 243, 238, 0.12);
+            border-radius: 20px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            padding: 1.5rem;
+            z-index: 2;
+            opacity: 0;
+            animation: slideUp 0.8s 0.4s var(--transition-smooth) forwards;
+        }
+
+        @media (min-width: 768px) {
+            .info-dock {
+                grid-template-columns: 1fr 1fr 1fr;
+                padding: 1.75rem 2rem;
+                align-items: center;
+            }
+        }
+
+        .dock-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            padding: 0.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .dock-item:not(:last-child) {
+                border-right: 1px solid rgba(245, 243, 238, 0.1);
+                padding-right: 1.5rem;
+            }
+            .dock-item:not(:first-child) {
+                padding-left: 0.5rem;
+            }
+        }
+
+        .dock-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: rgba(245, 243, 238, 0.5);
+            font-weight: 600;
+        }
+
+        .dock-value {
+            font-size: 0.9375rem;
+            color: var(--ink-bright);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+        }
+
+        .copy-btn {
+            background: rgba(245, 243, 238, 0.1);
+            color: var(--ink-bright);
+            border: 1px solid rgba(245, 243, 238, 0.15);
+            padding: 0.25rem 0.625rem;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            transition: background 0.2s ease;
+            cursor: pointer;
+        }
+
+        .copy-btn:hover {
+            background: rgba(245, 243, 238, 0.2);
+        }
+
+        .dock-link {
+            color: var(--accent);
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.375rem;
+            transition: color 0.2s ease;
+        }
+
+        .dock-link:hover {
+            color: var(--ink-bright);
+        }
+
+        /* Sculpted Light Section 2 */
+        .section-light {
+            background-color: var(--bg-light);
+            color: var(--ink-dark);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            box-shadow: 0 -20px 52px rgba(0,0,0,0.28);
+            padding: clamp(5rem, 8vw, 8rem) 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            margin-bottom: 4rem;
+            max-width: 700px;
+        }
+
+        .section-tag {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            color: var(--ink-dark);
+            line-height: 1.15;
+            margin-bottom: 1.25rem;
+        }
+
+        .section-desc {
+            font-size: 1.0625rem;
+            color: rgba(21, 24, 31, 0.75);
+            line-height: 1.6;
+        }
+
+        /* Asymmetric Editorial Service Showcase */
+        .services-showcase {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            padding: 3rem 0;
+            border-top: 1px solid rgba(21, 24, 31, 0.12);
+            align-items: center;
+        }
+
+        .service-row:last-child {
+            border-bottom: 1px solid rgba(21, 24, 31, 0.12);
+        }
+
+        @media (min-width: 900px) {
+            .service-row {
+                grid-template-columns: 100px 1fr 1fr;
+                gap: 4rem;
+            }
+        }
+
+        .service-number {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--accent);
+        }
+
+        .service-content h3 {
+            font-size: clamp(1.5rem, 2.5vw, 2.25rem);
+            color: var(--ink-dark);
+            margin-bottom: 0.75rem;
+        }
+
+        .service-content p {
+            color: rgba(21, 24, 31, 0.75);
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .service-highlight-tile {
+            background-color: var(--surface-light);
+            padding: 2.5rem;
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .service-highlight-tile h4 {
+            font-size: 1.25rem;
+            color: var(--ink-dark);
+            margin-bottom: 0.75rem;
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background-color: var(--bg-dark);
+            color: var(--ink-bright);
+            padding: 4rem 0;
+            overflow: hidden;
+            position: relative;
+            margin: 6rem 0;
+        }
+
+        .kinetic-track {
+            display: flex;
+            white-space: nowrap;
+            gap: 3rem;
+            animation: marquee 25s linear infinite;
+        }
+
+        .kinetic-item {
+            font-family: var(--font-serif);
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+            color: rgba(245, 243, 238, 0.85);
+        }
+
+        .kinetic-item span {
+            color: var(--accent);
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Practical Info & FAQ Section */
+        .practical-section {
+            padding: 4rem 0;
+        }
+
+        .practical-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+        }
+
+        @media (min-width: 900px) {
+            .practical-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 6rem;
+            }
+        }
+
+        .info-card {
+            background-color: var(--surface-light);
+            border-radius: 24px;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100%;
+        }
+
+        .info-card h3 {
+            font-size: 1.75rem;
+            color: var(--ink-dark);
+            margin-bottom: 1.5rem;
+        }
+
+        .info-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .info-list li {
+            display: flex;
+            justify-content: space-between;
+            font-size: 1rem;
+            border-bottom: 1px solid rgba(21, 24, 31, 0.08);
+            padding-bottom: 0.75rem;
+        }
+
+        .info-list li span:first-child {
+            font-weight: 600;
+            color: var(--ink-dark);
+        }
+
+        .info-list li span:last-child {
+            color: rgba(21, 24, 31, 0.7);
+        }
+
+        /* FAQ Accordion */
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details {
+            background-color: var(--surface-light);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: background-color 0.2s ease;
+        }
+
+        details[open] {
+            background-color: #eae0d6;
+        }
+
+        summary {
+            padding: 1.5rem;
+            font-weight: 600;
+            font-size: 1.0625rem;
+            color: var(--ink-dark);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            list-style: none;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: "+";
+            font-size: 1.25rem;
+            font-weight: 400;
+            color: var(--accent);
+            transition: transform 0.2s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-content {
+            padding: 0 1.5rem 1.5rem 1.5rem;
+            color: rgba(21, 24, 31, 0.75);
+            font-size: 0.9375rem;
+            line-height: 1.6;
+        }
+
+        /* Deep Dark Closing Contact & Google Maps Band */
+        .closing-section {
+            background-color: var(--bg-dark);
+            color: var(--ink-bright);
+            padding: 8rem 0 6rem 0;
+            text-align: center;
+            position: relative;
+            z-index: 3;
+        }
+
+        .closing-container {
+            width: 90%;
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .closing-title {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            color: var(--ink-bright);
+            margin-bottom: 1.5rem;
+        }
+
+        .closing-desc {
+            font-size: 1.125rem;
+            color: rgba(245, 243, 238, 0.8);
+            margin-bottom: 3rem;
+            max-width: 600px;
+        }
+
+        .closing-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-bottom: 4rem;
+        }
+
+        .footer-note {
+            font-size: 0.8125rem;
+            color: rgba(245, 243, 238, 0.5);
+            max-width: 500px;
+            line-height: 1.5;
+            border-top: 1px solid rgba(245, 243, 238, 0.1);
+            padding-top: 2rem;
+        }
+
+        /* Mobile Bottom Bar */
+        .mobile-bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(24, 20, 18, 0.9);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid rgba(245, 243, 238, 0.1);
+            padding: 0.75rem 1rem;
+            display: flex;
+            gap: 0.75rem;
+            z-index: 99;
+        }
+
+        @media (min-width: 768px) {
+            .mobile-bottom-bar {
+                display: none;
+            }
+        }
+
+        .mobile-bar-btn {
+            flex: 1;
+            padding: 0.75rem;
+            border-radius: 12px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-align: center;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .mobile-bar-btn.primary {
+            background-color: var(--accent);
+            color: var(--bg-dark);
+        }
+
+        .mobile-bar-btn.secondary {
+            background: rgba(245, 243, 238, 0.1);
+            color: var(--ink-bright);
+            border: 1px solid rgba(245, 243, 238, 0.15);
+        }
+
+        /* Keyframes */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Spacing for mobile bottom bar */
+        @media (max-width: 768px) {
+            body {
+                padding-bottom: 70px;
+            }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#D7A484;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#181412!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/beauty-spa.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#181412 68%,transparent) 0%,color-mix(in srgb,#181412 58%,transparent) 46%,color-mix(in srgb,#181412 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#D7A484;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#D7A484 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- Toast Benachrichtigung -->
+    <div id="toast" class="toast">Adresse in die Zwischenablage kopiert</div>
+
+    <!-- Floating Navbar -->
+    <header>
+        <nav class="nav-container">
+            <a href="#" class="nav-brand">MARY KOSMETIK</a>
+            <div class="nav-links">
+                <a href="#leistungen">Leistungen</a>
+                <a href="#philosophie">Philosophie</a>
+                <a href="#kontakt">Kontakt</a>
+            </div>
+            <a href="https://wa.me/491773023316" target="_blank" rel="noopener noreferrer" class="nav-cta">Termin anfragen</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="rating-pill">
+                <span class="stars">★★★★★</span>
+                <span>5,0 von 5 Sternen (13 Google-Bewertungen)</span>
+            </div>
+            <h1>Individuelle Hautpflege in ruhiger Atmosphäre</h1>
+            <p class="hero-subtitle">Erleben Sie professionelle Kosmetikbehandlungen, die Ihre natürliche Schönheit unterstreichen und wohltuende Entspannung schenken.</p>
+            <div class="hero-cta-group">
+                <a href="https://wa.me/491773023316" target="_blank" rel="noopener noreferrer" class="btn-primary">Per WhatsApp schreiben</a>
+                <a href="tel:+491773023316" class="btn-secondary">Jetzt anrufen</a>
+            </div>
+        </div>
+
+        <!-- Info Dock -->
+        <div class="info-dock">
+            <div class="dock-item">
+                <span class="dock-label">Fachbereich</span>
+                <div class="dock-value">
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Kosmetik &amp; Hautpflege">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.28" class="tv10-ripple-1"/><circle cx="32" cy="32" r="17" stroke="#D7A484" stroke-width="1.4" stroke-opacity="0.55" class="tv10-ripple-2"/><path d="M32 18 C39 24, 41 34, 32 45 C23 34, 25 24, 32 18 Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><line x1="32" y1="23" x2="32" y2="45" stroke="#D7A484" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Kosmetik &amp; Hautpflege</span>
+      <span class="tv10-sub">Gesichtspflege · Ruhe · Regeneration</span>
+    </div>
+  </div>
+                    <span>Kosmetik & Hautpflege</span>
+                </div>
+            </div>
+            <div class="dock-item">
+                <span class="dock-label">Standort</span>
+                <div class="dock-value">
+                    <span id="addressText">Böblinger Str. 10A, 70178 Süd</span>
+                    <button class="copy-btn" onclick="copyAddress()">Kopieren</button>
+                </div>
+            </div>
+            <div class="dock-item">
+                <span class="dock-label">Direktkontakt</span>
+                <div class="dock-value">
+                    <a href="tel:+491773023316" class="dock-link">+49 177 3023316</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=MARY%20KOSMETIK&query_place_id=ChIJcaVADOrVmUcRTa08AngVBP8" target="_blank" rel="noopener noreferrer" class="dock-link">Google Maps →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sculpted Light Section 2 -->
+    <main class="section-light" id="leistungen">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Behandlungen</span>
+                <h2 class="section-title">Sorgfältig abgestimmte Pflege für Ihre Haut</h2>
+                <p class="section-desc">Jede Haut ist einzigartig. Wir bieten Ihnen maßgeschneiderte Anwendungen, die auf die individuellen Bedürfnisse Ihres Hautbildes abgestimmt sind.</p>
+            </div>
+
+            <!-- Asymmetric Editorial Service Showcase -->
+            <div class="services-showcase">
+                <div class="service-row">
+                    <div class="service-number">01</div>
+                    <div class="service-content">
+                        <h3>Klassische Gesichtsbehandlung</h3>
+                        <p>Eine tiefenwirksame Reinigung, sanfte Peelings und hochwertige Wirkstoffseren schenken Ihrer Haut neue Frische und einen strahlenden Teint.</p>
+                    </div>
+                    <div class="service-highlight-tile">
+                        <h4>Intensive Feuchtigkeit</h4>
+                        <p>Füllt die Feuchtigkeitsspeicher der Haut auf und sorgt für ein spürbar glatteres, samtweiches Hautgefühl.</p>
+                    </div>
+                </div>
+
+                <div class="service-row">
+                    <div class="service-number">02</div>
+                    <div class="service-content">
+                        <h3>Haupłygiene & Ausreinigung</h3>
+                        <p>Fachgerechte und schonende Befreiung der Poren von Unreinheiten, kombiniert mit beruhigenden Masken zur Hautbildverfeinerung.</p>
+                    </div>
+                    <div class="service-highlight-tile">
+                        <h4>Klarer Teint</h4>
+                        <p>Unterstützt die natürliche Hautregeneration und sorgt für ein reines, ausgeglichenes Erscheinungsbild.</p>
+                    </div>
+                </div>
+
+                <div class="service-row">
+                    <div class="service-number">03</div>
+                    <div class="service-content">
+                        <h3>Anti-Aging Pflege</h3>
+                        <p>Hochwertige Inhaltsstoffe und spezielle Massagetechniken stimulieren die Elastizität und mindern kleine Fältchen effektiv.</p>
+                    </div>
+                    <div class="service-highlight-tile">
+                        <h4>Straffende Impulse</h4>
+                        <p>Fördert die Mikrozirkulation und verleiht anspruchsvoller Haut mehr Elastizität und Festigkeit.</p>
+                    </div>
+                </div>
+
+                <div class="service-row">
+                    <div class="service-number">04</div>
+                    <div class="service-content">
+                        <h3>Entspannende Wellness-Momente</h3>
+                        <p>Gönnen Sie sich eine Auszeit vom Alltag mit wohltuenden Gesichts- und Dekolleté-Massagen in absolut ruhiger Umgebung.</p>
+                    </div>
+                    <div class="service-highlight-tile">
+                        <h4>Tiefe Entspannung</h4>
+                        <p>Schaltet den Stress des Tages ab und bringt Körper und Geist in harmonische Balance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kinetic Typography Band -->
+        <div class="kinetic-band">
+            <div class="kinetic-track">
+                <div class="kinetic-item">MARY KOSMETIK <span>•</span> Hautpflege & Kosmetik <span>•</span> Süd <span>•</span></div>
+                <div class="kinetic-item">MARY KOSMETIK <span>•</span> Hautpflege & Kosmetik <span>•</span> Süd <span>•</span></div>
+            </div>
+        </div>
+
+        <!-- Practical Info & FAQ -->
+        <div class="container practical-section" id="philosophie">
+            <div class="practical-grid">
+                <!-- Info Card -->
+                <div class="info-card">
+                    <div>
+                        <h3>Besuch & Anfahrt</h3>
+                        <ul class="info-list">
+                            <li>
+                                <span>Adresse</span>
+                                <span>Böblinger Str. 10A, 70178 Süd</span>
+                            </li>
+                            <li>
+                                <span>Telefon</span>
+                                <span>+49 177 3023316</span>
+                            </li>
+                            <li>
+                                <span>Bewertung</span>
+                                <span>5.0 / 5.0 (13 Bewertungen)</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=MARY%20KOSMETIK&query_place_id=ChIJcaVADOrVmUcRTa08AngVBP8" target="_blank" rel="noopener noreferrer" class="btn-primary" style="text-align: center;">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                </div>
+
+                <!-- FAQ Accordion -->
+                <div class="faq-list">
+                    <h3 style="font-size: 1.75rem; color: var(--ink-dark); margin-bottom: 0.5rem; font-family: var(--font-serif);">Häufige Fragen</h3>
+                    
+                    <details>
+                        <summary>Wie vereinbare ich am besten einen Termin?</summary>
+                        <div class="faq-content">
+                            Sie können uns ganz unkompliziert per Telefon unter +49 177 3023316 oder direkt über WhatsApp kontaktieren, um Ihren Wunschtermin abzustimmen.
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary>Welche Pflegeprodukte werden verwendet?</summary>
+                        <div class="faq-content">
+                            Wir verwenden ausschließlich hochwertige und hautfreundliche Kosmetikprodukte, die optimal auf die Bedürfnisse Ihres individuellen Hauttyps abgestimmt sind.
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary>Wie finde ich das Studio in Süd?</summary>
+                        <div class="faq-content">
+                            Das Studio befindet sich in der Böblinger Str. 10A, 70178 Süd. Nutzen Sie gerne den Routenplaner auf Google Maps für eine detaillierte Anfahrtsbeschreibung.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Deep Dark Closing Contact & Google Maps Band -->
+    <footer class="closing-section" id="kontakt">
+        <div class="closing-container">
+            <h2 class="closing-title">Besuchen Sie MARY KOSMETIK in Süd</h2>
+            <p class="closing-desc">Wir freuen uns darauf, Sie persönlich zu begrüßen und Ihre Haut mit professioneller Pflege zu verwöhnen.</p>
+            
+            <div class="closing-actions">
+                <a href="https://wa.me/491773023316" target="_blank" rel="noopener noreferrer" class="btn-primary">Per WhatsApp schreiben</a>
+                <a href="tel:+491773023316" class="btn-secondary">Jetzt anrufen</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=MARY%20KOSMETIK&query_place_id=ChIJcaVADOrVmUcRTa08AngVBP8" target="_blank" rel="noopener noreferrer" class="btn-secondary">Route starten</a>
+            </div>
+
+            <p class="footer-note">Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+491773023316" class="mobile-bar-btn secondary">Anrufen</a>
+        <a href="https://wa.me/491773023316" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn primary">WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=MARY%20KOSMETIK&query_place_id=ChIJcaVADOrVmUcRTa08AngVBP8" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn secondary">Route</a>
+    </div>
+
+    <!-- JavaScript for Address Copy -->
+    <script>
+        function copyAddress() {
+            const addressText = document.getElementById('addressText').innerText;
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 3000);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
