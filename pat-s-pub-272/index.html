@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Pat's Pub — Bar &amp; Pub in München">
+  <meta property="og:description" content="Pat's Pub in München. Bewertet mit 4.8★ (91 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EP%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pat's Pub – Bar & Pub in München</title>
+  <meta name="description" content="Pat's Pub in München-Fasangarten / Feldmoching. Erstklassige Drinks, gesellige Atmosphäre und ein ehrlicher Treffpunkt im Münchner Norden.">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <style>
+    :root {
+      --bg-dark: #141114;
+      --bg-dark-surface: #201B20;
+      --bg-dark-elevated: #2A232A;
+      --bg-light: #F7F4EE;
+      --bg-light-surface: #EDE8DF;
+      --text-bright: #F5F3EE;
+      --text-muted-dark: #B3A8B1;
+      --text-dark: #15181F;
+      --text-muted-light: #5A5D66;
+      --accent: #DBA259;
+      --accent-hover: #E8B46E;
+      --border-dark: rgba(245, 243, 238, 0.12);
+      --border-dark-strong: rgba(245, 243, 238, 0.22);
+      --border-light: rgba(21, 24, 31, 0.12);
+      --font-display: "Fraunces", Georgia, serif;
+      --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 24px;
+      --radius-pill: 9999px;
+      --shadow-3d: 0 30px 60px -15px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(245, 243, 238, 0.1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-dark);
+      color: var(--text-bright);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      overflow-x: hidden;
+      background-color: var(--bg-dark);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      border: none;
+      background: none;
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: clamp(1.25rem, 4vw, 2.5rem);
+      padding-right: clamp(1.25rem, 4vw, 2.5rem);
+    }
+
+    /* Floating Navigation */
+    .site-header {
+      position: fixed;
+      top: 1.25rem;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: center;
+      padding: 0 1rem;
+      pointer-events: none;
+    }
+
+    .nav-pill {
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      background: rgba(20, 17, 20, 0.85);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border-dark-strong);
+      border-radius: var(--radius-pill);
+      padding: 0.6rem 1.4rem;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+      width: 100%;
+      max-width: 980px;
+    }
+
+    .brand-logo {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-bright);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-muted-dark);
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-bright);
+    }
+
+    .nav-action {
+      background: var(--accent);
+      color: #141114;
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 0.55rem 1.1rem;
+      border-radius: var(--radius-pill);
+      transition: background 0.2s ease, transform 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .nav-action:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .nav-pill {
+        padding: 0.5rem 1rem;
+      }
+    }
+
+    /* Hero Section */
+    .hero-section {
+      position: relative;
+      min-height: auto;
+      display: flex;
+      align-items: center;
+      padding-top: clamp(6.5rem, 11vw, 8.5rem);
+      padding-bottom: clamp(4rem, 7vw, 6rem);
+      background-color: var(--bg-dark);
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: clamp(2rem, 5vw, 4.5rem);
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    @media (max-width: 992px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .badge-static {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 0.4rem 0.9rem;
+      background: var(--bg-dark-surface);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-pill);
+      color: var(--accent);
+      opacity: 0;
+      animation: fadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards 0ms;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.5rem, 5.2vw, 4.2rem);
+      line-height: 1.08;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: var(--text-bright);
+      opacity: 0;
+      animation: fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards 120ms;
+    }
+
+    .hero-title span {
+      color: var(--accent);
+      font-style: italic;
+    }
+
+    .hero-lead {
+      font-size: clamp(1.05rem, 1.4vw, 1.25rem);
+      color: var(--text-muted-dark);
+      line-height: 1.6;
+      max-width: 540px;
+      opacity: 0;
+      animation: fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards 220ms;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 0.5rem;
+      opacity: 0;
+      animation: fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards 300ms;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      background: var(--accent);
+      color: #141114;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 0.9rem 1.8rem;
+      border-radius: var(--radius-pill);
+      transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 4px 20px rgba(219, 162, 89, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 26px rgba(219, 162, 89, 0.35);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      background: rgba(32, 27, 32, 0.8);
+      color: var(--text-bright);
+      border: 1px solid var(--border-dark-strong);
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 0.9rem 1.6rem;
+      border-radius: var(--radius-pill);
+      backdrop-filter: blur(10px);
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-dark-elevated);
+      border-color: rgba(245, 243, 238, 0.4);
+      transform: translateY(-2px);
+    }
+
+    /* 3D Monolith Card */
+    .stage-perspective {
+      perspective: 1200px;
+      display: flex;
+      justify-content: center;
+      opacity: 0;
+      animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards 320ms;
+    }
+
+    .monolith-card {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      transform: rotateY(-9deg) rotateX(4deg);
+      transform-style: preserve-3d;
+      background: rgba(32, 27, 32, 0.85);
+      border: 1px solid var(--border-dark-strong);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.75rem, 3vw, 2.25rem);
+      box-shadow: var(--shadow-3d);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      transition: transform 0.5s ease;
+    }
+
+    .monolith-card:hover {
+      transform: rotateY(-4deg) rotateX(2deg) translateY(-4px);
+    }
+
+    .floating-corner-badge {
+      position: absolute;
+      top: -14px;
+      right: 20px;
+      transform: translateZ(48px);
+      background: var(--accent);
+      color: #141114;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.4rem 0.85rem;
+      border-radius: var(--radius-pill);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+    }
+
+    .rating-row {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .rating-score {
+      font-family: var(--font-display);
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--text-bright);
+      line-height: 1;
+    }
+
+    .rating-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .stars-flex {
+      display: flex;
+      gap: 3px;
+      color: #F5A623;
+    }
+
+    .rating-label {
+      font-size: 0.8rem;
+      color: var(--text-muted-dark);
+    }
+
+    .info-stack {
+      margin-top: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .info-block {
+      background: rgba(20, 17, 20, 0.5);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+    }
+
+    .info-block-caption {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted-dark);
+      margin-bottom: 0.35rem;
+    }
+
+    .info-block-text {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-bright);
+    }
+
+    .address-copy-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .copy-btn {
+      background: rgba(245, 243, 238, 0.08);
+      border: 1px solid var(--border-dark);
+      color: var(--text-bright);
+      padding: 0.4rem 0.85rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.78rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: all 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .copy-btn:hover {
+      background: rgba(245, 243, 238, 0.16);
+      border-color: var(--text-bright);
+    }
+
+    .card-footer-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 0.5rem;
+      padding: 0.85rem;
+      background: rgba(219, 162, 89, 0.12);
+      border: 1px solid rgba(219, 162, 89, 0.3);
+      border-radius: var(--radius-md);
+      color: var(--accent);
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card-footer-link:hover {
+      background: rgba(219, 162, 89, 0.2);
+      border-color: var(--accent);
+    }
+
+    /* Kinetic Marquee Band */
+    .marquee-band {
+      background: var(--bg-dark-surface);
+      border-top: 1px solid var(--border-dark);
+      border-bottom: 1px solid var(--border-dark);
+      padding: 1.25rem 0;
+      overflow: hidden;
+      white-space: nowrap;
+      display: flex;
+      user-select: none;
+    }
+
+    .marquee-track {
+      display: flex;
+      gap: 3rem;
+      animation: marquee 28s linear infinite;
+      flex-shrink: 0;
+    }
+
+    .marquee-item {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--text-bright);
+      display: inline-flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .marquee-bullet {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      opacity: 0.8;
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Sculpted Section 2 (Light Surface) */
+    .sculpted-section {
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+      position: relative;
+      z-index: 3;
+      margin-top: -24px;
+      padding-top: clamp(4.5rem, 8vw, 7rem);
+      padding-bottom: clamp(4.5rem, 8vw, 7rem);
+    }
+
+    .section-eyebrow {
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+      display: block;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 4vw, 3.2rem);
+      line-height: 1.15;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-dark);
+      margin-bottom: 1.25rem;
+    }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: var(--text-muted-light);
+      max-width: 640px;
+      line-height: 1.6;
+      margin-bottom: 3.5rem;
+    }
+
+    /* Asymmetric Bento / Editorial Grid */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 2rem;
+      align-items: stretch;
+    }
+
+    @media (max-width: 900px) {
+      .bento-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .bento-featured-dark {
+      background: var(--bg-dark);
+      color: var(--text-bright);
+      border-radius: var(--radius-lg);
+      padding: clamp(2rem, 4vw, 3rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid var(--border-dark-strong);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    }
+
+    .featured-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .featured-quote {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 2.4vw, 2.1rem);
+      line-height: 1.25;
+      font-weight: 600;
+      margin-top: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .featured-foot {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .featured-foot-title {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text-bright);
+    }
+
+    .featured-foot-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted-dark);
+      line-height: 1.5;
+    }
+
+    .bento-editorial-list {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .editorial-block {
+      padding: 1.75rem 0;
+      border-bottom: 1px solid var(--border-light);
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .editorial-block:first-child {
+      padding-top: 0;
+    }
+
+    .editorial-block:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .editorial-num {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+    }
+
+    .editorial-heading {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      letter-spacing: -0.01em;
+    }
+
+    .editorial-body {
+      font-size: 0.95rem;
+      color: var(--text-muted-light);
+      line-height: 1.6;
+    }
+
+    /* Dark Highlights & FAQ Section */
+    .dark-content-section {
+      background-color: var(--bg-dark);
+      color: var(--text-bright);
+      padding-top: clamp(4.5rem, 8vw, 7rem);
+      padding-bottom: clamp(4.5rem, 8vw, 7rem);
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .dark-content-section .section-title {
+      color: var(--text-bright);
+    }
+
+    .dark-content-section .section-subtitle {
+      color: var(--text-muted-dark);
+    }
+
+    .faq-container {
+      max-width: 840px;
+      margin-top: 2.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    details.faq-item {
+      background: var(--bg-dark-surface);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.5rem;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    details.faq-item[open] {
+      background: var(--bg-dark-elevated);
+      border-color: var(--border-dark-strong);
+    }
+
+    summary.faq-question {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--text-bright);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      user-select: none;
+    }
+
+    summary.faq-question::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-icon {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+      color: var(--accent);
+    }
+
+    details[open] .faq-icon {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      margin-top: 1rem;
+      font-size: 0.95rem;
+      color: var(--text-muted-dark);
+      line-height: 1.65;
+      border-top: 1px solid var(--border-dark);
+      padding-top: 1rem;
+    }
+
+    /* Footer Band */
+    .site-footer {
+      background-color: #0E0C0E;
+      color: var(--text-bright);
+      padding-top: clamp(3.5rem, 6vw, 5rem);
+      padding-bottom: clamp(5rem, 8vw, 6.5rem);
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 3rem;
+      margin-bottom: 3.5rem;
+    }
+
+    @media (max-width: 800px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+    }
+
+    .footer-brand-title {
+      font-family: var(--font-display);
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-brand-desc {
+      color: var(--text-muted-dark);
+      font-size: 0.95rem;
+      max-width: 480px;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+
+    .footer-hours-card {
+      background: var(--bg-dark-surface);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .footer-hours-heading {
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+    }
+
+    .footer-hours-text {
+      font-size: 0.9rem;
+      color: var(--text-muted-dark);
+      line-height: 1.5;
+    }
+
+    .footer-bottom-hairline {
+      border-top: 1px solid var(--border-dark);
+      padding-top: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      font-size: 0.82rem;
+      color: var(--text-muted-dark);
+    }
+
+    .footer-legal-notice {
+      color: #7A7279;
+      line-height: 1.5;
+    }
+
+    /* Mobile Fixed Bottom Dock */
+    .mobile-bottom-dock {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(20, 17, 20, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border-dark-strong);
+      padding: 0.75rem 1rem;
+    }
+
+    @media (max-width: 768px) {
+      .mobile-bottom-dock {
+        display: block;
+      }
+    }
+
+    .mobile-dock-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      width: 100%;
+      background: var(--accent);
+      color: #141114;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 0.85rem;
+      border-radius: var(--radius-pill);
+      text-align: center;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 5.5rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #2A232A;
+      color: var(--text-bright);
+      border: 1px solid var(--accent);
+      padding: 0.65rem 1.25rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.85rem;
+      font-weight: 500;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      z-index: 1100;
+      pointer-events: none;
+    }
+
+    .toast.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#DBA259;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#141114!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/bar-lounge.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#141114 68%,transparent) 0%,color-mix(in srgb,#141114 58%,transparent) 46%,color-mix(in srgb,#141114 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#DBA259;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#DBA259 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+  <!-- Floating Translucent Pill Navbar -->
+  <header class="site-header">
+    <nav class="nav-pill">
+      <a href="#start" class="brand-logo" aria-label="Pat's Pub Startseite">
+        <span class="brand-dot"></span>
+        Pat's Pub
+      </a>
+      <ul class="nav-links">
+        <li><a href="#ueber-uns">Atmosphäre</a></li>
+        <li><a href="#angebot">Bar & Treffpunkt</a></li>
+        <li><a href="#fragen">Häufige Fragen</a></li>
+        <li><a href="#anfahrt">Standort</a></li>
+      </ul>
+      <a href="https://www.google.com/maps/place/Pat%27s+Pub/@48.215397599999996,11.5297035,14z/data=!4m8!1m2!2m1!1sPat%27s+Pub!3m4!1s0x479e76d5e7fc8ddb:0x75bc42621d1d1c25!8m2!3d48.215397599999996!4d11.5297035" target="_blank" rel="noopener noreferrer" class="nav-action">
+        Route planen
+      </a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="start" class="hero-section" data-hero-bg="true">
+    <div class="container">
+      <div class="hero-grid">
+        
+        <!-- Left Hero Content -->
+        <div class="hero-content">
+          <div class="badge-static">
+            München · Bar & Pub
+          </div>
+          <h1 class="hero-title">
+            Ihr geselliger <span>Treffpunkt</span> im Münchner Norden.
+          </h1>
+          <p class="hero-lead">
+            Entspannte Bar-Kultur, kühle Biere und herzliche Gastfreundschaft. Genießen Sie den Abend bei Pat's Pub in München-Fasangarten.
+          </p>
+          <div class="hero-actions">
+            <a href="https://www.google.com/maps/place/Pat%27s+Pub/@48.215397599999996,11.5297035,14z/data=!4m8!1m2!2m1!1sPat%27s+Pub!3m4!1s0x479e76d5e7fc8ddb:0x75bc42621d1d1c25!8m2!3d48.215397599999996!4d11.5297035" target="_blank" rel="noopener noreferrer" class="btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+              </svg>
+              Route starten
+            </a>
+            <a href="#angebot" class="btn-secondary">
+              Pub-Einblicke entdecken
+            </a>
+          </div>
+        </div>
+
+        <!-- Right 3D Monolith Card -->
+        <div class="stage-perspective">
+          <div class="monolith-card">
+            <div class="floating-corner-badge">
+              4.8 Sterne
+            </div>
+
+            <!-- Mandatory Animated Trade Visual Slot -->
+            <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Bar, Pub &amp; Lounge">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M16 18 H48 L32 36 Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><line x1="32" y1="36" x2="32" y2="51" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="22" y1="51" x2="42" y2="51" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="22" y1="24" x2="42" y2="24" stroke="#DBA259" stroke-width="2" stroke-linecap="round"/><circle cx="30" cy="13" r="1.8" fill="#DBA259" class="tv10-steam-1"/><circle cx="36" cy="11" r="1.5" fill="#DBA259" class="tv10-steam-2"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Bar, Pub &amp; Lounge</span>
+      <span class="tv10-sub">Drinks · Atmosphäre · Gastfreundschaft</span>
+    </div>
+  </div>
+
+            <div class="rating-row">
+              <div class="rating-score">4.8</div>
+              <div class="rating-meta">
+                <div class="stars-flex" aria-label="Bewertung: 4.8 von 5 Sternen">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+                <div class="rating-label">Google-Bewertung · 91 Rezensionen</div>
+              </div>
+            </div>
+
+            <div class="info-stack">
+              <div class="info-block">
+                <div class="info-block-caption">Standort München</div>
+                <div class="address-copy-row">
+                  <div class="info-block-text" id="address-text">Josef-Frankl-Straße 51, 80995 München</div>
+                  <button class="copy-btn" id="copy-btn" type="button" aria-label="Adresse kopieren">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    <span>Kopieren</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="info-block">
+                <div class="info-block-caption">Kategorie & Flair</div>
+                <div class="info-block-text">Klassischer Pub, Lounge & Feierabendtreff</div>
+              </div>
+
+              <a href="https://www.google.com/maps/place/Pat%27s+Pub/@48.215397599999996,11.5297035,14z/data=!4m8!1m2!2m1!1sPat%27s+Pub!3m4!1s0x479e76d5e7fc8ddb:0x75bc42621d1d1c25!8m2!3d48.215397599999996!4d11.5297035" target="_blank" rel="noopener noreferrer" class="card-footer-link">
+                <span>In Google Maps öffnen</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Kinetic Typography Band -->
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-item">Münchner Gastfreundschaft <span class="marquee-bullet"></span></span>
+      <span class="marquee-item">Kühle Getränke & Feierabend <span class="marquee-bullet"></span></span>
+      <span class="marquee-item">Gesellige Runden & gute Musik <span class="marquee-bullet"></span></span>
+      <span class="marquee-item">Josef-Frankl-Straße 51 <span class="marquee-bullet"></span></span>
+      <span class="marquee-item">4.8 Sterne auf Google <span class="marquee-bullet"></span></span>
+      <!-- Loop duplicate for seamless glide -->
+      <span class="marquee-item">Münchner Gastfreundschaft <span class="marquee-bullet"></span></span>
+      <span class="marquee-item">Kühle Getränke & Feierabend <span class="marquee-bullet"></span></span>
+      <span class="marquee-item">Gesellige Runden & gute Musik <span class="marquee-bullet"></span></span>
+      <span class="marquee-item">Josef-Frankl-Straße 51 <span class="marquee-bullet"></span></span>
+      <span class="marquee-item">4.8 Sterne auf Google <span class="marquee-bullet"></span></span>
+    </div>
+  </div>
+
+  <!-- Sculpted Overlapping Light Section 2 -->
+  <section id="ueber-uns" class="sculpted-section">
+    <div class="container">
+      <span class="section-eyebrow">Herzlich Willkommen</span>
+      <h2 class="section-title">Wo der Feierabend zu Hause ist</h2>
+      <p class="section-subtitle">
+        Pat's Pub steht für unkomplizierte Nachbarschaftskultur in München: ehrliche Drinks, eine ungezwungene Atmosphäre und ein Raum, in dem man gern verweilt.
+      </p>
+
+      <div class="bento-grid">
+        <!-- Featured Card (Dark) -->
+        <div class="bento-featured-dark">
+          <div class="featured-label">Traditioneller Pub-Charme</div>
+          <div class="featured-quote">
+            „Ein Ort zum Ankommen, Verweilen und Wiederkommen – genau das macht einen echten Stadtteil-Pub aus.“
+          </div>
+          <div class="featured-foot">
+            <div class="featured-foot-title">Treffpunkt in München</div>
+            <div class="featured-foot-desc">
+              Seit Jahren schätzen Nachbarn und Gäste aus ganz München das entspannte Ambiente und den aufmerksamen Schankbetrieb in der Josef-Frankl-Straße.
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Service Blocks (Light canvas with hairline borders) -->
+        <div class="bento-editorial-list" id="angebot">
+          <div class="editorial-block">
+            <span class="editorial-num">01 / AUSWAHL</span>
+            <h3 class="editorial-heading">Gepflegte Zapf- & Flaschenbiere</h3>
+            <p class="editorial-body">
+              Ob frisch gezapftes Helles oder abwechslungsreiche Bierspezialitäten: Genießen Sie wohl temperierte Getränke in bester Pub-Tradition.
+            </p>
+          </div>
+
+          <div class="editorial-block">
+            <span class="editorial-num">02 / ATMOSPHÄRE</span>
+            <h3 class="editorial-heading">Gute Gespräche & Geselligkeit</h3>
+            <p class="editorial-body">
+              Hier begegnet man Freunden und knüpft neue Kontakte. Authentische Pub-Atmosphäre ohne Schnickschnack, getragen von herzlicher Gastlichkeit.
+            </p>
+          </div>
+
+          <div class="editorial-block">
+            <span class="editorial-num">03 / LAGE</span>
+            <h3 class="editorial-heading">Bequem erreichbar im Münchner Norden</h3>
+            <p class="editorial-body">
+              Gute Anbindung und verlässliche Gastronomie mitten im Viertel. Schauen Sie spontan auf ein Glas oder einen gemeinsamen Abend vorbei.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dark Why-Us & FAQ Section -->
+  <section id="fragen" class="dark-content-section">
+    <div class="container">
+      <span class="section-eyebrow">Gut zu wissen</span>
+      <h2 class="section-title">Häufig gestellte Fragen</h2>
+      <p class="section-subtitle">
+        Hier finden Sie alle wesentlichen Informationen für Ihren Besuch bei Pat's Pub.
+      </p>
+
+      <div class="faq-container">
+        <details class="faq-item">
+          <summary class="faq-question">
+            <span>Wo genau befindet sich Pat's Pub?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </summary>
+          <div class="faq-answer">
+            Sie finden uns in der Josef-Frankl-Straße 51, 80995 München. Über Google Maps können Sie Ihre Anreise zu Fuß, mit den öffentlichen Verkehrsmitteln oder mit dem Auto planen.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">
+            <span>Wo finde ich die aktuellen Öffnungszeiten?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </summary>
+          <div class="faq-answer">
+            Die tagesaktuellen Öffnungszeiten entnehmen Sie bitte direkt unserem offiziellen Google-Maps-Eintrag. So ist sichergestellt, dass Sie auch an Feiertagen verlässliche Zeiten vorfinden.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">
+            <span>Kann man spontan ohne Reservierung vorbeikommen?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </summary>
+          <div class="faq-answer">
+            Ja, spontane Besuche sind bei uns jederzeit herzlich willkommen. Schauen Sie einfach vorbei und verbringen Sie einen entspannten Abend bei uns am Tresen oder an den Tischen.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">
+            <span>Wie fallen die Bewertungen für Pat's Pub aus?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </summary>
+          <div class="faq-answer">
+            Auf Google verzeichnet Pat's Pub eine herausragende Bewertung von 4.8 von 5 Sternen, basierend auf 91 öffentlich abgegebenen Rezensionen von Gästen.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Google Maps Footer Band -->
+  <footer id="anfahrt" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-title">Pat's Pub</div>
+          <p class="footer-brand-desc">
+            Ihre gemütliche Bar & Pub in München. Wir freuen uns darauf, Sie bald persönlich bei uns willkommen zu heißen.
+          </p>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="https://www.google.com/maps/place/Pat%27s+Pub/@48.215397599999996,11.5297035,14z/data=!4m8!1m2!2m1!1sPat%27s+Pub!3m4!1s0x479e76d5e7fc8ddb:0x75bc42621d1d1c25!8m2!3d48.215397599999996!4d11.5297035" target="_blank" rel="noopener noreferrer" class="btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+              </svg>
+              Route in Google Maps berechnen
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-hours-card">
+            <div class="footer-hours-heading">Adresse & Öffnungszeiten</div>
+            <p class="footer-hours-text">
+              <strong>Pat's Pub</strong><br>
+              Josef-Frankl-Straße 51<br>
+              80995 München
+            </p>
+            <p class="footer-hours-text">
+              Die tagesaktuellen Öffnungszeiten sowie Fahrpläne des Münchner Verkehrsverbunds finden Sie direkt auf unserem Google-Maps-Eintrag.
+            </p>
+            <a href="https://www.google.com/maps/place/Pat%27s+Pub/@48.215397599999996,11.5297035,14z/data=!4m8!1m2!2m1!1sPat%27s+Pub!3m4!1s0x479e76d5e7fc8ddb:0x75bc42621d1d1c25!8m2!3d48.215397599999996!4d11.5297035" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="font-size: 0.9rem; padding: 0.75rem 1.25rem;">
+              Aktuelle Öffnungszeiten & Route auf Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom-hairline">
+        <p class="footer-legal-notice">
+          Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+        </p>
+        <p>© Pat's Pub · Alle Rechte vorbehalten · München</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Dock (max-width: 768px) -->
+  <div class="mobile-bottom-dock">
+    <a href="https://www.google.com/maps/place/Pat%27s+Pub/@48.215397599999996,11.5297035,14z/data=!4m8!1m2!2m1!1sPat%27s+Pub!3m4!1s0x479e76d5e7fc8ddb:0x75bc42621d1d1c25!8m2!3d48.215397599999996!4d11.5297035" target="_blank" rel="noopener noreferrer" class="mobile-dock-btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+      </svg>
+      Route in Google Maps starten
+    </a>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    Adresse in die Zwischenablage kopiert!
+  </div>
+
+  <!-- Single File Interactive Logic -->
+  <script>
+    (function () {
+      const copyBtn = document.getElementById('copy-btn');
+      const addressText = document.getElementById('address-text');
+      const toast = document.getElementById('toast');
+      let toastTimer = null;
+
+      if (copyBtn && addressText) {
+        copyBtn.addEventListener('click', function () {
+          const textToCopy = addressText.innerText.trim();
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(textToCopy).then(showToast).catch(fallbackCopy);
+          } else {
+            fallbackCopy();
+          }
+        });
+      }
+
+      function fallbackCopy() {
+        const tempInput = document.createElement('input');
+        tempInput.value = 'Josef-Frankl-Straße 51, 80995 München';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        try {
+          document.execCommand('copy');
+          showToast();
+        } catch (e) {
+          // Keine Aktion erforderlich
+        }
+        document.body.removeChild(tempInput);
+      }
+
+      function showToast() {
+        if (!toast) return;
+        toast.classList.add('show');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove('show');
+        }, 3000);
+      }
+    })();
+  </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
