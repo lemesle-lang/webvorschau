@@ -4,28 +4,35 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="description" content="EZ Gebäude Service in München. Bewertet mit 5★ (37 Google-Bewertungen). Direkt anrufen oder Route starten.">
   <meta property="og:title" content="EZ Gebäude Service — Gebäudereinigung in München">
-  <meta property="og:description" content="EZ Gebäude Service in München. Bewertet mit 5★ (37 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:description" content="EZ Gebäude Service in München. Bewertet mit 5★ (37 Google-Bewertungen).">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EE%3C%2Ftext%3E%3C%2Fsvg%3E">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EZ Gebäude Service | Gebäudereinigung in München</title>
+    <title>EZ Gebäude Service | Gebäudereinigung München</title>
+    <meta name="description" content="Professionelle Gebäude- & Objektreinigung in München. Höchste Sauberkeit für Büros, Praxen und Gewerbeimmobilien. 5 von 5 Sternen auf Google.">
+    
+    <!-- Lokale DSGVO-konforme Typografie -->
     <link rel="stylesheet" href="../fonts/fonts.css">
+    
     <style>
         :root {
-            --bg-dark: #12151B;
-            --surface-dark: #1C2029;
-            --surface-light: #EAE7DF;
-            --bg-light: #F6F5F1;
-            --ink-dark: #17191F;
-            --ink-light: #F5F4F0;
-            --accent: #E07542;
-            --accent-hover: #D06532;
-            --glass-dark: rgba(20, 22, 26, 0.78);
+            --bg-dark: #0F171A;
+            --surface-dark: #172328;
+            --text-dark-ink: #F5F3EE;
+            --text-dark-muted: #9BA8AD;
+            
+            --bg-light: #F4F8F8;
+            --surface-light: #E6EFEF;
+            --text-light-ink: #15181F;
+            --text-light-muted: #526066;
+            
+            --accent: #56B4A6;
+            --accent-hover: #459E91;
             --border-dark: rgba(245, 243, 238, 0.12);
-            --border-light: rgba(23, 25, 31, 0.12);
+            --border-light: rgba(21, 24, 31, 0.12);
+            
             --font-heading: "Space Grotesk", system-ui, sans-serif;
             --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
         }
@@ -39,40 +46,32 @@
         body {
             font-family: var(--font-body);
             background-color: var(--bg-dark);
-            color: var(--ink-light);
+            color: var(--text-dark-ink);
             line-height: 1.6;
             overflow-x: hidden;
             -webkit-font-smoothing: antialiased;
-            padding-bottom: env(safe-area-inset-bottom);
         }
 
         h1, h2, h3, h4, h5, h6 {
             font-family: var(--font-heading);
             font-weight: 700;
             letter-spacing: -0.03em;
+        }
+
+        a {
             color: inherit;
+            text-decoration: none;
         }
 
-        /* Progress Bar */
-        .progress-bar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            height: 2px;
-            background: var(--accent);
-            width: 0%;
-            z-index: 1000;
-            transition: width 0.1s linear;
-        }
-
-        /* Navigation */
-        .site-nav {
+        /* Float Navigation */
+        .nav-dock {
             position: fixed;
             top: 1.25rem;
             left: 50%;
             transform: translateX(-50%);
             width: min(92%, 1200px);
-            background: rgba(18, 21, 27, 0.75);
+            z-index: 100;
+            background: rgba(15, 23, 26, 0.75);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
             border: 1px solid var(--border-dark);
@@ -81,106 +80,71 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            z-index: 900;
         }
 
         .nav-brand {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            text-decoration: none;
-            color: var(--ink-light);
             font-family: var(--font-heading);
-            font-weight: 600;
-            font-size: 1.05rem;
-        }
-
-        .nav-logo-mark {
-            width: 32px;
-            height: 32px;
-            background: var(--accent);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #fff;
             font-weight: 700;
-            font-size: 0.9rem;
+            font-size: 1.125rem;
+            color: var(--text-dark-ink);
+            letter-spacing: -0.02em;
         }
 
-        .nav-actions {
+        .nav-links {
             display: flex;
+            gap: 2rem;
+            list-style: none;
             align-items: center;
-            gap: 1rem;
         }
 
-        /* Buttons */
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.5rem;
-            padding: 0.75rem 1.5rem;
-            border-radius: 9999px;
-            font-weight: 600;
-            font-size: 0.95rem;
-            text-decoration: none;
-            transition: all 0.2s ease;
-            cursor: pointer;
-            border: 1px solid transparent;
-            min-height: 44px;
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
         }
 
-        .btn-primary {
+        .nav-link {
+            font-size: 0.9rem;
+            color: var(--text-dark-muted);
+            transition: color 0.2s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--text-dark-ink);
+        }
+
+        .nav-cta {
             background-color: var(--accent);
-            color: #FFFFFF;
+            color: #0F171A;
+            font-weight: 600;
+            font-size: 0.875rem;
+            padding: 0.5rem 1.25rem;
+            border-radius: 9999px;
+            transition: background-color 0.2s ease;
         }
 
-        .btn-primary:hover {
+        .nav-cta:hover {
             background-color: var(--accent-hover);
-            transform: translateY(-1px);
-        }
-
-        .btn-glass-dark {
-            background: rgba(245, 243, 238, 0.08);
-            border-color: rgba(245, 243, 238, 0.34);
-            color: #F5F3EE;
-        }
-
-        .btn-glass-dark:hover {
-            background: rgba(245, 243, 238, 0.15);
-            border-color: rgba(245, 243, 238, 0.5);
-        }
-
-        .btn-glass-light {
-            background: rgba(23, 25, 31, 0.05);
-            border-color: rgba(23, 25, 31, 0.2);
-            color: var(--ink-dark);
-        }
-
-        .btn-glass-light:hover {
-            background: rgba(23, 25, 31, 0.1);
         }
 
         /* Hero Section */
-        .hero-section {
+        .hero {
             position: relative;
             min-height: auto;
-            padding: clamp(7rem, 9vw, 9rem) 1.5rem clamp(3rem, 5vw, 4.5rem);
+            padding: clamp(7rem, 10vw, 9rem) 5% clamp(3rem, 5vw, 4.5rem) 5%;
             display: flex;
             align-items: center;
-            background-color: var(--bg-dark);
+            overflow: visible;
         }
 
         .hero-container {
-            width: min(100%, 1200px);
+            max-width: 1300px;
             margin: 0 auto;
+            width: 100%;
             display: grid;
             grid-template-columns: 1.1fr 0.9fr;
             gap: 4rem;
             align-items: center;
-            position: relative;
-            z-index: 2;
         }
 
         @media (max-width: 968px) {
@@ -190,151 +154,183 @@
             }
         }
 
-        /* Hero Stagger Animation Classes */
-        .hero-stagger {
-            opacity: 0;
-            transform: translateY(14px);
-            animation: heroStaggerIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
         }
 
-        .hero-stagger-1 { animation-delay: 0ms; }
-        .hero-stagger-2 { animation-delay: 120ms; }
-        .hero-stagger-3 { animation-delay: 190ms; }
-        .hero-stagger-4 { animation-delay: 260ms; }
-
-        @keyframes heroStaggerIn {
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .location-chip {
+        .hero-badge {
             display: inline-flex;
             align-items: center;
             gap: 0.5rem;
-            padding: 0.4rem 0.9rem;
             background: rgba(245, 243, 238, 0.06);
             border: 1px solid var(--border-dark);
+            padding: 0.375rem 1rem;
             border-radius: 9999px;
-            font-size: 0.85rem;
-            color: var(--ink-light);
-            margin-bottom: 1.5rem;
+            font-size: 0.875rem;
+            color: var(--text-dark-muted);
+            width: fit-content;
+            animation: fadeIn 0.8s ease forwards;
         }
 
-        .hero-title {
-            font-size: clamp(2.5rem, 4.5vw, 4rem);
-            line-height: 1.08;
-            margin-bottom: 1.5rem;
-            color: #F5F3EE;
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4.25rem);
+            line-height: 1.05;
+            color: var(--text-dark-ink);
+            animation: fadeIn 0.8s ease 120ms forwards;
+            opacity: 0;
         }
 
-        .hero-subtitle {
+        .hero p {
             font-size: clamp(1rem, 1.2vw, 1.15rem);
-            color: rgba(245, 243, 238, 0.8);
-            margin-bottom: 2.5rem;
-            max-width: 33rem;
+            color: var(--text-dark-muted);
+            max-width: 540px;
+            animation: fadeIn 0.8s ease 240ms forwards;
+            opacity: 0;
         }
 
-        .hero-cta-group {
+        .hero-actions {
             display: flex;
-            flex-wrap: wrap;
             gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 0.5rem;
+            animation: fadeIn 0.8s ease 360ms forwards;
+            opacity: 0;
         }
 
-        /* 3D Monolith Stage */
+        .btn-primary {
+            background-color: var(--accent);
+            color: #0F171A;
+            font-weight: 600;
+            padding: 0.875rem 1.75rem;
+            border-radius: 9999px;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(245, 243, 238, 0.04);
+            border: 1px solid var(--border-dark);
+            color: var(--text-dark-ink);
+            font-weight: 500;
+            padding: 0.875rem 1.75rem;
+            border-radius: 9999px;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            backdrop-filter: blur(10px);
+            transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(245, 243, 238, 0.08);
+            border-color: rgba(245, 243, 238, 0.25);
+            transform: translateY(-2px);
+        }
+
+        /* 3D Monolith Card */
         .hero-stage {
             perspective: 1200px;
-            width: 100%;
-            display: flex;
-            justify-content: center;
+            overflow: visible;
         }
 
         .monolith-card {
-            width: 100%;
-            max-width: 440px;
-            background: var(--glass-dark);
+            background: rgba(20, 22, 26, 0.78);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
             border: 1px solid var(--border-dark);
-            border-radius: 2rem;
-            padding: 2rem;
+            border-radius: 24px;
+            padding: 2.5rem;
             transform: rotateY(-9deg) rotateX(4deg);
             transform-style: preserve-3d;
             box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
             position: relative;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
         }
 
-        .monolith-badge {
+        .floating-badge {
             position: absolute;
             top: -1.25rem;
-            right: 1.5rem;
+            right: 2rem;
             background: var(--accent);
-            color: #fff;
+            color: #0F171A;
+            font-weight: 700;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
             padding: 0.5rem 1rem;
             border-radius: 9999px;
-            font-size: 0.8rem;
-            font-weight: 700;
             transform: translateZ(48px);
             box-shadow: 0 10px 20px rgba(0,0,0,0.2);
         }
 
-        .rating-box {
+        .rating-block {
             display: flex;
             align-items: center;
             gap: 1rem;
-            padding-bottom: 1.5rem;
+            padding-bottom: 1.25rem;
             border-bottom: 1px solid var(--border-dark);
-            margin-bottom: 1.5rem;
         }
 
         .stars {
+            color: #F59E0B;
             display: flex;
             gap: 0.25rem;
-            color: #F5A623;
         }
 
-        .address-box {
-            background: rgba(0, 0, 0, 0.2);
-            border: 1px solid var(--border-dark);
-            border-radius: 1rem;
-            padding: 1.25rem;
-            margin-top: 1.5rem;
+        .rating-text {
+            font-size: 0.9rem;
+            color: var(--text-dark-muted);
+        }
+
+        .rating-text strong {
+            color: var(--text-dark-ink);
+        }
+
+        .address-block {
             display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 1rem;
+            flex-direction: column;
+            gap: 0.5rem;
         }
 
-        .address-text {
-            font-size: 0.9rem;
-            color: rgba(245, 243, 238, 0.9);
+        .address-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-dark-muted);
         }
 
-        /* Toast Notification */
-        .toast {
-            position: fixed;
-            bottom: 2rem;
-            left: 50%;
-            transform: translateX(-50%) translateY(100px);
-            background: var(--ink-dark);
-            color: var(--ink-light);
-            border: 1px solid var(--border-dark);
-            padding: 0.75rem 1.5rem;
-            border-radius: 9999px;
-            font-size: 0.9rem;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-            z-index: 2000;
+        .address-value {
+            font-size: 1rem;
+            color: var(--text-dark-ink);
+            font-weight: 500;
         }
 
-        .toast.show {
-            transform: translateX(-50%) translateY(0);
+        .address-actions {
+            display: flex;
+            gap: 0.75rem;
+            margin-top: 0.5s;
         }
 
-        /* Kinetic Marquee Band */
-        .marquee-band {
-            background: var(--surface-dark);
+        .btn-sm {
+            padding: 0.5rem 1rem;
+            font-size: 0.85rem;
+            border-radius: 8px;
+        }
+
+        /* Kinetic Ticker Band */
+        .ticker-band {
+            background-color: var(--surface-dark);
             border-top: 1px solid var(--border-dark);
             border-bottom: 1px solid var(--border-dark);
             padding: 1.25rem 0;
@@ -344,155 +340,190 @@
             z-index: 2;
         }
 
-        .marquee-track {
+        .ticker-track {
             display: inline-flex;
             gap: 3rem;
-            animation: marqueeScroll 25s linear infinite;
+            animation: ticker 30s linear infinite;
         }
 
-        .marquee-item {
+        .ticker-item {
             font-family: var(--font-heading);
-            font-size: 1.1rem;
+            font-size: 1.125rem;
             font-weight: 600;
-            color: rgba(245, 243, 238, 0.7);
+            color: var(--text-dark-muted);
             display: inline-flex;
             align-items: center;
             gap: 3rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
         }
 
-        .marquee-item::after {
-            content: "•";
+        .ticker-item span {
             color: var(--accent);
         }
 
-        @keyframes marqueeScroll {
+        @keyframes ticker {
             0% { transform: translateX(0); }
             100% { transform: translateX(-50%); }
         }
 
-        /* Section 2: Light Architectural Canvas */
-        .light-section {
+        /* Sculpted Light Section 2 */
+        .section-light {
             background-color: var(--bg-light);
-            color: var(--ink-dark);
+            color: var(--text-light-ink);
             border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
             position: relative;
             z-index: 3;
             margin-top: -24px;
-            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+            padding: clamp(5rem, 8vw, 8rem) 5%;
         }
 
-        .section-container {
-            width: min(100%, 1200px);
+        .container {
+            max-width: 1200px;
             margin: 0 auto;
         }
 
         .section-header {
-            max-width: 650px;
+            max-width: 700px;
             margin-bottom: 4rem;
         }
 
         .section-tag {
-            font-family: var(--font-heading);
-            font-size: 0.85rem;
-            font-weight: 700;
+            font-size: 0.8125rem;
             text-transform: uppercase;
             letter-spacing: 0.1em;
             color: var(--accent);
+            font-weight: 600;
             margin-bottom: 1rem;
             display: block;
         }
 
         .section-title {
-            font-size: clamp(2rem, 3.5vw, 3rem);
-            line-height: 1.15;
-            color: var(--ink-dark);
+            font-size: clamp(2rem, 4vw, 3.25rem);
+            line-height: 1.1;
+            color: var(--text-light-ink);
+            margin-bottom: 1.5rem;
         }
 
-        /* Bento Grid */
+        .section-lead {
+            font-size: 1.125rem;
+            color: var(--text-light-muted);
+        }
+
+        /* Bento / Editorial Layout */
         .bento-grid {
             display: grid;
             grid-template-columns: repeat(12, 1fr);
             gap: 1.5rem;
         }
 
-        .bento-card {
-            background: #FFFFFF;
+        .bento-card-main {
+            grid-column: span 12;
+            background: #172328;
+            color: #F5F3EE;
+            border-radius: 20px;
+            padding: 3rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        @media (max-width: 968px) {
+            .bento-card-main {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                padding: 2rem;
+            }
+        }
+
+        .bento-card-sub {
+            grid-column: span 4;
+            background: #E6EFEF;
             border: 1px solid var(--border-light);
-            border-radius: 1.5rem;
+            border-radius: 20px;
             padding: 2.5rem;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            transition: transform 0.2s ease, border-color 0.2s ease;
         }
 
-        .bento-card:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.04);
-        }
-
-        .bento-featured {
-            grid-column: span 12;
-            background: var(--surface-light);
-            border-color: rgba(23, 25, 31, 0.15);
-        }
-
-        @media (min-width: 768px) {
-            .bento-featured {
-                grid-column: span 7;
-            }
-            .bento-regular {
-                grid-column: span 5;
+        @media (max-width: 968px) {
+            .bento-card-sub {
+                grid-column: span 12;
             }
         }
 
-        @media (min-width: 1024px) {
-            .bento-regular {
-                grid-column: span 4;
-            }
+        .bento-card-sub:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent);
         }
 
-        .bento-card h3 {
-            font-size: 1.5rem;
+        .bento-card-main h3 {
+            font-size: clamp(1.75rem, 3vw, 2.5rem);
             margin-bottom: 1rem;
-            color: var(--ink-dark);
+            color: #F5F3EE;
         }
 
-        .bento-card p {
-            color: rgba(23, 25, 31, 0.75);
-            font-size: 1rem;
+        .bento-card-main p {
+            color: #9BA8AD;
+            margin-bottom: 1.5rem;
+        }
+
+        .bento-card-sub h3 {
+            font-size: 1.375rem;
+            color: var(--text-light-ink);
+            margin-bottom: 0.75rem;
+        }
+
+        .bento-card-sub p {
+            color: var(--text-light-muted);
+            font-size: 0.95rem;
+        }
+
+        .card-number {
+            font-family: var(--font-heading);
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: var(--accent);
             margin-bottom: 2rem;
-            line-height: 1.6;
+            display: block;
         }
 
-        /* Dark FAQ & Trust Section */
-        .dark-trust-section {
+        /* Dark Why Us & FAQ Section */
+        .section-dark-extended {
             background-color: var(--bg-dark);
-            color: var(--ink-light);
-            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+            color: var(--text-dark-ink);
+            padding: clamp(5rem, 8vw, 8rem) 5%;
             position: relative;
             z-index: 3;
         }
 
         .faq-grid {
             display: grid;
-            grid-template-columns: 1fr 1.2fr;
+            grid-template-columns: 1fr 1.5fr;
             gap: 4rem;
-            align-items: start;
         }
 
         @media (max-width: 968px) {
             .faq-grid {
                 grid-template-columns: 1fr;
-                gap: 3rem;
+                gap: 2.5rem;
             }
+        }
+
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
         }
 
         details {
             background: var(--surface-dark);
             border: 1px solid var(--border-dark);
-            border-radius: 1rem;
-            margin-bottom: 1rem;
+            border-radius: 12px;
+            overflow: hidden;
             transition: border-color 0.2s ease;
         }
 
@@ -505,12 +536,12 @@
             font-family: var(--font-heading);
             font-weight: 600;
             font-size: 1.05rem;
+            color: var(--text-dark-ink);
             cursor: pointer;
             list-style: none;
             display: flex;
-            align-items: center;
             justify-content: space-between;
-            color: #F5F3EE;
+            align-items: center;
         }
 
         summary::-webkit-details-marker {
@@ -519,7 +550,7 @@
 
         summary::after {
             content: "+";
-            font-size: 1.5rem;
+            font-size: 1.25rem;
             color: var(--accent);
             transition: transform 0.2s ease;
         }
@@ -529,534 +560,451 @@
         }
 
         .faq-content {
-            padding: 0 1.5rem 1.25rem;
-            color: rgba(245, 243, 238, 0.75);
+            padding: 0 1.5rem 1.25rem 1.5rem;
+            color: var(--text-dark-muted);
             font-size: 0.95rem;
             line-height: 1.6;
         }
 
-        /* Footer Section */
-        .footer-section {
+        /* High-Contrast Contact Footer Band */
+        .footer-band {
             background-color: var(--surface-dark);
-            color: var(--ink-light);
             border-top: 1px solid var(--border-dark);
-            padding: 5rem 1.5rem 3rem;
+            padding: clamp(4rem, 6vw, 6rem) 5% 3rem 5%;
+            color: var(--text-dark-ink);
             position: relative;
             z-index: 3;
         }
 
         .footer-grid {
             display: grid;
-            grid-template-columns: 2fr 1fr 1fr;
+            grid-template-columns: 1.2fr 0.8fr;
             gap: 4rem;
             margin-bottom: 4rem;
         }
 
-        @media (max-width: 768px) {
+        @media (max-width: 968px) {
             .footer-grid {
                 grid-template-columns: 1fr;
-                gap: 2.5rem;
+                gap: 3rem;
             }
         }
 
-        .footer-bottom {
+        .footer-contact-box {
+            background: rgba(245, 243, 238, 0.02);
+            border: 1px solid var(--border-dark);
+            border-radius: 20px;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-size: 1.125rem;
+            color: var(--text-dark-ink);
+        }
+
+        .contact-item span {
+            color: var(--text-dark-muted);
+            font-size: 0.875rem;
+            display: block;
+        }
+
+        .legal-notice {
+            font-size: 0.8rem;
+            color: var(--text-dark-muted);
             border-top: 1px solid var(--border-dark);
             padding-top: 2rem;
             display: flex;
-            flex-wrap: wrap;
             justify-content: space-between;
             align-items: center;
+            flex-wrap: wrap;
             gap: 1rem;
-            font-size: 0.85rem;
-            color: rgba(245, 243, 238, 0.6);
         }
 
-        /* Mobile Bottom Action Bar */
-        .mobile-action-bar {
+        /* Mobile Bottom Bar */
+        .mobile-bottom-bar {
             display: none;
             position: fixed;
             bottom: 0;
             left: 0;
-            right: 0;
-            background: rgba(18, 21, 27, 0.95);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
+            width: 100%;
+            background: rgba(15, 23, 26, 0.95);
+            backdrop-filter: blur(14px);
             border-top: 1px solid var(--border-dark);
-            padding: 0.75rem 1rem;
-            z-index: 950;
+            padding: 0.875rem 5%;
+            z-index: 1000;
             gap: 0.75rem;
-            grid-template-columns: repeat(3, 1fr);
         }
 
         @media (max-width: 768px) {
-            .mobile-action-bar {
-                display: grid;
+            .mobile-bottom-bar {
+                display: flex;
             }
             body {
                 padding-bottom: 80px;
             }
         }
 
-        .mobile-action-btn {
+        .mobile-btn {
+            flex: 1;
+            padding: 0.75rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            text-align: center;
             display: flex;
-            flex-direction: column;
             align-items: center;
             justify-content: center;
-            gap: 0.25rem;
-            background: var(--surface-dark);
-            border: 1px solid var(--border-dark);
-            border-radius: 0.75rem;
-            padding: 0.5rem;
-            color: #F5F3EE;
-            text-decoration: none;
-            font-size: 0.75rem;
-            font-weight: 600;
-            min-height: 48px;
+            gap: 0.5rem;
         }
 
-        .mobile-action-btn svg {
-            width: 18px;
-            height: 18px;
-            color: var(--accent);
+        .mobile-btn-primary {
+            background-color: var(--accent);
+            color: #0F171A;
+        }
+
+        .mobile-btn-secondary {
+            background: rgba(245, 243, 238, 0.06);
+            border: 1px solid var(--border-dark);
+            color: var(--text-dark-ink);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Toast Benachrichtigung */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--accent);
+            color: #0F171A;
+            font-weight: 600;
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            z-index: 2000;
+            font-size: 0.875rem;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
         }
     </style>
-
-  <style id="v10-crisp-polish">
-    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
-    h1, h2, h3 { text-wrap: balance; }
-    p { text-wrap: pretty; }
-    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
-    ::selection { background: #E07542; color: #141518; }
-    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
-    header, nav, main, section, footer { mask-image: none !important; -webkit-mask-image: none !important; }
-    .pulse-dot, .status-dot, [class*="pulse-dot"], [class*="ping-dot"] { display: none !important; }
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#56B4A6;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
     
-    [data-hero-bg="true"] {
-      position: relative !important;
-      isolation: isolate !important;
-      background-color: #12151B !important;
-      overflow: clip !important;
-    }
-    [data-hero-bg="true"]::before {
-      content: "" !important;
-      position: absolute !important;
-      inset: 0 !important;
-      z-index: 0 !important;
-      pointer-events: none !important;
-      background-image: url("../assets/electrician-build.jpg") !important;
-      background-size: cover !important;
-      background-position: center center !important;
-      background-repeat: no-repeat !important;
-      opacity: 0.27 !important;
-      filter: saturate(0.76) contrast(1.06) !important;
-      transform: scale(1.03);
-    }
-    [data-hero-bg="true"]::after {
-      content: "" !important;
-      position: absolute !important;
-      inset: 0 !important;
-      z-index: 1 !important;
-      pointer-events: none !important;
-      background: linear-gradient(
-        180deg,
-        color-mix(in srgb, #12151B 68%, transparent) 0%,
-        color-mix(in srgb, #12151B 58%, transparent) 46%,
-        color-mix(in srgb, #12151B 94%, transparent) 100%
-      ) !important;
-    }
-    [data-hero-bg="true"] > * {
-      position: relative !important;
-      z-index: 2 !important;
-    }
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 9998;
-      opacity: 0.024;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-      background-repeat: repeat;
-    }
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#0F171A!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/cleaning.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#0F171A 68%,transparent) 0%,color-mix(in srgb,#0F171A 58%,transparent) 46%,color-mix(in srgb,#0F171A 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
     
-    .tv10-stage {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      padding: 0 0 16px 0;
-      margin: 0 0 18px 0;
-      border: 0;
-      border-bottom: 1px solid color-mix(in srgb, currentColor 15%, transparent);
-      background: transparent;
-      transition: border-color 240ms cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .tv10-stage:hover {
-      border-bottom-color: #E07542;
-    }
-    .tv10-svg-wrap {
-      width: 64px;
-      height: 64px;
-      flex: 0 0 64px;
-      display: grid;
-      place-items: center;
-      border-radius: 14px;
-      background: color-mix(in srgb, #E07542 14%, transparent);
-    }
-    .tv10-svg-wrap svg {
-      width: 52px;
-      height: 52px;
-      display: block;
-    }
-    .tv10-meta {
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-      min-width: 0;
-    }
-    .tv10-kicker {
-      font-size: 0.9rem;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-      line-height: 1.25;
-      color: currentColor;
-    }
-    .tv10-sub {
-      font-size: 0.8rem;
-      line-height: 1.35;
-      opacity: 0.78;
-      color: currentColor;
-    }
-    .tv10-wheel-spin {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: tv10Spin 10s linear infinite;
-    }
-    .tv10-stage:hover .tv10-wheel-spin {
-      animation-duration: 2.6s;
-    }
-    .tv10-sheen {
-      animation: tv10Sweep 3.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
-    }
-    .tv10-snip-top {
-      transform-box: view-box;
-      transform-origin: 34.5px 32px;
-      animation: tv10SnipTop 3.2s ease-in-out infinite;
-    }
-    .tv10-snip-bot {
-      transform-box: view-box;
-      transform-origin: 34.5px 32px;
-      animation: tv10SnipBot 3.2s ease-in-out infinite;
-    }
-    .tv10-pole-scroll {
-      animation: tv10Pole 2.6s linear infinite;
-    }
-    .tv10-pulse {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: tv10Pulse 2.4s ease-in-out infinite;
-    }
-    .tv10-pulse-delay {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: tv10Pulse 2.4s ease-in-out 1.2s infinite;
-    }
-    .tv10-ripple-1 {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: tv10Breathe 4.2s ease-in-out infinite;
-    }
-    .tv10-ripple-2 {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: tv10Breathe 4.2s ease-in-out 0.7s infinite;
-    }
-    .tv10-gauge-needle {
-      transform-box: view-box;
-      transform-origin: 32px 29px;
-      animation: tv10Swing 3.8s ease-in-out infinite;
-    }
-    .tv10-sway {
-      transform-box: view-box;
-      transform-origin: 32px 48px;
-      animation: tv10Sway 4.4s ease-in-out infinite;
-    }
-    .tv10-steam-1 { animation: tv10Steam 2.8s ease-in-out infinite; }
-    .tv10-steam-2 { animation: tv10Steam 2.8s ease-in-out 0.6s infinite; }
-    .tv10-steam-3 { animation: tv10Steam 2.8s ease-in-out 1.2s infinite; }
-    @keyframes tv10Spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-    @keyframes tv10Sweep { 0% { transform: translateX(-20px) skewX(-24deg); opacity: 0; } 35% { opacity: 1; } 70% { transform: translateX(84px) skewX(-24deg); opacity: 0; } 100% { transform: translateX(84px) skewX(-24deg); opacity: 0; } }
-    @keyframes tv10SnipTop { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-10deg); } }
-    @keyframes tv10SnipBot { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(10deg); } }
-    @keyframes tv10Pole { from { transform: translateY(0px); } to { transform: translateY(-24px); } }
-    @keyframes tv10Pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(0.76); opacity: 0.45; } }
-    @keyframes tv10Breathe { 0%, 100% { transform: scale(0.95); opacity: 0.35; } 50% { transform: scale(1.04); opacity: 0.85; } }
-    @keyframes tv10Swing { 0%, 100% { transform: rotate(-18deg); } 50% { transform: rotate(16deg); } }
-    @keyframes tv10Sway { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(5deg); } }
-    @keyframes tv10Steam { 0%, 100% { transform: translateY(2px); opacity: 0.25; } 50% { transform: translateY(-4px); opacity: 0.95; } }
-    @media (prefers-reduced-motion: reduce) {
-      .tv10-wheel-spin, .tv10-sheen, .tv10-snip-top, .tv10-snip-bot, .tv10-pole-scroll,
-      .tv10-pulse, .tv10-pulse-delay, .tv10-ripple-1, .tv10-ripple-2, .tv10-gauge-needle,
-      .tv10-sway, .tv10-steam-1, .tv10-steam-2, .tv10-steam-3 { animation: none !important; }
-    }
-    @media (max-width: 768px) {
-      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
-        padding-bottom: max(12px, env(safe-area-inset-bottom));
-      }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
-      }
-    }
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#56B4A6;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#56B4A6 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
   </style>
 </head>
 <body>
 
-    <div class="progress-bar" id="progressBar"></div>
+    <!-- Floating Navigation -->
+    <nav class="nav-dock">
+        <a href="#" class="nav-brand">EZ Gebäude Service</a>
+        <ul class="nav-links">
+            <li><a href="#leistungen" class="nav-link">Leistungen</a></li>
+            <li><a href="#profil" class="nav-link">Profil</a></li>
+            <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+        </ul>
+        <a href="tel:+491796165318" class="nav-cta">Jetzt anrufen</a>
+    </nav>
 
-    <!-- Top Navigation -->
-    <header class="site-nav">
-        <a href="#" class="nav-brand">
-            <div class="nav-logo-mark">EZ</div>
-            <span>EZ Gebäude Service</span>
-        </a>
-        <div class="nav-actions">
-            <a href="tel:+491796165318" class="btn btn-primary" style="padding: 0.5rem 1.2rem; font-size: 0.85rem;">Jetzt anrufen</a>
-        </div>
-    </header>
-
-    <!-- Hero Section -->
-    <section class="hero-section" data-hero-bg="true">
+    <!-- Dark Atmospheric Hero -->
+    <section class="hero" data-hero-bg="true">
         <div class="hero-container">
-            <!-- Left Column -->
-            <div>
-                <div class="location-chip hero-stagger hero-stagger-1">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                    Claudius-Keller-Straße 20, 81669 München
+            <div class="hero-content">
+                <div class="hero-badge">
+                    Gebäude- & Objektreinigung München
                 </div>
-                <h1 class="hero-title hero-stagger hero-stagger-2">Professionelle Gebäudereinigung in München</h1>
-                <p class="hero-subtitle hero-stagger hero-stagger-3">Zuverlässige Sauberkeit und werterhaltender Fachservice für Ihre Immobilien. Höchste Präzision und saubere Ausführung direkt in Ihrer Nähe.</p>
-                <div class="hero-cta-group hero-stagger hero-stagger-4">
-                    <a href="tel:+491796165318" class="btn btn-primary">Jetzt anrufen</a>
-                    <a href="https://wa.me/491796165318" target="_blank" rel="noopener noreferrer" class="btn btn-glass-dark">Per WhatsApp schreiben</a>
+                <h1>Makellose Sauberkeit für Ihre Immobilien.</h1>
+                <p>Präzise, gründliche und termingerechte Reinigungslösungen für gewerbliche und private Objekte in München. Verlassen Sie sich auf kompromisslose Standards.</p>
+                <div class="hero-actions">
+                    <a href="tel:+491796165318" class="btn-primary">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        Jetzt anrufen
+                    </a>
+                    <a href="https://wa.me/491796165318" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                        Per WhatsApp schreiben
+                    </a>
                 </div>
             </div>
 
-            <!-- Right Column: 3D Monolith Stage -->
+            <!-- 3D Monolith Stage -->
             <div class="hero-stage">
                 <div class="monolith-card">
-                    <div class="monolith-badge">5,0 Google-Bewertung</div>
+                    <div class="floating-badge">Top Bewertung</div>
                     
-                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Handwerk &amp; Fachservice">
-    <div class="tv10-svg-wrap">
-      <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
-        <polygon points="32,9 53,21 53,43 32,55 11,43 11,21" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
-        <polyline points="11,21 32,33 53,21" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.65"/>
-        <line x1="32" y1="33" x2="32" y2="55" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.65"/>
-        <path d="M34 19 L26 32 H33 L30 45 L39 30 H32 Z" fill="#E07542" class="tv10-pulse"/>
-      </svg></div>
+                    <!-- Animierter Branchen-Visual Platzhalter -->
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Gebäude- &amp; Objektreinigung">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M32 11 L35.5 24.5 L49 28 L35.5 31.5 L32 45 L28.5 31.5 L15 28 L28.5 24.5 Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" class="tv10-ripple-2"/><path d="M48 37 L50 43 L56 45 L50 47 L48 53 L46 47 L40 45 L46 43 Z" fill="#56B4A6" class="tv10-pulse"/><path d="M17 41 L18.5 45.5 L23 47 L18.5 48.5 L17 53 L15.5 48.5 L11 47 L15.5 45.5 Z" fill="#56B4A6" fill-opacity="0.7" class="tv10-pulse-delay"/></svg></div>
     <div class="tv10-meta">
-      <span class="tv10-kicker">Handwerk &amp; Fachservice</span>
-      <span class="tv10-sub">Planung · Ausführung · Qualität</span>
+      <span class="tv10-kicker">Gebäude- &amp; Objektreinigung</span>
+      <span class="tv10-sub">Gründlich · Zuverlässig · Termintreu</span>
     </div>
   </div>
 
-                    <div class="rating-box">
-                        <div>
-                            <div style="font-size: 1.5rem; font-weight: 700; font-family: var(--font-heading); color: #F5F3EE;">5,0 / 5</div>
-                            <div class="stars" style="margin: 0.25rem 0;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                            </div>
-                            <div style="font-size: 0.85rem; color: rgba(245, 243, 238, 0.6);">Basierend auf 37 Google-Bewertungen</div>
+                    <div class="rating-block">
+                        <div class="stars">
+                            ★★★★★
+                        </div>
+                        <div class="rating-text">
+                            <strong>5.0 von 5 Sternen</strong><br>
+                            Aus 37 verifizierten Bewertungen
                         </div>
                     </div>
 
-                    <div style="font-size: 0.95rem; color: rgba(245, 243, 238, 0.8); margin-bottom: 1rem;">Standort & Anfahrt</div>
-                    <div class="address-box">
-                        <div class="address-text" id="addressText">Claudius-Keller-Straße 20<br>81669 München</div>
-                        <button class="btn btn-glass-dark" onclick="copyAddress()" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Adresse kopieren</button>
+                    <div class="address-block">
+                        <span class="address-label">Standort München</span>
+                        <span class="address-value" id="company-address">Claudius-Keller-Straße 20<br>81669 München</span>
+                        
+                        <div class="address-actions" style="margin-top: 1rem;">
+                            <button onclick="copyAddress()" class="btn-secondary btn-sm">Adresse kopieren</button>
+                            <a href="https://www.google.com/maps/search/?api=1&query=EZ%20Geb%C3%A4ude%20Service&query_place_id=ChIJdSUvms0TsIQRmzKYSoyKCdU" target="_blank" rel="noopener noreferrer" class="btn-primary btn-sm">Route starten</a>
+                        </div>
                     </div>
-
-                    <a href="https://www.google.com/maps/search/?api=1&query=EZ%20Geb%C3%A4ude%20Service&query_place_id=ChIJdSUvms0TsIQRmzKYSoyKCdU" target="_blank" rel="noopener noreferrer" class="btn btn-glass-dark" style="width: 100%; margin-top: 1rem; justify-content: center;">Route auf Google Maps</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Kinetic Marquee Band -->
-    <div class="marquee-band">
-        <div class="marquee-track">
-            <span class="marquee-item">Gebäudereinigung München</span>
-            <span class="marquee-item">Unterhaltsreinigung</span>
-            <span class="marquee-item">Handwerk & Fachservice</span>
-            <span class="marquee-item">Werterhaltung für Immobilien</span>
-            <span class="marquee-item">Gebäudereinigung München</span>
-            <span class="marquee-item">Unterhaltsreinigung</span>
-            <span class="marquee-item">Handwerk & Fachservice</span>
-            <span class="marquee-item">Werterhaltung für Immobilien</span>
+    <!-- Kinetic Typography Band -->
+    <div class="ticker-band">
+        <div class="ticker-track">
+            <div class="ticker-item">Gebäudereinigung <span>/</span> Objektreinigung <span>/</span> Unterhaltsreinigung <span>/</span> Büroreinigung <span>/</span> Glasreinigung <span>/</span> München <span>/</span></div>
+            <div class="ticker-item">Gebäudereinigung <span>/</span> Objektreinigung <span>/</span> Unterhaltsreinigung <span>/</span> Büroreinigung <span>/</span> Glasreinigung <span>/</span> München <span>/</span></div>
         </div>
     </div>
 
-    <!-- Section 2: Light Architectural Canvas & Bento Grid -->
-    <section class="light-section">
-        <div class="section-container">
+    <!-- Sculpted Overlapping Light Section 2 -->
+    <section class="section-light" id="leistungen">
+        <div class="container">
             <div class="section-header">
-                <span class="section-tag">Leistungen & Fachbereiche</span>
-                <h2 class="section-title">Sauberkeit auf höchstem Niveau für Ihre Objekte in München.</h2>
+                <span class="section-tag">Kompetenzen & Fachbereiche</span>
+                <h2 class="section-title">Sorgfalt in jeder Faser. Perfektion für Ihr Objekt.</h2>
+                <p class="section-lead">Als spezialisierter Dienstleister in München bieten wir maßgeschneiderte Reinigungskonzepte, die exakt auf die Anforderungen Ihrer Räumlichkeiten abgestimmt sind.</p>
             </div>
 
             <div class="bento-grid">
-                <!-- Featured Bento Card -->
-                <div class="bento-card bento-featured">
+                <!-- Featured Main Card -->
+                <div class="bento-card-main">
                     <div>
-                        <span style="font-size: 0.85rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.75rem;">Kernbereich</span>
-                        <h3>Unterhaltsreinigung & Büroreinigung</h3>
-                        <p>Regelmäßige und gründliche Reinigung Ihrer gewerblichen und privaten Räumlichkeiten. Wir sorgen für ein dauerhaft gepflegtes Erscheinungsbild, das bei Kunden und Mitarbeitern einen bleibenden Eindruck hinterlässt.</p>
+                        <span class="card-number">01 / Kernkompetenz</span>
+                        <h3>Ganzheitliche Gebäude- & Objektreinigung</h3>
+                        <p>Wir sorgen für dauerhafte Werterhaltung und hygienische Sauberkeit in sämtlichen Bereichen Ihrer Immobilie. Von der Eingangshalle bis zum Konferenzraum.</p>
+                        <a href="https://wa.me/491796165318" target="_blank" rel="noopener noreferrer" class="btn-primary">Anfrage senden</a>
                     </div>
-                    <a href="tel:+491796165318" class="btn btn-glass-light" style="align-self: flex-start;">Jetzt anfragen</a>
+                    <div style="background: rgba(86, 180, 166, 0.1); border-radius: 16px; padding: 2rem; border: 1px solid rgba(86, 180, 166, 0.2);">
+                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem; color: #F5F3EE; font-weight: 500;">
+                            <li style="display: flex; align-items: center; gap: 0.75rem;"><span style="color: var(--accent);">✓</span> Zuverlässige Intervalle nach Absprache</li>
+                            <li style="display: flex; align-items: center; gap: 0.75rem;"><span style="color: var(--accent);">✓</span> Umweltschonende Reinigungsmittel</li>
+                            <li style="display: flex; align-items: center; gap: 0.75rem;"><span style="color: var(--accent);">✓</span> Bestens geschultes Fachpersonal</li>
+                            <li style="display: flex; align-items: center; gap: 0.75rem;"><span style="color: var(--accent);">✓</span> Lückenlose Qualitätskontrolle</li>
+                        </ul>
+                    </div>
                 </div>
 
-                <!-- Regular Bento Card 1 -->
-                <div class="bento-card bento-regular">
+                <!-- Sub Card 1 -->
+                <div class="bento-card-sub">
                     <div>
-                        <span style="font-size: 0.85rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.75rem;">Spezialservice</span>
+                        <span class="card-number">02 / Büro & Gewerbe</span>
+                        <h3>Unterhaltsreinigung</h3>
+                        <p>Regelmäßige Pflege für ein repräsentatives Arbeitsumfeld und saubere Arbeitsplätze, an denen sich Ihr Team und Ihre Kunden wohlfühlen.</p>
+                    </div>
+                    <div style="margin-top: 2rem;">
+                        <a href="tel:+491796165318" style="color: var(--text-light-ink); font-weight: 600; font-size: 0.9rem; display: inline-flex; align-items: center; gap: 0.5rem;">Beratung anfordern →</a>
+                    </div>
+                </div>
+
+                <!-- Sub Card 2 -->
+                <div class="bento-card-sub">
+                    <div>
+                        <span class="card-number">03 / Durchblick</span>
                         <h3>Glas- & Fensterreinigung</h3>
-                        <p>Klare Sicht ohne Streifen. Professionelle Reinigung von Glasflächen, Schaufenstern und Rahmen für alle Gebäudehöhen.</p>
+                        <p>Strahlend klare Glasflächen und Rahmen für einen glänzenden ersten Eindruck Ihres Gebäudes – streifenfrei und professionell.</p>
                     </div>
-                    <a href="tel:+491796165318" class="btn btn-glass-light" style="align-self: flex-start;">Termin vereinbaren</a>
+                    <div style="margin-top: 2rem;">
+                        <a href="tel:+491796165318" style="color: var(--text-light-ink); font-weight: 600; font-size: 0.9rem; display: inline-flex; align-items: center; gap: 0.5rem;">Beratung anfordern →</a>
+                    </div>
                 </div>
 
-                <!-- Regular Bento Card 2 -->
-                <div class="bento-card bento-regular">
+                <!-- Sub Card 3 -->
+                <div class="bento-card-sub">
                     <div>
-                        <span style="font-size: 0.85rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.75rem;">Grundreinigung</span>
-                        <h3>Bau- & Grundreinigung</h3>
-                        <p>Gründliche Bauschlussreinigung sowie intensive Grundreinigung nach Renovierungsarbeiten oder bei hartnäckigen Verschmutzungen.</p>
+                        <span class="card-number">04 / Spezial</span>
+                        <h3>Grund- & Sonderreinigung</h3>
+                        <p>Intensive Tiefenreinigung bei besonderen Anlässen, nach Baumaßnahmen oder zur hartnäckigen Schmutz- und Fleckenentfernung.</p>
                     </div>
-                    <a href="tel:+491796165318" class="btn btn-glass-light" style="align-self: flex-start;">Mehr erfahren</a>
-                </div>
-
-                <!-- Regular Bento Card 3 -->
-                <div class="bento-card bento-regular">
-                    <div>
-                        <span style="font-size: 0.85rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.75rem;">Objektpflege</span>
-                        <h3>Hausmeisterservice</h3>
-                        <p>Zuverlässige Betreuung rund um Ihre Immobilie, technische Kontrollgänge und Werterhaltung aus einer Hand.</p>
+                    <div style="margin-top: 2rem;">
+                        <a href="tel:+491796165318" style="color: var(--text-light-ink); font-weight: 600; font-size: 0.9rem; display: inline-flex; align-items: center; gap: 0.5rem;">Beratung anfordern →</a>
                     </div>
-                    <a href="tel:+491796165318" class="btn btn-glass-light" style="align-self: flex-start;">Kontakt aufnehmen</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Dark FAQ & Trust Section -->
-    <section class="dark-trust-section">
-        <div class="section-container">
+    <!-- Dark Why-Us & FAQ Section -->
+    <section class="section-dark-extended" id="profil">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" style="color: var(--accent);">Häufige Fragen</span>
+                <h2 class="section-title" style="color: var(--text-dark-ink);">Transparenz und Vertrauen.</h2>
+                <p class="section-lead">Erfahren Sie, warum zahlreiche Unternehmen in München auf die Qualität von EZ Gebäude Service setzen.</p>
+            </div>
+
             <div class="faq-grid">
                 <div>
-                    <span class="section-tag">Häufige Fragen</span>
-                    <h2 class="section-title" style="color: #F5F3EE; margin-bottom: 1.5rem;">Wissenswertes zu unserer Arbeit</h2>
-                    <p style="color: rgba(245, 243, 238, 0.75); margin-bottom: 2rem;">Hier finden Sie klare Antworten auf häufige Fragen rund um unsere Dienstleistungen und die Zusammenarbeit in München.</p>
-                    <a href="tel:+491796165318" class="btn btn-primary">Direkt anrufen</a>
+                    <h3 style="font-size: 1.75rem; margin-bottom: 1rem; color: var(--text-dark-ink);">Ihr zuverlässiger Partner in München</h3>
+                    <p style="color: var(--text-dark-muted); line-height: 1.7; margin-bottom: 2rem;">Mit unserem Standort in der Claudius-Keller-Straße sind wir schnell bei Ihnen vor Ort. Unsere 5-Sterne-Bewertung bei Google spiegelt unseren Anspruch an absolute Kundenzufriedenheit und tadellose Ausführung wider.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=EZ%20Geb%C3%A4ude%20Service&query_place_id=ChIJdSUvms0TsIQRmzKYSoyKCdU" target="_blank" rel="noopener noreferrer" class="btn-secondary">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
                 </div>
-                <div>
+
+                <div class="faq-list">
                     <details>
-                        <summary>Wie vereinbare ich einen Termin für eine Reinigung?</summary>
-                        <div class="faq-content">Sie können uns ganz unkompliziert telefonisch unter +49 179 6165318 oder über WhatsApp erreichen. Wir besprechen Ihr Anliegen direkt und finden einen passenden Termin.</div>
+                        <summary>Wie erhalte ich ein Angebot für mein Objekt?</summary>
+                        <div class="faq-content">
+                            Kontaktieren Sie uns ganz unkompliziert telefonisch oder über WhatsApp. Wir besprechen die Details Ihres Anliegens und erstellen Ihnen ein maßgeschneidertes, unverbindliches Angebot.
+                        </div>
                     </details>
                     <details>
                         <summary>In welchen Stadtteilen von München sind Sie tätig?</summary>
-                        <div class="faq-content">Wir sind in ganz München und im näheren Umland im Einsatz. Unser Standort in der Claudius-Keller-Straße ermöglicht uns kurze Wege zu unseren Kunden.</div>
+                        <div class="faq-content">
+                            Wir sind im gesamten Stadtgebiet von München sowie im umliegenden Landkreis für gewerbliche und private Kunden im Einsatz.
+                        </div>
                     </details>
                     <details>
-                        <summary>Welche Unterlagen oder Angaben werden für ein Angebot benötigt?</summary>
-                        <div class="faq-content">Für ein passgenaues Angebot benötigen wir lediglich die Art des Objekts, die ungefähre Quadratmeterzahl sowie Ihre gewünschten Reinigungsintervalle. Rufen Sie uns dazu einfach an.</div>
-                    </details>
-                    <details>
-                        <summary>Wie erfahre ich die aktuellen Öffnungszeiten?</summary>
-                        <div class="faq-content">Unsere tagesaktuellen Erreichbarkeiten und Öffnungszeiten entnehmen Sie bitte direkt unserem Google-Eintrag oder über den direkten Kontaktweg per Telefon oder WhatsApp.</div>
+                        <summary>Werden eigene Reinigungsmittel mitgebracht?</summary>
+                        <div class="faq-content">
+                            Ja, wir bringen sämtliche erforderlichen professionellen Arbeitsgeräte und umweltschonenden Reinigungsmittel vollständig selbst mit.
+                        </div>
                     </details>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer Section -->
-    <footer class="footer-section">
-        <div class="section-container">
+    <!-- Crisp High-Contrast Contact & Google Maps Footer Band -->
+    <footer class="footer-band" id="kontakt">
+        <div class="container">
             <div class="footer-grid">
-                <div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
-                        <div class="nav-logo-mark">EZ</div>
-                        <span style="font-family: var(--font-heading); font-weight: 700; font-size: 1.2rem; color: #F5F3EE;">EZ Gebäude Service</span>
+                <div class="footer-contact-box">
+                    <div>
+                        <span class="section-tag">Direkter Kontakt</span>
+                        <h2 style="font-size: 2.25rem; color: var(--text-dark-ink); margin-top: 0.5rem; margin-bottom: 1rem;">Sprechen Sie mit uns.</h2>
+                        <p style="color: var(--text-dark-muted);">Wir freuen uns auf Ihre Anfrage und beraten Sie gerne persönlich zu Ihren Reinigungsanforderungen in München.</p>
                     </div>
-                    <p style="color: rgba(245, 243, 238, 0.7); font-size: 0.95rem; max-width: 320px; margin-bottom: 1.5rem;">Ihr zuverlässiger Partner für professionelle Gebäudereinigung und Werterhaltung in München.</p>
-                    <div style="color: rgba(245, 243, 238, 0.9); font-size: 0.9rem;">
-                        Claudius-Keller-Straße 20<br>81669 München<br>
-                        Telefon: <a href="tel:+491796165318" style="color: var(--accent); text-decoration: none;">+49 179 6165318</a>
+
+                    <div class="contact-methods">
+                        <div class="contact-item">
+                            <div>
+                                <span>Telefonische Erreichbarkeit</span>
+                                <a href="tel:+491796165318" style="font-weight: 600; color: var(--text-dark-ink);">+49 179 6165318</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div>
+                                <span>Direkter Chat</span>
+                                <a href="https://wa.me/491796165318" target="_blank" rel="noopener noreferrer" style="font-weight: 600; color: var(--accent);">Per WhatsApp schreiben →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <a href="tel:+491796165318" class="btn-primary">Jetzt anrufen</a>
                     </div>
                 </div>
-                <div>
-                    <h4 style="color: #F5F3EE; font-size: 1.05rem; margin-bottom: 1.25rem;">Direktkontakt</h4>
-                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem;">
-                        <li><a href="tel:+491796165318" style="color: rgba(245, 243, 238, 0.8); text-decoration: none;">Jetzt anrufen</a></li>
-                        <li><a href="https://wa.me/491796165318" target="_blank" rel="noopener noreferrer" style="color: rgba(245, 243, 238, 0.8); text-decoration: none;">Per WhatsApp schreiben</a></li>
-                        <li><a href="https://www.google.com/maps/search/?api=1&query=EZ%20Geb%C3%A4ude%20Service&query_place_id=ChIJdSUvms0TsIQRmzKYSoyKCdU" target="_blank" rel="noopener noreferrer" style="color: rgba(245, 243, 238, 0.8); text-decoration: none;">Route auf Google Maps</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 style="color: #F5F3EE; font-size: 1.05rem; margin-bottom: 1.25rem;">Leistungen</h4>
-                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem; color: rgba(245, 243, 238, 0.8); font-size: 0.95rem;">
-                        <li>Unterhaltsreinigung</li>
-                        <li>Glas- & Fensterreinigung</li>
-                        <li>Bau- & Grundreinigung</li>
-                        <li>Hausmeisterservice</li>
-                    </ul>
+
+                <div class="footer-contact-box" style="justify-content: space-between;">
+                    <div>
+                        <span class="section-tag">Standort</span>
+                        <h3 style="font-size: 1.5rem; color: var(--text-dark-ink); margin-top: 0.5rem; margin-bottom: 1rem;">EZ Gebäude Service</h3>
+                        <p style="color: var(--text-dark-muted); margin-bottom: 1.5rem;">Claudius-Keller-Straße 20<br>81669 München</p>
+                    </div>
+                    <div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=EZ%20Geb%C3%A4ude%20Service&query_place_id=ChIJdSUvms0TsIQRmzKYSoyKCdU" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="width: 100%; justify-content: center;">Auf Google Maps ansehen</a>
+                    </div>
                 </div>
             </div>
 
-            <div class="footer-bottom">
-                <div>© EZ Gebäude Service. Alle Rechte vorbehalten.</div>
+            <div class="legal-notice">
+                <div>&copy; EZ Gebäude Service. Alle Rechte vorbehalten.</div>
                 <div>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</div>
             </div>
         </div>
     </footer>
 
-    <!-- Mobile Bottom Action Bar -->
-    <div class="mobile-action-bar">
-        <a href="tel:+491796165318" class="mobile-action-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-            Anrufen
-        </a>
-        <a href="https://wa.me/491796165318" target="_blank" rel="noopener noreferrer" class="mobile-action-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-            WhatsApp
-        </a>
-        <a href="https://www.google.com/maps/search/?api=1&query=EZ%20Geb%C3%A4ude%20Service&query_place_id=ChIJdSUvms0TsIQRmzKYSoyKCdU" target="_blank" rel="noopener noreferrer" class="mobile-action-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-            Route
-        </a>
+    <!-- Mobile Bottom Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+491796165318" class="mobile-btn mobile-btn-primary">Jetzt anrufen</a>
+        <a href="https://wa.me/491796165318" target="_blank" rel="noopener noreferrer" class="mobile-btn mobile-btn-secondary">WhatsApp</a>
     </div>
 
     <!-- Toast Element -->
-    <div class="toast" id="toast">Adresse in die Zwischenablage kopiert.</div>
+    <div id="toast" class="toast">Adresse in die Zwischenablage kopiert!</div>
 
+    <!-- JavaScript Funktionen -->
     <script>
-        // Scroll Progress Bar
-        window.addEventListener('scroll', () => {
-            const winScroll = document.documentElement.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
-            document.getElementById('progressBar').style.width = scrolled + '%';
-        });
-
-        // Copy Address Function with Toast
         function copyAddress() {
             const addressText = "Claudius-Keller-Straße 20, 81669 München";
             navigator.clipboard.writeText(addressText).then(() => {
@@ -1072,65 +1020,33 @@
     </script>
 <script id="v10-contrast-guard">
 (function(){
-  function parseRgb(str){
-    if(!str||str==='transparent') return null;
-    var m=str.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);
-    if(!m) return null;
-    var a=m[4]!==undefined?parseFloat(m[4]):1;
-    return {r:parseFloat(m[1]),g:parseFloat(m[2]),b:parseFloat(m[3]),a:a};
-  }
-  function lum(c){
-    var arr=[c.r,c.g,c.b].map(function(v){
-      v/=255;
-      return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);
-    });
-    return 0.2126*arr[0]+0.7152*arr[1]+0.0722*arr[2];
-  }
-  function ratio(c1,c2){
-    var l1=lum(c1),l2=lum(c2);
-    return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);
-  }
-  function effectiveBg(el){
-    var cur=el;
-    while(cur&&cur.nodeType===1){
-      var cs=getComputedStyle(cur);
-      var bg=parseRgb(cs.backgroundColor);
-      if(bg&&bg.a>=0.5) return bg;
-      cur=cur.parentElement;
-    }
-    return parseRgb(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};
-  }
-  function runContrastGuard(){
-    var white={r:245,g:243,b:238,a:1}, dark={r:20,g:23,b:31,a:1};
-    var sel='a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]';
-    var nodes=document.querySelectorAll(sel);
-    for(var i=0;i<nodes.length;i++){
-      var el=nodes[i];
-      if(el.closest&&el.closest('#trade-visual-v10')) continue;
-      var cs=getComputedStyle(el);
-      if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0)) continue;
-      var fg=parseRgb(cs.color);
-      if(!fg||fg.a<0.15) continue;
-      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1) continue;
-      var bg=effectiveBg(el);
-      var cr=ratio(fg,bg);
-      var isBody=(el.tagName==='P'||el.tagName==='LI');
-      var minCr=isBody?4.0:3.4;
-      if(cr<minCr){
-        var useLight=ratio(white,bg)>=ratio(dark,bg);
-        el.style.setProperty('color',useLight?'#F5F3EE':'#14171F','important');
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
         if(el.tagName==='A'||el.tagName==='BUTTON'){
-          var ownBg=parseRgb(cs.backgroundColor);
-          if(!ownBg||ownBg.a<0.5){
-            el.style.setProperty('border-color',useLight?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
-            el.style.setProperty('background-color',useLight?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
           }
         }
       }
     }
   }
-  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',runContrastGuard);}
-  else{runContrastGuard();}
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
 })();
 </script>
 </body>
