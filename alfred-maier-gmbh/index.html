@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Alfred Maier GmbH — KFZ-Werkstatt in Frankfurt am Main-Innenstadt I">
+  <meta property="og:description" content="Alfred Maier GmbH in Frankfurt am Main-Innenstadt I. Bewertet mit 4.3★ (28 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EA%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alfred Maier GmbH | KFZ-Werkstatt & Service in Frankfurt am Main-Innenstadt I</title>
+    <meta name="description" content="Präzise KFZ-Werkstatt & Service in Frankfurt am Main-Innenstadt I. Professionelle Fahrzeugdiagnose, Reparatur und Wartung direkt in der Schmidtstraße.">
+    
+    <!-- Lokale DSGVO-konforme Typografie -->
+    <link rel="stylesheet" href="../fonts/fonts.css">
+
+    <style>
+        :root {
+            --bg-dark: #0F141E;
+            --surface-dark: #171F2E;
+            --surface-dark-glass: rgba(23, 31, 46, 0.75);
+            --border-dark: rgba(255, 255, 255, 0.12);
+            
+            --bg-light: #F4F6F9;
+            --surface-light: #E7ECF3;
+            --surface-light-card: #FFFFFF;
+            --border-light: rgba(21, 24, 31, 0.1);
+            
+            --ink-dark: #15181F;
+            --ink-muted-dark: #5A6376;
+            --ink-light: #F5F3EE;
+            --ink-muted-light: #A3AAB8;
+            
+            --accent: #4C84D4;
+            --accent-hover: #3A6EB8;
+            --accent-glow: rgba(76, 132, 212, 0.25);
+            
+            --font-heading: "Space Grotesk", system-ui, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            
+            --transition-smooth: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-dark);
+            color: var(--ink-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* Utility classes */
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 clamp(1.25rem, 3vw, 2.5rem);
+        }
+
+        /* Toast Notification */
+        #toast {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--surface-dark);
+            color: var(--ink-light);
+            border: 1px solid var(--accent);
+            padding: 0.85rem 1.5rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            transform: translateY(150%);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 1000;
+        }
+        #toast.show {
+            transform: translateY(0);
+        }
+
+        /* Floating Navbar */
+        .nav-wrapper {
+            position: fixed;
+            top: 1.25rem;
+            left: 0;
+            width: 100%;
+            z-index: 100;
+            display: flex;
+            justify-content: center;
+            padding: 0 1rem;
+        }
+
+        .navbar {
+            background: rgba(15, 20, 30, 0.8);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            padding: 0.75rem 1.25rem;
+            border-radius: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            max-width: 1100px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .brand-monogram {
+            width: 36px;
+            height: 36px;
+            background: var(--accent);
+            color: var(--ink-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        .brand-name {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--ink-light);
+            letter-spacing: -0.01em;
+        }
+
+        .nav-links {
+            display: none;
+            align-items: center;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        @media (min-width: 860px) {
+            .nav-links {
+                display: flex;
+            }
+        }
+
+        .nav-links a {
+            font-size: 0.9rem;
+            color: var(--ink-muted-light);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-links a:hover {
+            color: var(--ink-light);
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--ink-light);
+            padding: 0.65rem 1.35rem;
+            border-radius: 100px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: var(--transition-smooth);
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 14px var(--accent-glow);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--ink-light);
+            padding: 0.65rem 1.35rem;
+            border-radius: 100px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: var(--transition-smooth);
+            border: 1px solid var(--border-dark);
+            backdrop-filter: blur(8px);
+            cursor: pointer;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-1px);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            padding-top: clamp(6.5rem, 10vw, 8.5rem);
+            padding-bottom: clamp(3rem, 5vw, 4.5rem);
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .hero-content {
+            max-width: 840px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .rating-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-dark);
+            padding: 0.4rem 1rem;
+            border-radius: 100px;
+            font-size: 0.85rem;
+            color: var(--ink-muted-light);
+            margin-bottom: 1.5rem;
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .rating-badge strong {
+            color: var(--ink-light);
+        }
+
+        .stars {
+            color: #E5A93D;
+            letter-spacing: 1px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+            line-height: 1.08;
+            color: var(--ink-light);
+            margin-bottom: 1.5rem;
+            animation: fadeIn 0.8s 0.12s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+
+        .hero p {
+            font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+            color: var(--ink-muted-light);
+            max-width: 640px;
+            margin: 0 auto 2.5rem;
+            animation: fadeIn 0.8s 0.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-bottom: 3.5rem;
+            animation: fadeIn 0.8s 0.28s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+
+        /* Info Dock */
+        .info-dock {
+            background: var(--surface-dark-glass);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 20px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            position: relative;
+            z-index: 2;
+            animation: fadeIn 0.8s 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+
+        @media (min-width: 768px) {
+            .info-dock {
+                grid-template-columns: repeat(3, 1fr);
+                align-items: center;
+            }
+        }
+
+        .dock-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            padding: 0.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .dock-item:not(:last-child) {
+                border-right: 1px solid var(--border-dark);
+            }
+        }
+
+        .dock-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--ink-muted-light);
+            font-family: var(--font-heading);
+            font-weight: 600;
+        }
+
+        .dock-value {
+            font-size: 0.95rem;
+            color: var(--ink-light);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .copy-btn {
+            background: none;
+            border: 1px solid var(--border-dark);
+            color: var(--ink-muted-light);
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .copy-btn:hover {
+            background: rgba(255,255,255,0.1);
+            color: var(--ink-light);
+            border-color: var(--ink-light);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Sculpted Light Section 2 */
+        .sculpted-section {
+            background-color: var(--bg-light);
+            color: var(--ink-dark);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            box-shadow: 0 -20px 52px rgba(0,0,0,0.28);
+            padding: clamp(5rem, 8vw, 8rem) 0;
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin-bottom: 4rem;
+        }
+
+        .section-tag {
+            font-family: var(--font-heading);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            margin-bottom: 1rem;
+            display: block;
+            font-weight: 600;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 4vw, 3.25rem);
+            color: var(--ink-dark);
+            line-height: 1.15;
+        }
+
+        /* Asymmetric Editorial Service Showcase */
+        .service-showcase {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 992px) {
+            .service-showcase {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .service-card {
+            background: var(--surface-light-card);
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            padding: clamp(2rem, 3vw, 3rem);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: var(--transition-smooth);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 32px rgba(21, 24, 31, 0.06);
+            border-color: rgba(76, 132, 212, 0.3);
+        }
+
+        .service-card.highlight {
+            background: var(--surface-dark);
+            color: var(--ink-light);
+            border-color: transparent;
+        }
+
+        .service-card.highlight .service-desc,
+        .service-card.highlight .service-num {
+            color: var(--ink-muted-light);
+        }
+
+        .service-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 2.5rem;
+        }
+
+        .service-num {
+            font-family: var(--font-heading);
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--ink-muted-dark);
+            letter-spacing: 0.05em;
+        }
+
+        .service-icon-box {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: var(--surface-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            font-size: 1.25rem;
+        }
+
+        .service-card.highlight .service-icon-box {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--ink-light);
+        }
+
+        .service-title {
+            font-size: clamp(1.35rem, 2vw, 1.75rem);
+            margin-bottom: 1rem;
+            line-height: 1.25;
+        }
+
+        .service-desc {
+            font-size: 0.95rem;
+            color: var(--ink-muted-dark);
+            line-height: 1.6;
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background: var(--surface-dark);
+            color: var(--ink-light);
+            padding: 3rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+            margin: 6rem 0;
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: scrollText 25s linear infinite;
+            font-family: var(--font-heading);
+            font-size: clamp(1.5rem, 3vw, 2.5rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+            color: rgba(245, 243, 238, 0.85);
+        }
+
+        .kinetic-track span {
+            margin-right: 2rem;
+            color: var(--accent);
+        }
+
+        @keyframes scrollText {
+            from { transform: translateX(0); }
+            to { transform: translateX(-50%); }
+        }
+
+        /* Practical Info & FAQ Section */
+        .info-faq-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+        }
+
+        @media (min-width: 992px) {
+            .info-faq-grid {
+                grid-template-columns: 1fr 1.25fr;
+                gap: 6rem;
+            }
+        }
+
+        .info-box {
+            background: var(--surface-light-card);
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            padding: 2.5rem;
+        }
+
+        .info-box h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1.25rem;
+            color: var(--ink-dark);
+        }
+
+        .info-box p {
+            color: var(--ink-muted-dark);
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+        }
+
+        .faq-accordion {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details {
+            background: var(--surface-light-card);
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: var(--transition-smooth);
+        }
+
+        details[open] {
+            border-color: var(--accent);
+            box-shadow: 0 8px 24px rgba(21, 24, 31, 0.04);
+        }
+
+        summary {
+            padding: 1.25rem 1.5rem;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 1.05rem;
+            color: var(--ink-dark);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: "+";
+            font-size: 1.25rem;
+            color: var(--accent);
+            transition: transform 0.3s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-content {
+            padding: 0 1.5rem 1.5rem;
+            color: var(--ink-muted-dark);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Closing Contact & Map Band */
+        .closing-section {
+            background: var(--bg-dark);
+            color: var(--ink-light);
+            padding: clamp(6rem, 10vw, 10rem) 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .closing-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        @media (min-width: 992px) {
+            .closing-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .closing-content h2 {
+            font-size: clamp(2.25rem, 4.5vw, 3.75rem);
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            color: var(--ink-light);
+        }
+
+        .closing-content p {
+            color: var(--ink-muted-light);
+            font-size: 1.1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .closing-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .map-card {
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            border-radius: 24px;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .map-card h3 {
+            font-size: 1.25rem;
+            color: var(--ink-light);
+        }
+
+        .map-details {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            color: var(--ink-muted-light);
+            font-size: 0.95rem;
+        }
+
+        .map-detail-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #090C12;
+            color: var(--ink-muted-light);
+            padding: 3rem 0;
+            border-top: 1px solid var(--border-dark);
+            font-size: 0.85rem;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            align-items: center;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .footer-content {
+                flex-direction: row;
+                justify-content: space-between;
+                text-align: left;
+            }
+        }
+
+        /* Mobile Bottom Bar */
+        .mobile-bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(15, 20, 30, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.75rem 1rem;
+            display: flex;
+            gap: 0.75rem;
+            z-index: 99;
+        }
+
+        @media (min-width: 769px) {
+            .mobile-bottom-bar {
+                display: none;
+            }
+        }
+
+        .mobile-bottom-bar .btn-primary,
+        .mobile-bottom-bar .btn-secondary {
+            flex: 1;
+            justify-content: center;
+            padding: 0.75rem;
+            font-size: 0.85rem;
+        }
+
+        /* Padding bottom for mobile to avoid overlap with bottom bar */
+        @media (max-width: 768px) {
+            body {
+                padding-bottom: 4.5rem;
+            }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#4C84D4;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#0F141E!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/auto-repair.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#0F141E 68%,transparent) 0%,color-mix(in srgb,#0F141E 58%,transparent) 46%,color-mix(in srgb,#0F141E 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#4C84D4;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#4C84D4 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- Toast Benachrichtigung -->
+    <div id="toast">Adresse erfolgreich kopiert!</div>
+
+    <!-- Floating Navbar -->
+    <div class="nav-wrapper">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <div class="brand-monogram">AM</div>
+                <span class="brand-name">Alfred Maier GmbH</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#leistungen">Leistungen</a></li>
+                <li><a href="#service">Service & Info</a></li>
+                <li><a href="#kontakt">Kontakt & Anfahrt</a></li>
+            </ul>
+            <a href="tel:+4969388222" class="btn-primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
+                Jetzt anrufen
+            </a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" data-hero-bg="true">
+        <div class="container">
+            <div class="hero-content">
+                <div class="rating-badge">
+                    <span class="stars">★★★★★</span>
+                    <span>Google Bewertung: <strong>4.3 / 5</strong> (28 Bewertungen)</span>
+                </div>
+                
+                <h1>KFZ-Werkstatt & Service in Frankfurt am Main</h1>
+                <p>Präzise Fahrzeugdiagnose, fachgerechte Reparaturen und kompromisslose Zuverlässigkeit direkt in der Schmidtstraße.</p>
+                
+                <div class="hero-cta-group">
+                    <a href="tel:+4969388222" class="btn-primary">
+                        <span>Jetzt anrufen</span>
+                        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Alfred%20Maier%20GmbH%20Schmidtstra%C3%9Fe%2059%2C%2060326%20Frankfurt%20am%20Main-Innenstadt%20I" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                        <span>Route starten</span>
+                        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    </a>
+                </div>
+
+                <!-- Info Dock -->
+                <div class="info-dock">
+                    <div class="dock-item">
+                        <span class="dock-label">Fachbereich</span>
+                        <div class="dock-value">
+                            <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="KFZ-Werkstatt &amp; Service">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 4" stroke-opacity="0.38"/><g class="tv10-sway"><path d="M41.5 18.5a9.5 9.5 0 0 0-12.1 11.4L17 42.3a3.2 3.2 0 1 0 4.5 4.5l12.4-12.4a9.5 9.5 0 0 0 11.4-12.1l-5 5-3.8-3.8 5-5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></g><circle cx="20" cy="44" r="2" fill="#4C84D4" class="tv10-pulse"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">KFZ-Werkstatt &amp; Service</span>
+      <span class="tv10-sub">Diagnose · Wartung · Reparatur</span>
+    </div>
+  </div>
+                            <span>KFZ-Werkstatt & Service</span>
+                        </div>
+                    </div>
+                    <div class="dock-item">
+                        <span class="dock-label">Standort</span>
+                        <div class="dock-value">
+                            <span id="address-text">Schmidtstraße 59, 60326 Frankfurt</span>
+                            <button class="copy-btn" onclick="copyAddress()">Kopieren</button>
+                        </div>
+                    </div>
+                    <div class="dock-item">
+                        <span class="dock-label">Direktkontakt</span>
+                        <div class="dock-value">
+                            <a href="tel:+4969388222" style="color: var(--ink-light); text-decoration: underline;">+49 69 388222</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sculpted Light Section 2 -->
+    <section class="sculpted-section" id="leistungen">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Fachkompetenz</span>
+                <h2>Przise Diagnostik und technischer Service für Ihr Fahrzeug</h2>
+            </div>
+
+            <!-- Asymmetric Editorial Service Showcase -->
+            <div class="service-showcase">
+                <div class="service-card">
+                    <div class="service-top">
+                        <span class="service-num">01</span>
+                        <div class="service-icon-box">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="service-title">Fahrzeugdiagnose</h3>
+                        <p class="service-desc">Moderne Analyse elektronischer Steuereinheiten zur schnellen und exakten Identifikation von Fehlerquellen und Störungen.</p>
+                    </div>
+                </div>
+
+                <div class="service-card highlight">
+                    <div class="service-top">
+                        <span class="service-num">02</span>
+                        <div class="service-icon-box">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="service-title" style="color: var(--ink-light);">Reparatur & Wartung</h3>
+                        <p class="service-desc" style="color: var(--ink-muted-light);">Fachgerechte Instandsetzung mechanischer und technischer Komponenten nach Herstellervorgaben für maximale Betriebssicherheit.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-top">
+                        <span class="service-num">03</span>
+                        <div class="service-icon-box">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="service-title">Inspektion</h3>
+                        <p class="service-desc">Regelmäßige Durchsichten aller sicherheitsrelevanten Baugruppen zur Erhaltung der Fahrbereitschaft und des Fahrzeugwerts.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-top">
+                        <span class="service-num">04</span>
+                        <div class="service-icon-box">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="service-title">Bremsen & Fahrwerk</h3>
+                        <p class="service-desc">Prüfung und Austausch verschleißanfälliger Teile an Bremssystemen und Radaufhängungen mit hochwertigen Ersatzteilen.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kinetic Typography Band -->
+            <div class="kinetic-band">
+                <div class="kinetic-track">
+                    KFZ-WERTARBEIT IN FRANKFURT <span>//</span> FAHRZEUGDIAGNOSE <span>//</span> SCHMIDTSTRASSE 59 <span>//</span> FACHGERECHTE REPARATUR <span>//</span> 
+                    KFZ-WERTARBEIT IN FRANKFURT <span>//</span> FAHRZEUGDIAGNOSE <span>//</span> SCHMIDTSTRASSE 59 <span>//</span> FACHGERECHTE REPARATUR <span>//</span> 
+                </div>
+            </div>
+
+            <!-- Practical Info & Interactive FAQ -->
+            <div class="info-faq-grid" id="service">
+                <div class="info-box">
+                    <h3>Standort & Erreichbarkeit</h3>
+                    <p>Unsere Werkstatt befindet sich zentral gelegen in Frankfurt am Main-Innenstadt I. Wir sind Ihr direkter Ansprechpartner für alle technischen Fragen rund um Ihr Kraftfahrzeug.</p>
+                    <div style="margin-bottom: 2rem;">
+                        <strong style="display: block; color: var(--ink-dark); margin-bottom: 0.25rem; font-family: var(--font-heading);">Adresse:</strong>
+                        <span style="color: var(--ink-muted-dark);">Schmidtstraße 59<br>60326 Frankfurt am Main-Innenstadt I</span>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Alfred%20Maier%20GmbH%20Schmidtstra%C3%9Fe%2059%2C%2060326%20Frankfurt%20am%20Main-Innenstadt%20I" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                        Aktuelle Öffnungszeiten & Route auf Google Maps
+                    </a>
+                </div>
+
+                <div class="faq-accordion">
+                    <details>
+                        <summary>Wie vereinbare ich am besten einen Termin?</summary>
+                        <div class="faq-content">
+                            Sie erreichen uns am schnellsten telefonisch unter der Nummer +49 69 388222, um Ihr Anliegen zu besprechen und zeitnah einen passenden Termin zu vereinbaren.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>Welche Unterlagen sollte ich zum Werkstatttermin mitbringen?</summary>
+                        <div class="faq-content">
+                            Bitte bringen Sie nach Möglichkeit Ihren Fahrzeugschein (zulassungsbescheinigung Teil I) sowie vorhandene Unterlagen über frühere Wartungen oder Reparaturen mit.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>Bieten Sie eine Vorab-Beratung zu anfallenden Kosten an?</summary>
+                        <div class="faq-content">
+                            Nach einer gründlichen Diagnose an Ihrem Fahrzeug erstellen wir Ihnen eine transparente Übersicht der notwendigen Arbeitsschritte und besprechen das weitere Vorgehen persönlich mit Ihnen.
+                        </div>
+                    </details>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Deep Dark Closing Contact & Google Maps Band -->
+    <section class="closing-section" id="kontakt">
+        <div class="container">
+            <div class="closing-grid">
+                <div class="closing-content">
+                    <span class="section-tag">Direkter Kontakt</span>
+                    <h2>Sprechen Sie mit Ihrem KFZ-Experten in Frankfurt</h2>
+                    <p>Haben Sie Fragen zu unseren Leistungen oder möchten Sie direkt einen Termin abstimmen? Unser Team steht Ihnen telefonisch zur Verfügung.</p>
+                    <div class="closing-actions">
+                        <a href="tel:+4969388222" class="btn-primary" style="font-size: 1rem; padding: 0.85rem 1.75rem;">
+                            <span>Jetzt anrufen: +49 69 388222</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="map-card">
+                    <h3>Anfahrt & Standort</h3>
+                    <div class="map-details">
+                        <div class="map-detail-row">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="flex-shrink: 0; color: var(--accent);"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Schmidtstraße 59, 60326 Frankfurt am Main-Innenstadt I</span>
+                        </div>
+                        <div class="map-detail-row">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="flex-shrink: 0; color: var(--accent);"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span>+49 69 388222</span>
+                        </div>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Alfred%20Maier%20GmbH%20Schmidtstra%C3%9Fe%2059%2C%2060326%20Frankfurt%20am%20Main-Innenstadt%20I" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="justify-content: center; margin-top: 1rem;">
+                        Route auf Google Maps öffnen
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <strong style="color: var(--ink-light); font-family: var(--font-heading);">Alfred Maier GmbH</strong>
+                    <p style="margin-top: 0.25rem;">KFZ-Werkstatt & Service • Schmidtstraße 59, 60326 Frankfurt am Main-Innenstadt I</p>
+                </div>
+                <div>
+                    <p>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+4969388222" class="btn-primary">
+            Jetzt anrufen
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Alfred%20Maier%20GmbH%20Schmidtstra%C3%9Fe%2059%2C%2060326%20Frankfurt%20am%20Main-Innenstadt%20I" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+            Route starten
+        </a>
+    </div>
+
+    <script>
+        function copyAddress() {
+            const addressText = document.getElementById('address-text').innerText;
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 3000);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
