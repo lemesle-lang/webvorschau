@@ -11,23 +11,30 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ER%3C%2Ftext%3E%3C%2Fsvg%3E">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reifenservice Ali | Nürnberg | Reifen- & Räderservice</title>
+    <title>Reifenservice Ali — Reifen- & Räderservice in Nürnberg</title>
     <link rel="stylesheet" href="../fonts/fonts.css">
     <style>
         :root {
-            --bg-hero: #12151C;
+            --bg-dark: #12151C;
             --surface-dark: #1B202B;
-            --surface-light: #F4F6F9;
-            --surface-card: #E8ECF2;
-            --ink-dark: #15181F;
-            --ink-light: #F5F3EE;
-            --ink-muted: #9BA3AF;
+            --surface-dark-glass: rgba(27, 32, 43, 0.75);
+            --bg-light: #F4F6F9;
+            --surface-light: #E8ECF2;
+            --text-light: #F5F3EE;
+            --text-dark: #15181F;
+            --text-muted: #9AA4B2;
+            --text-muted-dark: #5A6475;
             --accent: #4E8CD8;
             --accent-hover: #3b72b4;
             --border-dark: rgba(245, 243, 238, 0.12);
             --border-light: rgba(21, 24, 31, 0.12);
-            --font-head: "Space Grotesk", system-ui, sans-serif;
+            
+            --font-heading: "Space Grotesk", system-ui, sans-serif;
             --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            
+            --radius-pill: 9999px;
+            --radius-card: 16px;
+            --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
         }
 
         *, *::before, *::after {
@@ -38,21 +45,17 @@
 
         html {
             scroll-behavior: smooth;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            font-family: var(--font-body);
+            font-size: 16px;
+            -webkit-font-smoothing: antialiased;
         }
 
         body {
-            font-family: var(--font-body);
-            background-color: var(--bg-hero);
-            color: var(--ink-light);
-            line-height: 1.6;
-            -webkit-font-smoothing: antialiased;
             overflow-x: hidden;
-        }
-
-        h1, h2, h3, h4 {
-            font-family: var(--font-head);
-            font-weight: 700;
-            letter-spacing: -0.03em;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
         }
 
         a {
@@ -60,141 +63,151 @@
             text-decoration: none;
         }
 
-        /* FLOATING NAVBAR */
+        ul {
+            list-style: none;
+        }
+
+        /* TYPOGRAPHY */
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            letter-spacing: -0.03em;
+            font-weight: 700;
+        }
+
+        /* NAVIGATION */
         .nav-container {
             position: fixed;
             top: 1.5rem;
             left: 50%;
             transform: translateX(-50%);
-            width: min(92%, 1200px);
-            z-index: 1000;
-            background: rgba(18, 21, 28, 0.75);
+            width: min(1200px, 92%);
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(18, 21, 28, 0.85);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
             border: 1px solid var(--border-dark);
-            border-radius: 9999px;
             padding: 0.75rem 1.5rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
+            border-radius: var(--radius-pill);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
         }
 
-        .nav-brand {
+        .brand {
             display: flex;
             align-items: center;
             gap: 0.75rem;
-            font-family: var(--font-head);
+            font-family: var(--font-heading);
             font-weight: 700;
-            font-size: 1.1rem;
-            color: var(--ink-light);
+            font-size: 1.05rem;
+            color: var(--text-light);
         }
 
-        .nav-monogram {
+        .brand-monogram {
             width: 32px;
             height: 32px;
             background: var(--accent);
-            color: var(--ink-light);
+            color: #fff;
             border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+            display: grid;
+            place-items: center;
             font-size: 0.9rem;
             font-weight: 700;
         }
 
         .nav-links {
-            display: none;
+            display: flex;
             gap: 2rem;
-            font-size: 0.9rem;
-            color: var(--ink-muted);
-            font-weight: 500;
+            align-items: center;
         }
 
-        @media (min-width: 768px) {
+        @media (max-width: 900px) {
             .nav-links {
-                display: flex;
+                display: none;
             }
         }
 
+        .nav-links a {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            transition: var(--transition);
+        }
+
         .nav-links a:hover {
-            color: var(--ink-light);
+            color: var(--text-light);
         }
 
-        .btn-accent {
-            background-color: var(--accent);
-            color: var(--ink-light);
+        .nav-cta {
+            background: var(--accent);
+            color: #fff;
             padding: 0.6rem 1.25rem;
-            border-radius: 9999px;
+            border-radius: var(--radius-pill);
+            font-size: 0.875rem;
             font-weight: 600;
-            font-size: 0.9rem;
-            transition: background-color 0.2s ease, transform 0.2s ease;
+            transition: var(--transition);
             display: inline-flex;
             align-items: center;
             gap: 0.5rem;
-            border: none;
-            cursor: pointer;
         }
 
-        .btn-accent:hover {
-            background-color: var(--accent-hover);
-            transform: translateY(-1px);
-        }
-
-        .btn-secondary-dark {
-            background: rgba(255, 255, 255, 0.05);
-            color: var(--ink-light);
-            border: 1px solid var(--border-dark);
-            padding: 0.6rem 1.25rem;
-            border-radius: 9999px;
-            font-weight: 600;
-            font-size: 0.9rem;
-            backdrop-filter: blur(8px);
-            transition: background 0.2s ease, transform 0.2s ease;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            cursor: pointer;
-        }
-
-        .btn-secondary-dark:hover {
-            background: rgba(255, 255, 255, 0.1);
+        .nav-cta:hover {
+            background: var(--accent-hover);
             transform: translateY(-1px);
         }
 
         /* HERO SECTION */
         .hero {
             position: relative;
-            padding: clamp(4.5rem, 7.5vw, 6.5rem) 1.5rem clamp(3rem, 5vw, 4.5rem);
+            padding: clamp(6.5rem, 9.5vw, 9rem) 0 clamp(3rem, 5vw, 4.5rem);
             min-height: auto;
             display: flex;
             flex-direction: column;
             justify-content: center;
-            align-items: center;
-            text-align: center;
+            background-color: var(--bg-dark);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(18, 21, 28, 0.82);
+            z-index: 1;
+        }
+
+        .hero[data-hero-bg="true"] {
+            background-size: cover;
+            background-position: center;
+        }
+
+        .container {
+            width: min(1200px, 92%);
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
         }
 
         .hero-content {
-            max-width: 900px;
-            margin: 0 auto;
+            max-width: 800px;
+            margin: 0 auto 4rem auto;
+            text-align: center;
             display: flex;
             flex-direction: column;
             align-items: center;
-            gap: 1.5rem;
-            z-index: 2;
         }
 
         .rating-pill {
             display: inline-flex;
             align-items: center;
-            gap: 0.5rem;
-            background: rgba(255, 255, 255, 0.06);
+            gap: 0.6rem;
+            background: rgba(255, 255, 255, 0.05);
             border: 1px solid var(--border-dark);
-            padding: 0.4rem 1rem;
-            border-radius: 9999px;
-            font-size: 0.85rem;
-            color: var(--ink-light);
-            font-weight: 500;
-            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            padding: 0.5rem 1.25rem;
+            border-radius: var(--radius-pill);
+            font-size: 0.875rem;
+            margin-bottom: 2rem;
+            color: var(--text-light);
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
         }
 
         .stars {
@@ -203,90 +216,144 @@
         }
 
         .hero h1 {
-            font-size: clamp(2.5rem, 6vw, 4.8rem);
-            line-height: 1.1;
-            color: var(--ink-light);
-            animation: fadeIn 0.8s 120ms cubic-bezier(0.16, 1, 0.3, 1) both;
+            font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+            line-height: 1.08;
+            margin-bottom: 1.5rem;
+            color: var(--text-light);
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 120ms both;
         }
 
         .hero p {
-            font-size: clamp(1rem, 2vw, 1.25rem);
-            color: var(--ink-muted);
-            max-width: 650px;
-            line-height: 1.5;
-            animation: fadeIn 0.8s 170ms cubic-bezier(0.16, 1, 0.3, 1) both;
+            font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+            color: var(--text-muted);
+            line-height: 1.6;
+            margin-bottom: 2.5rem;
+            max-width: 620px;
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 200ms both;
         }
 
         .hero-cta-group {
             display: flex;
-            flex-wrap: wrap;
             gap: 1rem;
+            flex-wrap: wrap;
             justify-content: center;
-            margin-top: 0.5rem;
-            animation: fadeIn 0.8s 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 280ms both;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: #fff;
+            padding: 0.9rem 2rem;
+            border-radius: var(--radius-pill);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--text-light);
+            border: 1px solid var(--border-dark);
+            padding: 0.9rem 2rem;
+            border-radius: var(--radius-pill);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: rgba(245, 243, 238, 0.3);
+            transform: translateY(-2px);
         }
 
         /* INFO DOCK */
         .info-dock {
-            width: min(100%, 1100px);
-            margin: 4rem auto 0;
-            background: rgba(27, 32, 43, 0.6);
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            background: var(--surface-dark-glass);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
             border: 1px solid var(--border-dark);
-            border-radius: 20px;
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 1.5rem;
-            padding: 1.5rem;
-            text-align: left;
-            z-index: 2;
-            animation: fadeIn 0.8s 270ms cubic-bezier(0.16, 1, 0.3, 1) both;
+            border-radius: var(--radius-card);
+            padding: 1.75rem;
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 360ms both;
         }
 
-        @media (min-width: 768px) {
+        @media (max-width: 900px) {
             .info-dock {
-                grid-template-columns: repeat(3, 1fr);
-                align-items: center;
+                grid-template-columns: 1fr;
+                gap: 1.25rem;
             }
         }
 
         .dock-item {
             display: flex;
             flex-direction: column;
-            gap: 0.35rem;
+            justify-content: center;
+            gap: 0.4rem;
+            position: relative;
+        }
+
+        .dock-item:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            right: -0.75rem;
+            top: 15%;
+            height: 70%;
+            width: 1px;
+            background: var(--border-dark);
+        }
+
+        @media (max-width: 900px) {
+            .dock-item:not(:last-child)::after {
+                display: none;
+            }
         }
 
         .dock-label {
             font-size: 0.75rem;
             text-transform: uppercase;
             letter-spacing: 0.08em;
-            color: var(--ink-muted);
+            color: var(--text-muted);
             font-weight: 600;
         }
 
         .dock-value {
-            font-size: 0.95rem;
-            color: var(--ink-light);
+            font-size: 1rem;
             font-weight: 500;
+            color: var(--text-light);
             display: flex;
             align-items: center;
-            gap: 0.5rem;
+            gap: 0.75rem;
         }
 
         .copy-btn {
-            background: none;
-            border: 1px solid var(--border-dark);
-            color: var(--ink-light);
-            padding: 0.2rem 0.5rem;
-            border-radius: 4px;
+            background: rgba(255, 255, 255, 0.08);
+            border: none;
+            color: var(--text-light);
+            padding: 0.25rem 0.6rem;
+            border-radius: 6px;
             font-size: 0.75rem;
             cursor: pointer;
-            transition: background 0.2s;
+            transition: var(--transition);
         }
 
         .copy-btn:hover {
-            background: rgba(255, 255, 255, 0.1);
+            background: var(--accent);
         }
 
         .toast {
@@ -294,16 +361,15 @@
             bottom: 2rem;
             left: 50%;
             transform: translateX(-50%) translateY(100px);
-            background: var(--ink-light);
-            color: var(--ink-dark);
-            padding: 0.5rem 1rem;
-            border-radius: 8px;
-            font-size: 0.85rem;
+            background: var(--text-light);
+            color: var(--text-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: var(--radius-pill);
             font-weight: 600;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            font-size: 0.875rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
             transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-            z-index: 2000;
-            pointer-events: none;
+            z-index: 1000;
         }
 
         .toast.show {
@@ -312,44 +378,39 @@
 
         /* SECTION 2: LIGHT ARCHITECTURAL CANVAS */
         .section-light {
-            background-color: var(--surface-light);
-            color: var(--ink-dark);
+            background-color: var(--bg-light);
+            color: var(--text-dark);
             border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
             position: relative;
             z-index: 3;
             margin-top: -24px;
             box-shadow: 0 -20px 52px rgba(0,0,0,0.28);
-            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
-        }
-
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
+            padding: clamp(5rem, 8vw, 8rem) 0;
         }
 
         .section-header {
-            margin-bottom: 4rem;
             max-width: 700px;
+            margin-bottom: 4rem;
         }
 
-        .section-header span {
-            font-size: 0.8rem;
+        .section-tag {
+            font-size: 0.75rem;
             text-transform: uppercase;
             letter-spacing: 0.1em;
             color: var(--accent);
             font-weight: 700;
+            margin-bottom: 1rem;
             display: block;
-            margin-bottom: 0.75rem;
         }
 
         .section-header h2 {
             font-size: clamp(2rem, 4vw, 3.2rem);
-            color: var(--ink-dark);
+            color: var(--text-dark);
             line-height: 1.15;
         }
 
         /* ASYMMETRIC SERVICE SHOWCASE */
-        .service-grid {
+        .service-showcase {
             display: flex;
             flex-direction: column;
             border-top: 1px solid var(--border-light);
@@ -357,256 +418,250 @@
 
         .service-row {
             display: grid;
-            grid-template-columns: 1fr;
+            grid-template-columns: 80px 1fr 1fr auto;
+            gap: 2rem;
+            align-items: center;
             padding: 2.5rem 0;
             border-bottom: 1px solid var(--border-light);
-            gap: 1.5rem;
-            transition: background-color 0.2s ease;
+            transition: var(--transition);
         }
 
-        @media (min-width: 768px) {
+        @media (max-width: 900px) {
             .service-row {
-                grid-template-columns: 80px 1fr 1.2fr;
-                align-items: start;
-                gap: 2rem;
+                grid-template-columns: 1fr;
+                gap: 1rem;
+                padding: 2rem 0;
             }
+        }
+
+        .service-row.highlight {
+            background: var(--surface-light);
+            padding: 3rem 2rem;
+            border-radius: var(--radius-card);
+            border: none;
+            margin: 1.5rem 0;
         }
 
         .service-num {
-            font-family: var(--font-head);
+            font-family: var(--font-heading);
             font-size: 1.25rem;
-            font-weight: 700;
-            color: var(--accent);
+            font-weight: 600;
+            color: var(--text-muted-dark);
         }
 
         .service-title {
-            font-family: var(--font-head);
             font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--ink-dark);
+            font-weight: 600;
+            color: var(--text-dark);
         }
 
         .service-desc {
-            font-size: 1rem;
-            color: #4b5563;
-            line-height: 1.6;
+            color: var(--text-muted-dark);
+            font-size: 0.95rem;
+            line-height: 1.5;
         }
 
-        .service-highlight-tile {
-            margin-top: 4rem;
-            background: var(--surface-card);
-            border-radius: 24px;
-            padding: 3rem;
+        .service-action {
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .service-link {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--border-light);
             display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
-            align-items: center;
-            border: 1px solid var(--border-light);
+            place-items: center;
+            color: var(--text-dark);
+            transition: var(--transition);
         }
 
-        @media (min-width: 768px) {
-            .service-highlight-tile {
-                grid-template-columns: 1.5fr 1fr;
-            }
-        }
-
-        .highlight-content h3 {
-            font-size: 2rem;
-            margin-bottom: 1rem;
-            color: var(--ink-dark);
-        }
-
-        .highlight-content p {
-            color: #4b5563;
-            margin-bottom: 1.5rem;
+        .service-row:hover .service-link {
+            background: var(--accent);
+            color: #fff;
+            transform: translateX(4px);
         }
 
         /* KINETIC TYPOGRAPHY BAND */
         .kinetic-band {
-            background-color: var(--surface-dark);
-            color: var(--ink-light);
+            background: var(--bg-dark);
+            color: var(--text-light);
             padding: 4rem 0;
             overflow: hidden;
             position: relative;
-            margin: 6rem calc(-50vw + 50%);
-            width: 100vw;
+            margin: 6rem 0;
         }
 
         .kinetic-track {
             display: flex;
             white-space: nowrap;
             gap: 3rem;
-            animation: scrollText 25s linear infinite;
-            font-family: var(--font-head);
-            font-size: clamp(2rem, 4vw, 3.5rem);
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: -0.02em;
+            animation: scrollTrack 25s linear infinite;
         }
 
         .kinetic-item {
+            font-family: var(--font-heading);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
             display: flex;
             align-items: center;
             gap: 3rem;
+            color: rgba(245, 243, 238, 0.85);
         }
 
         .kinetic-item span {
             color: var(--accent);
         }
 
-        @keyframes scrollText {
+        @keyframes scrollTrack {
             0% { transform: translateX(0); }
             100% { transform: translateX(-50%); }
         }
 
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(12px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
         /* PRACTICAL INFO & FAQ */
-        .faq-section {
-            padding: 4rem 0;
-        }
-
-        .faq-grid {
+        .info-grid {
             display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
         }
 
-        @media (min-width: 768px) {
-            .faq-grid {
-                grid-template-columns: 1fr 1.5fr;
+        @media (max-width: 900px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
             }
         }
 
-        .faq-intro h3 {
-            font-size: 2.2rem;
-            color: var(--ink-dark);
+        .info-card {
+            background: #fff;
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-card);
+            padding: 2.5rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+        }
+
+        .info-card h3 {
+            font-size: 1.5rem;
             margin-bottom: 1rem;
+            color: var(--text-dark);
         }
 
-        .faq-intro p {
-            color: #4b5563;
-            margin-bottom: 1.5rem;
+        .info-card p {
+            color: var(--text-muted-dark);
+            line-height: 1.6;
+            margin-bottom: 2rem;
         }
 
-        .accordion {
+        /* FAQ ACCORDION */
+        .faq-list {
             display: flex;
             flex-direction: column;
             gap: 1rem;
         }
 
-        details {
-            background: var(--surface-card);
-            border: 1px solid var(--border-light);
-            border-radius: 12px;
-            padding: 1.25rem 1.5rem;
-            transition: background 0.2s;
-        }
-
-        details[open] {
+        .faq-item {
             background: #fff;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-card);
+            overflow: hidden;
+            transition: var(--transition);
         }
 
-        summary {
-            font-family: var(--font-head);
+        .faq-item[open] {
+            border-color: var(--accent);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+        }
+
+        .faq-summary {
+            padding: 1.25rem 1.75rem;
+            font-family: var(--font-heading);
             font-weight: 600;
-            font-size: 1.1rem;
-            color: var(--ink-dark);
+            font-size: 1.05rem;
+            color: var(--text-dark);
             cursor: pointer;
-            list-style: none;
             display: flex;
             justify-content: space-between;
             align-items: center;
+            list-style: none;
         }
 
-        summary::-webkit-details-marker {
+        .faq-summary::-webkit-details-marker {
             display: none;
         }
 
-        summary::after {
-            content: "+";
+        .faq-summary::after {
+            content: '+';
             font-size: 1.5rem;
-            color: var(--accent);
             font-weight: 400;
-            transition: transform 0.2s;
+            color: var(--accent);
+            transition: transform 0.3s ease;
         }
 
-        details[open] summary::after {
+        .faq-item[open] .faq-summary::after {
             transform: rotate(45deg);
         }
 
-        details p {
-            margin-top: 1rem;
-            color: #4b5563;
+        .faq-content {
+            padding: 0 1.75rem 1.5rem 1.75rem;
+            color: var(--text-muted-dark);
             font-size: 0.95rem;
             line-height: 1.6;
         }
 
-        /* CLOSING CONTACT BAND */
+        /* DEEP DARK CLOSING CONTACT BAND */
         .closing-band {
-            background-color: var(--bg-hero);
-            color: var(--ink-light);
-            padding: 6rem 1.5rem;
-            text-align: center;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            padding: clamp(6rem, 10vw, 9rem) 0 4rem 0;
             position: relative;
-            z-index: 4;
         }
 
-        .closing-container {
-            max-width: 800px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 2rem;
+        .closing-content {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 4rem auto;
         }
 
-        .closing-container h2 {
+        .closing-content h2 {
             font-size: clamp(2.5rem, 5vw, 4rem);
-            color: var(--ink-light);
-            line-height: 1.15;
+            margin-bottom: 1.5rem;
+            color: var(--text-light);
         }
 
-        .closing-container p {
-            color: var(--ink-muted);
-            font-size: 1.1rem;
-            max-width: 600px;
+        .closing-content p {
+            color: var(--text-muted);
+            font-size: 1.15rem;
+            line-height: 1.6;
+            margin-bottom: 2.5rem;
         }
 
-        .closing-ctas {
+        .closing-actions {
             display: flex;
-            flex-wrap: wrap;
             gap: 1rem;
             justify-content: center;
-            margin-top: 1rem;
+            flex-wrap: wrap;
         }
 
-        /* FOOTER */
-        .site-footer {
-            background-color: #0d0f14;
-            color: var(--ink-muted);
-            padding: 3rem 1.5rem 5rem;
-            border-top: 1px solid var(--border-dark);
-            font-size: 0.85rem;
+        .footer-note {
             text-align: center;
-            position: relative;
-            z-index: 4;
-        }
-
-        .footer-content {
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            margin-top: 5rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border-dark);
             max-width: 800px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.5;
         }
 
         /* MOBILE BOTTOM BAR */
         .mobile-bottom-bar {
+            display: none;
             position: fixed;
             bottom: 0;
             left: 0;
@@ -616,38 +671,49 @@
             -webkit-backdrop-filter: blur(14px);
             border-top: 1px solid var(--border-dark);
             padding: 0.75rem 1rem;
-            display: flex;
-            justify-content: space-around;
-            align-items: center;
-            z-index: 1500;
+            z-index: 1000;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 0.5rem;
         }
 
-        @media (min-width: 768px) {
+        @media (max-width: 768px) {
             .mobile-bottom-bar {
-                display: none;
+                display: grid;
+            }
+            body {
+                padding-bottom: 70px;
             }
         }
 
-        .mobile-btn {
-            flex: 1;
-            text-align: center;
-            padding: 0.5rem;
-            font-size: 0.85rem;
-            font-weight: 600;
-            color: var(--ink-light);
-            background: rgba(255, 255, 255, 0.05);
+        .mobile-bar-btn {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text-light);
             border: 1px solid var(--border-dark);
-            border-radius: 8px;
-            margin: 0 0.25rem;
+            border-radius: var(--radius-pill);
+            padding: 0.6rem;
+            font-size: 0.75rem;
+            font-weight: 600;
             display: flex;
+            flex-direction: column;
             align-items: center;
-            justify-content: center;
-            gap: 0.4rem;
+            gap: 0.2rem;
+            text-align: center;
         }
 
-        .mobile-btn.primary {
+        .mobile-bar-btn.primary {
             background: var(--accent);
             border-color: var(--accent);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
     </style>
 <style id="v10-crisp-polish">
@@ -703,176 +769,199 @@
 </head>
 <body>
 
-    <!-- FLOATING NAVBAR -->
-    <header>
-        <nav class="nav-container">
-            <a href="#" class="nav-brand">
-                <div class="nav-monogram">RA</div>
-                Reifenservice Ali
-            </a>
-            <div class="nav-links">
-                <a href="#leistungen">Leistungen</a>
-                <a href="#info">Standort</a>
-                <a href="#faq">Fragen</a>
-            </div>
-            <a href="tel:+4915170121238" class="btn-accent">Jetzt anrufen</a>
-        </nav>
-    </header>
+    <!-- NAVIGATION -->
+    <nav class="nav-container">
+        <div class="brand">
+            <div class="brand-monogram">RA</div>
+            <span>Reifenservice Ali</span>
+        </div>
+        <div class="nav-links">
+            <a href="#leistungen">Leistungen</a>
+            <a href="#standort">Standort</a>
+            <a href="#faq">Häufige Fragen</a>
+        </div>
+        <a href="tel:+4915170121238" class="nav-cta">Jetzt anrufen</a>
+    </nav>
 
     <!-- HERO SECTION -->
     <section class="hero" data-hero-bg="true">
-        <div class="hero-content">
-            <div class="rating-pill">
-                <span class="stars">★★★★★</span>
-                <span>5.0 / 5 Bewertung (30 Kundenstimmen)</span>
+        <div class="container">
+            <div class="hero-content">
+                <div class="rating-pill">
+                    <span class="stars">★★★★★</span>
+                    <span><strong>5.0</strong> / 5.0 (30 echte Bewertungen)</span>
+                </div>
+                <h1>Präziser Reifen- & Räderservice in Nürnberg</h1>
+                <p>Professioneller Reifenwechsel, fachgerechte Montage und exakte Wuchtarbeiten für maximale Sicherheit auf allen Straßen.</p>
+                <div class="hero-cta-group">
+                    <a href="tel:+4915170121238" class="btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Jetzt anrufen
+                    </a>
+                    <a href="https://wa.me/4915170121238" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                        Per WhatsApp schreiben
+                    </a>
+                </div>
             </div>
-            <h1>Präziser Räder- und Reifenservice in Nürnberg.</h1>
-            <p>Ihr kompetenter Fachbetrieb für professionellen Reifenwechsel, präzises Auswuchten und fachgerechte Einlagerung direkt in Nürnberg.</p>
-            <div class="hero-cta-group">
-                <a href="https://wa.me/4915170121238" target="_blank" rel="noopener noreferrer" class="btn-accent">Per WhatsApp schreiben</a>
-                <a href="tel:+4915170121238" class="btn-secondary-dark">Jetzt anrufen</a>
-            </div>
-        </div>
 
-        <!-- INFO DOCK -->
-        <div class="info-dock">
-            <div class="dock-item">
-                <div class="dock-label">Fachbereich</div>
-                <div class="dock-value">
-                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Reifen- &amp; Räderservice">
+            <!-- INFO DOCK -->
+            <div class="info-dock">
+                <div class="dock-item">
+                    <span class="dock-label">Fachbereich</span>
+                    <div class="dock-value">
+                        <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Reifen- &amp; Räderservice">
     <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="27" stroke="currentColor" stroke-width="3.6" stroke-opacity="0.9"/><circle cx="32" cy="32" r="23.5" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" stroke-opacity="0.45"/><g class="tv10-wheel-spin"><circle cx="32" cy="32" r="18.5" stroke="currentColor" stroke-width="1.6" stroke-opacity="0.85"/><line x1="32" y1="14" x2="32" y2="25" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><line x1="49" y1="26.5" x2="38.5" y2="30" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><line x1="42.5" y1="46.5" x2="36" y2="37.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><line x1="21.5" y1="46.5" x2="28" y2="37.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><line x1="15" y1="26.5" x2="25.5" y2="30" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="32" r="5.5" stroke="currentColor" stroke-width="1.6"/><circle cx="32" cy="32" r="2.2" fill="#4E8CD8"/></g><path d="M49.5 19.5 A21 21 0 0 1 49.5 44.5" stroke="#4E8CD8" stroke-width="4.4" stroke-linecap="round"/></svg></div>
     <div class="tv10-meta">
       <span class="tv10-kicker">Reifen- &amp; Räderservice</span>
       <span class="tv10-sub">Wechsel · Wuchten · Einlagerung</span>
     </div>
   </div>
-                    Reifen- & Räderservice
+                        <span>Reifen- & Räderservice</span>
+                    </div>
                 </div>
-            </div>
-            <div class="dock-item">
-                <div class="dock-label">Standort Nürnberg</div>
-                <div class="dock-value">
-                    <span id="address-text">Kanzlerstraße 7, 90459 Nürnberg</span>
-                    <button class="copy-btn" onclick="copyAddress()">Kopieren</button>
+                <div class="dock-item">
+                    <span class="dock-label">Standort Nürnberg</span>
+                    <div class="dock-value">
+                        <span id="address-text">Kanzlerstraße 7, 90459 Nürnberg</span>
+                        <button class="copy-btn" onclick="copyAddress()">Adresse kopieren</button>
+                    </div>
                 </div>
-            </div>
-            <div class="dock-item">
-                <div class="dock-label">Direktkontakt & Route</div>
-                <div class="dock-value">
-                    <a href="https://www.google.com/maps/search/?api=1&query=Reifenservice%20Ali&query_place_id=ChIJt-fRAVtXn0cRRXxoOWxuuMU" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline;">Route starten →</a>
+                <div class="dock-item">
+                    <span class="dock-label">Direktkontakt & Navigation</span>
+                    <div class="dock-value">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Reifenservice%20Ali&query_place_id=ChIJt-fRAVtXn0cRRXxoOWxuuMU" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline; font-weight: 600;">Google Maps Route öffnen</a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- SECTION 2: LIGHT ARCHITECTURAL CANVAS -->
-    <main class="section-light" id="leistungen">
+    <section class="section-light" id="leistungen">
         <div class="container">
             <div class="section-header">
-                <span>Unsere Leistungen</span>
-                <h2>Sicherheit auf jeder Strecke. Maßgeschneiderte Services für Ihre Räder.</h2>
+                <span class="section-tag">Leistungsspektrum</span>
+                <h2>Fachkompetenz rund um Reifen und Räder</h2>
             </div>
 
-            <!-- ASYMMETRIC SERVICE SHOWCASE -->
-            <div class="service-grid">
+            <div class="service-showcase">
                 <div class="service-row">
                     <div class="service-num">01</div>
                     <div class="service-title">Reifenwechsel & Montage</div>
-                    <div class="service-desc">Schneller und fachgerechter Wechsel Ihrer Sommer- und Winterreifen auf Stahl- oder Alufelgen mit modernster Ausrüstung.</div>
+                    <div class="service-desc">Fachgerechter Wechsel von Sommer- und Winterreifen für alle gängigen Fahrzeugtypen mit modernster Ausrüstung.</div>
+                    <div class="service-action">
+                        <a href="tel:+4915170121238" class="service-link">→</a>
+                    </div>
                 </div>
-                <div class="service-row">
+
+                <div class="service-row highlight">
                     <div class="service-num">02</div>
-                    <div class="service-title">Präzises Auswuchten</div>
-                    <div class="service-desc">Optimale Gewichtsverteilung für ein ruhiges Fahrverhalten, gleichmäßigen Reifenverschleiß und maximalen Fahrkomfort.</div>
+                    <div class="service-title">Präzisions-Auswuchten</div>
+                    <div class="service-desc">Beseitigung von Lenkradvibrationen und ungleichmäßigem Profilverschleiß durch elektronisch exakte Feinwuchtung.</div>
+                    <div class="service-action">
+                        <a href="tel:+4915170121238" class="service-link" style="background: var(--accent); color: #fff;">→</a>
+                    </div>
                 </div>
+
                 <div class="service-row">
                     <div class="service-num">03</div>
-                    <div class="service-title">Räder-Check & Prüfung</div>
-                    <div class="service-desc">Gründliche Sichtprüfung von Profiltiefe, Reifenalter und allgemeinem Zustand zur Gewährleistung Ihrer Fahrsicherheit.</div>
+                    <div class="service-title">Räderlagerung</div>
+                    <div class="service-desc">Sichere, fachgerechte und klimatisierte Aufbewahrung Ihrer saisonalen Kompletträder in Nürnberg.</div>
+                    <div class="service-action">
+                        <a href="tel:+4915170121238" class="service-link">→</a>
+                    </div>
                 </div>
+
                 <div class="service-row">
                     <div class="service-num">04</div>
-                    <div class="service-title">Fachmännische Beratung</div>
-                    <div class="service-desc">Individuelle Empfehlungen für passende Bereifungen, passend zu Ihrem Fahrzeug und Ihren individuellen Fahrgewohnheiten.</div>
+                    <div class="service-title">Reifenreparatur & Check</div>
+                    <div class="service-desc">Prüfung von Profiltiefe, Luftdruck und fachmännische Instandsetzung bei kleineren Beschädigungen im Rahmen der Vorschriften.</div>
+                    <div class="service-action">
+                        <a href="tel:+4915170121238" class="service-link">→</a>
+                    </div>
                 </div>
             </div>
 
-            <!-- HIGHLIGHT TILE -->
-            <div class="service-highlight-tile">
-                <div class="highlight-content">
-                    <h3>Schnell, unkompliziert und direkt vor Ort.</h3>
-                    <p>Profitieren Sie von unserer langjährigen Erfahrung und kurzen Wartezeiten. Kontaktieren Sie uns einfach telefonisch oder über WhatsApp für eine schnelle Terminabsprache.</p>
-                    <a href="https://wa.me/4915170121238" target="_blank" rel="noopener noreferrer" class="btn-accent" style="background-color: var(--ink-dark); color: var(--ink-light);">Termin per WhatsApp anfragen</a>
-                </div>
-                <div>
-                    <p style="font-size: 0.95rem; color: #4b5563; line-height: 1.6;">
-                        Wir legen großen Wert auf transparente Abläufe, saubere Arbeit und die absolute Zufriedenheit unserer Kundinnen und Kunden in Nürnberg und Umgebung. Ihr Fahrzeug ist bei uns in besten Händen.
-                    </p>
-                </div>
-            </div>
+            <!-- KINETIC TYPOGRAPHY BAND -->
         </div>
 
-        <!-- KINETIC TYPOGRAPHY BAND -->
         <div class="kinetic-band">
             <div class="kinetic-track">
-                <div class="kinetic-item">Reifenservice Ali <span>•</span> Nürnberg <span>•</span> Auswuchten <span>•</span> Montage <span>•</span></div>
-                <div class="kinetic-item">Reifenservice Ali <span>•</span> Nürnberg <span>•</span> Auswuchten <span>•</span> Montage <span>•</span></div>
+                <div class="kinetic-item">Sicherheit auf jedem Kilometer <span>•</span> Präzise Montage <span>•</span> Schneller Service <span>•</div>
+                <div class="kinetic-item">Sicherheit auf jedem Kilometer <span>•</span> Präzise Montage <span>•</span> Schneller Service <span>•</div>
             </div>
         </div>
 
-        <!-- PRACTICAL INFO & FAQ -->
-        <div class="container faq-section" id="faq">
-            <div class="faq-grid">
-                <div class="faq-intro">
-                    <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); font-weight: 700; display: block; margin-bottom: 0.75rem;">Wichtige Hinweise</span>
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card" id="standort">
+                    <h3>Standort & Anfahrt</h3>
+                    <p>Sie finden unseren Fachbetrieb zentral und gut erreichbar in der Kanzlerstraße in Nürnberg. Kommen Sie direkt vorbei oder vereinbaren Sie vorab unkompliziert telefonisch einen Termin.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Reifenservice%20Ali&query_place_id=ChIJt-fRAVtXn0cRRXxoOWxuuMU" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width: 100%; justify-content: center;">
+                        Aktuelle Öffnungszeiten & Route auf Google Maps
+                    </a>
+                </div>
+
+                <div class="info-card" id="faq">
                     <h3>Häufig gestellte Fragen</h3>
-                    <p>Hier finden Sie kompakte Antworten rund um die Anfahrt, Erreichbarkeit und unsere Services in Nürnberg.</p>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Reifenservice%20Ali&query_place_id=ChIJt-fRAVtXn0cRRXxoOWxuuMU" target="_blank" rel="noopener noreferrer" class="btn-accent">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                    <div class="faq-list" style="margin-top: 1.5rem;">
+                        <details class="faq-item">
+                            <summary class="faq-summary">Sollte ich vorab einen Termin vereinbaren?</summary>
+                            <div class="faq-content">Um Wartezeiten zu vermeiden, empfiehlt sich insbesondere zu den saisonalen Wechelphasen im Frühjahr und Herbst eine kurze telefonische Voranmeldung oder Kontaktaufnahme per WhatsApp.</div>
+                        </details>
+                        <details class="faq-item">
+                            <summary class="faq-summary">Wie lange dauert ein kompletter Reifenwechsel?</summary>
+                            <div class="faq-content">Ein Standard-Radwechsel inklusive Luftdruckprüfung ist in der Regel zügig innerhalb kurzer Zeit erledigt, sodass Sie schnell wieder mobil sind.</div>
+                        </details>
+                        <details class="faq-item">
+                            <summary class="faq-summary">Welche Zahlungsarten werden akzeptiert?</summary>
+                            <div class="faq-content">Vor Ort können Sie bequem und flexibel bezahlen. Details hierzu teilen wir Ihnen gerne direkt bei der Auftragsannahme mit.</div>
+                        </details>
+                    </div>
                 </div>
-                <div class="accordion">
-                    <details open>
-                        <summary>Wie vereinbare ich am schnellsten einen Termin?</summary>
-                        <p>Sie erreichen uns am schnellsten telefonisch unter +49 1517 0121238 oder ganz unkompliziert per WhatsApp-Nachricht. Wir finden zeitnah eine passende Möglichkeit für Ihr Anliegen.</p>
-                    </details>
-                    <details>
-                        <summary>Wo befindet sich genau die Werkstatt?</summary>
-                        <p>Unser Standort liegt zentral in der Kanzlerstraße 7, 90459 Nürnberg. Über den Routenplaner auf Google Maps können Sie Ihre Anfahrt direkt unkompliziert starten.</p>
-                    </details>
-                    <details>
-                        <summary>Welche Services werden vor Ort angeboten?</summary>
-                        <p>Wir sind Ihr Fachbetrieb für Reifenwechsel, fachgerechte Montage, präzises Auswuchten sowie allgemeine Räder- und Reifenprüfungen.</p>
-                    </details>
-                </div>
-            </div>
-        </div>
-    </main>
-
-    <!-- DEEP DARK CLOSING CONTACT & MAPS BAND -->
-    <section class="closing-band" id="info">
-        <div class="closing-container">
-            <h2>Bereit für den nächsten Reifenwechsel?</h2>
-            <p>Besuchen Sie uns in der Kanzlerstraße 7 in Nürnberg oder kontaktieren Sie uns direkt für eine schnelle Terminabsprache.</p>
-            <div class="closing-ctas">
-                <a href="tel:+4915170121238" class="btn-accent">Jetzt anrufen: +49 1517 0121238</a>
-                <a href="https://wa.me/4915170121238" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">Per WhatsApp schreiben</a>
-                <a href="https://www.google.com/maps/search/?api=1&query=Reifenservice%20Ali&query_place_id=ChIJt-fRAVtXn0cRRXxoOWxuuMU" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">Route auf Google Maps</a>
             </div>
         </div>
     </section>
 
-    <!-- FOOTER -->
-    <footer class="site-footer">
-        <div class="footer-content">
-            <p><strong>Reifenservice Ali</strong> — Kanzlerstraße 7, 90459 Nürnberg</p>
-            <p>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+    <!-- DEEP DARK CLOSING CONTACT BAND -->
+    <footer class="closing-band">
+        <div class="container">
+            <div class="closing-content">
+                <h2>Bereit für den Reifenwechsel?</h2>
+                <p>Verlassen Sie sich auf schnelle, präzise und saubere Arbeit von Ihrem Experten in Nürnberg. Kontaktieren Sie uns jetzt direkt.</p>
+                <div class="closing-actions">
+                    <a href="tel:+4915170121238" class="btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Jetzt anrufen (+49 1517 0121238)
+                    </a>
+                    <a href="https://wa.me/4915170121238" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                        Per WhatsApp schreiben
+                    </a>
+                </div>
+            </div>
+            <div class="footer-note">
+                Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.<br>
+                © Reifenservice Ali, Kanzlerstraße 7, 90459 Nürnberg. Alle Rechte vorbehalten.
+            </div>
         </div>
     </footer>
 
     <!-- MOBILE BOTTOM BAR -->
     <div class="mobile-bottom-bar">
-        <a href="tel:+4915170121238" class="mobile-btn primary">Anrufen</a>
-        <a href="https://wa.me/4915170121238" target="_blank" rel="noopener noreferrer" class="mobile-btn">WhatsApp</a>
-        <a href="https://www.google.com/maps/search/?api=1&query=Reifenservice%20Ali&query_place_id=ChIJt-fRAVtXn0cRRXxoOWxuuMU" target="_blank" rel="noopener noreferrer" class="mobile-btn">Route</a>
+        <a href="tel:+4915170121238" class="mobile-bar-btn primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Anrufen
+        </a>
+        <a href="https://wa.me/4915170121238" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            WhatsApp
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Reifenservice%20Ali&query_place_id=ChIJt-fRAVtXn0cRRXxoOWxuuMU" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Route
+        </a>
     </div>
 
     <!-- TOAST NOTIFICATION -->
