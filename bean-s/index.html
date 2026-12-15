@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Bean's — Barber shop in Augusta, ME">
+  <meta property="og:description" content="Bean's in Augusta, ME. Rated 5★ (29 Google reviews).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean's | Barbershop & Grooming in Augusta, ME</title>
+    <meta name="description" content="Precision cuts, expert fades, and classic beard grooming in Augusta, Maine. 5-star local barbershop committed to timeless style.">
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-dark: #12100E;
+            --surface-dark: #1C1915;
+            --surface-dark-glass: rgba(28, 25, 21, 0.78);
+            --ink-light: #F5F3EE;
+            --ink-muted: #A39E93;
+            
+            --bg-light: #F6F2EA;
+            --surface-light: #EDE6DA;
+            --ink-dark: #15181F;
+            --ink-dark-muted: #5A5E66;
+            
+            --accent: #D4A459;
+            --accent-hover: #E2B56D;
+            
+            --font-display: "Fraunces", Georgia, serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(21, 24, 31, 0.1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-dark);
+            color: var(--ink-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, .font-display {
+            font-family: var(--font-display);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        /* STAGGERED ENTRANCE */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(24px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-hero-1 {
+            animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .animate-hero-2 {
+            opacity: 0;
+            animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.12s forwards;
+        }
+        .animate-hero-3 {
+            opacity: 0;
+            animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards;
+        }
+
+        /* FLOATING GLASS NAVBAR */
+        .nav-container {
+            position: fixed;
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            z-index: 100;
+            background: rgba(18, 16, 14, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 9999px;
+            padding: 0.75rem 1.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-brand {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            color: var(--ink-light);
+            text-decoration: none;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--ink-muted);
+            text-decoration: none;
+            font-size: 0.925rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--ink-light);
+        }
+
+        .nav-cta-group {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        /* BUTTONS */
+        .btn-primary {
+            background-color: var(--accent);
+            color: #12100E;
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.925rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background: rgba(245, 243, 238, 0.05);
+            color: var(--ink-light);
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.925rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            backdrop-filter: blur(8px);
+            border: 1px solid var(--border-dark);
+            transition: background 0.2s ease, transform 0.2s ease;
+            cursor: pointer;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(245, 243, 238, 0.1);
+            transform: translateY(-1px);
+        }
+
+        /* HERO SECTION */
+        .hero-section {
+            position: relative;
+            padding: clamp(7rem, 9.5vw, 9rem) 0 clamp(4rem, 5vw, 6rem);
+            min-height: auto;
+            display: flex;
+            align-items: center;
+            background-color: var(--bg-dark);
+            overflow: hidden;
+        }
+
+        .hero-section[data-hero-bg="true"]::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 75% 30%, rgba(212, 164, 89, 0.08) 0%, transparent 60%),
+                        linear-gradient(to bottom, rgba(18, 16, 14, 0.6), var(--bg-dark));
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .hero-container {
+            position: relative;
+            z-index: 2;
+            width: min(92%, 1200px);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        .city-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+        }
+
+        .hero-content h1 {
+            font-size: clamp(3rem, 5.5vw, 4.75rem);
+            line-height: 1.05;
+            color: var(--ink-light);
+        }
+
+        .hero-content p {
+            font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+            color: var(--ink-muted);
+            max-width: 520px;
+            line-height: 1.5;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 0.5rem;
+        }
+
+        /* 3D MONOLITH STAGE */
+        .hero-stage {
+            perspective: 1200px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            overflow: visible;
+        }
+
+        .monolith-card {
+            transform: rotateY(-9deg) rotateX(4deg);
+            transform-style: preserve-3d;
+            background: var(--surface-dark-glass);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--border-dark);
+            border-radius: 28px;
+            padding: 2.5rem;
+            width: 100%;
+            max-width: 440px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+            position: relative;
+            overflow: visible;
+        }
+
+        .floating-badge {
+            position: absolute;
+            top: -24px;
+            right: -16px;
+            transform: translateZ(48px);
+            background: var(--accent);
+            color: #12100E;
+            padding: 0.6rem 1.25rem;
+            border-radius: 9999px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            box-shadow: 0 10px 25px rgba(212,164,89,0.3);
+            white-space: nowrap;
+        }
+
+        /* TRADE VISUAL SLOT */
+        [data-trade-visual="true"] {
+            width: 100%;
+            height: 180px;
+            border-radius: 16px;
+            background: linear-gradient(135deg, rgba(212, 164, 89, 0.15) 0%, rgba(28, 25, 21, 0.4) 100%),
+                        url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="%23D4A459" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v18"/><path d="M18 3v18"/><path d="M6 7h12"/><path d="M6 17h12"/></svg>');
+            background-size: cover;
+            border: 1px solid var(--border-dark);
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        [data-trade-visual="true"]::after {
+            content: 'Bean’s Grooming Stage';
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: rgba(18, 16, 14, 0.8);
+            padding: 0.4rem 0.8rem;
+            border-radius: 99px;
+            backdrop-filter: blur(4px);
+        }
+
+        .monolith-metrics {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .rating-row {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .rating-stars {
+            display: flex;
+            gap: 0.25rem;
+            color: var(--accent);
+        }
+
+        .rating-text {
+            font-size: 0.925rem;
+            color: var(--ink-light);
+            font-weight: 600;
+        }
+
+        .address-box {
+            background: rgba(18, 16, 14, 0.4);
+            border: 1px solid var(--border-dark);
+            border-radius: 14px;
+            padding: 1.25rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .address-text {
+            font-size: 0.95rem;
+            color: var(--ink-muted);
+            line-height: 1.4;
+        }
+
+        .address-actions {
+            display: flex;
+            gap: 0.75rem;
+            align-items: center;
+        }
+
+        .copy-btn, .map-link {
+            background: transparent;
+            border: none;
+            color: var(--accent);
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 0;
+            transition: color 0.2s ease;
+        }
+
+        .copy-btn:hover, .map-link:hover {
+            color: var(--ink-light);
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--ink-light);
+            color: var(--bg-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 99px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 1000;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* KINETIC TYPOGRAPHY SCROLL BAND */
+        .ticker-band {
+            background: var(--accent);
+            color: #12100E;
+            padding: 1.25rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            z-index: 2;
+        }
+
+        .ticker-track {
+            display: inline-block;
+            animation: ticker 25s linear infinite;
+            font-family: var(--font-display);
+            font-weight: 700;
+            font-size: 1.25rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .ticker-track span {
+            margin-right: 3rem;
+        }
+
+        @keyframes ticker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* SECTION 2: LIGHT ARCHITECTURAL CANVAS */
+        .light-section {
+            background-color: var(--bg-light);
+            color: var(--ink-dark);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            padding: clamp(6rem, 8vw, 9rem) 0;
+        }
+
+        .container {
+            width: min(92%, 1200px);
+            margin: 0 auto;
+        }
+
+        .section-header {
+            max-width: 650px;
+            margin-bottom: 5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .section-tag {
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #9A7332;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2.5rem, 4.5vw, 3.75rem);
+            line-height: 1.1;
+            color: var(--ink-dark);
+        }
+
+        .section-header p {
+            font-size: 1.125rem;
+            color: var(--ink-dark-muted);
+            line-height: 1.6;
+        }
+
+        /* ASYMMETRIC BENTO LAYOUT */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 2rem;
+        }
+
+        .bento-featured {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 28px;
+            padding: 3.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bento-featured h3 {
+            font-size: clamp(2rem, 3vw, 2.5rem);
+            margin-bottom: 1.25rem;
+            color: var(--ink-dark);
+            line-height: 1.15;
+        }
+
+        .bento-featured p {
+            color: var(--ink-dark-muted);
+            font-size: 1.05rem;
+            max-width: 440px;
+            line-height: 1.6;
+        }
+
+        .service-stack {
+            display: flex;
+            flex-direction: column;
+            border-top: 1px solid var(--border-light);
+        }
+
+        .service-row {
+            padding: 2.25rem 0;
+            border-bottom: 1px solid var(--border-light);
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 2rem;
+            transition: padding-left 0.2s ease;
+        }
+
+        .service-row:hover {
+            padding-left: 0.5rem;
+        }
+
+        .service-info h4 {
+            font-size: 1.35rem;
+            margin-bottom: 0.4rem;
+            color: var(--ink-dark);
+        }
+
+        .service-info p {
+            font-size: 0.95rem;
+            color: var(--ink-dark-muted);
+            max-width: 360px;
+        }
+
+        .service-tag {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #9A7332;
+            background: rgba(154, 115, 50, 0.1);
+            padding: 0.35rem 0.8rem;
+            border-radius: 99px;
+            white-space: nowrap;
+        }
+
+        /* WHY US & FAQ SECTION */
+        .dark-details-section {
+            background-color: var(--bg-dark);
+            color: var(--ink-light);
+            padding: clamp(6rem, 8vw, 9rem) 0;
+            position: relative;
+            z-index: 3;
+        }
+
+        .faq-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .faq-sticky {
+            position: sticky;
+            top: 7rem;
+        }
+
+        .accordion-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details {
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: background-color 0.2s ease;
+        }
+
+        details[open] {
+            background: rgba(28, 25, 21, 0.9);
+        }
+
+        summary {
+            padding: 1.5rem 2rem;
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: var(--ink-light);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: var(--font-display);
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '+';
+            font-size: 1.5rem;
+            color: var(--accent);
+            font-weight: 400;
+            transition: transform 0.2s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        .accordion-content {
+            padding: 0 2rem 1.75rem 2rem;
+            color: var(--ink-muted);
+            font-size: 0.975rem;
+            line-height: 1.6;
+            border-top: 1px solid transparent;
+        }
+
+        /* FOOTER / CONTACT BAND */
+        .footer-band {
+            background-color: var(--surface-dark);
+            color: var(--ink-light);
+            padding: clamp(6rem, 8vw, 8rem) 0 3rem 0;
+            border-top: 1px solid var(--border-dark);
+            position: relative;
+            z-index: 3;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 4rem;
+            margin-bottom: 5rem;
+        }
+
+        .footer-cta-box {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .footer-cta-box h2 {
+            font-size: clamp(2.25rem, 4vw, 3.5rem);
+            line-height: 1.1;
+        }
+
+        .footer-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            background: rgba(18, 16, 14, 0.5);
+            border: 1px solid var(--border-dark);
+            border-radius: 24px;
+            padding: 2.5rem;
+        }
+
+        .footer-info h4 {
+            font-size: 1.25rem;
+            color: var(--ink-light);
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-info p {
+            color: var(--ink-muted);
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .legal-notice {
+            border-top: 1px solid var(--border-dark);
+            padding-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            color: var(--ink-muted);
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        /* MOBILE BOTTOM BAR */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(18, 16, 14, 0.95);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.875rem 1.25rem;
+            z-index: 999;
+            justify-content: space-between;
+            gap: 0.75rem;
+        }
+
+        .mobile-bottom-bar a {
+            flex: 1;
+            padding: 0.75rem;
+            border-radius: 99px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .mob-call {
+            background: var(--accent);
+            color: #12100E;
+        }
+
+        .mob-map {
+            background: rgba(245, 243, 238, 0.1);
+            color: var(--ink-light);
+            border: 1px solid var(--border-dark);
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 968px) {
+            .hero-container, .bento-grid, .faq-grid, .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            .nav-links, .nav-cta-group {
+                display: none;
+            }
+            .nav-container {
+                justify-content: space-between;
+                padding: 0.875rem 1.5rem;
+            }
+            .hero-stage {
+                order: -1;
+            }
+            .monolith-card {
+                transform: none;
+                max-width: 100%;
+            }
+            .floating-badge {
+                top: -18px;
+                right: 16px;
+            }
+            .faq-sticky {
+                position: static;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 70px;
+            }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#D4A459;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#12100E!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/barbershop.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#12100E 68%,transparent) 0%,color-mix(in srgb,#12100E 58%,transparent) 46%,color-mix(in srgb,#12100E 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#D4A459;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#D4A459 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- FLOATING NAVBAR -->
+    <header>
+        <nav class="nav-container">
+            <a href="#" class="nav-brand">Bean's</a>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#location">Location</a></li>
+            </ul>
+            <div class="nav-cta-group">
+                <a href="tel:+12076231155" class="btn-secondary" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;">Call Now</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Bean's&query_place_id=ChIJWTcNo8wDskwRA-_ciq8HuRQ" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;">Get Directions</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" data-hero-bg="true">
+        <div class="hero-container">
+            <!-- Left Column -->
+            <div class="hero-content">
+                <div class="city-tag animate-hero-1">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    Augusta, Maine
+                </div>
+                <h1 class="animate-hero-2">Masterful cuts & timeless craft.</h1>
+                <p class="animate-hero-3">Step into Bean's for precision fades, clean beard contours, and a traditional barbershop experience rooted in Augusta. Exceptional grooming delivered with absolute consistency.</p>
+                <div class="hero-actions animate-hero-3">
+                    <a href="tel:+12076231155" class="btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Call Now
+                    </a>
+                    <a href="sms:+12076231155" class="btn-secondary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                        Text Us
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Column: 3D Monolith Stage -->
+            <div class="hero-stage">
+                <div class="monolith-card">
+                    <div class="floating-badge">5.0 Rating · 29 Reviews</div>
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Barbershop &amp; Grooming">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><defs><clipPath id="tv10-pole-clip"><rect x="23" y="15" width="18" height="34" rx="3"/></clipPath></defs><circle cx="32" cy="10" r="3.5" stroke="#D4A459" stroke-width="1.8"/><line x1="20" y1="15" x2="44" y2="15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><line x1="20" y1="49" x2="44" y2="49" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="32" cy="54" r="3.5" stroke="#D4A459" stroke-width="1.8"/><g clip-path="url(#tv10-pole-clip)"><g class="tv10-pole-scroll"><line x1="16" y1="14" x2="48" y2="2" stroke="#D4A459" stroke-width="4.2"/><line x1="16" y1="26" x2="48" y2="14" stroke="currentColor" stroke-width="3.2" stroke-opacity="0.55"/><line x1="16" y1="38" x2="48" y2="26" stroke="#D4A459" stroke-width="4.2"/><line x1="16" y1="50" x2="48" y2="38" stroke="currentColor" stroke-width="3.2" stroke-opacity="0.55"/><line x1="16" y1="62" x2="48" y2="50" stroke="#D4A459" stroke-width="4.2"/><line x1="16" y1="74" x2="48" y2="62" stroke="currentColor" stroke-width="3.2" stroke-opacity="0.55"/></g></g><rect x="23" y="15" width="18" height="34" rx="3" stroke="currentColor" stroke-width="1.8"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Barbershop &amp; Grooming</span>
+      <span class="tv10-sub">Classic Cuts · Fades · Beard Care</span>
+    </div>
+  </div>
+                    <div class="monolith-metrics">
+                        <div class="rating-row">
+                            <div class="rating-stars">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </div>
+                            <span class="rating-text">Verified Excellence</span>
+                        </div>
+                        <div class="address-box">
+                            <span class="address-text" id="address-text">New Belgrade Rd<br>Augusta, ME 04330</span>
+                            <div class="address-actions">
+                                <button class="copy-btn" onclick="copyAddress()">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                                    Copy Address
+                                </button>
+                                <span style="color: var(--border-dark);">•</span>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Bean's&query_place_id=ChIJWTcNo8wDskwRA-_ciq8HuRQ" target="_blank" rel="noopener noreferrer" class="map-link">
+                                    Open Maps
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCROLL BAND -->
+    <div class="ticker-band">
+        <div class="ticker-track">
+            <span>Precision Fades</span>
+            <span>•</span>
+            <span>Classic Scissor Cuts</span>
+            <span>•</span>
+            <span>Beard Grooming</span>
+            <span>•</span>
+            <span>Hot Lather Trims</span>
+            <span>•</span>
+            <span>Precision Fades</span>
+            <span>•</span>
+            <span>Classic Scissor Cuts</span>
+            <span>•</span>
+            <span>Beard Grooming</span>
+            <span>•</span>
+            <span>Hot Lather Trims</span>
+        </div>
+    </div>
+
+    <!-- SECTION 2: LIGHT ARCHITECTURAL CANVAS -->
+    <section class="light-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Signature Services</span>
+                <h2>Crafted for the modern gentleman in Augusta.</h2>
+                <p>Every service at Bean's is executed with meticulous attention to detail, ensuring you leave looking sharp, feeling refreshed, and completely confident.</p>
+            </div>
+
+            <!-- Asymmetric Bento Layout -->
+            <div class="bento-grid">
+                <div class="bento-featured">
+                    <div>
+                        <span class="section-tag" style="margin-bottom: 1rem; display: block;">The Core Experience</span>
+                        <h3>Precision Haircut & Style</h3>
+                        <p>Tailored scissor work and razor-sharp clipper fades designed to match your individual structure and lifestyle. Includes consultation, cut, and professional styling finish.</p>
+                    </div>
+                    <div style="margin-top: 3rem;">
+                        <a href="tel:+12076231155" class="btn-primary" style="background: var(--ink-dark); color: var(--ink-light);">
+                            Schedule Your Cut
+                        </a>
+                    </div>
+                </div>
+
+                <div class="service-stack">
+                    <div class="service-row">
+                        <div class="service-info">
+                            <h4>Beard Sculpting & Trim</h4>
+                            <p>Expert shaping, line cleanup, and conditioning treatment for a refined beard.</p>
+                        </div>
+                        <span class="service-tag">Grooming</span>
+                    </div>
+                    <div class="service-row">
+                        <div class="service-info">
+                            <h4>Hot Towel Finish</h4>
+                            <p>Traditional soothing hot towel treatment paired with precise neck contouring.</p>
+                        </div>
+                        <span class="service-tag">Classic</span>
+                    </div>
+                    <div class="service-row">
+                        <div class="service-info">
+                            <h4>Youth & Junior Cut</h4>
+                            <p>Patient, professional styling for younger gentlemen in a welcoming atmosphere.</p>
+                        </div>
+                        <span class="service-tag">Standard</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY US & FAQ SECTION -->
+    <section class="dark-details-section" id="experience">
+        <div class="container">
+            <div class="faq-grid">
+                <div class="faq-sticky">
+                    <span class="section-tag">Common Inquiries</span>
+                    <h2 style="font-size: clamp(2.25rem, 3.5vw, 3.25rem); margin-top: 0.75rem; margin-bottom: 1.25rem;">Everything you need to know.</h2>
+                    <p style="color: var(--ink-muted); font-size: 1.05rem; line-height: 1.6; max-width: 400px; margin-bottom: 2rem;">Have questions about visiting Bean's? Find clear answers regarding our location, walk-in policy, and grooming standards.</p>
+                    <a href="tel:+12076231155" class="btn-secondary">Speak With Us Directly</a>
+                </div>
+
+                <div class="accordion-list">
+                    <details open>
+                        <summary>Where is Bean's located in Augusta?</summary>
+                        <div class="accordion-content">
+                            We are conveniently located on New Belgrade Rd in Augusta, ME 04330. Easily accessible with dedicated local parking. Click the directions link above to open our precise location directly in Google Maps.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>Do I need an appointment or do you accept walk-ins?</summary>
+                        <div class="accordion-content">
+                            We accommodate both scheduled appointments and walk-ins depending on daily availability. To secure your preferred time slot with zero wait, we highly recommend calling us ahead at (207) 623-1155.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>What payment methods are accepted at the shop?</summary>
+                        <div class="accordion-content">
+                            We accept all standard payment methods including major credit cards, mobile payments, and cash for all haircut and grooming services.
+                        </div>
+                    </details>
+                    <details>
+                        <summary>What should I expect during my first visit?</summary>
+                        <div class="accordion-content">
+                            Expect a warm welcome, an attentive consultation about your preferred style or beard requirements, and top-tier craftsmanship in a clean, relaxed barbershop environment.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER / CONTACT BAND -->
+    <footer class="footer-band" id="location">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-cta-box">
+                    <span class="section-tag">Visit Bean's Today</span>
+                    <h2>Ready for your next exceptional cut?</h2>
+                    <p style="color: var(--ink-muted); font-size: 1.1rem; max-width: 480px;">Drop by our Augusta shop on New Belgrade Rd or give us a quick call to reserve your chair.</p>
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <a href="tel:+12076231155" class="btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            (207) 623-1155
+                        </a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Bean's&query_place_id=ChIJWTcNo8wDskwRA-_ciq8HuRQ" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                            View Current Hours & Directions on Google Maps
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-info">
+                    <div>
+                        <h4>Bean's Barbershop</h4>
+                        <p>New Belgrade Rd<br>Augusta, ME 04330</p>
+                    </div>
+                    <div>
+                        <h4>Direct Contact</h4>
+                        <p>Phone: <a href="tel:+12076231155" style="color: var(--accent); text-decoration: none;">(207) 623-1155</a><br>Text: <a href="sms:+12076231155" style="color: var(--accent); text-decoration: none;">(207) 623-1155</a></p>
+                    </div>
+                    <div>
+                        <h4>Reputation</h4>
+                        <p>Rated 5/5 stars based on 29 verified client reviews on Google.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="legal-notice">
+                <p>&copy; Bean's Barbershop. All rights reserved.</p>
+                <p>Complimentary website preview — built from publicly available Google Maps information. Privacy Policy & Terms added upon launch.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+12076231155" class="mob-call">Call Now</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Bean's&query_place_id=ChIJWTcNo8wDskwRA-_ciq8HuRQ" target="_blank" rel="noopener noreferrer" class="mob-map">Get Directions</a>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="toast">Address copied to clipboard!</div>
+
+    <script>
+        function copyAddress() {
+            const addressText = "New Belgrade Rd, Augusta, ME 04330";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 3000);
+            }).catch(err => {
+                console.error('Failed to copy address: ', err);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>

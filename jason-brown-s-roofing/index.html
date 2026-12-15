@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Jason Brown's Roofing in Madison, ME. Rated 5★ (30 Google reviews).">
+  <meta property="og:title" content="Jason Brown's Roofing — Roofing contractor in Madison, ME">
+  <meta property="og:description" content="Jason Brown's Roofing in Madison, ME. Rated 5★ (30 Google reviews).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EJ%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jason Brown's Roofing | Madison, ME</title>
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-dark: #161418;
+            --surface-dark: #221E25;
+            --surface-dark-glass: rgba(22, 20, 24, 0.78);
+            --ink-dark: #F5F3EE;
+            --ink-muted-dark: #B8B3AE;
+            
+            --bg-light: #F9F6F8;
+            --surface-light: #EFEAEF;
+            --ink-light: #15181F;
+            --ink-muted-light: #5A5D66;
+            
+            --accent: #CFA1A8;
+            --accent-hover: #D8B2B8;
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(21, 24, 31, 0.12);
+            
+            --font-heading: "Fraunces", Georgia, serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            
+            --radius-card: clamp(24px, 3vw, 40px);
+            --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--bg-dark);
+            color: var(--ink-dark);
+            font-family: var(--font-body);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            overflow-x: hidden;
+            background-color: var(--bg-dark);
+            color: var(--ink-dark);
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+        }
+
+        p {
+            line-height: 1.6;
+            font-weight: 400;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        /* Floating Nav */
+        .nav-container {
+            position: fixed;
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.85rem 1.75rem;
+            background: rgba(22, 20, 24, 0.82);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 999px;
+        }
+
+        .nav-brand {
+            font-family: var(--font-heading);
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--ink-dark);
+            letter-spacing: -0.01em;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            border-radius: 999px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.3s var(--transition-smooth);
+            cursor: pointer;
+            border: 1px solid transparent;
+            white-space: nowrap;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: var(--bg-dark);
+            border-color: var(--accent);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background: rgba(245, 243, 238, 0.06);
+            color: var(--ink-dark);
+            border-color: var(--border-dark);
+            backdrop-filter: blur(8px);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(245, 243, 238, 0.12);
+            transform: translateY(-1px);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: auto;
+            padding: clamp(6rem, 8vw, 8rem) 5% clamp(3rem, 5vw, 4.5rem);
+            display: flex;
+            align-items: center;
+            background-color: var(--bg-dark);
+            overflow: hidden;
+        }
+
+        .hero[data-hero-bg="true"]::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 75% 30%, rgba(207, 161, 168, 0.08) 0%, transparent 60%),
+                        linear-gradient(180deg, rgba(22, 20, 24, 0.7) 0%, rgba(22, 20, 24, 0.95) 100%);
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .hero-grid {
+            position: relative;
+            z-index: 2;
+            width: min(100%, 1300px);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        @media (max-width: 968px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        .hero-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--ink-muted-dark);
+            font-weight: 600;
+        }
+
+        .hero-title {
+            font-size: clamp(2.75rem, 5vw, 4.5rem);
+            color: var(--ink-dark);
+            font-weight: 600;
+            line-height: 1.05;
+        }
+
+        .hero-title span {
+            color: var(--accent);
+            font-style: italic;
+        }
+
+        .hero-description {
+            font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+            color: var(--ink-muted-dark);
+            max-width: 540px;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+
+        /* 3D Monolith Card */
+        .monolith-wrapper {
+            perspective: 1200px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            overflow: visible;
+        }
+
+        .monolith-card {
+            position: relative;
+            width: 100%;
+            max-width: 440px;
+            background: rgba(20, 22, 26, 0.78);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--border-dark);
+            border-radius: 28px;
+            padding: 2.25rem;
+            transform: rotateY(-9deg) rotateX(4deg);
+            transform-style: preserve-3d;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        @media (max-width: 968px) {
+            .monolith-card {
+                transform: none;
+                max-width: 100%;
+            }
+        }
+
+        .floating-badge {
+            position: absolute;
+            top: -18px;
+            right: 24px;
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.5rem 1.1rem;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            transform: translateZ(48px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            letter-spacing: 0.02em;
+        }
+
+        [data-trade-visual="true"] {
+            width: 100%;
+            height: 180px;
+            border-radius: 16px;
+            background: linear-gradient(135deg, rgba(207, 161, 168, 0.15) 0%, rgba(34, 30, 37, 0.8) 100%);
+            border: 1px solid var(--border-dark);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        [data-trade-visual="true"]::after {
+            content: 'Jason Brown\'s Roofing';
+            font-family: var(--font-heading);
+            color: var(--ink-muted-dark);
+            font-size: 0.95rem;
+            font-style: italic;
+            letter-spacing: 0.05em;
+        }
+
+        .card-rating-block {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 1.25rem;
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .stars {
+            display: flex;
+            gap: 4px;
+            color: #E5C158;
+        }
+
+        .rating-text {
+            font-size: 0.9rem;
+            color: var(--ink-dark);
+            font-weight: 500;
+        }
+
+        .card-address-block {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .address-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--ink-muted-dark);
+        }
+
+        .address-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .address-text {
+            font-size: 0.95rem;
+            color: var(--ink-dark);
+            font-weight: 500;
+        }
+
+        .copy-btn {
+            background: transparent;
+            border: 1px solid var(--border-dark);
+            color: var(--ink-dark);
+            padding: 0.4rem 0.8rem;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .copy-btn:hover {
+            background: rgba(245, 243, 238, 0.08);
+            border-color: var(--ink-muted-dark);
+        }
+
+        .card-maps-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 0.85rem;
+            background: rgba(245, 243, 238, 0.04);
+            border: 1px solid var(--border-dark);
+            border-radius: 12px;
+            color: var(--ink-dark);
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: background 0.2s ease;
+            text-align: center;
+        }
+
+        .card-maps-link:hover {
+            background: rgba(245, 243, 238, 0.08);
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background: var(--surface-dark);
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+            padding: 1.5rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            z-index: 2;
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: scrollText 30s linear infinite;
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            color: var(--ink-muted-dark);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .kinetic-track span {
+            margin: 0 2rem;
+            color: var(--accent);
+        }
+
+        @keyframes scrollText {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Sculpted Light Section 2 */
+        .light-section {
+            background-color: var(--bg-light);
+            color: var(--ink-light);
+            border-radius: var(--radius-card) var(--radius-card) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            padding: clamp(5rem, 8vw, 7rem) 5%;
+        }
+
+        .section-header {
+            max-width: 800px;
+            margin-bottom: 4rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .section-tag {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--ink-muted-light);
+            font-weight: 600;
+        }
+
+        .section-title {
+            font-size: clamp(2.25rem, 4vw, 3.5rem);
+            color: var(--ink-light);
+            font-weight: 600;
+        }
+
+        .bento-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (max-width: 1024px) {
+            .bento-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .bento-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .bento-card {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 2rem;
+            transition: transform 0.3s var(--transition-smooth);
+        }
+
+        .bento-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .bento-card.featured {
+            background: var(--ink-light);
+            color: var(--bg-light);
+            border-color: transparent;
+            grid-row: span 1;
+        }
+
+        .bento-card.featured .bento-text,
+        .bento-card.featured .bento-sub {
+            color: rgba(249, 246, 248, 0.75);
+        }
+
+        .bento-card.featured .bento-title {
+            color: var(--bg-light);
+        }
+
+        .bento-top {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .bento-num {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--accent);
+            letter-spacing: 0.05em;
+        }
+
+        .bento-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--ink-light);
+        }
+
+        .bento-text {
+            font-size: 0.95rem;
+            color: var(--ink-muted-light);
+            line-height: 1.6;
+        }
+
+        /* Dark Why-Us & FAQ Section */
+        .dark-content-section {
+            background-color: var(--bg-dark);
+            color: var(--ink-dark);
+            padding: clamp(5rem, 8vw, 7rem) 5%;
+            position: relative;
+            z-index: 3;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-top: 3rem;
+        }
+
+        details {
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            border-radius: 16px;
+            padding: 1.5rem 2rem;
+            transition: background 0.3s ease;
+        }
+
+        details[open] {
+            background: rgba(34, 30, 37, 0.9);
+        }
+
+        summary {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--ink-dark);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '+';
+            font-size: 1.5rem;
+            color: var(--accent);
+            font-family: var(--font-body);
+            font-weight: 400;
+            transition: transform 0.3s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            margin-top: 1rem;
+            font-size: 0.95rem;
+            color: var(--ink-muted-dark);
+            line-height: 1.6;
+        }
+
+        /* Contact & Maps Footer Band */
+        .footer-section {
+            background-color: var(--surface-dark);
+            color: var(--ink-dark);
+            padding: clamp(5rem, 8vw, 7rem) 5% 4rem;
+            border-top: 1px solid var(--border-dark);
+            position: relative;
+            z-index: 3;
+        }
+
+        .footer-grid {
+            width: min(100%, 1200px);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin-bottom: 4rem;
+        }
+
+        @media (max-width: 968px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .footer-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        .footer-title {
+            font-size: clamp(2rem, 3.5vw, 3rem);
+            color: var(--ink-dark);
+        }
+
+        .footer-text {
+            color: var(--ink-muted-dark);
+            font-size: 1.05rem;
+            max-width: 480px;
+        }
+
+        .footer-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-card {
+            background: rgba(22, 20, 24, 0.6);
+            border: 1px solid var(--border-dark);
+            border-radius: 24px;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .footer-card-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+        }
+
+        .footer-card-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--ink-muted-dark);
+        }
+
+        .footer-card-value {
+            font-size: 1.1rem;
+            color: var(--ink-dark);
+            font-weight: 500;
+        }
+
+        .legal-notice {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border-dark);
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--ink-muted-dark);
+        }
+
+        /* Mobile Bottom Bar */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(22, 20, 24, 0.92);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.75rem 1rem;
+            z-index: 1000;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 70px;
+            }
+        }
+
+        .mobile-bar-btn {
+            flex: 1;
+            text-align: center;
+            padding: 0.65rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--ink-dark);
+            background: rgba(245, 243, 238, 0.06);
+            border: 1px solid var(--border-dark);
+            border-radius: 12px;
+            margin: 0 4px;
+        }
+
+        .mobile-bar-btn.primary {
+            background: var(--accent);
+            color: var(--bg-dark);
+            border-color: var(--accent);
+        }
+
+        /* Toast notification */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--ink-dark);
+            color: var(--bg-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.3s var(--transition-smooth);
+            z-index: 2000;
+            pointer-events: none;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#CFA1A8;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#161418!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/lash-pmu.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#161418 68%,transparent) 0%,color-mix(in srgb,#161418 58%,transparent) 46%,color-mix(in srgb,#161418 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#CFA1A8;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#CFA1A8 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- Floating Navbar -->
+    <header class="nav-container">
+        <div class="nav-brand">Jason Brown's Roofing</div>
+        <div class="nav-actions">
+            <a href="tel:+12074316177" class="btn btn-secondary">Call Now</a>
+            <a href="sms:+12074316177" class="btn btn-primary">Text Us</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="hero-tag">Madison, Maine</div>
+                <h1 class="hero-title">Expert craftsmanship for lasting <span>shelter and style</span>.</h1>
+                <p class="hero-description">Jason Brown's Roofing delivers precision solutions and meticulous architectural care to protect your property in Madison, ME.</p>
+                <div class="hero-cta-group">
+                    <a href="tel:+12074316177" class="btn btn-primary">Call Now</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Jason%20Brown's%20Roofing&query_place_id=ChIJ2ZBlAltcgCkR6zj6wEbOscs" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Get Directions</a>
+                </div>
+            </div>
+            
+            <!-- 3D Monolith Card -->
+            <div class="monolith-wrapper">
+                <div class="monolith-card">
+                    <div class="floating-badge">Verified Local Pro</div>
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Lash, Brow &amp; Aesthetics">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M12 36 C20 23, 44 23, 52 36" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M16 33 C23 41, 41 41, 48 33" stroke="currentColor" stroke-width="1.4" stroke-opacity="0.45" stroke-linecap="round"/><line x1="20" y1="27" x2="16" y2="21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><line x1="27" y1="24" x2="25" y2="17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><line x1="35" y1="24" x2="36" y2="17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><line x1="43" y1="26" x2="47" y2="20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M48 11 L49.5 15.5 L54 17 L49.5 18.5 L48 23 L46.5 18.5 L42 17 L46.5 15.5 Z" fill="#CFA1A8" class="tv10-pulse"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Lash, Brow &amp; Aesthetics</span>
+      <span class="tv10-sub">Precision · Styling · Care</span>
+    </div>
+  </div>
+                    
+                    <div class="card-rating-block">
+                        <div class="rating-text">Google Rating</div>
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <div class="stars">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </div>
+                            <span class="rating-text">5/5 (30 reviews)</span>
+                        </div>
+                    </div>
+
+                    <div class="card-address-block">
+                        <div class="address-label">Location</div>
+                        <div class="address-row">
+                            <span class="address-text" id="address-text">13 Garfield St, Madison, ME 04950</span>
+                            <button class="copy-btn" onclick="copyAddress()">Copy</button>
+                        </div>
+                    </div>
+
+                    <a href="https://www.google.com/maps/search/?api=1&query=Jason%20Brown's%20Roofing&query_place_id=ChIJ2ZBlAltcgCkR6zj6wEbOscs" target="_blank" rel="noopener noreferrer" class="card-maps-link">
+                        View on Google Maps &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Typography Band -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            Jason Brown's Roofing <span>&bull;</span> Madison, Maine <span>&bull;</span> Premium Craftsmanship <span>&bull;</span> 5/5 Rating (30 Reviews) <span>&bull;</span>
+            Jason Brown's Roofing <span>&bull;</span> Madison, Maine <span>&bull;</span> Premium Craftsmanship <span>&bull;</span> 5/5 Rating (30 Reviews) <span>&bull;</span>
+        </div>
+    </div>
+
+    <!-- Sculpted Light Section 2 -->
+    <section class="light-section">
+        <div class="section-header">
+            <div class="section-tag">Tailored Solutions</div>
+            <h2 class="section-title">Designed for structural integrity and enduring aesthetic appeal.</h2>
+        </div>
+
+        <div class="bento-grid">
+            <div class="bento-card featured">
+                <div class="bento-top">
+                    <span class="bento-num">01 / Featured Focus</span>
+                    <h3 class="bento-title">Precision Architectural Care</h3>
+                    <p class="bento-text">Every project receives meticulous attention to detail, ensuring long-lasting performance and structural resilience tailored to your exact requirements.</p>
+                </div>
+                <div class="bento-sub" style="font-size: 0.9rem; color: var(--accent);">Madison, ME &bull; Local Excellence</div>
+            </div>
+
+            <div class="bento-card">
+                <div class="bento-top">
+                    <span class="bento-num">02</span>
+                    <h3 class="bento-title">Detailed Assessment</h3>
+                    <p class="bento-text">Thorough evaluation of your property's current condition to determine the ideal path forward with absolute clarity.</p>
+                </div>
+                <a href="tel:+12074316177" style="font-size: 0.9rem; font-weight: 600; color: var(--ink-light);">Inquire Today &rarr;</a>
+            </div>
+
+            <div class="bento-card">
+                <div class="bento-top">
+                    <span class="bento-num">03</span>
+                    <h3 class="bento-title">Dedicated Execution</h3>
+                    <p class="bento-text">Professional project management focused on seamless execution, minimal disruption, and uncompromising quality standards.</p>
+                </div>
+                <a href="sms:+12074316177" style="font-size: 0.9rem; font-weight: 600; color: var(--ink-light);">Send a Message &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dark Why-Us & FAQ Section -->
+    <section class="dark-content-section">
+        <div class="section-header" style="margin: 0 auto 3rem; text-align: center;">
+            <div class="section-tag">Common Inquiries</div>
+            <h2 class="section-title" style="color: var(--ink-dark);">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-container">
+            <details>
+                <summary>How can I schedule a consultation or service?</summary>
+                <div class="faq-answer">You can easily reach us by calling (207) 431-6177 or sending a text message. We are ready to assist you with your project needs in Madison, Maine.</div>
+            </details>
+
+            <details>
+                <summary>Where is Jason Brown's Roofing located?</summary>
+                <div class="faq-answer">Our office is conveniently located at 13 Garfield St, Madison, ME 04950. You can find directions directly through Google Maps.</div>
+            </details>
+
+            <details>
+                <summary>What areas do you serve?</summary>
+                <div class="faq-answer">We proudly serve Madison, ME and the surrounding local communities with dedicated professional expertise.</div>
+            </details>
+
+            <details>
+                <summary>How can I view your current hours and availability?</summary>
+                <div class="faq-answer">Please check our official Google Maps listing for up-to-date hours, directions, and direct client feedback.</div>
+            </details>
+        </div>
+    </section>
+
+    <!-- Footer & Contact Band -->
+    <footer class="footer-section">
+        <div class="footer-grid">
+            <div class="footer-info">
+                <div class="section-tag" style="color: var(--ink-muted-dark);">Get In Touch</div>
+                <h2 class="footer-title">Ready to begin your next project?</h2>
+                <p class="footer-text">Contact Jason Brown's Roofing today to discuss your requirements and experience exceptional local craftsmanship.</p>
+                <div class="footer-actions">
+                    <a href="tel:+12074316177" class="btn btn-primary">Call Now</a>
+                    <a href="sms:+12074316177" class="btn btn-secondary">Text Us</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Jason%20Brown's%20Roofing&query_place_id=ChIJ2ZBlAltcgCkR6zj6wEbOscs" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">View Hours & Directions</a>
+                </div>
+            </div>
+
+            <div class="footer-card">
+                <div class="footer-card-item">
+                    <span class="footer-card-label">Business Name</span>
+                    <span class="footer-card-value">Jason Brown's Roofing</span>
+                </div>
+                <div class="footer-card-item">
+                    <span class="footer-card-label">Address</span>
+                    <span class="footer-card-value">13 Garfield St, Madison, ME 04950</span>
+                </div>
+                <div class="footer-card-item">
+                    <span class="footer-card-label">Phone & SMS</span>
+                    <span class="footer-card-value">(207) 431-6177</span>
+                </div>
+                <div class="footer-card-item">
+                    <span class="footer-card-label">Reputation</span>
+                    <span class="footer-card-value">5/5 rating across 30 verified reviews</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="legal-notice">
+            Complimentary website preview — built from publicly available Google Maps information. Privacy Policy & Terms added upon launch.
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Bar -->
+    <nav class="mobile-bottom-bar">
+        <a href="tel:+12074316177" class="mobile-bar-btn primary">Call Now</a>
+        <a href="sms:+12074316177" class="mobile-bar-btn">Text Us</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Jason%20Brown's%20Roofing&query_place_id=ChIJ2ZBlAltcgCkR6zj6wEbOscs" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">Directions</a>
+    </nav>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">Address copied to clipboard</div>
+
+    <script>
+        function copyAddress() {
+            const addressText = document.getElementById('address-text').innerText;
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            }).catch(err => {
+                console.error('Failed to copy text: ', err);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
