@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Pils-Pub Royal — Restaurant in München">
+  <meta property="og:description" content="Pils-Pub Royal in München. Bewertet mit 4.8★ (70 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EP%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pils-Pub Royal | Bar, Pub & Lounge in München</title>
+  <meta name="description" content="Pils-Pub Royal in München: Frisch gezapfte Bierspezialitäten, erlesene Drinks und herzliche Gastfreundschaft an der Lerchenauer Straße.">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <style>
+    :root {
+      --bg-dark: #121517;
+      --bg-dark-surface: #1C2124;
+      --bg-dark-glass: rgba(28, 33, 36, 0.78);
+      --bg-light: #F7F5F0;
+      --bg-light-surface: #ECE8E0;
+      --text-light: #F5F3EE;
+      --text-light-muted: #B8B3A8;
+      --text-dark: #15181F;
+      --text-dark-muted: #565D66;
+      --accent: #D67B52;
+      --accent-hover: #BF6841;
+      --hairline-dark: rgba(245, 243, 238, 0.12);
+      --hairline-light: rgba(21, 24, 31, 0.12);
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-pill: 9999px;
+      --font-serif: "Fraunces", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      --shadow-elevation: 0 -20px 52px rgba(0, 0, 0, 0.28);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-dark);
+      color: var(--text-dark);
+      font-family: var(--font-sans);
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      overflow-x: hidden;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    /* TYPOGRAPHY */
+    h1, h2, h3, h4 {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    /* FLOATING PILL NAVBAR */
+    .nav-wrapper {
+      position: fixed;
+      top: 1.5rem;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: center;
+      padding: 0 1.25rem;
+      pointer-events: none;
+    }
+
+    .navbar-pill {
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      background: var(--bg-dark-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--hairline-dark);
+      border-radius: var(--radius-pill);
+      padding: 0.65rem 0.85rem 0.65rem 1.4rem;
+      width: 100%;
+      max-width: 960px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: var(--text-light);
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .nav-monogram {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), #8C4726);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 0.95rem;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-light-muted);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-light);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--accent);
+      color: #FFFFFF;
+      padding: 0.6rem 1.25rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      position: relative;
+      background-color: var(--bg-dark);
+      padding-top: clamp(7rem, 11vw, 9.5rem);
+      padding-bottom: clamp(4.5rem, 7vw, 6.5rem);
+      padding-left: clamp(1.25rem, 5vw, 3.5rem);
+      padding-right: clamp(1.25rem, 5vw, 3.5rem);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: auto;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 25%, rgba(214, 123, 82, 0.12) 0%, transparent 65%),
+                  linear-gradient(180deg, rgba(18, 21, 23, 0.4) 0%, rgba(18, 21, 23, 0.88) 100%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 960px;
+      margin: 0 auto;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .hero-rating-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      background: rgba(28, 33, 36, 0.85);
+      border: 1px solid var(--hairline-dark);
+      padding: 0.45rem 1.15rem;
+      border-radius: var(--radius-pill);
+      color: var(--text-light);
+      font-size: 0.86rem;
+      font-weight: 500;
+      margin-bottom: 1.75rem;
+      animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0ms both;
+    }
+
+    .hero-stars {
+      color: #E5A93C;
+      letter-spacing: 0.15em;
+      font-size: 0.95rem;
+    }
+
+    .hero-title {
+      font-size: clamp(2.35rem, 5.5vw, 4.4rem);
+      color: var(--text-light);
+      max-width: 860px;
+      margin-bottom: 1.35rem;
+      animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 120ms both;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.05rem, 2vw, 1.25rem);
+      color: var(--text-light-muted);
+      max-width: 680px;
+      margin-bottom: 2.25rem;
+      line-height: 1.65;
+      animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 190ms both;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      margin-bottom: 3.5rem;
+      animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 240ms both;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+      padding: 0.95rem 2rem;
+      border-radius: var(--radius-pill);
+      font-size: 1rem;
+      font-weight: 600;
+      transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(214, 123, 82, 0.3);
+    }
+
+    .btn-secondary {
+      background: rgba(28, 33, 36, 0.7);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--text-light);
+      border: 1px solid var(--hairline-dark);
+      padding: 0.95rem 1.85rem;
+      border-radius: var(--radius-pill);
+      font-size: 1rem;
+      font-weight: 500;
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(45, 52, 57, 0.85);
+      border-color: rgba(245, 243, 238, 0.3);
+      transform: translateY(-2px);
+    }
+
+    /* HERO INFO DOCK */
+    .hero-dock {
+      width: 100%;
+      max-width: 980px;
+      background: var(--bg-dark-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--hairline-dark);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem 2rem;
+      display: grid;
+      grid-template-columns: 140px 1.2fr 1fr;
+      gap: 2rem;
+      align-items: center;
+      text-align: left;
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.35);
+      animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 300ms both;
+    }
+
+    .dock-col-visual {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-right: 1px solid var(--hairline-dark);
+      padding-right: 1.5rem;
+      min-height: 80px;
+    }
+
+    .dock-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-light-muted);
+      margin-bottom: 0.35rem;
+    }
+
+    .dock-content {
+      color: var(--text-light);
+      font-size: 0.95rem;
+      font-weight: 500;
+      line-height: 1.4;
+    }
+
+    .copy-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin-top: 0.45rem;
+      padding: 0.3rem 0.75rem;
+      background: rgba(245, 243, 238, 0.08);
+      border: 1px solid var(--hairline-dark);
+      border-radius: var(--radius-pill);
+      color: var(--text-light);
+      font-size: 0.78rem;
+      font-weight: 500;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .copy-pill-btn:hover {
+      background: rgba(245, 243, 238, 0.16);
+      border-color: rgba(245, 243, 238, 0.28);
+    }
+
+    .dock-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: var(--accent);
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-top: 0.45rem;
+      transition: color 0.2s ease;
+    }
+
+    .dock-link:hover {
+      color: #E29370;
+      text-decoration: underline;
+    }
+
+    /* SCULPTED LIGHT SECTION 2 */
+    .section-light {
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      position: relative;
+      z-index: 3;
+      margin-top: -24px;
+      border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+      box-shadow: var(--shadow-elevation);
+      padding: clamp(4.5rem, 8vw, 7rem) clamp(1.25rem, 5vw, 3.5rem);
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      margin-bottom: 3.5rem;
+      max-width: 680px;
+    }
+
+    .section-pretitle {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 3.8vw, 3.1rem);
+      color: var(--text-dark);
+      line-height: 1.18;
+      margin-bottom: 1rem;
+    }
+
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-dark-muted);
+      line-height: 1.6;
+    }
+
+    /* ASYMMETRIC EDITORIAL SERVICE SHOWCASE */
+    .service-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 2.5rem;
+      align-items: stretch;
+      margin-bottom: 3rem;
+    }
+
+    .service-list {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-row {
+      padding: 1.85rem 0;
+      border-top: 1px solid var(--hairline-light);
+      display: flex;
+      align-items: flex-start;
+      gap: 1.75rem;
+      transition: padding-left 0.25s ease;
+    }
+
+    .service-row:last-child {
+      border-bottom: 1px solid var(--hairline-light);
+    }
+
+    .service-row:hover {
+      padding-left: 0.5rem;
+    }
+
+    .service-num {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      color: var(--accent);
+      font-weight: 600;
+      min-width: 2.2rem;
+    }
+
+    .service-content h3 {
+      font-size: 1.35rem;
+      color: var(--text-dark);
+      margin-bottom: 0.45rem;
+    }
+
+    .service-content p {
+      font-size: 0.96rem;
+      color: var(--text-dark-muted);
+      line-height: 1.55;
+    }
+
+    .highlight-card {
+      background: var(--bg-dark);
+      color: var(--text-light);
+      border-radius: var(--radius-lg);
+      padding: 3rem 2.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15);
+    }
+
+    .highlight-card::before {
+      content: "";
+      position: absolute;
+      top: -40%;
+      right: -30%;
+      width: 280px;
+      height: 280px;
+      background: radial-gradient(circle, rgba(214, 123, 82, 0.25) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .highlight-badge {
+      display: inline-block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 1.25rem;
+    }
+
+    .highlight-card h3 {
+      font-size: clamp(1.6rem, 2.4vw, 2.1rem);
+      line-height: 1.22;
+      color: var(--text-light);
+      margin-bottom: 1.25rem;
+    }
+
+    .highlight-card p {
+      color: var(--text-light-muted);
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 2rem;
+    }
+
+    .highlight-footer {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--hairline-dark);
+    }
+
+    .highlight-note {
+      font-size: 0.88rem;
+      color: var(--text-light-muted);
+    }
+
+    /* KINETIC TYPOGRAPHY BAND */
+    .kinetic-band {
+      background-color: var(--bg-dark-surface);
+      color: var(--text-light);
+      border-top: 1px solid var(--hairline-dark);
+      border-bottom: 1px solid var(--hairline-dark);
+      padding: 1.8rem 0;
+      overflow: hidden;
+      white-space: nowrap;
+      position: relative;
+      z-index: 4;
+    }
+
+    .marquee-track {
+      display: inline-flex;
+      animation: marquee 28s linear infinite;
+    }
+
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+
+    .marquee-item {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text-light);
+      display: inline-flex;
+      align-items: center;
+      padding: 0 1.5rem;
+    }
+
+    .marquee-sep {
+      color: var(--accent);
+      margin-left: 1.5rem;
+      font-size: 1.1rem;
+    }
+
+    /* PRACTICAL INFO & FAQ */
+    .section-faq {
+      background-color: var(--bg-light);
+      padding: clamp(4.5rem, 8vw, 6.5rem) clamp(1.25rem, 5vw, 3.5rem);
+      position: relative;
+      z-index: 3;
+    }
+
+    .faq-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 4rem;
+      align-items: flex-start;
+    }
+
+    .faq-meta-card {
+      background: var(--bg-light-surface);
+      border: 1px solid var(--hairline-light);
+      border-radius: var(--radius-lg);
+      padding: 2.25rem;
+    }
+
+    .faq-meta-card h3 {
+      font-size: 1.45rem;
+      margin-bottom: 1rem;
+      color: var(--text-dark);
+    }
+
+    .faq-meta-card p {
+      font-size: 0.95rem;
+      color: var(--text-dark-muted);
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+
+    .faq-details-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    details {
+      background: #FFFFFF;
+      border: 1px solid var(--hairline-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    details[open] {
+      border-color: rgba(214, 123, 82, 0.4);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    summary {
+      padding: 1.35rem 1.6rem;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      user-select: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-family: var(--font-sans);
+      font-size: 1.35rem;
+      font-weight: 400;
+      color: var(--accent);
+      transition: transform 0.25s ease;
+    }
+
+    details[open] summary::after {
+      content: "−";
+      transform: rotate(180deg);
+    }
+
+    .faq-body {
+      padding: 0 1.6rem 1.4rem 1.6rem;
+      color: var(--text-dark-muted);
+      font-size: 0.95rem;
+      line-height: 1.65;
+      border-top: 1px solid rgba(21, 24, 31, 0.05);
+      padding-top: 0.9rem;
+    }
+
+    /* CLOSING CONTACT & MAP SECTION */
+    .section-closing {
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      padding: clamp(5rem, 8vw, 7.5rem) clamp(1.25rem, 5vw, 3.5rem);
+      position: relative;
+      z-index: 3;
+      border-top: 1px solid var(--hairline-dark);
+    }
+
+    .closing-card {
+      background: var(--bg-dark-surface);
+      border: 1px solid var(--hairline-dark);
+      border-radius: var(--radius-lg);
+      padding: clamp(2.5rem, 5vw, 4rem);
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 3rem;
+      align-items: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .closing-text h2 {
+      font-size: clamp(2rem, 3.4vw, 3rem);
+      color: #F5F3EE;
+      margin-bottom: 1.25rem;
+      line-height: 1.18;
+    }
+
+    .closing-text p {
+      color: var(--text-light-muted);
+      font-size: 1.05rem;
+      line-height: 1.65;
+      margin-bottom: 2rem;
+    }
+
+    .closing-contact-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .contact-icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-sm);
+      background: rgba(245, 243, 238, 0.06);
+      border: 1px solid var(--hairline-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .contact-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-light-muted);
+      margin-bottom: 0.2rem;
+    }
+
+    .contact-val {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #F5F3EE;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      background: rgba(18, 21, 23, 0.7);
+      border: 1px solid var(--hairline-dark);
+      border-radius: var(--radius-md);
+      padding: 2.25rem;
+      text-align: center;
+    }
+
+    .contact-actions h3 {
+      font-size: 1.35rem;
+      color: #F5F3EE;
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-actions p {
+      font-size: 0.9rem;
+      color: var(--text-light-muted);
+      margin-bottom: 1.5rem;
+      line-height: 1.5;
+    }
+
+    .closing-btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+      padding: 0.9rem 1.6rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.98rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .closing-btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .closing-btn-secondary {
+      background: transparent;
+      color: #F5F3EE;
+      border: 1px solid var(--hairline-dark);
+      padding: 0.85rem 1.6rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.95rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .closing-btn-secondary:hover {
+      background: rgba(245, 243, 238, 0.08);
+      border-color: rgba(245, 243, 238, 0.28);
+      transform: translateY(-2px);
+    }
+
+    /* FOOTER */
+    .site-footer {
+      background-color: var(--bg-dark);
+      border-top: 1px solid var(--hairline-dark);
+      padding: 2.75rem 1.5rem 6.5rem 1.5rem;
+      color: var(--text-light-muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+
+    .footer-note {
+      max-width: 680px;
+      margin: 0 auto 1.5rem auto;
+      line-height: 1.6;
+    }
+
+    .footer-copyright {
+      color: rgba(245, 243, 238, 0.4);
+    }
+
+    /* TOAST NOTIFICATION */
+    .toast {
+      position: fixed;
+      bottom: 5.5rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--bg-dark-surface);
+      color: var(--text-light);
+      border: 1px solid var(--accent);
+      padding: 0.75rem 1.5rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.9rem;
+      font-weight: 500;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .toast.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* MOBILE STICKY ACTION BAR */
+    .mobile-bar {
+      display: none;
+    }
+
+    /* KEYFRAMES */
+    @keyframes heroFadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(22px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes marquee {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 900px) {
+      .hero-dock {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        text-align: center;
+      }
+
+      .dock-col-visual {
+        border-right: none;
+        border-bottom: 1px solid var(--hairline-dark);
+        padding-right: 0;
+        padding-bottom: 1.25rem;
+      }
+
+      .service-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .faq-layout {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+
+      .closing-card {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .mobile-bar {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 100;
+        background: var(--bg-dark-glass);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border-top: 1px solid var(--hairline-dark);
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.75rem;
+        padding: 0.75rem 1rem env(safe-area-inset-bottom, 0.75rem) 1rem;
+      }
+
+      .mobile-bar-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.45rem;
+        padding: 0.75rem;
+        font-size: 0.9rem;
+        font-weight: 600;
+        border-radius: var(--radius-pill);
+      }
+
+      .mobile-bar-btn.primary {
+        background: var(--accent);
+        color: #FFFFFF;
+      }
+
+      .mobile-bar-btn.secondary {
+        background: rgba(245, 243, 238, 0.1);
+        color: #F5F3EE;
+        border: 1px solid var(--hairline-dark);
+      }
+
+      .site-footer {
+        padding-bottom: 7.5rem;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        width: 100%;
+        max-width: 320px;
+      }
+
+      .hero-actions .btn-primary,
+      .hero-actions .btn-secondary {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+  </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#D67B52;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#121517!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/bar-lounge.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#121517 68%,transparent) 0%,color-mix(in srgb,#121517 58%,transparent) 46%,color-mix(in srgb,#121517 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#D67B52;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#D67B52 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+  <!-- FLOATING PILL NAVBAR -->
+  <header class="nav-wrapper">
+    <nav class="navbar-pill" aria-label="Hauptnavigation">
+      <a href="#anfang" class="nav-brand">
+        <span class="nav-monogram">R</span>
+        <span>Pils-Pub Royal</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#charakter">Atmosphäre</a></li>
+        <li><a href="#angebot">Kultur &amp; Ausschank</a></li>
+        <li><a href="#fragen">Auskunft</a></li>
+        <li><a href="#anfahrt">Standort</a></li>
+      </ul>
+
+      <a href="tel:+498945666606" class="nav-cta">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+        <span>Jetzt anrufen</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="anfang" class="hero-section" data-hero-bg="true">
+    <div class="hero-scrim"></div>
+    <div class="hero-inner">
+      <div class="hero-rating-badge">
+        <span class="hero-stars">★★★★★</span>
+        <span>4,8 / 5 Sterne auf Google · 70 Rezensionen</span>
+      </div>
+
+      <h1 class="hero-title">
+        Gepflegte Bierkultur &amp; authentischer Pub-Charakter in München.
+      </h1>
+
+      <p class="hero-subtitle">
+        Herzlich willkommen im Pils-Pub Royal an der Lerchenauer Straße. Genießen Sie frisch gezapfte Biere, klassische Drinks und ungezwungene Nachbarschaftsatmosphäre.
+      </p>
+
+      <div class="hero-actions">
+        <a href="tel:+498945666606" class="btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <span>Jetzt anrufen</span>
+        </a>
+        <a href="https://www.google.com/maps/place/Pils-Pub+Royal/@48.199265999999994,11.5444192,14z/data=!4m8!1m2!2m1!1sPils-Pub+Royal!3m4!1s0x479e76c1cb5a0575:0x11265d67229f6d2b!8m2!3d48.199265999999994!4d11.5444192" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+          <span>Route planen</span>
+        </a>
+      </div>
+
+      <!-- INFO DOCK -->
+      <div class="hero-dock">
+        <div class="dock-col-visual">
+          <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Bar, Pub &amp; Lounge">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M16 18 H48 L32 36 Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><line x1="32" y1="36" x2="32" y2="51" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="22" y1="51" x2="42" y2="51" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="22" y1="24" x2="42" y2="24" stroke="#D67B52" stroke-width="2" stroke-linecap="round"/><circle cx="30" cy="13" r="1.8" fill="#D67B52" class="tv10-steam-1"/><circle cx="36" cy="11" r="1.5" fill="#D67B52" class="tv10-steam-2"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Bar, Pub &amp; Lounge</span>
+      <span class="tv10-sub">Drinks · Atmosphäre · Gastfreundschaft</span>
+    </div>
+  </div>
+        </div>
+
+        <div>
+          <div class="dock-label">Treffpunkt &amp; Adresse</div>
+          <div class="dock-content" id="addressText">Lerchenauer Str. 218, 80935 München</div>
+          <button type="button" class="copy-pill-btn" id="copyAddressBtn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+            <span>Adresse kopieren</span>
+          </button>
+        </div>
+
+        <div>
+          <div class="dock-label">Direktkontakt &amp; Orientierung</div>
+          <div class="dock-content">+49 89 45666606</div>
+          <a href="https://www.google.com/maps/place/Pils-Pub+Royal/@48.199265999999994,11.5444192,14z/data=!4m8!1m2!2m1!1sPils-Pub+Royal!3m4!1s0x479e76c1cb5a0575:0x11265d67229f6d2b!8m2!3d48.199265999999994!4d11.5444192" target="_blank" rel="noopener noreferrer" class="dock-link">
+            <span>Auf Google Maps anzeigen</span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCULPTED LIGHT SECTION 2 -->
+  <section id="charakter" class="section-light">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-pretitle">Einladende Gastlichkeit</div>
+        <h2 class="section-title">Echtes Bar-Handwerk &amp; ungezwungene Geselligkeit.</h2>
+        <p class="section-subtitle">
+          Das Pils-Pub Royal steht für bodenständige Münchner Schankkultur, perfekt temperierte Getränke und die Freiheit, den Feierabend in bester Gesellschaft ausklingen zu lassen.
+        </p>
+      </div>
+
+      <!-- ASYMMETRIC SERVICE SHOWCASE -->
+      <div id="angebot" class="service-grid">
+        <div class="service-list">
+          <div class="service-row">
+            <div class="service-num">01</div>
+            <div class="service-content">
+              <h3>Frisch gezapfte Pils- &amp; Fassbiere</h3>
+              <p>Sorgfältig gepflegte Zapfanlagen und feiner Schaum. Freuen Sie sich auf kühles, klares Pils sowie traditionelle bayerische Bierspezialitäten direkt vom Fass.</p>
+            </div>
+          </div>
+
+          <div class="service-row">
+            <div class="service-num">02</div>
+            <div class="service-content">
+              <h3>Klassische Drinks &amp; Longdrinks</h3>
+              <p>Von zeitlosen Bar-Klassikern über bekömmliche Spirituosen bis hin zu erfrischenden alkoholfreien Getränken für jeden Geschmack und jeden Anlass.</p>
+            </div>
+          </div>
+
+          <div class="service-row">
+            <div class="service-num">03</div>
+            <div class="service-content">
+              <h3>Nachbarschaftlicher Treffpunkt</h3>
+              <p>Ein lebendiger Ort für gute Gespräche, gesellige Runden mit Freunden oder einen entspannten Zwischenstopp in ungezwungener Atmosphäre.</p>
+            </div>
+          </div>
+
+          <div class="service-row">
+            <div class="service-num">04</div>
+            <div class="service-content">
+              <h3>Gastfreundschaft mit Herz</h3>
+              <p>Ein aufmerksamer Schankservice, bei dem Sie als Gast stets im Mittelpunkt stehen. Einfach ankommen, Platz nehmen und genießen.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="highlight-card">
+          <div>
+            <span class="highlight-badge">Pub-Erlebnis</span>
+            <h3>Ihr Ort für den perfekten Feierabend in München.</h3>
+            <p>
+              Ob nach getaner Arbeit oder für das spontane Wiedersehen am Wochenende: Das Pils-Pub Royal verbindet klassische Schanktradition mit entspanntem Münchner Lebensgefühl.
+            </p>
+          </div>
+          <div class="highlight-footer">
+            <div class="highlight-note">Persönlich und unkompliziert für Sie erreichbar.</div>
+            <a href="tel:+498945666606" class="closing-btn-primary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <span>+49 89 45666606</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KINETIC TYPOGRAPHY BAND -->
+  <aside class="kinetic-band" aria-label="Lauftext Merkmale">
+    <div class="marquee-track">
+      <span class="marquee-item">Frisch Gezapftes Pils <span class="marquee-sep">✦</span></span>
+      <span class="marquee-item">Münchner Gemütlichkeit <span class="marquee-sep">✦</span></span>
+      <span class="marquee-item">Klassische Bar-Kultur <span class="marquee-sep">✦</span></span>
+      <span class="marquee-item">Gepflegte Gastlichkeit <span class="marquee-sep">✦</span></span>
+      <span class="marquee-item">Lerchenauer Straße <span class="marquee-sep">✦</span></span>
+      <span class="marquee-item">Pils-Pub Royal <span class="marquee-sep">✦</span></span>
+      <span class="marquee-item">Frisch Gezapftes Pils <span class="marquee-sep">✦</span></span>
+      <span class="marquee-item">Münchner Gemütlichkeit <span class="marquee-sep">✦</span></span>
+      <span class="marquee-item">Klassische Bar-Kultur <span class="marquee-sep">✦</span></span>
+      <span class="marquee-item">Gepflegte Gastlichkeit <span class="marquee-sep">✦</span></span>
+      <span class="marquee-item">Lerchenauer Straße <span class="marquee-sep">✦</span></span>
+      <span class="marquee-item">Pils-Pub Royal <span class="marquee-sep">✦</span></span>
+    </div>
+  </aside>
+
+  <!-- PRACTICAL INFO & FAQ -->
+  <section id="fragen" class="section-faq">
+    <div class="container">
+      <div class="faq-layout">
+        <div class="faq-meta-card">
+          <div class="section-pretitle">Wissenswertes</div>
+          <h3>Planung &amp; Besuch</h3>
+          <p>
+            Wir freuen uns auf Ihren Besuch im Münchner Norden. Informieren Sie sich vorab oder kontaktieren Sie uns für Gruppenanfragen direkt per Telefon.
+          </p>
+          <a href="https://www.google.com/maps/place/Pils-Pub+Royal/@48.199265999999994,11.5444192,14z/data=!4m8!1m2!2m1!1sPils-Pub+Royal!3m4!1s0x479e76c1cb5a0575:0x11265d67229f6d2b!8m2!3d48.199265999999994!4d11.5444192" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width: 100%; justify-content: center;">
+            <span>Öffnungszeiten &amp; Route prüfen</span>
+          </a>
+        </div>
+
+        <div class="faq-details-list">
+          <details open>
+            <summary>Wo befindet sich das Pils-Pub Royal genau?</summary>
+            <div class="faq-body">
+              Sie finden uns in der Lerchenauer Str. 218 in 80935 München. Der Standort ist sowohl mit dem Pkw als auch mit dem Münchner Nahverkehr bequem zu erreichen.
+            </div>
+          </details>
+
+          <details>
+            <summary>Wie erfahre ich die aktuellen Öffnungszeiten?</summary>
+            <div class="faq-body">
+              Die jeweils tagesaktuellen Öffnungszeiten sowie Feiertagsregelungen finden Sie stets verifiziert auf unserem offiziellen Google-Maps-Eintrag oder erfragen diese kurz telefonisch unter +49 89 45666606.
+            </div>
+          </details>
+
+          <details>
+            <summary>Können Plätze für Gruppen reserviert werden?</summary>
+            <div class="faq-body">
+              Für Anfragen zu Tischreservierungen und größeren Gruppenrunden rufen Sie uns am besten direkt im Lokal an, damit wir Ihren Wunschtermin persönlich abstimmen können.
+            </div>
+          </details>
+
+          <details>
+            <summary>Welches Getränkeangebot erwartet mich?</summary>
+            <div class="faq-body">
+              Unser Schwerpunkt liegt auf kühlen, meisterlich gezapften Bierspezialitäten, begleitet von klassischen Bargetränken, Spirituosen sowie einer feinen Auswahl an alkoholfreien Durstlöschern.
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING SECTION -->
+  <section id="anfahrt" class="section-closing">
+    <div class="container">
+      <div class="closing-card">
+        <div class="closing-text">
+          <h2>Kommen Sie vorbei oder rufen Sie uns an.</h2>
+          <p>
+            Erleben Sie einen gemütlichen Abend bei frisch gezapftem Bier in München. Wir freuen uns darauf, Sie persönlich an der Bar begrüßen zu dürfen.
+          </p>
+
+          <div class="closing-contact-grid">
+            <div class="contact-item">
+              <div class="contact-icon-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div>
+                <div class="contact-label">Standort</div>
+                <div class="contact-val">Lerchenauer Str. 218, 80935 München</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div>
+                <div class="contact-label">Telefon</div>
+                <div class="contact-val">+49 89 45666606</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-actions">
+          <h3>Direkter Kontakt</h3>
+          <p>Tisch vorab reservieren oder Anfahrt über die Karte aufrufen.</p>
+          <a href="tel:+498945666606" class="closing-btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span>Jetzt anrufen</span>
+          </a>
+          <a href="https://www.google.com/maps/place/Pils-Pub+Royal/@48.199265999999994,11.5444192,14z/data=!4m8!1m2!2m1!1sPils-Pub+Royal!3m4!1s0x479e76c1cb5a0575:0x11265d67229f6d2b!8m2!3d48.199265999999994!4d11.5444192" target="_blank" rel="noopener noreferrer" class="closing-btn-secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+            <span>Route in Google Maps</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-note">
+      Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum &amp; Datenschutz werden bei Live-Schaltung ergänzt.
+    </div>
+    <div class="footer-copyright">
+      &copy; Pils-Pub Royal · Alle Rechte vorbehalten · München
+    </div>
+  </footer>
+
+  <!-- MOBILE FIXED ACTION BAR -->
+  <div class="mobile-bar" aria-label="Schnellzugriff Mobile">
+    <a href="tel:+498945666606" class="mobile-bar-btn primary">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+      <span>Jetzt anrufen</span>
+    </a>
+    <a href="https://www.google.com/maps/place/Pils-Pub+Royal/@48.199265999999994,11.5444192,14z/data=!4m8!1m2!2m1!1sPils-Pub+Royal!3m4!1s0x479e76c1cb5a0575:0x11265d67229f6d2b!8m2!3d48.199265999999994!4d11.5444192" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn secondary">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+      <span>Route starten</span>
+    </a>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toastNotification" class="toast" role="status" aria-live="polite">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+    <span>Adresse in die Zwischenablage kopiert!</span>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var copyBtn = document.getElementById('copyAddressBtn');
+      var toast = document.getElementById('toastNotification');
+
+      if (copyBtn && toast) {
+        copyBtn.addEventListener('click', function () {
+          var addressText = 'Lerchenauer Str. 218, 80935 München';
+
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(addressText).then(showToast).catch(fallbackCopy);
+          } else {
+            fallbackCopy();
+          }
+
+          function fallbackCopy() {
+            var tempInput = document.createElement('input');
+            tempInput.value = addressText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+              document.execCommand('copy');
+              showToast();
+            } catch (err) {
+              /* Fehler still abfangen */
+            }
+            document.body.removeChild(tempInput);
+          }
+
+          function showToast() {
+            toast.classList.add('show');
+            setTimeout(function () {
+              toast.classList.remove('show');
+            }, 3200);
+          }
+        });
+      }
+    });
+  </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
