@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Auto Service S.Maajal — KFZ-Werkstatt in Berlin-Spandau">
+  <meta property="og:description" content="Auto Service S.Maajal in Berlin-Spandau. Bewertet mit 5★ (45 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EA%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Service S.Maajal | KFZ-Werkstatt in Berlin-Spandau</title>
+    <meta name="description" content="Professionelle KFZ-Werkstatt & Service in Berlin-Spandau. Präzise Diagnose, fachgerechte Instandsetzung und direkter Kundenservice. Zitadellenweg 20B.">
+    
+    <!-- LOKAL GEHOSTETE TYPOGRAFIE (100% DSGVO-konform, keine externen Anfragen) -->
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    
+    <style>
+        :root {
+            --font-heading: "Space Grotesk", system-ui, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            
+            --color-dark-bg: #0F141E;
+            --color-dark-surface: #171F2E;
+            --color-dark-border: rgba(255, 255, 255, 0.12);
+            --color-dark-ink: #F5F3EE;
+            
+            --color-light-bg: #F4F6F9;
+            --color-light-surface: #E7ECF3;
+            --color-light-border: rgba(21, 24, 31, 0.12);
+            --color-light-ink: #15181F;
+            
+            --color-accent: #4C84D4;
+            --color-accent-hover: #3b6eb3;
+            
+            --radius-pill: 9999px;
+            --radius-box: clamp(24px, 3vw, 40px);
+            --transition-smooth: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--color-dark-bg);
+            color: var(--color-dark-ink);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            line-height: 1.1;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* NAVIGATION */
+        .nav-container {
+            position: fixed;
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 92%;
+            max-width: 1200px;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.75rem 1.5rem;
+            background: rgba(15, 20, 30, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--color-dark-border);
+            border-radius: var(--radius-pill);
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .nav-logo-mark {
+            width: 32px;
+            height: 32px;
+            background: var(--color-accent);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        .nav-title {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--color-dark-ink);
+        }
+
+        .nav-links {
+            display: none;
+            gap: 2rem;
+            list-style: none;
+            font-size: 0.9rem;
+            color: rgba(245, 243, 238, 0.8);
+        }
+
+        @media(min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+        }
+
+        .nav-links a:hover {
+            color: var(--color-dark-ink);
+        }
+
+        .btn-primary {
+            background-color: var(--color-accent);
+            color: white;
+            padding: 0.6rem 1.25rem;
+            border-radius: var(--radius-pill);
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: var(--transition-smooth);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary-dark {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--color-dark-ink);
+            padding: 0.6rem 1.25rem;
+            border-radius: var(--radius-pill);
+            font-weight: 600;
+            font-size: 0.9rem;
+            border: 1px solid var(--color-dark-border);
+            transition: var(--transition-smooth);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            cursor: pointer;
+        }
+
+        .btn-secondary-dark:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(245, 243, 238, 0.3);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            position: relative;
+            padding-top: clamp(6.5rem, 10vw, 9rem);
+            padding-bottom: clamp(3rem, 5vw, 4.5rem);
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .hero-content {
+            width: 92%;
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+            z-index: 2;
+        }
+
+        .rating-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.35rem 1rem;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--color-dark-border);
+            border-radius: var(--radius-pill);
+            font-size: 0.85rem;
+            margin-bottom: 1.5rem;
+            color: var(--color-dark-ink);
+        }
+
+        .stars {
+            color: #E5A93B;
+            letter-spacing: 0.1em;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.25rem, 5vw, 4.25rem);
+            margin-bottom: 1.25rem;
+            color: var(--color-dark-ink);
+        }
+
+        .hero p {
+            font-size: clamp(1rem, 1.5vw, 1.25rem);
+            color: rgba(245, 243, 238, 0.8);
+            max-width: 650px;
+            margin: 0 auto 2rem auto;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-bottom: 3.5rem;
+        }
+
+        /* HERO INFO DOCK */
+        .hero-dock {
+            width: 92%;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            background: rgba(15, 20, 30, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--color-dark-border);
+            border-radius: var(--radius-box);
+            padding: 1.5rem;
+            z-index: 2;
+        }
+
+        @media(min-width: 768px) {
+            .hero-dock {
+                grid-template-columns: 1fr 1.5fr 1fr;
+            }
+        }
+
+        .dock-col {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0.5rem 1rem;
+            border-bottom: 1px solid var(--color-dark-border);
+        }
+
+        @media(min-width: 768px) {
+            .dock-col {
+                border-bottom: none;
+                border-right: 1px solid var(--color-dark-border);
+            }
+            .dock-col:last-child {
+                border-right: none;
+            }
+        }
+
+        .dock-col:last-child {
+            border-bottom: none;
+        }
+
+        .dock-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: rgba(245, 243, 238, 0.5);
+            margin-bottom: 0.35rem;
+            font-family: var(--font-heading);
+        }
+
+        .dock-value {
+            font-size: 0.95rem;
+            color: var(--color-dark-ink);
+            font-weight: 500;
+        }
+
+        .copy-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+        }
+
+        .copy-btn {
+            background: none;
+            border: none;
+            color: var(--color-accent);
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            transition: var(--transition-smooth);
+        }
+
+        .copy-btn:hover {
+            background: rgba(76, 132, 212, 0.1);
+        }
+
+        /* SECTION 2: LIGHT ARCHITECTURAL CANVAS */
+        .section-light {
+            background-color: var(--color-light-bg);
+            color: var(--color-light-ink);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            box-shadow: 0 -20px 52px rgba(0,0,0,0.28);
+            padding: clamp(4rem, 8vw, 7rem) 0;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            margin-bottom: 4rem;
+        }
+
+        .section-tag {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--color-accent);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 3.25rem);
+            color: var(--color-light-ink);
+            max-width: 700px;
+        }
+
+        /* ASYMMETRIC SERVICE SHOWCASE */
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            border-top: 1px solid var(--color-light-border);
+        }
+
+        @media(min-width: 992px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .service-card {
+            padding: 3rem 2rem;
+            border-bottom: 1px solid var(--color-light-border);
+            position: relative;
+            transition: var(--transition-smooth);
+        }
+
+        @media(min-width: 992px) {
+            .service-card:nth-child(odd) {
+                border-right: 1px solid var(--color-light-border);
+            }
+        }
+
+        .service-card:hover {
+            background-color: var(--color-light-surface);
+        }
+
+        .service-card.highlight {
+            background-color: var(--color-light-surface);
+            border-radius: 16px;
+            margin: 1rem 0;
+        }
+
+        .service-number {
+            font-family: var(--font-heading);
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--color-accent);
+            margin-bottom: 1.5rem;
+            display: block;
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--color-light-ink);
+        }
+
+        .service-card p {
+            color: rgba(21, 24, 31, 0.7);
+            font-size: 1rem;
+        }
+
+        /* KINETIC TYPOGRAPHY BAND */
+        .kinetic-band {
+            background-color: var(--color-dark-bg);
+            color: var(--color-dark-ink);
+            padding: 3rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            border-top: 1px solid var(--color-dark-border);
+            border-bottom: 1px solid var(--color-dark-border);
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: scrollText 25s linear infinite;
+            font-family: var(--font-heading);
+            font-size: clamp(1.5rem, 3vw, 2.5rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+            color: rgba(245, 243, 238, 0.9);
+        }
+
+        .kinetic-track span {
+            margin-right: 2rem;
+            color: var(--color-accent);
+        }
+
+        @keyframes scrollText {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* INFO & FAQ SECTION */
+        .info-faq-section {
+            padding: clamp(4rem, 8vw, 7rem) 0;
+            background-color: var(--color-light-bg);
+            color: var(--color-light-ink);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+        }
+
+        @media(min-width: 992px) {
+            .info-grid {
+                grid-template-columns: 1fr 1fr;
+                align-items: start;
+            }
+        }
+
+        .info-box {
+            background-color: var(--color-light-surface);
+            border: 1px solid var(--color-light-border);
+            border-radius: var(--radius-box);
+            padding: 2.5rem;
+        }
+
+        .info-box h3 {
+            font-size: 1.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .info-box p {
+            color: rgba(21, 24, 31, 0.75);
+            margin-bottom: 1.5rem;
+        }
+
+        /* FAQ ACCORDION */
+        .faq-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details {
+            background-color: var(--color-light-surface);
+            border: 1px solid var(--color-light-border);
+            border-radius: 16px;
+            padding: 1.25rem 1.5rem;
+            transition: var(--transition-smooth);
+        }
+
+        details[open] {
+            background-color: white;
+            border-color: var(--color-accent);
+        }
+
+        summary {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 1.05rem;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--color-light-ink);
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: "+";
+            font-size: 1.25rem;
+            font-weight: 400;
+            color: var(--color-accent);
+            transition: transform 0.3s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        details p {
+            margin-top: 1rem;
+            color: rgba(21, 24, 31, 0.7);
+            font-size: 0.95rem;
+        }
+
+        /* DEEP DARK CLOSING CONTACT & MAPS BAND */
+        .closing-band {
+            background-color: var(--color-dark-bg);
+            color: var(--color-dark-ink);
+            padding: clamp(5rem, 10vw, 8rem) 0;
+            position: relative;
+            border-radius: var(--radius-box) var(--radius-box) 0 0;
+            margin-top: -24px;
+            z-index: 4;
+        }
+
+        .closing-content {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 4rem auto;
+        }
+
+        .closing-content h2 {
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            color: var(--color-dark-ink);
+            margin-bottom: 1.5rem;
+        }
+
+        .closing-content p {
+            color: rgba(245, 243, 238, 0.8);
+            font-size: 1.15rem;
+        }
+
+        .closing-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        /* FOOTER */
+        .site-footer {
+            background-color: #090d14;
+            color: rgba(245, 243, 238, 0.5);
+            padding: 3rem 0;
+            font-size: 0.85rem;
+            text-align: center;
+            border-top: 1px solid var(--color-dark-border);
+        }
+
+        .site-footer p {
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.5;
+        }
+
+        /* MOBILE BOTTOM BAR */
+        .mobile-bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(15, 20, 30, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--color-dark-border);
+            padding: 0.75rem 1rem;
+            display: flex;
+            gap: 0.75rem;
+            z-index: 1000;
+        }
+
+        @media(min-width: 769px) {
+            .mobile-bottom-bar {
+                display: none;
+            }
+        }
+
+        .mobile-bottom-bar a {
+            flex: 1;
+            text-align: center;
+            padding: 0.65rem 0.5rem;
+            border-radius: var(--radius-pill);
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem;
+        }
+
+        .mob-call {
+            background: var(--color-accent);
+            color: white;
+        }
+
+        .mob-wa {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--color-dark-ink);
+            border: 1px solid var(--color-dark-border);
+        }
+
+        /* TOAST NOTIFICATION */
+        .toast {
+            position: fixed;
+            bottom: 5rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--color-dark-surface);
+            color: var(--color-dark-ink);
+            border: 1px solid var(--color-dark-border);
+            padding: 0.75rem 1.5rem;
+            border-radius: var(--radius-pill);
+            font-size: 0.9rem;
+            z-index: 2000;
+            opacity: 0;
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#4C84D4;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#0F141E!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/auto-repair.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#0F141E 68%,transparent) 0%,color-mix(in srgb,#0F141E 58%,transparent) 46%,color-mix(in srgb,#0F141E 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#4C84D4;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#4C84D4 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="nav-container">
+        <div class="nav-brand">
+            <div class="nav-logo-mark">M</div>
+            <span class="nav-title">Auto Service S.Maajal</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#leistungen">Leistungen</a></li>
+            <li><a href="#kontakt">Kontakt & Route</a></li>
+        </ul>
+        <a href="tel:+491629388099" class="btn-primary" style="padding: 0.45rem 1rem; font-size: 0.85rem;">Jetzt anrufen</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="rating-pill">
+                <span class="stars">★★★★★</span>
+                <span><strong>5.0</strong> / 5.0 (45 Bewertungen auf Google)</span>
+            </div>
+            
+            <h1>Präziser KFZ-Service in Berlin-Spandau</h1>
+            <p>Fachgerechte Instandsetzung, moderne Diagnostik und transparente Betreuung für Ihr Fahrzeug direkt am Zitadellenweg.</p>
+            
+            <div class="hero-cta-group">
+                <a href="tel:+491629388099" class="btn-primary">Jetzt anrufen</a>
+                <a href="https://wa.me/491629388099" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">Per WhatsApp schreiben</a>
+            </div>
+        </div>
+
+        <!-- HERO INFO DOCK -->
+        <div class="hero-dock">
+            <div class="dock-col">
+                <span class="dock-label">Fachbereich</span>
+                <span class="dock-value">KFZ-Werkstatt & Service</span>
+                <!-- PFLICHT-PLATZHALTER: Leer im Hero-Dock / 3D-Karte -->
+                <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="KFZ-Werkstatt &amp; Service">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 4" stroke-opacity="0.38"/><g class="tv10-sway"><path d="M41.5 18.5a9.5 9.5 0 0 0-12.1 11.4L17 42.3a3.2 3.2 0 1 0 4.5 4.5l12.4-12.4a9.5 9.5 0 0 0 11.4-12.1l-5 5-3.8-3.8 5-5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></g><circle cx="20" cy="44" r="2" fill="#4C84D4" class="tv10-pulse"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">KFZ-Werkstatt &amp; Service</span>
+      <span class="tv10-sub">Diagnose · Wartung · Reparatur</span>
+    </div>
+  </div>
+            </div>
+            <div class="dock-col">
+                <span class="dock-label">Standort</span>
+                <div class="copy-row">
+                    <span class="dock-value" id="address-text">Zitadellenweg 20B, 13599 Berlin</span>
+                    <button class="copy-btn" onclick="copyAddress()">Kopieren</button>
+                </div>
+            </div>
+            <div class="dock-col">
+                <span class="dock-label">Direktkontakt & Route</span>
+                <a href="https://www.google.com/maps/search/?api=1&query=Auto%20Service%20S.Maajal&query_place_id=ChIJq4VPXqBXqEcR72Q93Oqz-rs" target="_blank" rel="noopener noreferrer" class="dock-value" style="color: var(--color-accent); text-decoration: underline;">Route auf Google Maps öffnen</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: LIGHT ARCHITECTURAL CANVAS & SERVICES -->
+    <section class="section-light" id="leistungen">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Kompetenzen & Fachbereiche</span>
+                <h2 class="section-title">Strukturierte Diagnose und professioneller Service für Ihr Fahrzeug.</h2>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-number">01</span>
+                    <h3>Fahrzeugdiagnose</h3>
+                    <p>Modernste Auslesetechnik zur schnellen und exakten Identifikation von Fehlern im Motormanagement und den elektronischen Systemen.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-number">02</span>
+                    <h3>Mechanische Instandsetzung</h3>
+                    <p>Fachgerechte Reparaturen an Bremsen, Fahrwerk, Auspuffanlagen und dem Antriebsstrang nach Herstellervorgaben.</p>
+                </div>
+                <div class="service-card highlight">
+                    <span class="service-number">03</span>
+                    <h3>Inspektion & Wartung</h3>
+                    <p>Regelmäßige Servicearbeiten inklusive Ölwechsel, Filtertausch und Flüssigkeitskontrollen zum Werterhalt Ihres Automobils.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-number">04</span>
+                    <h3>Direkte Beratung</h3>
+                    <p>Persönliche und ehrliche Absprache aller notwendigen Arbeiten vor Beginn der Instandsetzung – ohne versteckte Kosten.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KINETIC TYPOGRAPHY BAND -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            <span>Auto Service S.Maajal</span> • <span>Berlin-Spandau</span> • <span>Zitadellenweg 20B</span> • <span>Präzision & Sicherheit</span> • <span>Auto Service S.Maajal</span> • <span>Berlin-Spandau</span> • <span>Zitadellenweg 20B</span> • <span>Präzision & Sicherheit</span> •
+        </div>
+    </div>
+
+    <!-- INFO & FAQ SECTION -->
+    <section class="info-faq-section">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-box">
+                    <h3>Zuverlässig vor Ort in Spandau</h3>
+                    <p>Auto Service S.Maajal steht für transparente und handwerklich präzise KFZ-Dienstleistungen in Berlin. Besuchen Sie uns direkt am Zitadellenweg oder nehmen Sie vorab telefonisch oder über WhatsApp Kontakt auf, um Ihr Anliegen zu besprechen.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Auto%20Service%20S.Maajal&query_place_id=ChIJq4VPXqBXqEcR72Q93Oqz-rs" target="_blank" rel="noopener noreferrer" class="btn-primary" style="background-color: var(--color-light-ink); color: white;">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                </div>
+
+                <div class="faq-container">
+                    <details>
+                        <summary>Wie kann ich einen Termin vereinbaren?</summary>
+                        <p>Sie erreichen uns unkompliziert telefonisch unter +49 162 9388099 oder direkt über unseren WhatsApp-Chat, um kurzfristig Ihr Anliegen zu klären.</p>
+                    </details>
+                    <details>
+                        <summary>Wo befindet sich die Werkstatt genau?</summary>
+                        <p>Unsere Werkstatt liegt zentral und gut erreichbar in Berlin-Spandau am Zitadellenweg 20B, 13599 Berlin.</p>
+                    </details>
+                    <details>
+                        <summary>Werden Reparaturkosten vorab besprochen?</summary>
+                        <p>Ja, Transparenz hat für uns höchste Priorität. Nach der Diagnose besprechen wir alle erforderlichen Schritte und Kosten mit Ihnen persönlich.</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEEP DARK CLOSING CONTACT BAND -->
+    <section class="closing-band" id="kontakt">
+        <div class="container">
+            <div class="closing-content">
+                <span class="section-tag" style="color: var(--color-accent);">Direkter Draht</span>
+                <h2>Sprechen Sie direkt mit Ihrer Werkstatt in Spandau.</h2>
+                <p>Keine langen Warteschlangen, sondern schnelle Hilfe und kompetente Beratung für Ihr Auto.</p>
+                
+                <div class="closing-actions">
+                    <a href="tel:+491629388099" class="btn-primary">Jetzt anrufen</a>
+                    <a href="https://wa.me/491629388099" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">Per WhatsApp schreiben</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Auto%20Service%20S.Maajal&query_place_id=ChIJq4VPXqBXqEcR72Q93Oqz-rs" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">Route starten</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.<br><br>&copy; Auto Service S.Maajal, Berlin-Spandau. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+491629388099" class="mob-call">Jetzt anrufen</a>
+        <a href="https://wa.me/491629388099" target="_blank" rel="noopener noreferrer" class="mob-wa">WhatsApp</a>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast" id="toast">Adresse in die Zwischenablage kopiert!</div>
+
+    <script>
+        function copyAddress() {
+            const addressText = document.getElementById('address-text').innerText;
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>

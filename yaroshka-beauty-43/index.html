@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Yaroshka Beauty — Kosmetikstudio in Berlin-Berlin-Pankow">
+  <meta property="og:description" content="Yaroshka Beauty in Berlin-Berlin-Pankow. Bewertet mit 5★ (69 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EY%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yaroshka Beauty — Kosmetikstudio Berlin-Pankow</title>
+    <meta name="description" content="Exklusive Kosmetik & Hautpflege in Berlin-Pankow. Erleben Sie professionelle Behandlungen in ruhiger Atmosphäre. Greifswalder Str. 165.">
+    
+    <!-- 100% DSGVO Local Fonts -->
+    <link rel="stylesheet" href="../fonts/fonts.css">
+
+    <style>
+        :root {
+            --color-dark-bg: #181412;
+            --color-dark-surface: #241E1B;
+            --color-light-canvas: #FAF6F2;
+            --color-light-surface: #F1E9E1;
+            --color-accent: #D7A484;
+            --color-accent-hover: #C59272;
+            --color-bright-ink: #F5F3EE;
+            --color-dark-ink: #15181F;
+            --color-muted-dark: #A39B95;
+            --color-muted-light: #6E6761;
+            
+            --font-serif: "Fraunces", Georgia, serif;
+            --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+            
+            --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--color-dark-bg);
+            color: var(--color-bright-ink);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            font-family: var(--font-serif);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        /* Floating Nav */
+        .glass-nav {
+            position: fixed;
+            top: 1.25rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            background: rgba(36, 30, 27, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(215, 164, 132, 0.15);
+            padding: 0.85rem 1.75rem;
+            border-radius: 9999px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            transition: transform 0.4s var(--transition-smooth);
+        }
+
+        .nav-brand {
+            font-family: var(--font-serif);
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--color-bright-ink);
+            text-decoration: none;
+            letter-spacing: -0.01em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--color-bright-ink);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            opacity: 0.85;
+            transition: opacity 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            opacity: 1;
+            color: var(--color-accent);
+        }
+
+        .nav-cta {
+            background-color: var(--color-accent);
+            color: var(--color-dark-bg);
+            padding: 0.5rem 1.25rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            background-color: var(--color-accent-hover);
+            transform: translateY(-1px);
+        }
+
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 9rem 1.5rem 5rem 1.5rem;
+            text-align: center;
+            background-color: var(--color-dark-bg);
+        }
+
+        [data-hero-bg="true"]::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(24,20,18,0.7) 0%, rgba(24,20,18,0.88) 100%), radial-gradient(circle at center, rgba(215,164,132,0.08) 0%, transparent 70%);
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .trust-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(215, 164, 132, 0.2);
+            padding: 0.4rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            color: var(--color-bright-ink);
+            margin-bottom: 2rem;
+            opacity: 0;
+            animation: fadeIn 0.8s var(--transition-smooth) forwards 0ms;
+        }
+
+        .trust-pill span.stars {
+            color: var(--color-accent);
+            letter-spacing: 0.1em;
+        }
+
+        .hero-title {
+            font-size: clamp(2.75rem, 6vw, 5rem);
+            line-height: 1.05;
+            color: var(--color-bright-ink);
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            animation: fadeIn 0.8s var(--transition-smooth) forwards 120ms;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 1.5vw, 1.15rem);
+            color: var(--color-muted-dark);
+            max-width: 58ch;
+            margin-bottom: 2.5rem;
+            opacity: 0;
+            animation: fadeIn 0.8s var(--transition-smooth) forwards 200ms;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 4rem;
+            opacity: 0;
+            animation: fadeIn 0.8s var(--transition-smooth) forwards 280ms;
+        }
+
+        .btn-primary {
+            background-color: var(--color-accent);
+            color: var(--color-dark-bg);
+            padding: 0.9rem 2rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--color-bright-ink);
+            border: 1px solid rgba(245, 243, 238, 0.2);
+            padding: 0.9rem 2rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--color-bright-ink);
+            transform: translateY(-2px);
+        }
+
+        /* 3D Dock */
+        .hero-dock {
+            position: relative;
+            z-index: 2;
+            width: min(100%, 1000px);
+            background: rgba(36, 30, 27, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(215, 164, 132, 0.2);
+            border-radius: 20px;
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr 1fr;
+            gap: 2rem;
+            text-align: left;
+            transform: perspective(1400px) rotateX(5deg);
+            transform-origin: bottom center;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+            opacity: 0;
+            animation: fadeIn 1s var(--transition-smooth) forwards 360ms;
+        }
+
+        @media(max-width: 768px) {
+            .hero-dock {
+                grid-template-columns: 1fr;
+                transform: none;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+
+        .dock-col h4 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--color-accent);
+            margin-bottom: 0.75rem;
+            font-family: var(--font-sans);
+            font-weight: 600;
+        }
+
+        .dock-col p {
+            font-size: 0.95rem;
+            color: var(--color-bright-ink);
+        }
+
+        .copy-address-btn {
+            background: none;
+            border: none;
+            color: var(--color-accent);
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.85rem;
+            padding: 0;
+            margin-top: 0.5rem;
+            text-decoration: underline;
+            display: inline-block;
+        }
+
+        .copy-address-btn:hover {
+            color: var(--color-bright-ink);
+        }
+
+        [data-trade-visual="true"] {
+            width: 100%;
+            height: 120px;
+            background: rgba(215, 164, 132, 0.05);
+            border-radius: 12px;
+            border: 1px dashed rgba(215, 164, 132, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        [data-trade-visual="true"]::after {
+            content: '✨ Ästhetik & Pflege';
+            color: var(--color-accent);
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+        }
+
+        /* Section 2: Sculpted Light Architectural Canvas */
+        .sculpted-section {
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            background-color: var(--color-light-canvas);
+            color: var(--color-dark-ink);
+            padding: 7rem 1.5rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin-bottom: 4rem;
+        }
+
+        .section-header span {
+            color: var(--color-accent);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            font-weight: 600;
+            display: block;
+            margin-bottom: 1rem;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2.25rem, 4vw, 3.5rem);
+            color: var(--color-dark-ink);
+            line-height: 1.15;
+        }
+
+        /* Interactive Service Switcher */
+        .switcher-wrapper {
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        @media(max-width: 900px) {
+            .switcher-wrapper {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        .switcher-tabs {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: none;
+            text-align: left;
+            padding: 1.25rem 1.5rem;
+            font-family: var(--font-serif);
+            font-size: 1.25rem;
+            color: var(--color-muted-light);
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            border-left: 3px solid transparent;
+        }
+
+        .tab-btn.active {
+            background: var(--color-light-surface);
+            color: var(--color-dark-ink);
+            border-left-color: var(--color-accent);
+            font-weight: 600;
+        }
+
+        .tab-btn:hover:not(.active) {
+            color: var(--color-dark-ink);
+            background: rgba(241, 233, 225, 0.5);
+        }
+
+        .switcher-panels {
+            background: var(--color-light-surface);
+            padding: 3rem;
+            border-radius: 20px;
+            min-height: 340px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .panel-content {
+            display: none;
+            animation: fadeIn 0.4s ease forwards;
+        }
+
+        .panel-content.active {
+            display: block;
+        }
+
+        .panel-content h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--color-dark-ink);
+        }
+
+        .panel-content p {
+            color: var(--color-muted-light);
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .panel-features {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .panel-features li {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--color-dark-ink);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .panel-features li::before {
+            content: '✓';
+            color: var(--color-accent);
+            font-weight: 700;
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background-color: var(--color-dark-bg);
+            color: var(--color-bright-ink);
+            padding: 4rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: scrollText 25s linear infinite;
+            font-family: var(--font-serif);
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            font-weight: 600;
+            font-style: italic;
+            color: rgba(245, 243, 238, 0.85);
+        }
+
+        .kinetic-track span {
+            color: var(--color-accent);
+            margin: 0 1.5rem;
+        }
+
+        @keyframes scrollText {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Practical Info & FAQ */
+        .info-section {
+            padding: 7rem 1.5rem;
+            background-color: var(--color-light-canvas);
+            color: var(--color-dark-ink);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 5rem;
+        }
+
+        @media(max-width: 900px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .info-card {
+            background: var(--color-light-surface);
+            padding: 2.5rem;
+            border-radius: 20px;
+        }
+
+        .info-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--color-dark-ink);
+        }
+
+        .info-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .info-list li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid rgba(21, 24, 31, 0.1);
+            font-size: 0.95rem;
+        }
+
+        .info-list li span:last-child {
+            font-weight: 600;
+            color: var(--color-dark-ink);
+        }
+
+        .faq-accordion {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .faq-item {
+            background: var(--color-light-surface);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid rgba(21, 24, 31, 0.05);
+        }
+
+        .faq-question {
+            width: 100%;
+            background: none;
+            border: none;
+            padding: 1.25rem 1.5rem;
+            text-align: left;
+            font-family: var(--font-sans);
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--color-dark-ink);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-question::after {
+            content: '+';
+            font-size: 1.25rem;
+            color: var(--color-accent);
+            transition: transform 0.2s ease;
+        }
+
+        .faq-item.active .faq-question::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            padding: 0 1.5rem 1.25rem 1.5rem;
+            color: var(--color-muted-light);
+            font-size: 0.95rem;
+            display: none;
+            line-height: 1.6;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        /* Contact & Map Band */
+        .contact-band {
+            background-color: var(--color-dark-bg);
+            color: var(--color-bright-ink);
+            padding: 7rem 1.5rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .contact-content {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .contact-content h2 {
+            font-size: clamp(2.25rem, 4vw, 3.5rem);
+            color: var(--color-bright-ink);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-content p {
+            color: var(--color-muted-dark);
+            font-size: 1.1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .contact-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 3rem;
+        }
+
+        .legal-notice {
+            font-size: 0.85rem;
+            color: var(--color-muted-dark);
+            max-width: 60ch;
+            margin: 0 auto;
+            border-top: 1px solid rgba(245, 243, 238, 0.1);
+            padding-top: 2rem;
+        }
+
+        /* Mobile Bottom Bar */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(24, 20, 18, 0.95);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-top: 1px solid rgba(215, 164, 132, 0.2);
+            padding: 0.75rem 1rem;
+            z-index: 99;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        @media(max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 60px;
+            }
+        }
+
+        .mobile-bar-btn {
+            color: var(--color-bright-ink);
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: 600;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.25krem;
+        }
+
+        .mobile-bar-btn span {
+            color: var(--color-accent);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#D7A484;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#181412!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/beauty-spa.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#181412 68%,transparent) 0%,color-mix(in srgb,#181412 58%,transparent) 46%,color-mix(in srgb,#181412 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#D7A484;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#D7A484 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- Floating Navbar -->
+    <nav class="glass-nav">
+        <a href="#" class="nav-brand">Yaroshka Beauty</a>
+        <ul class="nav-links">
+            <li><a href="#leistungen">Leistungen</a></li>
+            <li><a href="#philosophie">Philosophie</a></li>
+            <li><a href="#kontakt">Kontakt & Route</a></li>
+        </ul>
+        <a href="https://wa.me/491778025473" target="_blank" rel="noopener noreferrer" class="nav-cta">Termin anfragen</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="trust-pill">
+                <span>Berlin-Pankow</span>
+                <span>•</span>
+                <span class="stars">★★★★★</span>
+                <span>5 / 5 (69 Bewertungen)</span>
+            </div>
+
+            <h1 class="hero-title">Zeitlose Ästhetik & bewusste Hautpflege</h1>
+            <p class="hero-subtitle">Erleben Sie professionelle Kosmetikbehandlungen in einer ruhigen, entspannten Atmosphäre im Herzen von Berlin-Pankow. Individuell auf Ihre Hautbedürfnisse abgestimmt.</p>
+
+            <div class="hero-cta-group">
+                <a href="https://wa.me/491778025473" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                    Per WhatsApp schreiben
+                </a>
+                <a href="tel:+491778025473" class="btn-secondary">
+                    Jetzt anrufen
+                </a>
+            </div>
+
+            <!-- 3D Dock -->
+            <div class="hero-dock">
+                <div class="dock-col">
+                    <h4>Studio & Visual</h4>
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Kosmetik &amp; Hautpflege">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.28" class="tv10-ripple-1"/><circle cx="32" cy="32" r="17" stroke="#D7A484" stroke-width="1.4" stroke-opacity="0.55" class="tv10-ripple-2"/><path d="M32 18 C39 24, 41 34, 32 45 C23 34, 25 24, 32 18 Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><line x1="32" y1="23" x2="32" y2="45" stroke="#D7A484" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Kosmetik &amp; Hautpflege</span>
+      <span class="tv10-sub">Gesichtspflege · Ruhe · Regeneration</span>
+    </div>
+  </div>
+                </div>
+                <div class="dock-col">
+                    <h4>Standort</h4>
+                    <p>Greifswalder Str. 165<br>10409 Berlin-Pankow</p>
+                    <button class="copy-address-btn" onclick="copyAddress()">Adresse kopieren</button>
+                </div>
+                <div class="dock-col">
+                    <h4>Direktkontakt</h4>
+                    <p>Telefon: +49 177 8025473<br>WhatsApp verfügbar</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Yaroshka%20Beauty&query_place_id=ChIJ4wreDT1NqEcRRXuJ9LSEwsY" target="_blank" rel="noopener noreferrer" class="copy-address-btn" style="margin-top: 0.5rem; display: block;">Route auf Google Maps</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Sculpted Light Architectural Canvas -->
+    <section class="sculpted-section" id="leistungen">
+        <div class="container">
+            <div class="section-header">
+                <span>Fachbereich Kosmetik & Hautpflege</span>
+                <h2>Behandlungen für strahlende Haut und inneres Wohlbefinden.</h2>
+            </div>
+
+            <div class="switcher-wrapper">
+                <div class="switcher-tabs">
+                    <button class="tab-btn active" onclick="switchTab(0)">Klassische Gesichtsbehandlung</button>
+                    <button class="tab-btn" onclick="switchTab(1)">Intensive Hautpflege</button>
+                    <button class="tab-btn" onclick="switchTab(2)">Regeneration & Glow</button>
+                    <button class="tab-btn" onclick="switchTab(3)">Individuelle Beratung</button>
+                </div>
+
+                <div class="switcher-panels">
+                    <div class="panel-content active">
+                        <h3>Klassische Gesichtsbehandlung</h3>
+                        <p>Eine tiefenwirksame Pflege, exakt auf den Zustand Ihrer Haut abgestimmt. Reinigung, sanftes Peeling, reichhaltige Wirkstoffserum-Infusion und eine beruhigende Abschlusspflege.</p>
+                        <ul class="panel-features">
+                            <li>Individuelle Hautanalyse</li>
+                            <li>Tiefenausreinigung & Klärung</li>
+                            <li>Entspannende Gesichts- und Dekolletémassage</li>
+                        </ul>
+                    </div>
+                    <div class="panel-content">
+                        <h3>Intensive Hautpflege</h3>
+                        <p>Spezielle Anwendungen zur Stärkung der Hautbarriere und gezielten Verbesserung des Hautbildes. Wir verwenden hochwertige Präparate für langanhaltende Frische.</p>
+                        <ul class="panel-features">
+                            <li>Gezielter Einsatz von Wirkstoffkonzentraten</li>
+                            <li>Feuchtigkeitsdepot-Auffüllung</li>
+                            <li>Verbesserung der Hautelastizität</li>
+                        </ul>
+                    </div>
+                    <div class="panel-content">
+                        <h3>Regeneration & Glow</h3>
+                        <p>Verleihen Sie Ihrer Haut neue Vitalität. Diese Behandlung schenkt müdem Teint ein gesundes, jugendliches Strahlen und fördert die Zellerneuerung.</p>
+                        <ul class="panel-features">
+                            <li>Revitalisierende Spezialmaske</li>
+                            <li>Sanfte Stimulierung der Mikrozirkulation</li>
+                            <li>Sichtbar glatteres Hautgefühl</li>
+                        </ul>
+                    </div>
+                    <div class="panel-content">
+                        <h3>Individuelle Beratung</h3>
+                        <p>Jede Haut ist einzigartig. In einem persönlichen Gespräch ermitteln wir den optimalen Pflegeplan für Ihren Alltag und Ihre persönlichen Ziele.</p>
+                        <ul class="panel-features">
+                            <li>Ausführliche Ist-Analyse</li>
+                            <li>Produktempfehlungen für zu Hause</li>
+                            <li>Maßgeschneiderter Pflegefahrplan</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Typography Band -->
+    <div class="kinetic-band" id="philosophie">
+        <div class="kinetic-track">
+            <span>Yaroshka Beauty</span> Hautpflege in Pankow <span>•</span> Ruhe & Entspannung <span>•</span> Professionelle Kosmetik <span><span>•</span> Yaroshka Beauty</span> Hautpflege in Pankow <span>•</span> Ruhe & Entspannung <span>•</span> Professionelle Kosmetik <span>•</span>
+        </div>
+    </div>
+
+    <!-- Practical Info & FAQ -->
+    <section class="info-section">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Wichtige Hinweise</h3>
+                    <ul class="info-list">
+                        <li>
+                            <span>Standort</span>
+                            <span>Greifswalder Str. 165, Pankow</span>
+                        </li>
+                        <li>
+                            <span>Terminvereinbarung</span>
+                            <span>Nach vorheriger Absprache</span>
+                        </li>
+                        <li>
+                            <span>Kontaktweg</span>
+                            <span>Telefon & WhatsApp</span>
+                        </li>
+                        <li>
+                            <span>Google Rezensionen</span>
+                            <span>5.0 / 5.0 (69 Bewertungen)</span>
+                        </li>
+                    </ul>
+                    <div style="margin-top: 2rem;">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Yaroshka%20Beauty&query_place_id=ChIJ4wreDT1NqEcRRXuJ9LSEwsY" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width: 100%; justify-content: center;">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                    </div>
+                </div>
+
+                <div class="faq-accordion">
+                    <div class="faq-item active">
+                        <button class="faq-question" onclick="toggleFaq(this)">Wie vereinbare ich einen Termin?</button>
+                        <div class="faq-answer">
+                            Sie können uns ganz bequem per WhatsApp oder telefonisch unter +49 177 8025473 kontaktieren, um Ihren individuellen Wunschtermin abzustimmen.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFaq(this)">Wo befindet sich das Kosmetikstudio?</button>
+                        <div class="faq-answer">
+                            Unser Studio liegt zentral in Berlin-Pankow in der Greifswalder Str. 165, 10409 Berlin. Detaillierte Routeninformationen finden Sie direkt über Google Maps.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFaq(this)">Wie läuft eine Behandlung ab?</button>
+                        <div class="faq-answer">
+                            Jede Behandlung beginnt mit einer kurzen Hautanalyse, um die Pflege perfekt auf Ihre Hautbedürfnisse abzustimmen und Ihnen maximale Entspannung zu bieten.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deep Dark Direct Contact & Google Maps Band -->
+    <section class="contact-band" id="kontakt">
+        <div class="contact-content">
+            <h2>Gönnen Sie Ihrer Haut eine Auszeit.</h2>
+            <p>Wir freuen uns darauf, Sie persönlich in unserem Kosmetikstudio in Berlin-Pankow begrüßen zu dürfen.</p>
+            
+            <div class="contact-actions">
+                <a href="https://wa.me/491778025473" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                    Per WhatsApp schreiben
+                </a>
+                <a href="tel:+491778025473" class="btn-secondary">
+                    Jetzt anrufen
+                </a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Yaroshka%20Beauty&query_place_id=ChIJ4wreDT1NqEcRRXuJ9LSEwsY" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                    Route starten
+                </a>
+            </div>
+
+            <div class="legal-notice">
+                Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Bottom Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+491778025473" class="mobile-bar-btn">
+            <span>Anrufen</span>
+        </a>
+        <a href="https://wa.me/491778025473" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
+            <span>WhatsApp</span>
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Yaroshka%20Beauty&query_place_id=ChIJ4wreDT1NqEcRRXuJ9LSEwsY" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
+            <span>Route</span>
+        </a>
+    </div>
+
+    <script>
+        // Interactive Service Switcher
+        function switchTab(index) {
+            const buttons = document.querySelectorAll('.tab-btn');
+            const panels = document.querySelectorAll('.panel-content');
+
+            buttons.forEach((btn, i) => {
+                if (i === index) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+
+            panels.forEach((panel, i) => {
+                if (i === index) {
+                    panel.classList.add('active');
+                } else {
+                    panel.classList.remove('active');
+                }
+            });
+        }
+
+        // FAQ Accordion
+        function toggleFaq(button) {
+            const item = button.parentElement;
+            const isActive = item.classList.contains('active');
+
+            document.querySelectorAll('.faq-item').forEach(faq => {
+                faq.classList.remove('active');
+            });
+
+            if (!isActive) {
+                item.classList.add('active');
+            }
+        }
+
+        // Copy Address Function
+        function copyAddress() {
+            const addressText = "Greifswalder Str. 165, 10409 Berlin-Pankow";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const btn = document.querySelector('.copy-address-btn');
+                const originalText = btn.textContent;
+                btn.textContent = "Adresse kopiert!";
+                setTimeout(() => {
+                    btn.textContent = originalText;
+                }, 2000);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
