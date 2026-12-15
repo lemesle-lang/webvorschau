@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Fred’s Fried Dough — Mobile caterer in the local area">
+  <meta property="og:description" content="Fred’s Fried Dough in the local area. Rated 5★ (22 Google reviews).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EF%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fred’s Fried Dough | Mobile Caterer & Artisan Bakery in the local area</title>
+    <meta name="description" content="Fred’s Fried Dough brings exceptional artisan baking, mobile catering, and handcrafted café treats to the local area. Rated 5/5 stars by our community.">
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-dark: #1A130F;
+            --surface-dark: #261C16;
+            --ink-dark: #F5F3EE;
+            --muted-dark: #C4B5A5;
+            
+            --bg-light: #FAF6EE;
+            --surface-light: #F0E8DA;
+            --ink-light: #15181F;
+            --muted-light: #5A606C;
+            
+            --accent: #E0A368;
+            --accent-hover: #D49255;
+            
+            --font-heading: "Fraunces", Georgia, serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(21, 24, 31, 0.12);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-dark);
+            color: var(--ink-dark);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        /* --- STAGGERED ENTRANCE --- */
+        @keyframes fadeSlideUp {
+            from {
+                opacity: 0;
+                transform: translateY(24px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-hero-1 {
+            opacity: 0;
+            animation: fadeSlideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0ms forwards;
+        }
+
+        .animate-hero-2 {
+            opacity: 0;
+            animation: fadeSlideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 70ms forwards;
+        }
+
+        .animate-hero-3 {
+            opacity: 0;
+            animation: fadeSlideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 120ms forwards;
+        }
+
+        /* --- FLOATING NAV --- */
+        .glass-nav {
+            position: fixed;
+            top: 1.25rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(1200px, 92%);
+            background: rgba(26, 19, 15, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 9999px;
+            padding: 0.85rem 1.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            z-index: 100;
+        }
+
+        .nav-brand {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--ink-dark);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--muted-dark);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--ink-dark);
+        }
+
+        .nav-cta {
+            background: var(--accent);
+            color: #1A130F;
+            padding: 0.5rem 1.25rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-decoration: none;
+            transition: background 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            background: var(--accent-hover);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero-section {
+            position: relative;
+            min-height: auto;
+            padding: clamp(6rem, 8vw, 8rem) 1.5rem clamp(4rem, 5vw, 6rem) 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--bg-dark);
+        }
+
+        [data-hero-bg="true"]::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 70% 30%, rgba(224, 163, 104, 0.08) 0%, transparent 60%),
+                        linear-gradient(to bottom, rgba(26, 19, 15, 0.7), rgba(26, 19, 15, 0.95));
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .hero-container {
+            position: relative;
+            z-index: 2;
+            width: min(1200px, 100%);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        @media (max-width: 968px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+
+        .hero-content h1 {
+            font-size: clamp(2.75rem, 5vw, 4.25rem);
+            line-height: 1.08;
+            color: var(--ink-dark);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-tag {
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+
+        .hero-desc {
+            font-size: 1.15rem;
+            line-height: 1.6;
+            color: var(--muted-dark);
+            margin-bottom: 2.5rem;
+            max-width: 520px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: #1A130F;
+            padding: 0.85rem 1.75rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(245, 243, 238, 0.05);
+            color: var(--ink-dark);
+            border: 1px solid var(--border-dark);
+            padding: 0.85rem 1.75rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            backdrop-filter: blur(10px);
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(245, 243, 238, 0.1);
+            transform: translateY(-2px);
+        }
+
+        /* --- 3D MONOLITH CARD --- */
+        .hero-monolith-wrapper {
+            perspective: 1200px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .hero-monolith {
+            position: relative;
+            width: 100%;
+            max-width: 440px;
+            background: rgba(20, 22, 26, 0.78);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--border-dark);
+            border-radius: 24px;
+            padding: 2.5rem;
+            transform: rotateY(-9deg) rotateX(4deg);
+            transform-style: preserve-3d;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+        }
+
+        .floating-corner-badge {
+            position: absolute;
+            top: -1.25rem;
+            right: -1.25rem;
+            background: var(--accent);
+            color: #1A130F;
+            padding: 0.75rem 1.25rem;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            transform: translateZ(48px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        [data-trade-visual="true"] {
+            width: 100%;
+            height: 180px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, #261C16 0%, #3A2B22 100%);
+            margin-bottom: 2rem;
+            border: 1px solid var(--border-dark);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        [data-trade-visual="true"]::after {
+            content: 'Artisan Craft & Mobile Catering';
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--muted-dark);
+            font-family: var(--font-heading);
+            font-size: 0.95rem;
+            letter-spacing: 0.05em;
+        }
+
+        .monolith-rating {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .stars {
+            color: #E0A368;
+            letter-spacing: 2px;
+        }
+
+        .monolith-address {
+            color: var(--muted-dark);
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .monolith-actions {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .copy-btn {
+            background: transparent;
+            color: var(--ink-dark);
+            border: 1px solid var(--border-dark);
+            padding: 0.6rem 1rem;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+
+        .copy-btn:hover {
+            background: rgba(245, 243, 238, 0.05);
+        }
+
+        .maps-link {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+
+        .maps-link:hover {
+            text-decoration: underline;
+        }
+
+        /* --- KINETIC TYPOGRAPHY BAND --- */
+        .kinetic-band {
+            background: #140E0B;
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+            padding: 1.5rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: scrollText 25s linear infinite;
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            color: var(--muted-dark);
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+        }
+
+        .kinetic-track span {
+            margin: 0 1.5rem;
+            color: var(--accent);
+        }
+
+        @keyframes scrollText {
+            from { transform: translateX(0); }
+            to { transform: translateX(-50%); }
+        }
+
+        /* --- SECTION 2: LIGHT ARCHITECTURAL CANVAS --- */
+        .light-section {
+            background-color: var(--bg-light);
+            color: var(--ink-light);
+            padding: clamp(6rem, 8vw, 9rem) 1.5rem;
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin-bottom: 4rem;
+        }
+
+        .section-header span {
+            color: #B5793F;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            display: block;
+            margin-bottom: 0.75rem;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2.25rem, 4vw, 3.5rem);
+            line-height: 1.15;
+            color: var(--ink-light);
+        }
+
+        /* --- BENTO EDITORIAL LAYOUT --- */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .bento-card-featured {
+            grid-column: span 7;
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .bento-card-stack {
+            grid-column: span 5;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .bento-subcard {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            padding: 2.25rem;
+            flex: 1;
+        }
+
+        @media (max-width: 968px) {
+            .bento-card-featured, .bento-card-stack {
+                grid-column: span 12;
+            }
+        }
+
+        .bento-subcard h3, .bento-card-featured h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--ink-light);
+        }
+
+        .bento-subcard p, .bento-card-featured p {
+            color: var(--muted-light);
+            line-height: 1.6;
+            font-size: 1rem;
+        }
+
+        /* --- DARK WHY-US & FAQ SECTION --- */
+        .dark-content-section {
+            background-color: var(--bg-dark);
+            color: var(--ink-dark);
+            padding: clamp(6rem, 8vw, 9rem) 1.5rem;
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--border-dark);
+            padding: 1.75rem 0;
+        }
+
+        .faq-item summary {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            color: var(--ink-dark);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq-item summary::after {
+            content: '+';
+            font-size: 1.5rem;
+            color: var(--accent);
+            font-family: var(--font-body);
+            font-weight: 400;
+        }
+
+        .faq-item[open] summary::after {
+            content: '−';
+        }
+
+        .faq-item p {
+            color: var(--muted-dark);
+            margin-top: 1rem;
+            line-height: 1.6;
+            font-size: 1rem;
+        }
+
+        /* --- FOOTER & CONTACT BAND --- */
+        .footer-section {
+            background-color: #140E0B;
+            color: var(--ink-dark);
+            padding: 6rem 1.5rem 3rem 1.5rem;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .footer-grid {
+            max-width: 1200px;
+            margin: 0 auto 4rem auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 4rem;
+        }
+
+        @media (max-width: 768px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+        }
+
+        .footer-brand h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--ink-dark);
+        }
+
+        .footer-brand p {
+            color: var(--muted-dark);
+            max-width: 400px;
+            line-height: 1.6;
+        }
+
+        .footer-col h4 {
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-col ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .footer-col ul a {
+            color: var(--muted-dark);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .footer-col ul a:hover {
+            color: var(--ink-dark);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border-dark);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            color: var(--muted-dark);
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        /* --- MOBILE BOTTOM BAR --- */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(26, 19, 15, 0.95);
+            backdrop-filter: blur(12px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.75rem 1rem;
+            z-index: 1000;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .mobile-bottom-bar a {
+            color: var(--ink-dark);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            background: rgba(245, 243, 238, 0.05);
+            border: 1px solid var(--border-dark);
+        }
+
+        .mobile-bottom-bar a.primary {
+            background: var(--accent);
+            color: #1A130F;
+            border: none;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 70px;
+            }
+        }
+
+        /* Toast notification */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--accent);
+            color: #1A130F;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 2000;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#E0A368;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#1A130F!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/bakery-cafe.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#1A130F 68%,transparent) 0%,color-mix(in srgb,#1A130F 58%,transparent) 46%,color-mix(in srgb,#1A130F 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#E0A368;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#E0A368 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- FLOATING NAVBAR -->
+    <nav class="glass-nav">
+        <a href="#" class="nav-brand">Fred’s Fried Dough</a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#offerings">Offerings</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="tel:+18457079007" class="nav-cta">Call Now</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" data-hero-bg="true">
+        <div class="hero-container">
+            <!-- Left Column -->
+            <div class="hero-content">
+                <span class="hero-tag animate-hero-1">Artisan Bakery & Mobile Catering</span>
+                <h1 class="animate-hero-2">Freshly Crafted Fried Dough & Exceptional Bakery Delights</h1>
+                <p class="hero-desc animate-hero-3">
+                    Bringing artisanal baking traditions and handcrafted treats directly to your events and gatherings throughout the local area. Experience authentic quality made fresh daily.
+                </p>
+                <div class="hero-actions animate-hero-3">
+                    <a href="tel:+18457079007" class="btn-primary">
+                        Call Now
+                    </a>
+                    <a href="sms:+18457079007" class="btn-secondary">
+                        Text Us
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Column: 3D Monolith Card -->
+            <div class="hero-monolith-wrapper">
+                <div class="hero-monolith">
+                    <div class="floating-corner-badge">5/5 🌟</div>
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Artisan Bakery &amp; Café">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M22 25 C20 21, 24 18, 22 13" stroke="#E0A368" stroke-width="1.8" stroke-linecap="round" class="tv10-steam-1"/><path d="M32 24 C30 19, 34 16, 32 11" stroke="#E0A368" stroke-width="1.8" stroke-linecap="round" class="tv10-steam-2"/><path d="M42 25 C40 21, 44 18, 42 13" stroke="#E0A368" stroke-width="1.8" stroke-linecap="round" class="tv10-steam-3"/><path d="M16 31 H46 V41 C46 47.5 40.5 52 31 52 C21.5 52 16 47.5 16 41 Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M46 34 H50 C52.5 34 54 36 54 38.5 C54 41 52.5 43 50 43 H46" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Artisan Bakery &amp; Café</span>
+      <span class="tv10-sub">Fresh Baked · Craft Coffee</span>
+    </div>
+  </div>
+                    
+                    <div class="monolith-rating">
+                        <div class="stars">★★★★★</div>
+                        <span style="font-size: 0.9rem; color: var(--muted-dark);">22 Verified Reviews</span>
+                    </div>
+
+                    <div class="monolith-address" id="business-address">
+                        the local area
+                    </div>
+
+                    <div class="monolith-actions">
+                        <button class="copy-btn" onclick="copyAddress()">Copy Address</button>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Fred%E2%80%99s%20Fried%20Dough&query_place_id=ChIJDfZRmiGdskwRmVXTx6OgMCU" target="_blank" rel="noopener noreferrer" class="maps-link">
+                            Get Directions →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KINETIC TYPOGRAPHY BAND -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            Artisan Baking <span>•</span> Mobile Catering <span>•</span> Handcrafted Fried Dough <span>•</span> Community Favorite <span>•</span> Fresh Daily <span>•</span> Artisan Baking <span>•</span> Mobile Catering <span>•</span> Handcrafted Fried Dough <span>•</span> Community Favorite <span>•</span> Fresh Daily <span>•</span>
+        </div>
+    </div>
+
+    <!-- SECTION 2: LIGHT ARCHITECTURAL CANVAS -->
+    <section class="light-section" id="offerings">
+        <div class="section-header">
+            <span>Our Craft</span>
+            <h2>Handcrafted Perfection for Every Occasion</h2>
+        </div>
+
+        <div class="bento-grid">
+            <!-- Featured Card -->
+            <div class="bento-card-featured">
+                <div>
+                    <span style="font-size: 0.85rem; font-weight: 600; color: #B5793F; text-transform: uppercase; letter-spacing: 0.1em; display: block; margin-bottom: 1rem;">Signature Experience</span>
+                    <h3>Artisan Mobile Catering</h3>
+                    <p style="margin-top: 1rem;">
+                        Transform your gatherings with our premier mobile catering service. We bring the bakery experience straight to your location, serving piping hot, perfectly golden fried dough and specialty treats crafted on-site for absolute freshness and unforgettable flavor.
+                    </p>
+                </div>
+                <div style="margin-top: 3rem;">
+                    <a href="tel:+18457079007" style="color: var(--ink-light); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem;">
+                        Inquire About Catering →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Stacked Cards -->
+            <div class="bento-card-stack">
+                <div class="bento-subcard">
+                    <h3>Fresh Bakery Craft</h3>
+                    <p>Every single batch is prepared using time-honored techniques, premium ingredients, and a dedication to unmatched taste.</p>
+                </div>
+                <div class="bento-subcard">
+                    <h3>Community Focused</h3>
+                    <p>Proudly serving the local area with a 5-star reputation built on genuine hospitality and consistent, delicious quality.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DARK WHY-US & FAQ SECTION -->
+    <section class="dark-content-section" id="faq">
+        <div class="section-header" style="margin-left: auto; margin-right: auto; text-align: center;">
+            <span style="color: var(--accent);">Questions & Answers</span>
+            <h2 style="color: var(--ink-dark);">Everything You Need to Know</h2>
+        </div>
+
+        <div class="faq-container">
+            <details class="faq-item">
+                <summary>How can I book Fred’s Fried Dough for an event?</summary>
+                <p>You can easily reach out to us by phone at (845) 707-9007 or send us a text message to discuss availability, event details, and scheduling for your upcoming gathering in the local area.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Where are you located and how do I get directions?</summary>
+                <p>We operate as a mobile caterer based in the local area. You can find our exact service routing and location details easily by viewing our profile on Google Maps.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>What makes your fried dough and bakery items special?</summary>
+                <p>Our commitment to scratch-made recipes, premium ingredients, and preparing everything fresh ensures an authentic, artisanal taste that our 22 reviewers have rated 5/5 stars.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- FOOTER & CONTACT BAND -->
+    <footer class="footer-section" id="contact">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>Fred’s Fried Dough</h3>
+                <p>Your premier mobile caterer and artisan bakery bringing exceptional quality and warm hospitality to the local area.</p>
+                <div style="margin-top: 1.5rem; display: flex; gap: 1rem;">
+                    <a href="tel:+18457079007" class="btn-primary" style="padding: 0.6rem 1.25rem; font-size: 0.85rem;">Call Now</a>
+                    <a href="sms:+18457079007" class="btn-secondary" style="padding: 0.6rem 1.25rem; font-size: 0.85rem;">Text Us</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#offerings">Offerings</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="https://www.google.com/maps/search/?api=1&query=Fred%E2%80%99s%20Fried%20Dough&query_place_id=ChIJDfZRmiGdskwRmVXTx6OgMCU" target="_blank" rel="noopener noreferrer">Google Maps</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Hours & Info</h4>
+                <ul>
+                    <li><a href="https://www.google.com/maps/search/?api=1&query=Fred%E2%80%99s%20Fried%20Dough&query_place_id=ChIJDfZRmiGdskwRmVXTx6OgMCU" target="_blank" rel="noopener noreferrer">View Current Hours & Directions on Google Maps</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; Fred’s Fried Dough. All rights reserved.</p>
+            <p>Complimentary website preview — built from publicly available Google Maps information. Privacy Policy & Terms added upon launch.</p>
+        </div>
+    </footer>
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+18457079007" class="primary">Call Now</a>
+        <a href="sms:+18457079007">Text Us</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Fred%E2%80%99s%20Fried%20Dough&query_place_id=ChIJDfZRmiGdskwRmVXTx6OgMCU" target="_blank" rel="noopener noreferrer">Directions</a>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast" id="toast">Address copied to clipboard!</div>
+
+    <script>
+        function copyAddress() {
+            const addressText = document.getElementById('business-address').innerText;
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 3000);
+            }).catch(err => {
+                console.error('Failed to copy address: ', err);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
