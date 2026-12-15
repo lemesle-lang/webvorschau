@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="M &amp; M Automotive — Car repair and maintenance service in Brownville, ME">
+  <meta property="og:description" content="M &amp; M Automotive in Brownville, ME. Rated 5★ (19 Google reviews).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M & M Automotive | Car Repair & Diagnostics in Brownville, ME</title>
+  <meta name="description" content="Professional car repair, maintenance, and diagnostics in Brownville, ME. 5-star rated local automotive service at 239 Main Rd. Call or text today.">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <style>
+    :root {
+      --bg-dark: #0F141E;
+      --surface-dark: #171F2E;
+      --text-dark-primary: #F5F3EE;
+      --text-dark-muted: #9BA4B5;
+      
+      --bg-light: #F4F6F9;
+      --surface-light: #E7ECF3;
+      --text-light-primary: #15181F;
+      --text-light-muted: #525B6C;
+      
+      --accent: #4C84D4;
+      --accent-hover: #3B6FB8;
+      
+      --border-dark: rgba(245, 243, 238, 0.12);
+      --border-light: rgba(21, 24, 31, 0.12);
+      
+      --font-heading: "Space Grotesk", system-ui, sans-serif;
+      --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+      
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-sculpted: clamp(24px, 3vw, 40px);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-dark);
+      color: var(--text-dark-primary);
+      font-family: var(--font-body);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* TYPOGRAPHY */
+    h1, h2, h3, h4, .heading-font {
+      font-family: var(--font-heading);
+      letter-spacing: -0.03em;
+      font-weight: 700;
+    }
+
+    p {
+      line-height: 1.6;
+      font-weight: 400;
+    }
+
+    /* NAVIGATION */
+    .nav-wrapper {
+      position: fixed;
+      top: 1.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(92%, 1200px);
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.85rem 1.5rem;
+      background: rgba(23, 31, 46, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border-dark);
+      border-radius: 999px;
+    }
+
+    .nav-brand {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--text-dark-primary);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: var(--text-dark-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-dark-primary);
+    }
+
+    .nav-cta {
+      background: var(--accent);
+      color: #fff;
+      padding: 0.55rem 1.25rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.85rem;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .nav-cta:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      position: relative;
+      min-height: auto;
+      display: flex;
+      align-items: center;
+      padding: clamp(4rem, 6.5vw, 5.5rem) 1.5rem clamp(3rem, 5vw, 4.5rem) 1.5rem;
+      background-color: var(--bg-dark);
+      background-image: linear-gradient(180deg, rgba(15, 20, 30, 0.85) 0%, rgba(15, 20, 30, 0.95) 100%);
+      overflow: hidden;
+    }
+
+    .hero-container {
+      width: min(100%, 1280px);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-dark);
+      padding: 0.4rem 1rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-dark-muted);
+      width: fit-content;
+      animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .hero-title {
+      font-size: clamp(2.75rem, 5vw, 4.5rem);
+      line-height: 1.05;
+      color: var(--text-dark-primary);
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.12s forwards;
+    }
+
+    .hero-description {
+      font-size: clamp(1rem, 1.2vw, 1.15rem);
+      color: var(--text-dark-muted);
+      max-width: 520px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      margin-top: 0.5rem;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.28s forwards;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      padding: 0.9rem 1.8rem;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      transition: background 0.2s ease, transform 0.2s ease;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-dark-primary);
+      border: 1px solid var(--border-dark);
+      padding: 0.9rem 1.8rem;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      transition: background 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(245, 243, 238, 0.3);
+      transform: translateY(-2px);
+    }
+
+    /* 3D MONOLITH CARD */
+    .hero-visual-stage {
+      perspective: 1200px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      animation: fadeIn 1s cubic-bezier(0.16, 1, 0.3, 1) 0.35s forwards;
+    }
+
+    .monolith-card {
+      width: 100%;
+      max-width: 440px;
+      background: rgba(20, 22, 26, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      transform: rotateY(-9deg) rotateX(4deg);
+      transform-style: preserve-3d;
+      position: relative;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    }
+
+    .floating-badge {
+      position: absolute;
+      top: -1.25rem;
+      right: 2rem;
+      background: var(--accent);
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      transform: translateZ(48px);
+      box-shadow: 0 10px 25px rgba(76, 132, 212, 0.4);
+      letter-spacing: 0.02em;
+    }
+
+    [data-trade-visual="true"] {
+      width: 100%;
+      height: 140px;
+      background: linear-gradient(135deg, rgba(76, 132, 212, 0.15), rgba(23, 31, 46, 0.6));
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-dark);
+      margin-bottom: 2rem;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    [data-trade-visual="true"]::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 50%, rgba(76, 132, 212, 0.25) 0%, transparent 70%);
+    }
+
+    .visual-icon-wrap {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: rgba(76, 132, 212, 0.2);
+      border: 1px solid rgba(76, 132, 212, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      z-index: 1;
+    }
+
+    .monolith-rating {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .stars {
+      display: flex;
+      gap: 0.25rem;
+      color: #F5A623;
+    }
+
+    .rating-text {
+      font-size: 0.9rem;
+      color: var(--text-dark-primary);
+      font-weight: 600;
+    }
+
+    .rating-sub {
+      color: var(--text-dark-muted);
+      font-weight: 400;
+      font-size: 0.85rem;
+    }
+
+    .monolith-address {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .address-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-dark-muted);
+    }
+
+    .address-value {
+      font-size: 1rem;
+      color: var(--text-dark-primary);
+      font-weight: 500;
+    }
+
+    .address-actions {
+      display: flex;
+      gap: 0.75rem;
+      margin-top: 0.5rem;
+    }
+
+    .btn-copy, .btn-map-link {
+      flex: 1;
+      padding: 0.6rem 1rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-copy {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-dark);
+      color: var(--text-dark-primary);
+    }
+
+    .btn-copy:hover {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .btn-map-link {
+      background: var(--accent);
+      border: 1px solid var(--accent);
+      color: #fff;
+    }
+
+    .btn-map-link:hover {
+      background: var(--accent-hover);
+    }
+
+    /* KINETIC TICKER BAND */
+    .ticker-band {
+      background: #0B0E14;
+      border-top: 1px solid var(--border-dark);
+      border-bottom: 1px solid var(--border-dark);
+      padding: 1.2rem 0;
+      overflow: hidden;
+      white-space: nowrap;
+      position: relative;
+      z-index: 2;
+    }
+
+    .ticker-track {
+      display: inline-flex;
+      gap: 3rem;
+      animation: tickerScroll 25s linear infinite;
+    }
+
+    .ticker-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 3rem;
+      font-family: var(--font-heading);
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-dark-muted);
+    }
+
+    .ticker-item span {
+      color: var(--accent);
+    }
+
+    /* SECTION 2: CRISP LIGHT ARCHITECTURAL CANVAS */
+    .light-canvas-section {
+      background-color: var(--bg-light);
+      color: var(--text-light-primary);
+      border-radius: var(--radius-sculpted) var(--radius-sculpted) 0 0;
+      position: relative;
+      z-index: 3;
+      margin-top: -24px;
+      padding: clamp(5rem, 8vw, 7rem) 1.5rem;
+      box-shadow: 0 -20px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    .section-container {
+      width: min(100%, 1200px);
+      margin: 0 auto;
+    }
+
+    .section-header {
+      margin-bottom: 4rem;
+      max-width: 650px;
+    }
+
+    .section-tag {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(2.25rem, 4vw, 3.5rem);
+      line-height: 1.1;
+      color: var(--text-light-primary);
+      margin-bottom: 1.25rem;
+    }
+
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-light-muted);
+      line-height: 1.6;
+    }
+
+    /* BENTO / EDITORIAL LAYOUT */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 1.5rem;
+    }
+
+    .bento-featured {
+      grid-column: span 12;
+      background: var(--surface-light);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 3rem;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .bento-featured {
+        grid-column: span 12;
+      }
+    }
+
+    .featured-content h3 {
+      font-size: clamp(1.75rem, 2.5vw, 2.25rem);
+      color: var(--text-light-primary);
+      margin-bottom: 1rem;
+    }
+
+    .featured-content p {
+      color: var(--text-light-muted);
+      margin-bottom: 2rem;
+      font-size: 1.05rem;
+    }
+
+    .service-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .service-row-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      color: var(--text-light-primary);
+      font-weight: 600;
+      font-size: 1rem;
+    }
+
+    .service-row-item span {
+      color: var(--accent);
+      font-family: var(--font-heading);
+      font-size: 0.85rem;
+    }
+
+    .featured-graphic {
+      background: rgba(76, 132, 212, 0.08);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      height: 280px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bento-card {
+      grid-column: span 4;
+      background: var(--surface-light);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 2.5rem 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .bento-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.06);
+    }
+
+    @media (max-width: 900px) {
+      .bento-featured {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+      .bento-card {
+        grid-column: span 12;
+      }
+    }
+
+    .bento-card-num {
+      font-family: var(--font-heading);
+      font-size: 0.85rem;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      display: block;
+    }
+
+    .bento-card h4 {
+      font-size: 1.25rem;
+      color: var(--text-light-primary);
+      margin-bottom: 0.75rem;
+    }
+
+    .bento-card p {
+      color: var(--text-light-muted);
+      font-size: 0.95rem;
+    }
+
+    /* DARK WHY-US & FAQ SECTION */
+    .dark-faq-section {
+      background-color: var(--bg-dark);
+      color: var(--text-dark-primary);
+      padding: clamp(5rem, 8vw, 7rem) 1.5rem;
+      position: relative;
+      z-index: 3;
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    @media (max-width: 900px) {
+      .faq-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+    }
+
+    .faq-intro h2 {
+      font-size: clamp(2.25rem, 4vw, 3.25rem);
+      color: var(--text-dark-primary);
+      margin-bottom: 1.5rem;
+    }
+
+    .faq-intro p {
+      color: var(--text-dark-muted);
+      font-size: 1.05rem;
+      margin-bottom: 2rem;
+    }
+
+    .faq-accordion {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    details {
+      background: var(--surface-dark);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-sm);
+      padding: 1.25rem 1.5rem;
+      transition: border-color 0.2s ease;
+    }
+
+    details[open] {
+      border-color: rgba(76, 132, 212, 0.4);
+    }
+
+    summary {
+      font-family: var(--font-heading);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-dark-primary);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 1.25rem;
+      color: var(--accent);
+      font-weight: 400;
+      transition: transform 0.2s ease;
+    }
+
+    details[open] summary::after {
+      transform: rotate(45deg);
+    }
+
+    details p {
+      color: var(--text-dark-muted);
+      margin-top: 1rem;
+      font-size: 0.95rem;
+    }
+
+    /* CONTACT & FOOTER BAND */
+    .contact-footer-section {
+      background-color: #0B0E14;
+      color: var(--text-dark-primary);
+      padding: clamp(5rem, 8vw, 7rem) 1.5rem 3rem 1.5rem;
+      border-top: 1px solid var(--border-dark);
+      position: relative;
+      z-index: 3;
+    }
+
+    .contact-box {
+      background: var(--surface-dark);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-lg);
+      padding: 4rem 3rem;
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto 5rem auto;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    }
+
+    .contact-box h2 {
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      margin-bottom: 1rem;
+      color: var(--text-dark-primary);
+    }
+
+    .contact-box p {
+      color: var(--text-dark-muted);
+      max-width: 500px;
+      margin: 0 auto 2.5rem auto;
+      font-size: 1.05rem;
+    }
+
+    .contact-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 3rem;
+      border-top: 1px solid var(--border-dark);
+      font-size: 0.85rem;
+      color: var(--text-dark-muted);
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .footer-brand-info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .footer-brand-info strong {
+      color: var(--text-dark-primary);
+      font-family: var(--font-heading);
+      font-size: 1rem;
+    }
+
+    .footer-disclaimer {
+      max-width: 450px;
+      text-align: right;
+      font-size: 0.8rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+      .nav-links {
+        display: none;
+      }
+      .footer-disclaimer {
+        text-align: left;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-bottom: 5rem;
+      }
+      .contact-box {
+        padding: 2.5rem 1.5rem;
+      }
+    }
+
+    /* MOBILE BOTTOM BAR */
+    .mobile-bottom-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(15, 20, 30, 0.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border-dark);
+      padding: 0.75rem 1rem;
+      z-index: 1000;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    @media (max-width: 768px) {
+      .mobile-bottom-bar {
+        display: flex;
+      }
+    }
+
+    .mobile-bar-btn {
+      flex: 1;
+      padding: 0.7rem;
+      border-radius: var(--radius-sm);
+      text-align: center;
+      font-weight: 600;
+      font-size: 0.85rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+    }
+
+    .mobile-bar-call {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .mobile-bar-text {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border-dark);
+      color: var(--text-dark-primary);
+    }
+
+    /* TOAST NOTIFICATION */
+    .toast {
+      position: fixed;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--text-dark-primary);
+      color: var(--bg-dark);
+      padding: 0.75rem 1.5rem;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.9rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      z-index: 2000;
+      pointer-events: none;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* KEYFRAMES */
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes tickerScroll {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+  </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#4C84D4;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#0F141E!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/auto-repair.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#0F141E 68%,transparent) 0%,color-mix(in srgb,#0F141E 58%,transparent) 46%,color-mix(in srgb,#0F141E 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#4C84D4;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#4C84D4 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+  <!-- FLOATING NAVBAR -->
+  <nav class="nav-wrapper">
+    <a href="#" class="nav-brand">M & M Automotive</a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why-us">Why Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="tel:+12079656055" class="nav-cta">Call (207) 965-6055</a>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section" data-hero-bg="true">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">Brownville, Maine Automotive Specialists</div>
+        <h1 class="hero-title">Precision Car Repair & Diagnostics.</h1>
+        <p class="hero-description">Reliable maintenance, advanced diagnostics, and dependable mechanical service right here on Main Road. Keeping Brownville safely on the move.</p>
+        <div class="hero-actions">
+          <a href="tel:+12079656055" class="btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Call Now
+          </a>
+          <a href="sms:+12079656055" class="btn-secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            Text Us
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual-stage">
+        <div class="monolith-card">
+          <div class="floating-badge">5.0 Star Rated</div>
+          
+          <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Auto Repair &amp; Diagnostics">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 4" stroke-opacity="0.38"/><g class="tv10-sway"><path d="M41.5 18.5a9.5 9.5 0 0 0-12.1 11.4L17 42.3a3.2 3.2 0 1 0 4.5 4.5l12.4-12.4a9.5 9.5 0 0 0 11.4-12.1l-5 5-3.8-3.8 5-5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></g><circle cx="20" cy="44" r="2" fill="#4C84D4" class="tv10-pulse"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Auto Repair &amp; Diagnostics</span>
+      <span class="tv10-sub">Diagnostics · Maintenance · Repair</span>
+    </div>
+  </div>
+          </div>
+
+          <div class="monolith-rating">
+            <div class="stars">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <div>
+              <div class="rating-text">5.0 / 5.0 Rating</div>
+              <div class="rating-sub">Based on 19 local reviews</div>
+            </div>
+          </div>
+
+          <div class="monolith-address">
+            <span class="address-label">Location</span>
+            <span class="address-value">239 Main Rd, Brownville, ME 04414</span>
+            <div class="address-actions">
+              <button class="btn-copy" onclick="copyAddress()">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                Copy Address
+              </button>
+              <a href="https://www.google.com/maps/search/?api=1&query=M%20%26%20M%20Automotive&query_place_id=ChIJO9ZPrZMcsEwReMhmM-oE1Yk" target="_blank" rel="noopener noreferrer" class="btn-map-link">
+                Directions
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KINETIC TICKER BAND -->
+  <div class="ticker-band">
+    <div class="ticker-track">
+      <div class="ticker-item">Full Diagnostics <span>/</span> Engine Repair <span>/</span> Maintenance Services <span>/</span> Brownville Maine <span>/</span></div>
+      <div class="ticker-item">Full Diagnostics <span>/</span> Engine Repair <span>/</span> Maintenance Services <span>/</span> Brownville Maine <span>/</span></div>
+    </div>
+  </div>
+
+  <!-- SECTION 2: CRISP LIGHT ARCHITECTURAL CANVAS -->
+  <section class="light-canvas-section" id="services">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Expert Automotive Care</span>
+        <h2 class="section-title">Comprehensive repair &amp; diagnostic services.</h2>
+        <p class="section-subtitle">Equipped to handle everything from routine mechanical maintenance to complex engine troubleshooting with transparent, honest communication.</p>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Featured Bento Card -->
+        <div class="bento-featured">
+          <div class="featured-content">
+            <h3>Advanced Diagnostic &amp; Repair Center</h3>
+            <p>Modern vehicles require precise computer diagnostics and experienced hands. We pinpoint issues accurately before unnecessary parts are replaced.</p>
+            <div class="service-rows">
+              <div class="service-row-item">
+                <span>01</span> Computerized Engine Diagnostics &amp; Troubleshooting
+              </div>
+              <div class="service-row-item">
+                <span>02</span> Complete Brake System Inspection &amp; Repair
+              </div>
+              <div class="service-row-item">
+                <span>03</span> Suspension, Steering &amp; Alignment Service
+              </div>
+            </div>
+          </div>
+          <div class="featured-graphic">
+            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></path><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+          </div>
+        </div>
+
+        <!-- Bento Card 2 -->
+        <div class="bento-card">
+          <div>
+            <span class="bento-card-num">04 // MAINTENANCE</span>
+            <h4>Routine Service &amp; Tune-ups</h4>
+            <p>Oil changes, fluid checks, belt replacements, and factory-scheduled maintenance to preserve your vehicle's longevity.</p>
+          </div>
+        </div>
+
+        <!-- Bento Card 3 -->
+        <div class="bento-card">
+          <div>
+            <span class="bento-card-num">05 // ELECTRICAL</span>
+            <h4>Electrical &amp; Starting Systems</h4>
+            <p>Battery testing, alternator replacement, starter repairs, and complex wiring issue troubleshooting.</p>
+          </div>
+        </div>
+
+        <!-- Bento Card 4 -->
+        <div class="bento-card">
+          <div>
+            <span class="bento-card-num">06 // SAFETY</span>
+            <h4>Drivetrain &amp; Exhaust</h4>
+            <p>Transmission maintenance, exhaust system repairs, and steering component checks for smooth, safe driving.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DARK WHY-US & FAQ SECTION -->
+  <section class="dark-faq-section" id="why-us">
+    <div class="section-container">
+      <div class="faq-grid">
+        <div class="faq-intro">
+          <span class="section-tag">Trusted Local Expertise</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>Got questions about our services, location, or how to get started? Find straightforward answers below or reach out directly via phone or text.</p>
+          <a href="https://www.google.com/maps/search/?api=1&query=M%20%26%20M%20Automotive&query_place_id=ChIJO9ZPrZMcsEwReMhmM-oE1Yk" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+            View Current Hours &amp; Directions on Google Maps
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </a>
+        </div>
+
+        <div class="faq-accordion">
+          <details>
+            <summary>Where is M &amp; M Automotive located?</summary>
+            <p>We are conveniently located at 239 Main Rd, Brownville, ME 04414. Stop by or check Google Maps for easy driving directions from your location.</p>
+          </details>
+
+          <details>
+            <summary>How can I schedule an appointment or ask a question?</summary>
+            <p>You can reach us immediately by calling or texting us at (207) 965-6055. We are always ready to discuss your vehicle's symptoms and timeline.</p>
+          </details>
+
+          <details>
+            <summary>What types of vehicles do you service?</summary>
+            <p>We handle a wide range of standard auto repair, maintenance, and diagnostic services for most passenger cars and light vehicles.</p>
+          </details>
+
+          <details>
+            <summary>Do you offer vehicle diagnostic services?</summary>
+            <p>Yes. We utilize modern diagnostic equipment to properly evaluate check-engine lights, electrical faults, and performance issues before beginning any work.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & FOOTER BAND -->
+  <section class="contact-footer-section" id="contact">
+    <div class="section-container">
+      <div class="contact-box">
+        <h2>Ready to get your vehicle serviced?</h2>
+        <p>Contact M &amp; M Automotive today for dependable car repair and professional diagnostics in Brownville, ME.</p>
+        <div class="contact-buttons">
+          <a href="tel:+12079656055" class="btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Call (207) 965-6055
+          </a>
+          <a href="sms:+12079656055" class="btn-secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            Send a Text Message
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-brand-info">
+          <strong>M &amp; M Automotive</strong>
+          <span>239 Main Rd, Brownville, ME 04414</span>
+          <span>Phone: (207) 965-6055</span>
+        </div>
+        <div class="footer-disclaimer">
+          Complimentary website preview — built from publicly available Google Maps information. Privacy Policy &amp; Terms added upon launch.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOBILE BOTTOM BAR -->
+  <div class="mobile-bottom-bar">
+    <a href="tel:+12079656055" class="mobile-bar-btn mobile-bar-call">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+      Call Now
+    </a>
+    <a href="sms:+12079656055" class="mobile-bar-btn mobile-bar-text">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+      Text Us
+    </a>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast">Address copied to clipboard!</div>
+
+  <script>
+    function copyAddress() {
+      const addressText = "239 Main Rd, Brownville, ME 04414";
+      navigator.clipboard.writeText(addressText).then(() => {
+        const toast = document.getElementById('toast');
+        toast.classList.add('show');
+        setTimeout(() => {
+          toast.classList.remove('show');
+        }, 2500);
+      }).catch(err => {
+        console.error('Failed to copy address: ', err);
+      });
+    }
+  </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Canine Corral — Dog day care center in Winslow, ME">
+  <meta property="og:description" content="Canine Corral in Winslow, ME. Rated 5★ (18 Google reviews).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EC%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canine Corral | Dog Day Care Center & Pet Grooming Studio in Winslow, ME</title>
+    <meta name="description" content="Canine Corral in Winslow, ME offers calm, one-on-one pet grooming and dog day care with patient, reassuring care without stress. Call (207) 314-1352.">
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-hero: #141E18;
+            --bg-light: #F8F6F1;
+            --surface-dark: #1E2C24;
+            --surface-light: #EEEAE0;
+            --accent: #9AD0B3;
+            --accent-hover: #83BE9D;
+            --ink-dark: #15181F;
+            --ink-light: #F5F3EE;
+            --ink-muted: #A3A8B4;
+            --ink-muted-light: #687082;
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(21, 24, 31, 0.1);
+            --font-serif: "Fraunces", Georgia, serif;
+            --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+            --radius-card: clamp(24px, 3vw, 40px);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--bg-hero);
+            color: var(--ink-light);
+            font-family: var(--font-sans);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            overflow-x: hidden;
+            background-color: var(--bg-hero);
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            font-family: var(--font-serif);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        /* Utility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--surface-dark);
+            color: var(--ink-light);
+            border: 1px solid var(--border-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 99px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 1000;
+            pointer-events: none;
+        }
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Navigation */
+        .nav-container {
+            position: fixed;
+            top: 1.25rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem 1.25rem;
+            background: rgba(20, 30, 24, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 99px;
+        }
+
+        .brand-logo {
+            font-family: var(--font-serif);
+            font-size: 1.125rem;
+            font-weight: 700;
+            color: var(--ink-light);
+            text-decoration: none;
+            letter-spacing: -0.01em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1.5rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--ink-light);
+            text-decoration: none;
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .nav-cta {
+            background: var(--accent);
+            color: var(--bg-hero);
+            padding: 0.5rem 1rem;
+            border-radius: 99px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            text-decoration: none;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            background: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            padding: clamp(4rem, 6.5vw, 5.5rem) 1.5rem clamp(3rem, 5vw, 4.5rem);
+            min-height: auto;
+            display: flex;
+            align-items: center;
+            background-color: var(--bg-hero);
+        }
+
+        .hero[data-hero-bg="true"]::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(20,30,24,0.65) 0%, rgba(20,30,24,0.88) 100%),
+                        radial-gradient(circle at 80% 20%, rgba(154,208,179,0.12) 0%, transparent 40%);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .hero-inner {
+            position: relative;
+            z-index: 2;
+            width: min(100%, 1200px);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        @media (max-width: 968px) {
+            .hero-inner {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+                padding-top: 3rem;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(245, 243, 238, 0.06);
+            border: 1px solid var(--border-dark);
+            padding: 0.35rem 0.85rem;
+            border-radius: 99px;
+            font-size: 0.8125rem;
+            font-weight: 500;
+            color: var(--accent);
+            width: fit-content;
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.75rem, 5vw, 4.25rem);
+            line-height: 1.05;
+            color: var(--ink-light);
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.12s forwards;
+            opacity: 0;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero-copy {
+            font-size: clamp(1rem, 1.2vw, 1.125rem);
+            line-height: 1.6;
+            color: var(--ink-muted);
+            max-width: 38ch;
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.24s forwards;
+            opacity: 0;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 0.5rem;
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.36s forwards;
+            opacity: 0;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--bg-hero);
+            padding: 0.875rem 1.75rem;
+            border-radius: 99px;
+            font-weight: 600;
+            font-size: 0.9375rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(154, 208, 179, 0.25);
+        }
+
+        .btn-secondary {
+            background: rgba(245, 243, 238, 0.05);
+            color: var(--ink-light);
+            border: 1px solid var(--border-dark);
+            padding: 0.875rem 1.75rem;
+            border-radius: 99px;
+            font-weight: 600;
+            font-size: 0.9375rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            backdrop-filter: blur(10px);
+            transition: all 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(245, 243, 238, 0.1);
+            border-color: rgba(245, 243, 238, 0.25);
+            transform: translateY(-2px);
+        }
+
+        /* 3D Monolith Card */
+        .monolith-wrapper {
+            perspective: 1200px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            animation: fadeIn 1s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards;
+            opacity: 0;
+        }
+
+        .monolith-card {
+            position: relative;
+            width: 100%;
+            max-width: 440px;
+            background: rgba(20, 22, 26, 0.78);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--border-dark);
+            border-radius: 28px;
+            padding: 2.5rem;
+            transform: rotateY(-9deg) rotateX(4deg);
+            transform-style: preserve-3d;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5), inset 0 1px 0 rgba(245,243,238,0.15);
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        .floating-badge {
+            position: absolute;
+            top: -18px;
+            right: 24px;
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            color: var(--ink-light);
+            padding: 0.5rem 1rem;
+            border-radius: 99px;
+            font-size: 0.8125rem;
+            font-weight: 600;
+            transform: translateZ(48px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+
+        .floating-badge svg {
+            color: #F59E0B;
+        }
+
+        [data-trade-visual="true"] {
+            width: 100%;
+            height: 140px;
+            background: linear-gradient(135deg, rgba(30,44,36,0.8) 0%, rgba(154,208,179,0.15) 100%);
+            border-radius: 16px;
+            border: 1px solid var(--border-dark);
+            overflow: hidden;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        [data-trade-visual="true"]::after {
+            content: 'Canine Corral Studio';
+            font-family: var(--font-serif);
+            font-style: italic;
+            color: var(--accent);
+            font-size: 1rem;
+            opacity: 0.85;
+        }
+
+        .monolith-rating {
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+        }
+
+        .stars-row {
+            display: flex;
+            gap: 0.25rem;
+            color: #F59E0B;
+        }
+
+        .rating-text {
+            font-size: 0.9375rem;
+            font-weight: 600;
+            color: var(--ink-light);
+        }
+
+        .monolith-address-box {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .address-text {
+            font-size: 0.9375rem;
+            color: var(--ink-muted);
+            line-height: 1.5;
+        }
+
+        .address-actions {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .btn-copy, .btn-map {
+            flex: 1;
+            background: rgba(245, 243, 238, 0.05);
+            border: 1px solid var(--border-dark);
+            color: var(--ink-light);
+            padding: 0.625rem 1rem;
+            border-radius: 12px;
+            font-size: 0.8125rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            text-decoration: none;
+            text-align: center;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem;
+        }
+
+        .btn-copy:hover, .btn-map:hover {
+            background: rgba(245, 243, 238, 0.1);
+            border-color: rgba(245, 243, 238, 0.25);
+        }
+
+        /* Kinetic Typography Band */
+        .ticker-band {
+            background: var(--surface-dark);
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+            padding: 1.25rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            z-index: 2;
+        }
+
+        .ticker-track {
+            display: inline-flex;
+            gap: 3rem;
+            animation: ticker 25s linear infinite;
+        }
+
+        .ticker-item {
+            font-family: var(--font-serif);
+            font-size: 1.25rem;
+            color: var(--ink-light);
+            display: inline-flex;
+            align-items: center;
+            gap: 3rem;
+            opacity: 0.85;
+        }
+
+        .ticker-item span {
+            color: var(--accent);
+        }
+
+        @keyframes ticker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Sculpted Light Section 2 */
+        .sculpted-section {
+            background-color: var(--bg-light);
+            color: var(--ink-dark);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+        }
+
+        .container {
+            width: min(100%, 1200px);
+            margin: 0 auto;
+        }
+
+        .section-header {
+            max-width: 650px;
+            margin-bottom: 4rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .section-tag {
+            font-size: 0.8125rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #2F5233;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2.25rem, 4vw, 3.25rem);
+            color: var(--ink-dark);
+            line-height: 1.1;
+        }
+
+        .section-header p {
+            font-size: 1.125rem;
+            color: var(--ink-muted-light);
+            line-height: 1.6;
+        }
+
+        /* Asymmetric Bento Grid */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (max-width: 968px) {
+            .bento-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .bento-featured {
+            background: var(--surface-dark);
+            color: var(--ink-light);
+            border-radius: 28px;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 3rem;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(21, 24, 31, 0.08);
+        }
+
+        .bento-featured h3 {
+            font-size: clamp(1.75rem, 3vw, 2.5rem);
+            line-height: 1.15;
+            color: var(--ink-light);
+        }
+
+        .bento-featured p {
+            color: var(--ink-muted);
+            font-size: 1.0625rem;
+            line-height: 1.6;
+            max-width: 36ch;
+        }
+
+        .bento-services-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .service-card {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 24px;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(21, 24, 31, 0.06);
+        }
+
+        .service-card h4 {
+            font-size: 1.25rem;
+            color: var(--ink-dark);
+        }
+
+        .service-card p {
+            font-size: 0.9375rem;
+            color: var(--ink-muted-light);
+            line-height: 1.5;
+        }
+
+        /* Dark Why Us & FAQ Section */
+        .dark-atmosphere-section {
+            background-color: var(--bg-hero);
+            color: var(--ink-light);
+            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+            position: relative;
+            z-index: 3;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .faq-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        @media (max-width: 968px) {
+            .faq-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .faq-content h2 {
+            font-size: clamp(2.25rem, 4vw, 3.25rem);
+            color: var(--ink-light);
+            margin-bottom: 1.25rem;
+            line-height: 1.1;
+        }
+
+        .faq-content p {
+            color: var(--ink-muted);
+            font-size: 1.125rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+
+        .accordion-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details {
+            background: rgba(30, 44, 36, 0.6);
+            border: 1px solid var(--border-dark);
+            border-radius: 20px;
+            padding: 1.5rem;
+            transition: background 0.2s ease;
+        }
+
+        details[open] {
+            background: rgba(30, 44, 36, 0.95);
+        }
+
+        summary {
+            font-family: var(--font-serif);
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: var(--ink-light);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '+';
+            font-family: var(--font-sans);
+            font-size: 1.25rem;
+            color: var(--accent);
+            transition: transform 0.2s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        details p {
+            margin-top: 1rem;
+            color: var(--ink-muted);
+            font-size: 0.9375rem;
+            line-height: 1.6;
+            border-top: 1px solid var(--border-dark);
+            padding-top: 1rem;
+        }
+
+        /* Contact & Map Footer Band */
+        .footer-band {
+            background-color: var(--surface-dark);
+            color: var(--ink-light);
+            padding: clamp(4rem, 6vw, 6rem) 1.5rem 3rem;
+            border-top: 1px solid var(--border-dark);
+            position: relative;
+            z-index: 3;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 4rem;
+        }
+
+        @media (max-width: 968px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .footer-info h3 {
+            font-size: clamp(2rem, 3.5vw, 2.75rem);
+            color: var(--ink-light);
+            margin-bottom: 1rem;
+        }
+
+        .footer-info p {
+            color: var(--ink-muted);
+            font-size: 1.125rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+            max-width: 40ch;
+        }
+
+        .footer-contact-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 320px;
+            background: rgba(20, 30, 24, 0.8);
+            border-radius: 24px;
+            border: 1px solid var(--border-dark);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1.25rem;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .map-container p {
+            color: var(--ink-muted);
+            font-size: 0.9375rem;
+            max-width: 32ch;
+            line-height: 1.5;
+        }
+
+        .legal-notice {
+            border-top: 1px solid var(--border-dark);
+            padding-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 0.8125rem;
+            color: var(--ink-muted);
+        }
+
+        /* Mobile Bottom Bar */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(20, 30, 24, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.875rem 1.25rem;
+            z-index: 99;
+            justify-content: space-around;
+            gap: 0.75rem;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 70px;
+            }
+        }
+
+        .mobile-bar-btn {
+            flex: 1;
+            background: var(--surface-dark);
+            color: var(--ink-light);
+            border: 1px solid var(--border-dark);
+            padding: 0.75rem;
+            border-radius: 14px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            text-decoration: none;
+            text-align: center;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem;
+        }
+
+        .mobile-bar-btn.primary {
+            background: var(--accent);
+            color: var(--bg-hero);
+            border-color: var(--accent);
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#9AD0B3;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#141E18!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/pet-care.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#141E18 68%,transparent) 0%,color-mix(in srgb,#141E18 58%,transparent) 46%,color-mix(in srgb,#141E18 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#9AD0B3;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#9AD0B3 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">Address copied to clipboard!</div>
+
+    <!-- Navigation -->
+    <nav class="nav-container" aria-label="Main Navigation">
+        <a href="#" class="brand-logo">Canine Corral</a>
+        <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="tel:+12073141352" class="nav-cta">(207) 314-1352</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-inner">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span>Winslow, Maine</span>
+                </div>
+                <h1>Calm, One-on-One <span>Pet Grooming</span> & Day Care</h1>
+                <p class="hero-copy">Providing patient, reassuring care without stress for your dogs in Winslow and surrounding communities. Experience gentle handling tailored to every animal's pace.</p>
+                <div class="hero-actions">
+                    <a href="tel:+12073141352" class="btn-primary">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        Call Now
+                    </a>
+                    <a href="sms:+12073141352" class="btn-secondary">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+                        Text Us
+                    </a>
+                </div>
+            </div>
+
+            <!-- 3D Monolith Card -->
+            <div class="monolith-wrapper">
+                <div class="monolith-card">
+                    <div class="floating-badge">
+                        <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        5.0 / 18 Reviews
+                    </div>
+
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Pet Grooming Studio">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="25" stroke="#9AD0B3" stroke-width="1.3" stroke-opacity="0.4" class="tv10-ripple-2"/><ellipse cx="20" cy="27" rx="3.4" ry="4.8" transform="rotate(-18 20 27)" stroke="currentColor" stroke-width="1.8"/><ellipse cx="28" cy="21" rx="3.4" ry="5" transform="rotate(-6 28 21)" stroke="currentColor" stroke-width="1.8"/><ellipse cx="37" cy="21" rx="3.4" ry="5" transform="rotate(6 37 21)" stroke="currentColor" stroke-width="1.8"/><ellipse cx="45" cy="27" rx="3.4" ry="4.8" transform="rotate(18 45 27)" stroke="currentColor" stroke-width="1.8"/><path d="M23 39 C23 33, 41 33, 41 39 C41 44, 36.5 45.5, 32 44.5 C27.5 45.5, 23 44, 23 39 Z" stroke="#9AD0B3" stroke-width="2.1"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Pet Grooming Studio</span>
+      <span class="tv10-sub">Gentle Care · Calm · Patience</span>
+    </div>
+  </div>
+
+                    <div class="monolith-rating">
+                        <div class="stars-row">
+                            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        </div>
+                        <span class="rating-text">Rated 5 out of 5 stars by local pet owners</span>
+                    </div>
+
+                    <div class="monolith-address-box">
+                        <span class="address-text" id="addressText">221 Cushman Rd, Winslow, ME 04901</span>
+                        <div class="address-actions">
+                            <button class="btn-copy" onclick="copyAddress()">
+                                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"/></svg>
+                                Copy Address
+                            </button>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Canine%20Corral&query_place_id=ChIJGwpUYFnjsUwRrLOrltkBdrs" target="_blank" rel="noopener noreferrer" class="btn-map">
+                                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                Google Maps
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Typography Band -->
+    <div class="ticker-band" aria-hidden="true">
+        <div class="ticker-track">
+            <div class="ticker-item">
+                Canine Corral <span>•</span> Gentle Pet Grooming <span>•</span> Winslow, Maine <span>•</span> Stress-Free Dog Care <span>•</span> 
+            </div>
+            <div class="ticker-item">
+                Canine Corral <span>•</span> Gentle Pet Grooming <span>•</span> Winslow, Maine <span>•</span> Stress-Free Dog Care <span>•</span> 
+            </div>
+        </div>
+    </div>
+
+    <!-- Sculpted Light Section 2 -->
+    <section class="sculpted-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Expert Pet Services</span>
+                <h2>Designed for comfort, patience, and individualized attention.</h2>
+                <p>Every dog has unique personality traits and sensitivities. We provide a calm, reassuring environment dedicated to making grooming and day care a positive experience.</p>
+            </div>
+
+            <div class="bento-grid">
+                <div class="bento-featured">
+                    <div>
+                        <span class="section-tag" style="color: var(--accent);">Specialized Attention</span>
+                        <h3 style="margin-top: 1rem;">One-on-one care tailored to your dog's temperament.</h3>
+                    </div>
+                    <p>We avoid rushed schedules and crowded holding areas. Your companion receives focused, compassionate care in a peaceful studio setting located right here in Winslow, ME.</p>
+                    <div style="display: flex; gap: 1rem; align-items: center;">
+                        <a href="tel:+12073141352" class="btn-primary" style="background: var(--accent); color: var(--bg-hero);">Schedule a Visit</a>
+                    </div>
+                </div>
+
+                <div class="bento-services-stack">
+                    <div class="service-card">
+                        <h4>Pet Grooming Studio</h4>
+                        <p>Gentle coat care, brushing, bathing, and styling delivered with patience and a soothing touch to keep your dog comfortable.</p>
+                    </div>
+                    <div class="service-card">
+                        <h4>Dog Day Care Center</h4>
+                        <p>A safe, structured, and tranquil space where dogs can socialize, relax, and feel at home while you are away.</p>
+                    </div>
+                    <div class="service-card">
+                        <h4>Calm Environment</h4>
+                        <p>Thoughtfully designed surroundings that minimize anxiety, ensuring even nervous or sensitive dogs feel secure.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dark Why-Us & FAQ Section -->
+    <section class="dark-atmosphere-section" id="faq">
+        <div class="container">
+            <div class="faq-grid">
+                <div class="faq-content" id="about">
+                    <span class="section-tag">Why Choose Us</span>
+                    <h2>Committed to gentle, reassuring animal care.</h2>
+                    <p>At Canine Corral, we believe that grooming and day care should never be a source of stress for your pets. Our dedicated approach ensures each animal is treated with kindness, respect, and undivided attention.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Canine%20Corral&query_place_id=ChIJGwpUYFnjsUwRrLOrltkBdrs" target="_blank" rel="noopener noreferrer" class="btn-secondary">View Reviews on Google Maps</a>
+                </div>
+
+                <div class="accordion-list">
+                    <details>
+                        <summary>What makes your approach different?</summary>
+                        <p>We focus on one-on-one attention without rushing. By minimizing noise, crowds, and stress, we create an atmosphere where dogs can remain calm and comfortable throughout their visit.</p>
+                    </details>
+                    <details>
+                        <summary>Where are you located in Winslow?</summary>
+                        <p>We are conveniently located at 221 Cushman Rd, Winslow, ME 04901. You can easily find directions or check our live updates directly through Google Maps.</p>
+                    </details>
+                    <details>
+                        <summary>How can I book an appointment or ask a question?</summary>
+                        <p>You can call us directly at (207) 314-1352 or send us a text message anytime. We are always happy to discuss your dog's specific needs before their visit.</p>
+                    </details>
+                    <details>
+                        <summary>Do you accommodate sensitive or nervous dogs?</summary>
+                        <p>Yes. Our patient handling style is especially well-suited for rescue dogs, anxious pets, or puppies experiencing grooming and day care for the very first time.</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Footer Band -->
+    <section class="footer-band" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <span class="section-tag" style="color: var(--accent);">Get in Touch</span>
+                    <h3>Ready to give your dog the care they deserve?</h3>
+                    <p>Reach out to Canine Corral today to schedule an appointment or ask any questions about our services in Winslow, ME.</p>
+                    <div class="footer-contact-actions">
+                        <a href="tel:+12073141352" class="btn-primary">Call (207) 314-1352</a>
+                        <a href="sms:+12073141352" class="btn-secondary">Text Us</a>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <svg width="36" height="36" fill="none" stroke="var(--accent)" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    <div>
+                        <h4 style="font-family: var(--font-serif); font-size: 1.125rem; color: var(--ink-light); margin-bottom: 0.35rem;">Canine Corral</h4>
+                        <p>221 Cushman Rd, Winslow, ME 04901</p>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Canine%20Corral&query_place_id=ChIJGwpUYFnjsUwRrLOrltkBdrs" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="font-size: 0.8125rem; padding: 0.5rem 1rem;">View Current Hours & Directions on Google Maps</a>
+                </div>
+            </div>
+
+            <div class="legal-notice">
+                <p>&copy; <span id="currentYear"></span> Canine Corral. All rights reserved.</p>
+                <p>Complimentary website preview — built from publicly available Google Maps information. Privacy Policy & Terms added upon launch.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Bottom Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+12073141352" class="mobile-bar-btn primary">Call Now</a>
+        <a href="sms:+12073141352" class="mobile-bar-btn">Text Us</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Canine%20Corral&query_place_id=ChIJGwpUYFnjsUwRrLOrltkBdrs" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">Directions</a>
+    </div>
+
+    <script>
+        // Dynamic Year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Copy Address Functionality
+        function copyAddress() {
+            const addressText = document.getElementById('addressText').innerText;
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            }).catch(err => {
+                console.error('Failed to copy text: ', err);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>

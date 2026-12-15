@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Rise and Shine Greenhouses &amp; Nursery — Plant nursery in Hiram, ME">
+  <meta property="og:description" content="Rise and Shine Greenhouses &amp; Nursery in Hiram, ME. Rated 5★ (20 Google reviews).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ER%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rise and Shine Greenhouses & Nursery | Hiram, ME</title>
+    <meta name="description" content="Professional plant nursery, tree and landscape care in Hiram, ME. Locally rooted property specialists. Call (207) 625-7337.">
+    
+    <!-- Self-hosted typography (No external font CDNs) -->
+    <link rel="stylesheet" href="../fonts/fonts.css">
+
+    <style>
+        :root {
+            --bg-dark: #101C15;
+            --surface-dark: #182A20;
+            --surface-dark-glass: rgba(24, 42, 32, 0.75);
+            --bg-light: #F5F4EF;
+            --surface-light: #E9E7DE;
+            --accent: #8CC49B;
+            --accent-hover: #78B087;
+            --ink-light: #F5F3EE;
+            --ink-dark: #15181F;
+
+            --ink-muted: #9EABA2;
+            --ink-muted-light: #6A756D;
+            --border-dark: rgba(140, 196, 155, 0.15);
+            --border-light: rgba(21, 24, 31, 0.12);
+            
+            --font-heading: "Fraunces", Georgia, serif;
+            --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+            
+            --radius-pill: 9999px;
+            --radius-card: 20px;
+            --radius-section: clamp(24px, 3vw, 40px);
+            
+            --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--bg-dark);
+            color: var(--ink-light);
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            overflow-x: hidden;
+            background-color: var(--bg-dark);
+        }
+
+        /* Typography Defaults */
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        button {
+            font: inherit;
+            border: none;
+            background: none;
+            cursor: pointer;
+        }
+
+        /* Utility Layout */
+        .container {
+            width: min(100% - 2rem, 1280px);
+            margin-inline: auto;
+        }
+
+        /* Floating Nav */
+        .nav-wrapper {
+            position: fixed;
+            top: 1.25rem;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            pointer-events: none;
+        }
+
+        .nav-container {
+            width: min(100% - 2rem, 1200px);
+            margin-inline: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.75rem 1.25rem;
+            background: rgba(16, 28, 21, 0.85);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: var(--radius-pill);
+            pointer-events: auto;
+        }
+
+        .nav-brand {
+            font-family: var(--font-heading);
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--ink-light);
+            letter-spacing: -0.01em;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-brand span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: none;
+            gap: 2rem;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--ink-muted);
+        }
+
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+        }
+
+        .nav-links a:hover {
+            color: var(--ink-light);
+            transition: color 0.2s ease;
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 0.75rem;
+            align-items: center;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.625rem 1.25rem;
+            border-radius: var(--radius-pill);
+            font-size: 0.875rem;
+            font-weight: 600;
+            transition: all 0.3s var(--transition-smooth);
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: var(--ink-dark);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background: rgba(245, 243, 238, 0.08);
+            color: var(--ink-light);
+            border: 1px solid var(--border-dark);
+            backdrop-filter: blur(8px);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(245, 243, 238, 0.15);
+            border-color: var(--accent);
+            transform: translateY(-1px);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding-top: 7rem;
+            padding-bottom: 3rem;
+            background-color: var(--bg-dark);
+            overflow: hidden;
+        }
+
+        .hero[data-hero-bg="true"]::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(16, 28, 21, 0.4) 0%, rgba(16, 28, 21, 0.9) 100%), 
+                        radial-gradient(circle at 70% 30%, rgba(140, 196, 155, 0.08) 0%, transparent 60%);
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            width: min(100% - 2rem, 1200px);
+            margin-inline: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+        }
+
+        .hero-header {
+            max-width: 800px;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .trust-badge {
+            align-self: flex-start;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.375rem 1rem 0.375rem 0.75rem;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border-dark);
+            border-radius: var(--radius-pill);
+            font-size: 0.8125rem;
+            font-weight: 500;
+            color: var(--ink-light);
+        }
+
+        .trust-badge svg {
+            color: #E5A93B;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            line-height: 1.05;
+            color: var(--ink-light);
+            font-weight: 600;
+            letter-spacing: -0.03em;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: heroStagger 0.8s var(--transition-smooth) forwards;
+        }
+
+        .hero p.subtitle {
+            font-size: clamp(1rem, 1.2vw, 1.25rem);
+            color: var(--ink-muted);
+            max-width: 60ch;
+            line-height: 1.6;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: heroStagger 0.8s var(--transition-smooth) 0.12s forwards;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: heroStagger 0.8s var(--transition-smooth) 0.2s forwards;
+        }
+
+        @keyframes heroStagger {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* 3D Dock */
+        .hero-dock-wrapper {
+            perspective: 1400px;
+            width: 100%;
+            margin-top: 1rem;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: heroStagger 0.9s var(--transition-smooth) 0.3s forwards;
+        }
+
+        .hero-dock {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            padding: 1.75rem;
+            background: var(--surface-dark-glass);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--border-dark);
+            border-radius: var(--radius-card);
+            transform: rotateX(5deg);
+            transform-origin: bottom center;
+            transition: transform 0.6s var(--transition-smooth);
+        }
+
+        @media (min-width: 900px) {
+            .hero-dock {
+                grid-template-columns: 1.2fr 1fr 1fr;
+                align-items: center;
+            }
+        }
+
+        .hero-dock:hover {
+            transform: rotateX(0deg);
+        }
+
+        .dock-col {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .dock-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--ink-muted);
+            font-weight: 600;
+        }
+
+        .dock-value {
+            font-size: 0.9375rem;
+            color: var(--ink-light);
+            font-weight: 500;
+        }
+
+        .address-box {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 0.75rem 1rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.04);
+        }
+
+        .copy-btn {
+            font-size: 0.75rem;
+            color: var(--accent);
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            padding: 0.25rem 0.5rem;
+            border-radius: 6px;
+            transition: background 0.2s;
+        }
+
+        .copy-btn:hover {
+            background: rgba(140, 196, 155, 0.1);
+        }
+
+        /* Trade Visual Slot */
+        [data-trade-visual="true"] {
+            width: 100%;
+            height: 120px;
+            background: linear-gradient(135deg, rgba(140, 196, 155, 0.1) 0%, rgba(24, 42, 32, 0.4) 100%);
+            border-radius: 12px;
+            border: 1px dashed var(--border-dark);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        [data-trade-visual="true"]::after {
+            content: 'Botanical & Arborist Specialists';
+            font-size: 0.75rem;
+            color: var(--ink-muted);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        /* Sculpted Section 2 (Light Canvas) */
+        .section-light {
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            border-radius: var(--radius-section) var(--radius-section) 0 0;
+            background-color: var(--bg-light);
+            color: var(--ink-dark);
+            padding: 6rem 0;
+        }
+
+        .section-header {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-bottom: 4rem;
+            max-width: 700px;
+        }
+
+        .section-tag {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--ink-muted-light);
+            font-weight: 600;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 3.5vw, 3rem);
+            color: var(--ink-dark);
+            letter-spacing: -0.02em;
+        }
+
+        .section-header p {
+            color: var(--ink-muted-light);
+            font-size: 1.125rem;
+        }
+
+        /* Interactive Service Switcher */
+        .service-switcher {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+
+        @media (min-width: 900px) {
+            .service-switcher {
+                grid-template-columns: 350px 1fr;
+                align-items: start;
+            }
+        }
+
+        .switcher-tabs {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            border-left: 2px solid var(--border-light);
+            padding-left: 1rem;
+        }
+
+        .tab-btn {
+            text-align: left;
+            padding: 1rem;
+            border-radius: 12px;
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--ink-muted-light);
+            transition: all 0.3s ease;
+            background: transparent;
+        }
+
+        .tab-btn:hover {
+            color: var(--ink-dark);
+            background: rgba(0, 0, 0, 0.02);
+        }
+
+        .tab-btn.active {
+            color: var(--ink-dark);
+            background: var(--surface-light);
+            padding-left: 1.5rem;
+        }
+
+        .switcher-panels {
+            background: var(--surface-light);
+            padding: 3rem;
+            border-radius: var(--radius-card);
+            min-height: 320px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .panel-content {
+            display: none;
+            flex-direction: column;
+            gap: 1.5rem;
+            animation: fadeIn 0.4s ease forwards;
+        }
+
+        .panel-content.active {
+            display: flex;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .panel-content h3 {
+            font-size: 2rem;
+            color: var(--ink-dark);
+        }
+
+        .panel-content p {
+            color: var(--ink-muted-light);
+            font-size: 1.0625rem;
+            line-height: 1.7;
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background-color: var(--bg-dark);
+            color: var(--ink-light);
+            padding: 4rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .kinetic-track {
+            display: inline-flex;
+            gap: 3rem;
+            animation: scrollTicker 25s linear infinite;
+        }
+
+        .kinetic-item {
+            font-family: var(--font-heading);
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 3rem;
+            color: rgba(245, 243, 238, 0.85);
+        }
+
+        .kinetic-item span {
+            color: var(--accent);
+            font-size: 1.5rem;
+        }
+
+        @keyframes scrollTicker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Practical Info & FAQ */
+        .info-section {
+            background-color: var(--bg-dark);
+            color: var(--ink-light);
+            padding: 6rem 0;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+        }
+
+        @media (min-width: 900px) {
+            .info-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .info-card {
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            padding: 3rem;
+            border-radius: var(--radius-card);
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .info-card h3 {
+            font-size: 1.75rem;
+            color: var(--ink-light);
+        }
+
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--border-dark);
+            padding-bottom: 1.5rem;
+        }
+
+        .faq-item h4 {
+            font-size: 1.125rem;
+            color: var(--ink-light);
+            margin-bottom: 0.5rem;
+            font-family: var(--font-sans);
+            font-weight: 600;
+        }
+
+        .faq-item p {
+            color: var(--ink-muted);
+            font-size: 0.9375rem;
+            line-height: 1.6;
+        }
+
+        /* Deep Dark Direct Contact Band */
+        .contact-band {
+            background-color: #0A120D;
+            color: var(--ink-light);
+            padding: 8rem 0;
+            text-align: center;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .contact-container {
+            max-width: 800px;
+            margin-inline: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2.5rem;
+        }
+
+        .contact-container h2 {
+            font-size: clamp(2.5rem, 4vw, 4rem);
+            color: var(--ink-light);
+            letter-spacing: -0.03em;
+        }
+
+        .contact-container p {
+            color: var(--ink-muted);
+            font-size: 1.25rem;
+            max-width: 50ch;
+        }
+
+        .contact-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #070D09;
+            color: var(--ink-muted);
+            padding: 3rem 0;
+            border-top: 1px solid rgba(140, 196, 155, 0.08);
+            font-size: 0.875rem;
+            text-align: center;
+        }
+
+        footer .container {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        /* Mobile Bottom Bar */
+        .mobile-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(16, 28, 21, 0.95);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.75rem 1rem;
+            display: flex;
+            gap: 0.75rem;
+            z-index: 1000;
+        }
+
+        @media (min-width: 769px) {
+            .mobile-bar {
+                display: none;
+            }
+        }
+
+        .mobile-bar .btn {
+            flex: 1;
+            padding: 0.75rem;
+            font-size: 0.8125rem;
+            justify-content: center;
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#8CC49B;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#101C15!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/outdoor-garden.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#101C15 68%,transparent) 0%,color-mix(in srgb,#101C15 58%,transparent) 46%,color-mix(in srgb,#101C15 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#8CC49B;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#8CC49B 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- Floating Navigation Bar -->
+    <div class="nav-wrapper">
+        <nav class="nav-container">
+            <a href="#" class="nav-brand">
+                Rise & Shine <span>Greenhouses</span>
+            </a>
+            <div class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <a href="tel:+12076257337" class="btn btn-secondary">Call Now</a>
+                <a href="sms:+12076257337" class="btn btn-primary">Text Us</a>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="hero-header">
+                <div class="trust-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <span>5.0 Rating &bull; 20 Verified Local Reviews</span>
+                </div>
+                <h1>Rooted in Hiram. Grown for Quality.</h1>
+                <p class="subtitle">Premier plant nursery, tree care, and professional landscape services right here in Hiram, Maine. Dedicated local stewardship for your property.</p>
+                
+                <div class="hero-cta-group">
+                    <a href="tel:+12076257337" class="btn btn-primary">Call (207) 625-7337</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Rise%20and%20Shine%20Greenhouses%20%26%20Nursery&query_place_id=ChIJr9JugO3jskwRxFZfB8HfXQw" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Get Directions</a>
+                </div>
+            </div>
+
+            <!-- Wide Dark-Glass 3D Dock -->
+            <div class="hero-dock-wrapper">
+                <div class="hero-dock">
+                    <div class="dock-col">
+                        <span class="dock-label">Specialization</span>
+                        <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Tree &amp; Landscape Care">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M12 52 Q32 45 52 52" stroke="currentColor" stroke-width="1.4" stroke-opacity="0.45" stroke-linecap="round"/><g class="tv10-sway"><path d="M32 48 C32 34, 32 24, 34 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M32 34 C22 33, 17 26, 18 19 C26 19, 31 24, 32 34 Z" stroke="#8CC49B" stroke-width="1.8" stroke-linejoin="round"/><path d="M33 28 C43 26, 48 19, 46 12 C38 13, 34 19, 33 28 Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></g></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Tree &amp; Landscape Care</span>
+      <span class="tv10-sub">Pruning · Grounds · Maintenance</span>
+    </div>
+  </div>
+                    </div>
+                    <div class="dock-col">
+                        <span class="dock-label">Location & Address</span>
+                        <div class="address-box">
+                            <span class="dock-value">47 N Wind Rd, Hiram, ME 04041</span>
+                            <button class="copy-btn" onclick="navigator.clipboard.writeText('47 N Wind Rd, Hiram, ME 04041'); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy', 2000)">Copy</button>
+                        </div>
+                    </div>
+                    <div class="dock-col" style="justify-content: center;">
+                        <span class="dock-label">Direct Line</span>
+                        <a href="tel:+12076257337" class="dock-value" style="font-size: 1.25rem; font-family: var(--font-heading); color: var(--accent);">(207) 625-7337</a>
+                        <span class="dock-value" style="font-size: 0.8125rem; color: var(--ink-muted);">Tap to connect instantly</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sculpted Light Section 2 -->
+    <section class="section-light" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Expertise</span>
+                <h2>Comprehensive Plant Nursery & Landscape Care</h2>
+                <p>Expert handling of regional flora, structured tree maintenance, and dedicated nursery stock selection tailored to Western Maine's climate.</p>
+            </div>
+
+            <div class="service-switcher">
+                <div class="switcher-tabs">
+                    <button class="tab-btn active" onclick="switchTab(0)">Plant Nursery</button>
+                    <button class="tab-btn" onclick="switchTab(1)">Tree Care</button>
+                    <button class="tab-btn" onclick="switchTab(2)">Landscape Management</button>
+                </div>
+                <div class="switcher-panels">
+                    <div class="panel-content active">
+                        <h3>Nursery Selection</h3>
+                        <p>Locally cultivated plants, shrubs, and perennials chosen specifically to thrive in Hiram's regional soil and weather patterns. Our stock is nurtured with meticulous attention to root health and vigor.</p>
+                        <div>
+                            <a href="tel:+12076257337" class="btn btn-primary" style="background: var(--ink-dark); color: var(--ink-light);">Inquire About Availability</a>
+                        </div>
+                    </div>
+                    <div class="panel-content">
+                        <h3>Tree & Arborist Services</h3>
+                        <p>Professional assessment, structural pruning, and dedicated maintenance for property trees. We ensure safe, balanced growth that protects your landscape investment and enhances curb appeal.</p>
+                        <div>
+                            <a href="tel:+12076257337" class="btn btn-primary" style="background: var(--ink-dark); color: var(--ink-light);">Schedule Tree Assessment</a>
+                        </div>
+                    </div>
+                    <div class="panel-content">
+                        <h3>Property & Landscape Care</h3>
+                        <p>Comprehensive grounds keeping, soil conditioning, and strategic landscape planning. We provide dependable, neat execution to keep your outdoor spaces pristine year-round.</p>
+                        <div>
+                            <a href="tel:+12076257337" class="btn btn-primary" style="background: var(--ink-dark); color: var(--ink-light);">Discuss Your Property</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Typography Band -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            <div class="kinetic-item">Rise and Shine Greenhouses & Nursery <span>&bull;</span></div>
+            <div class="kinetic-item">Hiram, Maine <span>&bull;</span></div>
+            <div class="kinetic-item">Tree & Landscape Care <span>&bull;</span></div>
+            <div class="kinetic-item">Rise and Shine Greenhouses & Nursery <span>&bull;</span></div>
+            <div class="kinetic-item">Hiram, Maine <span>&bull;</span></div>
+            <div class="kinetic-item">Tree & Landscape Care <span>&bull;</span></div>
+        </div>
+    </div>
+
+    <!-- Practical Info & FAQ -->
+    <section class="info-section" id="about">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Visiting Our Location</h3>
+                    <p style="color: var(--ink-muted); line-height: 1.7;">Located in the heart of Hiram, ME. We welcome local property owners, gardeners, and neighbors seeking expert botanical advice and quality nursery stock.</p>
+                    <div style="display: flex; flex-direction: column; gap: 1rem;">
+                        <div class="dock-value" style="color: var(--ink-light);">47 N Wind Rd, Hiram, ME 04041</div>
+                        <p style="color: var(--ink-muted); font-size: 0.875rem;">Plan your visit or check current operating hours directly through Google Maps.</p>
+                    </div>
+                    <div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Rise%20and%20Shine%20Greenhouses%20%26%20Nursery&query_place_id=ChIJr9JugO3jskwRxFZfB8HfXQw" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">View Current Hours & Directions on Google Maps</a>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <h3>Frequently Asked Questions</h3>
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <h4>Do you offer delivery for nursery plants?</h4>
+                            <p>Yes, we provide local transport options for larger trees, shrubs, and bulk nursery selections directly to your property.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>How do I schedule a property consultation?</h4>
+                            <p>You can reach us directly at (207) 625-7337 to discuss your specific tree care or landscaping needs.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Are your plants suited for Maine winters?</h4>
+                            <p>All of our greenhouse selections and nursery stock are hand-picked or cultivated for hardiness in local Maine conditions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deep Dark Direct Contact Band -->
+    <section class="contact-band" id="contact">
+        <div class="container">
+            <div class="contact-container">
+                <h2>Ready to Transform Your Landscape?</h2>
+                <p>Connect directly with Hiram's trusted local nursery and tree care specialists today.</p>
+                <div class="contact-actions">
+                    <a href="tel:+12076257337" class="btn btn-primary" style="padding: 1rem 2rem; font-size: 1rem;">Call (207) 625-7337</a>
+                    <a href="sms:+12076257337" class="btn btn-secondary" style="padding: 1rem 2rem; font-size: 1rem;">Send a Text Message</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; Rise and Shine Greenhouses & Nursery &bull; 47 N Wind Rd, Hiram, ME 04041</p>
+            <p>Complimentary website preview &mdash; built from publicly available Google Maps information. Privacy Policy & Terms added upon launch.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Bar -->
+    <div class="mobile-bar">
+        <a href="tel:+12076257337" class="btn btn-primary">Call Now</a>
+        <a href="sms:+12076257337" class="btn btn-secondary">Text Us</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Rise%20and%20Shine%20Greenhouses%20%26%20Nursery&query_place_id=ChIJr9JugO3jskwRxFZfB8HfXQw" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Directions</a>
+    </div>
+
+    <!-- Interactive Script -->
+    <script>
+        function switchTab(index) {
+            const buttons = document.querySelectorAll('.tab-btn');
+            const panels = document.querySelectorAll('.panel-content');
+            
+            buttons.forEach((btn, idx) => {
+                if (idx === index) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+
+            panels.forEach((panel, idx) => {
+                if (idx === index) {
+                    panel.classList.add('active');
+                } else {
+                    panel.classList.remove('active');
+                }
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
