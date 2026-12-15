@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Country Clipper Styling Salon — Beauty salon in Albion, ME">
+  <meta property="og:description" content="Country Clipper Styling Salon in Albion, ME. Rated 5★ (10 Google reviews).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EC%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Country Clipper Styling Salon | Hair Salon & Styling in Albion, ME</title>
+  <meta name="description" content="Country Clipper Styling Salon in Albion, ME. Dedicated to precision hair cuts, custom coloring, and personal styling in a relaxed, local atmosphere.">
+  
+  <!-- Self-Hosted Fonts StyleSheet -->
+  <link rel="stylesheet" href="../fonts/fonts.css">
+
+  <style>
+    /* ==========================================================================
+       V10.6 DESIGN SYSTEM & ATMOSPHERIC STYLES
+       ========================================================================== */
+    :root {
+      --bg-dark: #181412;
+      --bg-dark-surface: #231D1A;
+      --bg-dark-glass: rgba(35, 29, 26, 0.78);
+      --ink-dark-primary: #F5F3EE;
+      --ink-dark-secondary: #C5BCB3;
+      --border-dark: rgba(245, 243, 238, 0.12);
+
+      --bg-light: #F8F5F0;
+      --bg-light-surface: #EFE9E0;
+      --bg-light-glass: rgba(255, 255, 255, 0.85);
+      --ink-light-primary: #15181F;
+      --ink-light-secondary: #5C5852;
+      --border-light: rgba(21, 24, 31, 0.12);
+
+      --accent: #D8A87A;
+      --accent-hover: #E4B88C;
+      --accent-glow: rgba(216, 168, 122, 0.25);
+
+      --font-heading: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-hero-sculpt: clamp(24px, 3vw, 40px);
+      --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--bg-dark);
+      color: var(--ink-dark-primary);
+      font-family: var(--font-body);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    /* Typography Utilities */
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: var(--transition-smooth);
+    }
+
+    /* ==========================================================================
+       NAVBAR (Floating Dark Glass)
+       ========================================================================== */
+    .navbar-header {
+      position: fixed;
+      top: 1.25rem;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: center;
+      padding: 0 1rem;
+      pointer-events: none;
+    }
+
+    .navbar-inner {
+      pointer-events: auto;
+      width: 100%;
+      max-width: 1100px;
+      background: var(--bg-dark-glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border-dark);
+      border-radius: 999px;
+      padding: 0.6rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--ink-dark-primary);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-mark {
+      width: 10px;
+      height: 10px;
+      background: var(--accent);
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--ink-dark-secondary);
+    }
+
+    .nav-links a:hover {
+      color: var(--ink-dark-primary);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1.35rem;
+      border-radius: 999px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #181412;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px var(--accent-glow);
+    }
+
+    .btn-secondary-dark {
+      background: rgba(245, 243, 238, 0.05);
+      color: var(--ink-dark-primary);
+      border-color: var(--border-dark);
+    }
+
+    .btn-secondary-dark:hover {
+      background: rgba(245, 243, 238, 0.12);
+      border-color: rgba(245, 243, 238, 0.25);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary-light {
+      background: rgba(21, 24, 31, 0.05);
+      color: var(--ink-light-primary);
+      border-color: var(--border-light);
+    }
+
+    .btn-secondary-light:hover {
+      background: rgba(21, 24, 31, 0.1);
+      border-color: rgba(21, 24, 31, 0.25);
+      transform: translateY(-2px);
+    }
+
+    /* ==========================================================================
+       HERO SECTION (Full-Bleed Dark Atmospheric Asymmetric Stage)
+       ========================================================================== */
+    .hero-section {
+      position: relative;
+      min-height: auto;
+      background-color: var(--bg-dark);
+      padding-top: clamp(6.5rem, 10vw, 8.5rem);
+      padding-bottom: clamp(4rem, 6vw, 5.5rem);
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .hero-container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+
+    /* Left Column Content Staggered Animations */
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .location-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      background: rgba(216, 168, 122, 0.1);
+      border: 1px solid rgba(216, 168, 122, 0.25);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+      opacity: 0;
+      animation: fadeIn 0.6s forwards 0ms;
+    }
+
+    .hero-title {
+      font-size: clamp(2.75rem, 5vw, 4.25rem);
+      color: var(--ink-dark-primary);
+      margin-bottom: 1.25rem;
+      opacity: 0;
+      animation: fadeIn 0.7s forwards 120ms;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--accent);
+      font-weight: 400;
+    }
+
+    .hero-description {
+      font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+      color: var(--ink-dark-secondary);
+      max-width: 540px;
+      margin-bottom: 2.25rem;
+      opacity: 0;
+      animation: fadeIn 0.7s forwards 70ms;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      opacity: 0;
+      animation: fadeIn 0.7s forwards 70ms;
+    }
+
+    /* Right Column 3D Monolith Card */
+    .hero-stage {
+      perspective: 1200px;
+      display: flex;
+      justify-content: center;
+      position: relative;
+    }
+
+    .monolith-card {
+      width: 100%;
+      max-width: 440px;
+      background: var(--bg-dark-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      transform-style: preserve-3d;
+      transform: rotateY(-9deg) rotateX(4deg);
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+    }
+
+    .monolith-card:hover {
+      transform: rotateY(-4deg) rotateX(2deg) translateY(-4px);
+    }
+
+    .floating-corner-badge {
+      position: absolute;
+      top: -16px;
+      right: -16px;
+      background: var(--accent);
+      color: #181412;
+      padding: 0.4rem 1rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      transform: translateZ(48px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    /* MANDATORY VISUAL SLOT CONTAINER */
+    [data-trade-visual="true"] {
+      width: 100%;
+      min-height: 140px;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px dashed rgba(245, 243, 238, 0.15);
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .rating-block {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .rating-score {
+      font-family: var(--font-heading);
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: var(--ink-dark-primary);
+      line-height: 1;
+    }
+
+    .rating-details {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .stars-row {
+      display: flex;
+      gap: 3px;
+      color: #F5C518;
+      margin-bottom: 0.2rem;
+    }
+
+    .stars-row svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .rating-count {
+      font-size: 0.825rem;
+      color: var(--ink-dark-secondary);
+    }
+
+    .address-box {
+      background: rgba(0, 0, 0, 0.2);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .address-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-bottom: 0.25rem;
+    }
+
+    .address-text {
+      font-size: 0.95rem;
+      color: var(--ink-dark-primary);
+      margin-bottom: 0.75rem;
+    }
+
+    .address-actions {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .btn-sm {
+      padding: 0.4rem 0.85rem;
+      font-size: 0.8rem;
+    }
+
+    /* Copy Toast Feedback */
+    .toast-msg {
+      position: absolute;
+      bottom: 1rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(10px);
+      background: var(--accent);
+      color: #181412;
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition-smooth);
+      z-index: 10;
+    }
+
+    .toast-msg.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ==========================================================================
+       SCROLL-LINKED KINETIC TYPOGRAPHY BAND
+       ========================================================================== */
+    .marquee-section {
+      background: #100C0A;
+      border-top: 1px solid var(--border-dark);
+      border-bottom: 1px solid var(--border-dark);
+      padding: 1.25rem 0;
+      overflow: hidden;
+      white-space: nowrap;
+      display: flex;
+    }
+
+    .marquee-track {
+      display: flex;
+      gap: 3rem;
+      animation: marqueeScroll 28s linear infinite;
+    }
+
+    .marquee-item {
+      display: flex;
+      align-items: center;
+      gap: 3rem;
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-dark-secondary);
+    }
+
+    .marquee-item span.accent-word {
+      color: var(--accent);
+    }
+
+    .marquee-dot {
+      width: 6px;
+      height: 6px;
+      background: var(--border-dark);
+      border-radius: 50%;
+    }
+
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* ==========================================================================
+       SCULPTED OVERLAPPING LIGHT SECTION 2
+       ========================================================================== */
+    .section-light-sculpted {
+      position: relative;
+      z-index: 3;
+      margin-top: -24px;
+      border-radius: var(--radius-hero-sculpt) var(--radius-hero-sculpt) 0 0;
+      background-color: var(--bg-light);
+      color: var(--ink-light-primary);
+      padding: clamp(4rem, 7vw, 7rem) 1.5rem;
+    }
+
+    .section-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      margin-bottom: 3.5rem;
+      max-width: 680px;
+    }
+
+    .section-subtitle {
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #9E744A;
+      margin-bottom: 0.75rem;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(2.25rem, 4vw, 3.25rem);
+      color: var(--ink-light-primary);
+      line-height: 1.15;
+    }
+
+    /* Asymmetric Bento / Service Blocks */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 2rem;
+      margin-bottom: 4rem;
+    }
+
+    .bento-dark-featured {
+      background: var(--bg-dark);
+      color: var(--ink-dark-primary);
+      border-radius: var(--radius-lg);
+      padding: clamp(2rem, 4vw, 3rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    }
+
+    .bento-dark-featured h3 {
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      margin-bottom: 1rem;
+      color: var(--ink-dark-primary);
+    }
+
+    .bento-dark-featured p {
+      color: var(--ink-dark-secondary);
+      font-size: 1.05rem;
+      margin-bottom: 2rem;
+    }
+
+    .featured-tag {
+      display: inline-block;
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      background: rgba(216, 168, 122, 0.15);
+      border: 1px solid rgba(216, 168, 122, 0.3);
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+
+    .services-stack {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-row {
+      padding: 1.75rem 0;
+      border-bottom: 1px solid var(--border-light);
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 1.5rem;
+      align-items: flex-start;
+      transition: var(--transition-smooth);
+    }
+
+    .service-row:first-child {
+      padding-top: 0;
+    }
+
+    .service-row:last-child {
+      border-bottom: none;
+    }
+
+    .service-num {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--accent);
+      line-height: 1;
+    }
+
+    .service-content h4 {
+      font-size: 1.35rem;
+      color: var(--ink-light-primary);
+      margin-bottom: 0.4rem;
+    }
+
+    .service-content p {
+      font-size: 0.95rem;
+      color: var(--ink-light-secondary);
+      line-height: 1.55;
+    }
+
+    /* Experience Highlight Bar */
+    .experience-strip {
+      background: var(--bg-light-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .exp-item h5 {
+      font-size: 1.15rem;
+      color: var(--ink-light-primary);
+      margin-bottom: 0.4rem;
+    }
+
+    .exp-item p {
+      font-size: 0.875rem;
+      color: var(--ink-light-secondary);
+    }
+
+    /* ==========================================================================
+       DARK WHY-US & FAQ SECTION
+       ========================================================================== */
+    .section-dark-faq {
+      background-color: var(--bg-dark);
+      color: var(--ink-dark-primary);
+      padding: clamp(4rem, 7vw, 7rem) 1.5rem;
+      position: relative;
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 4rem;
+    }
+
+    .faq-left h2 {
+      font-size: clamp(2.25rem, 4vw, 3.25rem);
+      margin-bottom: 1.25rem;
+    }
+
+    .faq-left p {
+      color: var(--ink-dark-secondary);
+      font-size: 1.05rem;
+      margin-bottom: 2rem;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    details.faq-item {
+      background: var(--bg-dark-surface);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: var(--transition-smooth);
+    }
+
+    details.faq-item[open] {
+      border-color: rgba(216, 168, 122, 0.4);
+      background: rgba(35, 29, 26, 0.95);
+    }
+
+    summary.faq-question {
+      padding: 1.25rem 1.5rem;
+      font-family: var(--font-body);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--ink-dark-primary);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      user-select: none;
+    }
+
+    summary.faq-question::-webkit-details-marker {
+      display: none;
+    }
+
+    summary.faq-question::after {
+      content: '+';
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      color: var(--accent);
+      transition: transform 0.3s ease;
+    }
+
+    details[open] summary.faq-question::after {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      padding: 0 1.5rem 1.25rem 1.5rem;
+      color: var(--ink-dark-secondary);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      border-top: 1px solid rgba(245, 243, 238, 0.05);
+      margin-top: 0.25rem;
+      padding-top: 1rem;
+    }
+
+    /* ==========================================================================
+       CONTACT & FOOTER BAND
+       ========================================================================== */
+    .footer-section {
+      background-color: #100C0A;
+      color: var(--ink-dark-primary);
+      border-top: 1px solid var(--border-dark);
+      padding: clamp(3.5rem, 5vw, 5rem) 1.5rem 2rem 1.5rem;
+    }
+
+    .footer-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 3rem;
+      margin-bottom: 3.5rem;
+    }
+
+    .footer-title {
+      font-size: clamp(2rem, 3.5vw, 2.75rem);
+      margin-bottom: 1rem;
+    }
+
+    .footer-info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+    }
+
+    .info-row {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: var(--ink-dark-secondary);
+      font-size: 1rem;
+    }
+
+    .info-row svg {
+      width: 18px;
+      height: 18px;
+      stroke: var(--accent);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .hours-card {
+      background: var(--bg-dark-surface);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .hours-card h4 {
+      font-size: 1.35rem;
+      margin-bottom: 0.75rem;
+      color: var(--ink-dark-primary);
+    }
+
+    .hours-note {
+      font-size: 0.9rem;
+      color: var(--ink-dark-secondary);
+      margin-bottom: 1.5rem;
+      line-height: 1.5;
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border-dark);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 1rem;
+    }
+
+    .disclaimer-text {
+      font-size: 0.8rem;
+      color: #8C847C;
+      max-width: 800px;
+      line-height: 1.5;
+    }
+
+    .copyright {
+      font-size: 0.8rem;
+      color: var(--ink-dark-secondary);
+    }
+
+    /* ==========================================================================
+       MOBILE STICKY BOTTOM BAR (<768px)
+       ========================================================================== */
+    .mobile-bottom-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 999;
+      background: rgba(24, 20, 18, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border-dark);
+      padding: 0.75rem 1rem;
+      gap: 0.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .mobile-bottom-bar {
+        display: flex;
+      }
+      
+      body {
+        padding-bottom: 70px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero-container {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+
+      .monolith-card {
+        transform: none !important;
+        max-width: 100%;
+      }
+
+      .bento-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .experience-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .faq-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Keyframe Animations */
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#D8A87A;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#181412!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/hair-salon.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#181412 68%,transparent) 0%,color-mix(in srgb,#181412 58%,transparent) 46%,color-mix(in srgb,#181412 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#D8A87A;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#D8A87A 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+  <!-- FLOATING DARK GLASS NAVBAR -->
+  <header class="navbar-header">
+    <nav class="navbar-inner">
+      <a href="#" class="brand-logo">
+        <span class="brand-mark"></span>
+        Country Clipper
+      </a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#experience">Salon Experience</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Location</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="tel:+12076924056" class="btn btn-primary">Call Salon</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section data-hero-bg="true" class="hero-section">
+    <div class="hero-container">
+      
+      <!-- Left Column Content -->
+      <div class="hero-content">
+        <div class="location-tag">
+          Albion, Maine
+        </div>
+        <h1 class="hero-title">
+          Tailored Cuts &amp; <em>Harmonious</em> Color.
+        </h1>
+        <p class="hero-description">
+          Welcome to Country Clipper Styling Salon. Enjoy personal styling consultations, detailed hair shaping, and a comfortable studio setting right here in Albion.
+        </p>
+        <div class="hero-actions">
+          <a href="tel:+12076924056" class="btn btn-primary">Call (207) 692-4056</a>
+          <a href="sms:+12076924056" class="btn btn-secondary-dark">Text Salon</a>
+        </div>
+      </div>
+
+      <!-- Right Column: 3D Monolith Stage Card -->
+      <div class="hero-stage">
+        <div class="monolith-card">
+          <div class="floating-corner-badge">Albion Hair Studio</div>
+          
+          <!-- MANDATORY ANIMATED TRADE VISUAL SLOT -->
+          <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Hair Salon &amp; Styling">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="26" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 4" stroke-opacity="0.35"/><g class="tv10-snip-top"><line x1="21" y1="22" x2="50" y2="39" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="17" cy="20" r="5" stroke="currentColor" stroke-width="1.9"/></g><g class="tv10-snip-bot"><line x1="21" y1="42" x2="50" y2="25" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="17" cy="44" r="5" stroke="currentColor" stroke-width="1.9"/></g><circle cx="34.5" cy="32" r="2.6" fill="#D8A87A"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Hair Salon &amp; Styling</span>
+      <span class="tv10-sub">Precision Cuts · Color · Care</span>
+    </div>
+  </div>
+
+          <div class="rating-block">
+            <div class="rating-score">5.0</div>
+            <div class="rating-details">
+              <div class="stars-row">
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              </div>
+              <span class="rating-count">Verified 5.0 Rating (10 Google Reviews)</span>
+            </div>
+          </div>
+
+          <div class="address-box">
+            <div class="address-label">Salon Location</div>
+            <div class="address-text" id="salonAddress">22 Cookson Rd, Albion, ME 04910</div>
+            <div class="address-actions">
+              <button onclick="copyAddress()" class="btn btn-secondary-dark btn-sm">Copy Address</button>
+              <a href="https://www.google.com/maps/search/?api=1&query=Country%20Clipper%20Styling%20Salon&query_place_id=ChIJk1IMGQ4crkwRVDtKYx41MzE" target="_blank" rel="noopener noreferrer" class="btn btn-secondary-dark btn-sm">Open Maps</a>
+            </div>
+          </div>
+          
+          <div id="toast" class="toast-msg">Address Copied to Clipboard</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- KINETIC TYPOGRAPHY MARQUEE BAND -->
+  <div class="marquee-section" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-item">
+        <span>Precision Haircuts</span>
+        <div class="marquee-dot"></div>
+        <span class="accent-word">Custom Color</span>
+        <div class="marquee-dot"></div>
+        <span>Personal Consultation</span>
+        <div class="marquee-dot"></div>
+        <span class="accent-word">Styling &amp; Blowouts</span>
+        <div class="marquee-dot"></div>
+        <span>Albion Maine</span>
+        <div class="marquee-dot"></div>
+      </div>
+      <div class="marquee-item">
+        <span>Precision Haircuts</span>
+        <div class="marquee-dot"></div>
+        <span class="accent-word">Custom Color</span>
+        <div class="marquee-dot"></div>
+        <span>Personal Consultation</span>
+        <div class="marquee-dot"></div>
+        <span class="accent-word">Styling &amp; Blowouts</span>
+        <div class="marquee-dot"></div>
+        <span>Albion Maine</span>
+        <div class="marquee-dot"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCULPTED OVERLAPPING LIGHT SECTION 2 -->
+  <section id="services" class="section-light-sculpted">
+    <div class="section-container">
+      
+      <div class="section-header">
+        <span class="section-subtitle">Dedicated Care &amp; Style</span>
+        <h2 class="section-title">Designed for your unique hair texture and personal routine.</h2>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Featured Dark Card inside Light Canvas -->
+        <div class="bento-dark-featured">
+          <div>
+            <span class="featured-tag">Signature Approach</span>
+            <h3>Relaxed Atmosphere, Precise Results</h3>
+            <p>Every client visit begins with a conversation about your style goals, hair health, and daily maintenance preferences so you leave feeling refined and renewed.</p>
+          </div>
+          <div>
+            <a href="tel:+12076924056" class="btn btn-primary">Book Your Visit</a>
+          </div>
+        </div>
+
+        <!-- Service Hairline-Divided Stack -->
+        <div class="services-stack">
+          <div class="service-row">
+            <span class="service-num">01</span>
+            <div class="service-content">
+              <h4>Tailored Haircuts &amp; Shaping</h4>
+              <p>Custom haircutting engineered for movement, weight balance, and clean framing for everyday effortless styling.</p>
+            </div>
+          </div>
+          <div class="service-row">
+            <span class="service-num">02</span>
+            <div class="service-content">
+              <h4>Custom Hair Color &amp; Highlights</h4>
+              <p>Dimensional highlights, all-over color tinting, and root refreshes tailored to enhance your natural tones.</p>
+            </div>
+          </div>
+          <div class="service-row">
+            <span class="service-num">03</span>
+            <div class="service-content">
+              <h4>Finish, Blowouts &amp; Care</h4>
+              <p>Revitalizing wash, nourishing care treatments, and clean blowout finishing for any routine visit or upcoming event.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Experience Highlight Strip -->
+      <div id="experience" class="experience-strip">
+        <div class="exp-item">
+          <h5>Attentive Service</h5>
+          <p>One-on-one attention with careful focus on your individual hair texture and style expectations.</p>
+        </div>
+        <div class="exp-item">
+          <h5>Local Studio Setting</h5>
+          <p>A welcoming, relaxed salon environment tucked comfortably inside Albion, ME.</p>
+        </div>
+        <div class="exp-item">
+          <h5>Quality Technique</h5>
+          <p>Focused application and precision hair styling techniques for lasting shape and balance.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DARK WHY-US & FAQ SECTION -->
+  <section id="faq" class="section-dark-faq">
+    <div class="section-container">
+      <div class="faq-grid">
+        
+        <div class="faq-left">
+          <h2>Frequently Asked Questions</h2>
+          <p>Have questions before visiting? Here are quick answers regarding appointments, location, and salon services.</p>
+          <a href="tel:+12076924056" class="btn btn-secondary-dark">Direct Call: (207) 692-4056</a>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-question">How do I schedule an appointment?</summary>
+            <div class="faq-answer">
+              You can easily call or text the salon directly at (207) 692-4056 to inquire about upcoming availability and reserve your styling time.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">Where is the salon located in Albion?</summary>
+            <div class="faq-answer">
+              Country Clipper Styling Salon is located at 22 Cookson Rd, Albion, ME 04910. Convenient parking is available right at the studio.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">Do you offer hair coloring consultations?</summary>
+            <div class="faq-answer">
+              Yes, we welcome color consultations prior to your service to discuss desired shades, maintenance commitments, and hair care history.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">Where can I view current opening hours?</summary>
+            <div class="faq-answer">
+              Up-to-date operating hours and holiday schedules are updated directly on our Google Maps profile. You can click the link in our contact section below to check current hours.
+            </div>
+          </details>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER & CONTACT BAND -->
+  <footer id="contact" class="footer-section">
+    <div class="footer-grid">
+      
+      <div>
+        <h3 class="footer-title">Country Clipper Styling Salon</h3>
+        <p style="color: var(--ink-dark-secondary); max-width: 480px;">
+          Providing personal, attentive hair styling, cuts, and coloring in Albion, Maine.
+        </p>
+
+        <div class="footer-info">
+          <div class="info-row">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>22 Cookson Rd, Albion, ME 04910</span>
+          </div>
+          <div class="info-row">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+12076924056" style="color: var(--accent);">(207) 692-4056</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hours-card">
+        <div>
+          <h4>Current Salon Hours</h4>
+          <p class="hours-note">Operating hours and holiday availability are maintained directly on Google Maps.</p>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=Country%20Clipper%20Styling%20Salon&query_place_id=ChIJk1IMGQ4crkwRVDtKYx41MzE" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          View Current Hours &amp; Directions on Google Maps
+        </a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="disclaimer-text">
+        Complimentary website preview — built from publicly available Google Maps information. Privacy Policy &amp; Terms added upon launch.
+      </p>
+      <div class="copyright">
+        &copy; <span id="currentYear"></span> Country Clipper Styling Salon. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY BOTTOM BAR -->
+  <div class="mobile-bottom-bar">
+    <a href="tel:+12076924056" class="btn btn-primary" style="flex: 1;">Call Now</a>
+    <a href="sms:+12076924056" class="btn btn-secondary-dark" style="flex: 1;">Text Us</a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Country%20Clipper%20Styling%20Salon&query_place_id=ChIJk1IMGQ4crkwRVDtKYx41MzE" target="_blank" rel="noopener noreferrer" class="btn btn-secondary-dark" style="padding: 0.65rem;">Maps</a>
+  </div>
+
+  <script>
+    // Copy Address Functionality
+    function copyAddress() {
+      const addressText = "22 Cookson Rd, Albion, ME 04910";
+      navigator.clipboard.writeText(addressText).then(() => {
+        const toast = document.getElementById("toast");
+        if (toast) {
+          toast.classList.add("show");
+          setTimeout(() => {
+            toast.classList.remove("show");
+          }, 2500);
+        }
+      }).catch(err => {
+        console.error('Could not copy text: ', err);
+      });
+    }
+
+    // Dynamic Copyright Year
+    document.getElementById("currentYear").textContent = new Date().getFullYear();
+  </script>
+
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>

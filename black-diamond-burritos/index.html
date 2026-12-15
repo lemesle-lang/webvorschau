@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Black Diamond Burritos — Mexican restaurant in Carrabassett Valley, ME">
+  <meta property="og:description" content="Black Diamond Burritos in Carrabassett Valley, ME. Rated 5★ (11 Google reviews).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Diamond Burritos | Mexican Restaurant | Carrabassett Valley, ME</title>
+    <meta name="description" content="Authentic Mexican restaurant and local kitchen in Carrabassett Valley, ME. Fresh ingredients, bold flavors, and warm hospitality.">
+    
+    <!-- Self-hosted local fonts -->
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    
+    <style>
+        :root {
+            --bg-dark: #151914;
+            --bg-dark-surface: #20261E;
+            --bg-light: #F7F5EE;
+            --bg-light-surface: #EBE7DA;
+            --accent: #C6B472;
+            --accent-hover: #b4a05f;
+            --ink-dark: #15181F;
+            --ink-light: #F5F3EE;
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(21, 24, 31, 0.12);
+            --font-serif: "Fraunces", Georgia, serif;
+            --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+            --radius-section: clamp(24px, 3vw, 40px);
+            --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--bg-dark);
+            color: var(--ink-light);
+            font-family: var(--font-sans);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            font-family: var(--font-serif);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+        }
+
+        p {
+            line-height: 1.6;
+            color: rgba(245, 243, 238, 0.8);
+        }
+
+        /* Floating Nav */
+        .site-nav {
+            position: fixed;
+            top: 1.25rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            background: rgba(21, 25, 20, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 999px;
+            padding: 0.75rem 1.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            z-index: 100;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .nav-brand {
+            font-family: var(--font-serif);
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--ink-light);
+            text-decoration: none;
+            letter-spacing: -0.01em;
+        }
+
+        .nav-items {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-items a {
+            color: rgba(245, 243, 238, 0.75);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .nav-items a:hover {
+            color: var(--ink-light);
+        }
+
+        .nav-cta {
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.5rem 1.25rem;
+            border-radius: 999px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            background: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: auto;
+            background-color: var(--bg-dark);
+            padding: clamp(4rem, 6.5vw, 5.5rem) 1.5rem clamp(3rem, 5vw, 4.5rem);
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 75% 30%, rgba(198, 180, 114, 0.08), transparent 50%),
+                        radial-gradient(circle at 20% 80%, rgba(32, 38, 30, 0.6), transparent 60%);
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .hero-container {
+            width: min(100%, 1300px);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .hero-badge-static {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(245, 243, 238, 0.06);
+            border: 1px solid var(--border-dark);
+            padding: 0.35rem 1rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--accent);
+            width: fit-content;
+            animation: fadeInStagger 0.8s var(--transition-smooth) 0ms both;
+        }
+
+        .hero h1 {
+            font-size: clamp(3rem, 5.5vw, 5rem);
+            color: var(--ink-light);
+            animation: fadeInStagger 0.8s var(--transition-smooth) 120ms both;
+        }
+
+        .hero p.hero-subtitle {
+            font-size: clamp(1.055rem, 1.3vw, 1.25rem);
+            max-width: 520px;
+            animation: fadeInStagger 0.8s var(--transition-smooth) 200ms both;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            margin-top: 0.5rem;
+            flex-wrap: wrap;
+            animation: fadeInStagger 0.8s var(--transition-smooth) 280ms both;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.9rem 2rem;
+            border-radius: 999px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            transition: all 0.2s ease;
+            box-shadow: 0 10px 30px rgba(198, 180, 114, 0.2);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(245, 243, 238, 0.05);
+            color: var(--ink-light);
+            border: 1px solid var(--border-dark);
+            padding: 0.9rem 2rem;
+            border-radius: 999px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            backdrop-filter: blur(10px);
+            transition: all 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(245, 243, 238, 0.1);
+            border-color: rgba(245, 243, 238, 0.25);
+            transform: translateY(-2px);
+        }
+
+        /* 3D Monolith Stage */
+        .hero-stage {
+            perspective: 1200px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            animation: fadeInStagger 1s var(--transition-smooth) 350ms both;
+        }
+
+        .hero-card-3d {
+            width: 100%;
+            max-width: 440px;
+            background: rgba(20, 22, 26, 0.78);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--border-dark);
+            border-radius: 28px;
+            padding: 2.25rem;
+            transform: rotateY(-9deg) rotateX(4deg);
+            transform-style: preserve-3d;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5), inset 0 1px 0 rgba(245,243,238,0.1);
+            position: relative;
+            overflow: visible;
+        }
+
+        .floating-badge {
+            position: absolute;
+            top: -18px;
+            right: 24px;
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.5rem 1.25rem;
+            border-radius: 999px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            transform: translateZ(48px);
+            box-shadow: 0 10px 25px rgba(198, 180, 114, 0.3);
+        }
+
+        .card-inner {
+            transform: translateZ(20px);
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        div[data-trade-visual="true"] {
+            width: 100%;
+            height: 180px;
+            background: linear-gradient(135deg, rgba(198, 180, 114, 0.15) 0%, rgba(32, 38, 30, 0.4) 100%);
+            border-radius: 16px;
+            border: 1px solid var(--border-dark);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        div[data-trade-visual="true"]::after {
+            content: "Carr
+abassett Valley Kitchen";
+            font-family: var(--font-serif);
+            font-style: italic;
+            color: var(--accent);
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .rating-box {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(245, 243, 238, 0.03);
+            border: 1px solid var(--border-dark);
+            padding: 1rem 1.25rem;
+            border-radius: 14px;
+        }
+
+        .rating-stars {
+            display: flex;
+            gap: 4px;
+            color: var(--accent);
+        }
+
+        .rating-stars svg {
+            width: 16px;
+            height: 16px;
+            fill: currentColor;
+        }
+
+        .rating-meta {
+            font-size: 0.85rem;
+            color: rgba(245, 243, 238, 0.7);
+            font-weight: 500;
+        }
+
+        .address-box {
+            background: rgba(245, 243, 238, 0.03);
+            border: 1px solid var(--border-dark);
+            padding: 1.25rem;
+            border-radius: 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .address-text {
+            font-size: 0.9rem;
+            color: var(--ink-light);
+            line-height: 1.5;
+        }
+
+        .address-actions {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .action-btn {
+            background: rgba(245, 243, 238, 0.06);
+            border: 1px solid var(--border-dark);
+            color: var(--ink-light);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            transition: all 0.2s ease;
+        }
+
+        .action-btn:hover {
+            background: rgba(245, 243, 238, 0.12);
+            border-color: rgba(245, 243, 238, 0.3);
+        }
+
+        /* Toast notification */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+            transition: transform 0.3s var(--transition-smooth);
+            z-index: 1000;
+            pointer-events: none;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background: var(--bg-dark-surface);
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+            padding: 2rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            z-index: 2;
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: marquee 25s linear infinite;
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: rgba(245, 243, 238, 0.4);
+            letter-spacing: -0.01em;
+        }
+
+        .kinetic-track span {
+            margin: 0 1.5rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .kinetic-track span::after {
+            content: "✦";
+            color: var(--accent);
+            font-size: 1rem;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Sculpted Light Section 2 */
+        .light-section {
+            background-color: var(--bg-light);
+            color: var(--ink-dark);
+            border-radius: var(--radius-section) var(--radius-section) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+        }
+
+        .section-container {
+            width: min(100%, 1200px);
+            margin: 0 auto;
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin-bottom: 4rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .section-tag {
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #7A6C35;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2.5rem, 4.5vw, 4rem);
+            color: var(--ink-dark);
+        }
+
+        .section-header p {
+            font-size: 1.125rem;
+            color: rgba(21, 24, 31, 0.75);
+        }
+
+        /* Bento Grid */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 2rem;
+        }
+
+        .bento-card-featured {
+            background: var(--bg-light-surface);
+            border: 1px solid var(--border-light);
+            border-radius: 24px;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bento-card-featured h3 {
+            font-size: clamp(1.8rem, 2.5vw, 2.4rem);
+            color: var(--ink-dark);
+            margin-bottom: 1rem;
+        }
+
+        .bento-card-featured p {
+            color: rgba(21, 24, 31, 0.75);
+            font-size: 1.05rem;
+        }
+
+        .bento-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .bento-subcard {
+            background: var(--bg-light-surface);
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .bento-subcard:hover {
+            transform: translateY(-3px);
+            border-color: rgba(21, 24, 31, 0.25);
+        }
+
+        .bento-subcard h4 {
+            font-size: 1.25rem;
+            color: var(--ink-dark);
+        }
+
+        .bento-subcard p {
+            font-size: 0.95rem;
+            color: rgba(21, 24, 31, 0.7);
+        }
+
+        /* Dark Why Us & FAQ Section */
+        .dark-expansion {
+            background-color: var(--bg-dark);
+            color: var(--ink-light);
+            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+            position: relative;
+            z-index: 3;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .expansion-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .expansion-col h2 {
+            font-size: clamp(2.2rem, 3.5vw, 3.2rem);
+            margin-bottom: 1.5rem;
+            color: var(--ink-light);
+        }
+
+        .expansion-col p {
+            margin-bottom: 2rem;
+            font-size: 1.05rem;
+        }
+
+        /* Accordion / FAQ */
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details {
+            background: rgba(245, 243, 238, 0.03);
+            border: 1px solid var(--border-dark);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: background 0.2s ease;
+        }
+
+        details[open] {
+            background: rgba(245, 243, 238, 0.05);
+            border-color: rgba(245, 243, 238, 0.2);
+        }
+
+        summary {
+            padding: 1.25rem 1.5rem;
+            font-family: var(--font-serif);
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--ink-light);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: "+";
+            font-size: 1.25rem;
+            color: var(--accent);
+            font-family: var(--font-sans);
+            transition: transform 0.2s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-content {
+            padding: 0 1.5rem 1.5rem 1.5rem;
+            font-size: 0.95rem;
+            color: rgba(245, 243, 238, 0.75);
+            line-height: 1.6;
+        }
+
+        /* Contact & Footer Band */
+        .footer-band {
+            background-color: var(--bg-dark-surface);
+            color: var(--ink-light);
+            padding: clamp(4rem, 6vw, 6rem) 1.5rem 3rem 1.5rem;
+            border-top: 1px solid var(--border-dark);
+            position: relative;
+            z-index: 3;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr 1fr;
+            gap: 3rem;
+            margin-bottom: 4rem;
+        }
+
+        .footer-col h3 {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--ink-light);
+        }
+
+        .footer-col p, .footer-col address {
+            font-style: normal;
+            font-size: 0.95rem;
+            color: rgba(245, 243, 238, 0.75);
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .footer-links a {
+            color: rgba(245, 243, 238, 0.75);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.2s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--ink-light);
+        }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid var(--border-dark);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            color: rgba(245, 243, 238, 0.5);
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        /* Mobile Bottom-Bar */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(21, 25, 20, 0.95);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.75rem 1rem;
+            z-index: 999;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .mobile-bottom-bar a {
+            flex: 1;
+            text-align: center;
+            padding: 0.6rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 8px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+        }
+
+        .mobile-btn-call {
+            background: rgba(245, 243, 238, 0.08);
+            color: var(--ink-light);
+            border: 1px solid var(--border-dark);
+            margin-right: 0.5rem;
+        }
+
+        .mobile-btn-directions {
+            background: var(--accent);
+            color: var(--bg-dark);
+        }
+
+        /* Keyframes */
+        @keyframes fadeInStagger {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Media Queries */
+        @media (max-width: 968px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .hero-stage {
+                justify-content: center;
+            }
+
+            .bento-grid, .expansion-grid, .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .nav-items {
+                display: none;
+            }
+
+            .hero-card-3d {
+                transform: none !important;
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+
+            body {
+                padding-bottom: 70px;
+            }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#C6B472;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#151914!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/restaurant.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#151914 68%,transparent) 0%,color-mix(in srgb,#151914 58%,transparent) 46%,color-mix(in srgb,#151914 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#C6B472;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#C6B472 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- Floating Nav -->
+    <nav class="site-nav">
+        <a href="#" class="nav-brand">Black Diamond Burritos</a>
+        <ul class="nav-items">
+            <li><a href="#menu">Kitchen & Menu</a></li>
+            <li><a href="#experience">The Experience</a></li>
+            <li><a href="#faq">Visit & FAQ</a></li>
+        </ul>
+        <a href="tel:+12078997990" class="nav-cta">Call Now</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge-static">
+                    Carrabassett Valley, ME
+                </div>
+                <h1>Authentic Mexican Kitchen & Burritos</h1>
+                <p class="hero-subtitle">
+                    Savor freshly prepared Mexican favorites crafted with care in the heart of Carrabassett Valley. Experience bold, authentic flavors made right in your local neighborhood kitchen.
+                </p>
+                <div class="hero-actions">
+                    <a href="tel:+12078997990" class="btn-primary">
+                        Call Now
+                    </a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Black%20Diamond%20Burritos&query_place_id=ChIJf0q9ZOYcsUwRdeyTiZu_QPY" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                        Get Directions
+                    </a>
+                </div>
+            </div>
+
+            <!-- 3D Monolith Stage -->
+            <div class="hero-stage">
+                <div class="hero-card-3d">
+                    <div class="floating-badge">Verified Local Gem</div>
+                    <div class="card-inner">
+                        <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Local Restaurant &amp; Kitchen">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M25 22 C24 18, 27 16, 25 12" stroke="#C6B472" stroke-width="1.7" stroke-linecap="round" class="tv10-steam-1"/><path d="M39 22 C38 18, 41 16, 39 12" stroke="#C6B472" stroke-width="1.7" stroke-linecap="round" class="tv10-steam-3"/><path d="M14 44 A18 18 0 0 1 50 44 Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="32" cy="23" r="2.8" stroke="#C6B472" stroke-width="1.9"/><line x1="10" y1="49" x2="54" y2="49" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Local Restaurant &amp; Kitchen</span>
+      <span class="tv10-sub">Freshly Prepared · Hospitality</span>
+    </div>
+  </div>
+                        
+                        <div class="rating-box">
+                            <div class="rating-stars">
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </div>
+                            <div class="rating-meta">5.0 / 5 (11 reviews)</div>
+                        </div>
+
+                        <div class="address-box">
+                            <div class="address-text" id="addressText">
+                                9004 Main St<br>Carrabassett Valley, ME 04947
+                            </div>
+                            <div class="address-actions">
+                                <button class="action-btn" onclick="copyAddress()">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                                    Copy Address
+                                </button>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Black%20Diamond%20Burritos&query_place_id=ChIJf0q9ZOYcsUwRdeyTiZu_QPY" target="_blank" rel="noopener noreferrer" class="action-btn">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                    Open Maps
+                                </a >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Typography Band -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            <span>Fresh Ingredients</span>
+            <span>Bold Mexican Flavors</span>
+            <span>Local Kitchen Excellence</span>
+            <span>Carrabassett Valley Favorites</span>
+            <span>Fresh Ingredients</span>
+            <span>Bold Mexican Flavors</span>
+            <span>Local Kitchen Excellence</span>
+            <span>Carrabassett Valley Favorites</span>
+        </div>
+    </div>
+
+    <!-- Sculpted Light Section 2 -->
+    <section class="light-section" id="menu">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Culinary Craft</span>
+                <h2>Handcrafted flavor in every single bite</h2>
+                <p>
+                    Discover a welcoming dining experience built around time-tested recipes, quality ingredients, and an unwavering commitment to genuine Mexican culinary tradition.
+                </p>
+            </div>
+
+            <div class="bento-grid">
+                <div class="bento-card-featured">
+                    <div>
+                        <span class="section-tag">Signature Kitchen</span>
+                        <h3>Freshly Rolled Burritos & Specialties</h3>
+                        <p>
+                            Every dish is prepared using wholesome ingredients, vibrant spices, and crisp vegetables. Whether you are grabbing a quick bite after exploring the valley or settling down for a hearty meal, our kitchen delivers comfort and exceptional taste.
+                        </p>
+                    </div>
+                    <div style="display: flex; gap: 1rem; align-items: center;">
+                        <a href="tel:+12078997990" class="btn-primary" style="background: var(--ink-dark); color: var(--ink-light); box-shadow: none;">
+                            Call to Order
+                        </a>
+                        <a href="sms:+12078997990" class="action-btn" style="border-color: rgba(21,24,31,0.2); color: var(--ink-dark);">
+                            Text Us
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bento-stack">
+                    <div class="bento-subcard" id="experience">
+                        <h4>Authentic Ingredients</h4>
+                        <p>We source fresh components daily to ensure vibrant, memorable flavors in every plate we serve.</p>
+                    </div>
+                    <div class="bento-subcard">
+                        <h4>Warm Local Hospitality</h4>
+                        <p>A friendly neighborhood spot welcoming locals and visitors alike with open arms and prompt service.</p>
+                    </div>
+                    <div class="bento-subcard">
+                        <h4>Conveniently Located</h4>
+                        <p>Situated right on Main Street in Carrabassett Valley, ME, making it easy to drop in during your day.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dark Why Us & FAQ Section -->
+    <section class="dark-expansion" id="faq">
+        <div class="section-container">
+            <div class="expansion-grid">
+                <div class="expansion-col">
+                    <span class="section-tag">Visitor Information</span>
+                    <h2>Frequently Asked Questions</h2>
+                    <p>
+                        Everything you need to know about visiting Black Diamond Burritos in Carrabassett Valley, Maine. We are dedicated to providing a straightforward, enjoyable dining experience.
+                    </p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Black%20Diamond%20Burritos&query_place_id=ChIJf0q9ZOYcsUwRdeyTiZu_QPY" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                        View Current Hours & Directions on Google Maps
+                    </a>
+                </div>
+
+                <div class="expansion-col">
+                    <div class="faq-list">
+                        <details>
+                            <summary>Where is Black Diamond Burritos located?</summary>
+                            <div class="faq-content">
+                                We are conveniently located at 9004 Main St, Carrabassett Valley, ME 04947. Easily accessible right along Main Street with convenient parking nearby.
+                            </div>
+                        </details>
+                        <details>
+                            <summary>How can I place an order or contact the kitchen?</summary>
+                            <div class="faq-content">
+                                You can easily reach our team by calling or texting us directly at (207) 899-7990. We are always happy to help answer any questions you may have.
+                            </div>
+                        </details>
+                        <details>
+                            <summary>Do you accommodate dietary preferences?</summary>
+                            <div class="faq-content">
+                                Our kitchen prides itself on fresh preparation. Feel free to speak with our staff when ordering about any specific ingredients or customizations you might prefer.
+                            </div>
+                        </details>
+                        <details>
+                            <summary>Where can I check current operating hours?</summary>
+                            <div class="faq-content">
+                                For the most up-to-date daily operating hours and seasonal schedules, please check our official listing on Google Maps using the directions link above.
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Band -->
+    <footer class="footer-band">
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Black Diamond Burritos</h3>
+                    <p>Your trusted local Mexican restaurant and kitchen, bringing authentic flavors and warm hospitality to Carrabassett Valley, Maine.</p>
+                    <div style="display: flex; gap: 0.75rem;">
+                        <a href="tel:+12078997990" class="action-btn">Call Us</a>
+                        <a href="sms:+12078997990" class="action-btn">Text Us</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#menu">Kitchen & Menu</a></li>
+                        <li><a href="#experience">The Experience</a></li>
+                        <li><a href="#faq">Visit & FAQ</a></li>
+                        <li><a href="https://www.google.com/maps/search/?api=1&query=Black%20Diamond%20Burritos&query_place_id=ChIJf0q9ZOYcsUwRdeyTiZu_QPY" target="_blank" rel="noopener noreferrer">Google Maps Directions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Location & Contact</h3>
+                    <address>
+                        9004 Main St<br>
+                        Carrabassett Valley, ME 04947<br><br>
+                        Phone: <a href="tel:+12078997990" style="color: var(--accent); text-decoration: none;">(207) 899-7990</a>
+                    </address>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>&copy; <span id="currentYear"></span> Black Diamond Burritos. All rights reserved.</div>
+                <div>Complimentary website preview — built from publicly available Google Maps information. Privacy Policy & Terms added upon launch.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom-Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+12078997990" class="mobile-btn-call">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Call Now
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Black%20Diamond%20Burritos&query_place_id=ChIJf0q9ZOYcsUwRdeyTiZu_QPY" target="_blank" rel="noopener noreferrer" class="mobile-btn-directions">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            Get Directions
+        </a>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">Address copied to clipboard!</div>
+
+    <script>
+        // Set current year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Copy address function
+        function copyAddress() {
+            const addressText = "9004 Main St, Carrabassett Valley, ME 04947";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 3000);
+            }).catch(err => {
+                console.error('Failed to copy text: ', err);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
