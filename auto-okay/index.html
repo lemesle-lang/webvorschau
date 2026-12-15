@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Auto-Okay — KFZ-Werkstatt in München-Sendling">
+  <meta property="og:description" content="Auto-Okay in München-Sendling. Bewertet mit 4.8★ (93 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EA%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto-Okay — KFZ-Werkstatt & Service in München-Sendling</title>
+    <meta name="description" content="Präzise Fahrzeugdiagnose, fachgerechter Service und transparente Reparaturen in München-Sendling. Ihr zuverlässiger Partner direkt in der Flößergasse 7." />
+    
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    
+    <style>
+        :root {
+            --bg-dark: #0F141E;
+            --surface-dark: #171F2E;
+            --surface-dark-glass: rgba(23, 31, 46, 0.85);
+            --bg-light: #F4F6F9;
+            --surface-light: #E7ECF3;
+            --text-dark-ink: #15181F;
+            --text-dark-muted: #4A5568;
+            --text-light-ink: #F5F3EE;
+            --text-light-muted: #94A3B8;
+            --accent: #4C84D4;
+            --accent-hover: #3A6EB8;
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(21, 24, 31, 0.12);
+            --font-heading: "Space Grotesk", system-ui, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            --radius-section: clamp(24px, 3vw, 40px);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-dark);
+            color: var(--text-light-ink);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            letter-spacing: -0.03em;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* STAGGERED HERO ENTRANCE */
+        @keyframes heroIn {
+            from { opacity: 0; transform: translateY(24px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-h1 { animation: heroIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+        .animate-copy { animation: heroIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.07s forwards; opacity: 0; }
+        .animate-dock { animation: heroIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.12s forwards; opacity: 0; }
+
+        /* FLOATING NAVBAR */
+        .nav-glass {
+            position: fixed;
+            top: 1.25rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(1200px, calc(100% - 2rem));
+            z-index: 100;
+            background: rgba(15, 20, 30, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 100px;
+            padding: 0.85rem 1.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-light-ink);
+            letter-spacing: -0.02em;
+        }
+
+        .nav-cta {
+            background: var(--accent);
+            color: #fff;
+            padding: 0.6rem 1.25rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            background: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        /* HERO SECTION */
+        .hero-section {
+            position: relative;
+            min-height: auto;
+            padding: clamp(6rem, 8vw, 8rem) 1rem clamp(3rem, 5vw, 4.5rem) 1rem;
+            display: flex;
+            align-items: center;
+            background-color: var(--bg-dark);
+        }
+
+        .hero-container {
+            width: min(1200px, 100%);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        @media (max-width: 968px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .city-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.35rem 0.85rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-dark);
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--text-light-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 5vw, 4.2rem);
+            line-height: 1.05;
+            font-weight: 700;
+            color: var(--text-light-ink);
+            margin-bottom: 1.25rem;
+        }
+
+        .hero-title span {
+            color: var(--accent);
+        }
+
+        .hero-desc {
+            font-size: clamp(1rem, 1.2vw, 1.15rem);
+            color: var(--text-light-muted);
+            margin-bottom: 2.5rem;
+            max-width: 520px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: #fff;
+            padding: 0.9rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: background 0.2s ease, transform 0.2s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--text-light-ink);
+            padding: 0.9rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: 1px solid var(--border-dark);
+            backdrop-filter: blur(10px);
+            transition: background 0.2s ease, transform 0.2s ease;
+            cursor: pointer;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+        }
+
+        /* 3D MONOLITH CARD */
+        .monolith-wrapper {
+            perspective: 1200px;
+            overflow: visible;
+        }
+
+        .monolith-card {
+            transform: rotateY(-9deg) rotateX(4deg);
+            transform-style: preserve-3d;
+            background: rgba(20, 22, 26, 0.78);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--border-dark);
+            border-radius: 24px;
+            padding: 2.5rem;
+            position: relative;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        @media (max-width: 968px) {
+            .monolith-card {
+                transform: none;
+            }
+        }
+
+        .corner-badge {
+            position: absolute;
+            top: -18px;
+            right: 24px;
+            transform: translateZ(48px);
+            background: var(--accent);
+            color: #fff;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            box-shadow: 0 10px 20px rgba(76, 132, 212, 0.3);
+        }
+
+        .rating-box {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .stars {
+            color: #FBBF24;
+            letter-spacing: 2px;
+            font-size: 1.1rem;
+        }
+
+        .rating-text {
+            font-size: 0.95krem;
+            color: var(--text-light-muted);
+        }
+
+        .rating-text strong {
+            color: var(--text-light-ink);
+        }
+
+        .address-box {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .address-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-light-muted);
+        }
+
+        .address-val {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-light-ink);
+        }
+
+        .card-actions {
+            display: flex;
+            gap: 0.75rem;
+            margin-top: 1.5rem;
+        }
+
+        .copy-btn, .map-link {
+            flex: 1;
+            padding: 0.75rem 1rem;
+            border-radius: 12px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .copy-btn {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-dark);
+            color: var(--text-light-ink);
+        }
+
+        .copy-btn:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .map-link {
+            background: var(--accent);
+            color: #fff;
+            border: none;
+        }
+
+        .map-link:hover {
+            background: var(--accent-hover);
+        }
+
+        /* TOAST */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--text-light-ink);
+            color: var(--bg-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 1000;
+            pointer-events: none;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* KINETIC TYPOGRAPHY BAND */
+        .kinetic-band {
+            background: #0B0E14;
+            padding: 2.5rem 0;
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: marquee 25s linear infinite;
+        }
+
+        .kinetic-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 2rem;
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: rgba(245, 243, 238, 0.4);
+            padding-right: 2rem;
+        }
+
+        .kinetic-item span {
+            color: var(--accent);
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* LIGHT SECTION 2 */
+        .light-section {
+            background-color: var(--bg-light);
+            color: var(--text-dark-ink);
+            border-radius: var(--radius-section) var(--radius-section) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            padding: clamp(5rem, 8vw, 7rem) 1rem;
+        }
+
+        .container {
+            width: min(1200px, 100%);
+            margin: 0 auto;
+        }
+
+        .section-header {
+            margin-bottom: 4rem;
+            max-width: 700px;
+        }
+
+        .section-tag {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .section-title {
+            font-size: clamp(2.2rem, 4vw, 3.5rem);
+            line-height: 1.1;
+            font-weight: 700;
+            color: var(--text-dark-ink);
+        }
+
+        /* BENTO SERVICES LAYOUT */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1.5rem;
+        }
+
+        .bento-featured {
+            grid-column: span 12;
+            background: var(--text-dark-ink);
+            color: var(--text-light-ink);
+            border-radius: 24px;
+            padding: 3rem;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        @media (max-width: 968px) {
+            .bento-featured {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .bento-card {
+            grid-column: span 4;
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 24px;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        @media (max-width: 968px) {
+            .bento-card {
+                grid-column: span 12;
+            }
+        }
+
+        .bento-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+        }
+
+        .service-num {
+            font-family: var(--font-heading);
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            display: block;
+        }
+
+        .bento-card h3, .bento-featured h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .bento-card p, .bento-featured p {
+            color: var(--text-dark-muted);
+            font-size: 0.95rem;
+        }
+
+        .bento-featured p {
+            color: #94A3B8;
+        }
+
+        /* WHY US & FAQ SECTION (DARK) */
+        .dark-details-section {
+            background-color: var(--bg-dark);
+            color: var(--text-light-ink);
+            padding: clamp(5rem, 8vw, 7rem) 1rem;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .faq-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        @media (max-width: 968px) {
+            .faq-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+        }
+
+        details {
+            border-bottom: 1px solid var(--border-dark);
+            padding: 1.5rem 0;
+            transition: all 0.3s ease;
+        }
+
+        summary {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--text-light-ink);
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: "+";
+            font-size: 1.5rem;
+            color: var(--accent);
+            transition: transform 0.3s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        details p {
+            margin-top: 1rem;
+            color: var(--text-light-muted);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* FOOTER BAND */
+        .footer-section {
+            background-color: #080B10;
+            color: var(--text-light-ink);
+            padding: 5rem 1rem 3rem 1rem;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 4rem;
+        }
+
+        @media (max-width: 968px) {
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+        }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid var(--border-dark);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 0.85rem;
+            color: var(--text-light-muted);
+        }
+
+        /* MOBILE BOTTOM BAR */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(15, 20, 30, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.75rem 1rem;
+            z-index: 1000;
+            gap: 0.75rem;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 70px;
+            }
+        }
+
+        .mob-btn {
+            flex: 1;
+            padding: 0.75rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-align: center;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .mob-call {
+            background: var(--accent);
+            color: #fff;
+        }
+
+        .mob-map {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text-light-ink);
+            border: 1px solid var(--border-dark);
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#4C84D4;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#0F141E!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/auto-repair.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#0F141E 68%,transparent) 0%,color-mix(in srgb,#0F141E 58%,transparent) 46%,color-mix(in srgb,#0F141E 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#4C84D4;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#4C84D4 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- FLOATING NAVBAR -->
+    <header class="nav-glass">
+        <div class="nav-logo">Auto-Okay</div>
+        <a href="tel:+498923753580" class="nav-cta">Jetzt anrufen</a>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" data-hero-bg="true">
+        <div class="hero-container">
+            <div>
+                <div class="city-badge">
+                    München-Sendling &bull; Flößergasse 7
+                </div>
+                <h1 class="hero-title animate-h1">
+                    Präzise KFZ-Diagnose <span>&amp; Service.</span>
+                </h1>
+                <p class="hero-desc animate-copy">
+                    Willkommen bei Auto-Okay in München-Sendling. Wir bieten Ihnen fachgerechte Instandhaltung, zuverlässige Reparaturen und transparente Beratung direkt vor Ort.
+                </p>
+                <div class="hero-actions animate-dock">
+                    <a href="tel:+498923753580" class="btn-primary">
+                        Jetzt anrufen
+                    </a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Auto-Okay&query_place_id=ChIJjZRH-izfnUcRStbN2YXMTZY" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                        Route starten
+                    </a>
+                </div>
+            </div>
+
+            <div class="monolith-wrapper animate-dock">
+                <div class="monolith-card">
+                    <div class="corner-badge">Meisterhaft</div>
+                    
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="KFZ-Werkstatt &amp; Service">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 4" stroke-opacity="0.38"/><g class="tv10-sway"><path d="M41.5 18.5a9.5 9.5 0 0 0-12.1 11.4L17 42.3a3.2 3.2 0 1 0 4.5 4.5l12.4-12.4a9.5 9.5 0 0 0 11.4-12.1l-5 5-3.8-3.8 5-5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></g><circle cx="20" cy="44" r="2" fill="#4C84D4" class="tv10-pulse"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">KFZ-Werkstatt &amp; Service</span>
+      <span class="tv10-sub">Diagnose · Wartung · Reparatur</span>
+    </div>
+  </div>
+
+                    <div class="rating-box" style="margin-top: 1.5rem;">
+                        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <div class="rating-text">
+                            <strong>4.8 / 5</strong> aus 93 Google-Bewertungen
+                        </div>
+                    </div>
+
+                    <div class="address-box">
+                        <span class="address-label">Werkstatt-Standort</span>
+                        <span class="address-val">Flößergasse 7, 81369 München-Sendling</span>
+                    </div>
+
+                    <div class="card-actions">
+                        <button class="copy-btn" onclick="copyAddress()">
+                            Adresse kopieren
+                        </button>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Auto-Okay&query_place_id=ChIJjZRH-izfnUcRStbN2YXMTZY" target="_blank" rel="noopener noreferrer" class="map-link">
+                            Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KINETIC TYPOGRAPHY BAND -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            <div class="kinetic-item">KFZ-Werkstatt <span>&bull;</span> Sendling <span>&bull;</span> Präzision <span>&bull;</span> Zuverlässigkeit <span>&bull;</span> Service <span>&bull;</span></div>
+            <div class="kinetic-item">KFZ-Werkstatt <span>&bull;</span> Sendling <span>&bull;</span> Präzision <span>&bull;</span> Zuverlässigkeit <span>&bull;</span> Service <span>&bull;</span></div>
+        </div>
+    </div>
+
+    <!-- LIGHT SECTION 2: BENTO SERVICES -->
+    <section class="light-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Leistungsspektrum</span>
+                <h2 class="section-title">Fachgerechter Service für Ihr Fahrzeug.</h2>
+            </div>
+
+            <div class="bento-grid">
+                <!-- FEATURED 01 -->
+                <div class="bento-featured">
+                    <div>
+                        <span class="service-num" style="color: var(--accent);">01 // FAHRZEUGDIAGNOSE</span>
+                        <h3 style="font-size: 2rem; margin-bottom: 1rem;">Computergestützte Fehlersuche</h3>
+                        <p>Modernste Diagnosetechnik hilft uns, Unregelmäßigkeiten im Motormanagement, der Elektronik und allen sicherheitsrelevanten Baugruppen schnell und präzise zu lokalisieren.</p>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; padding: 2rem; display: flex; flex-direction: column; justify-content: center;">
+                        <span style="font-family: var(--font-heading); font-size: 2.5rem; font-weight: 700; color: #fff; margin-bottom: 0.5rem;">100%</span>
+                        <span style="color: #94A3B8; font-size: 0.95rem;">Transparente Beratung vor jedem Arbeitsschritt.</span>
+                    </div>
+                </div>
+
+                <!-- 02 -->
+                <div class="bento-card">
+                    <div>
+                        <span class="service-num">02 // WARTUNG</span>
+                        <h3>Inspektion &amp; Service</h3>
+                        <p>Regelmäßige Pflege nach Herstellervorgaben sichert den Erhalt Ihres Fahrzeugs und bewahrt den vollen Wert.</p>
+                    </div>
+                    <div style="margin-top: 2rem; font-weight: 600; font-size: 0.9rem; color: var(--text-dark-ink);">
+                        Sorgfältig &amp; Gründlich &rarr;
+                    </div>
+                </div>
+
+                <!-- 03 -->
+                <div class="bento-card">
+                    <div>
+                        <span class="service-num">03 // MECHANIK</span>
+                        <h3>Reparaturen aller Art</h3>
+                        <p>Vom Bremsenwechsel bis hin zu komplexen Motorinstandsetzungen arbeiten wir stets lösungsorientiert.</p>
+                    </div>
+                    <div style="margin-top: 2rem; font-weight: 600; font-size: 0.9rem; color: var(--text-dark-ink);">
+                        Fachgerecht &rarr;
+                    </div>
+                </div>
+
+                <!-- 04 -->
+                <div class="bento-card">
+                    <div>
+                        <span class="service-num">04 // SICHERHEIT</span>
+                        <h3>Fahrwerks- &amp; Bremsenservice</h3>
+                        <p>Ihre Sicherheit hat oberste Priorität. Wir prüfen Stoßdämpfer, Bremsanlagen und Lenkung mit höchster Sorgfalt.</p>
+                    </div>
+                    <div style="margin-top: 2rem; font-weight: 600; font-size: 0.9rem; color: var(--text-dark-ink);">
+                        Geprüfte Qualität &rarr;
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DARK WHY US & FAQ -->
+    <section class="dark-details-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" style="color: var(--accent);">Häufige Fragen</span>
+                <h2 class="section-title" style="color: var(--text-light-ink);">Wissenswertes über unseren Betrieb.</h2>
+            </div>
+
+            <div class="faq-grid">
+                <div>
+                    <details>
+                        <summary>Wo befindet sich genau die Werkstatt?</summary>
+                        <p>Sie finden uns zentral in München-Sendling in der Flößergasse 7, 81369 München. Eine optimale Anbindung ist sowohl von der Autobahn als auch aus der Innenstadt gegeben.</p>
+                    </details>
+                    <details>
+                        <summary>Wie kann ich am besten Kontakt aufnehmen?</summary>
+                        <p>Am schnellsten erreichen Sie uns telefonisch unter +49 89 23753580 für eine direkte persönliche Abstimmung Ihres Anliegens.</p>
+                    </details>
+                    <details>
+                        <summary>Sind Terminabsprachen erforderlich?</summary>
+                        <p>Um Wartezeiten zu vermeiden und eine zügige Bearbeitung Ihres Fahrzeugs zu gewährleisten, empfehlen wir stets eine vorherige telefonische Absprache.</p>
+                    </details>
+                </div>
+                <div>
+                    <details>
+                        <summary>Werden Kostenvoranschläge erstellt?</summary>
+                        <p>Selbstverständlich. Vor Beginn jeder Reparatur besprechen wir die notwendigen Schritte und erstellen Ihnen eine klare Kostenübersicht.</p>
+                    </details>
+                    <details>
+                        <summary>Welche Fahrzeuge werden betreut?</summary>
+                        <p>Wir betreuen Fahrzeuge verschiedenster Fabrikate mit professionellem Werkzeug und fundiertem Fachwissen.</p>
+                    </details>
+                    <details>
+                        <summary>Wie verhalte ich mich im Notfall?</summary>
+                        <p>Rufen Sie uns direkt an unter +49 89 23753580. Wir besprechen die nächsten Schritte vor Ort in München-Sendling.</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER BAND -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem;">Auto-Okay</h3>
+                    <p style="color: var(--text-light-muted); max-width: 400px; margin-bottom: 1.5rem;">
+                        Ihre vertrauenswürdige KFZ-Werkstatt in München-Sendling. Qualität, Präzision und transparenter Service.
+                    </p>
+                    <p style="color: var(--text-light-ink); font-weight: 500;">
+                        Flößergasse 7<br>81369 München-Sendling
+                    </p>
+                </div>
+                <div style="display: flex; flex-direction: column; justify-content: center; gap: 1.5rem;">
+                    <div>
+                        <span style="display: block; font-size: 0.85rem; color: var(--text-light-muted); margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.05em;">Direktkontakt</span>
+                        <a href="tel:+498923753580" style="font-size: 1.5rem; font-weight: 700; color: var(--accent);">+49 89 23753580</a>
+                    </div>
+                    <div>
+                        <span style="display: block; font-size: 0.85rem; color: var(--text-light-muted); margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.05em;">Standort &amp; Öffnungszeiten</span>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Auto-Okay&query_place_id=ChIJjZRH-izfnUcRStbN2YXMTZY" target="_blank" rel="noopener noreferrer" style="color: var(--text-light-ink); text-decoration: underline;">Aktuelle Öffnungszeiten &amp; Route auf Google Maps</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>&copy; Auto-Okay. Alle Rechte vorbehalten.</div>
+                <div>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum &amp; Datenschutz werden bei Live-Schaltung ergänzt.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+498923753580" class="mob-btn mob-call">Jetzt anrufen</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Auto-Okay&query_place_id=ChIJjZRH-izfnUcRStbN2YXMTZY" target="_blank" rel="noopener noreferrer" class="mob-btn mob-map">Route</a>
+    </div>
+
+    <!-- TOAST -->
+    <div id="toast" class="toast">Adresse in die Zwischenablage kopiert!</div>
+
+    <script>
+        function copyAddress() {
+            const addressText = "Flößergasse 7, 81369 München-Sendling";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>

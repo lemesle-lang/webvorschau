@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Autoreparaturwerkstatt Stimmer &amp; Sohn GmbH — KFZ-Werkstatt in München-Schwabing-Freimann">
+  <meta property="og:description" content="Autoreparaturwerkstatt Stimmer &amp; Sohn GmbH in München-Schwabing-Freimann. Bewertet mit 4.8★ (160 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EA%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autoreparaturwerkstatt Stimmer & Sohn GmbH — München-Schwabing-Freimann</title>
+    <meta name="description" content="Präzise KFZ-Werkstatt und technischer Service in München-Schwabing-Freimann. Direkt anrufen oder Route starten." />
+    
+    <!-- LOKAL GEHOSTETE SCHRIFTEN (DSGVO-konform) -->
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    
+    <style>
+        /* CSS RESET & DESIGN TOKENS */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --bg-dark: #101217;
+            --surface-dark: #191D26;
+            --surface-dark-glass: rgba(20, 22, 26, 0.78);
+            --border-dark: rgba(245, 243, 238, 0.12);
+            
+            --bg-light: #F4F5F7;
+            --surface-light: #EAECEF;
+            --border-light: rgba(21, 24, 31, 0.12);
+            
+            --ink-dark: #F5F3EE;
+            --ink-muted-dark: rgba(245, 243, 238, 0.68);
+            
+            --ink-light: #15181F;
+            --ink-muted-light: rgba(21, 24, 31, 0.68);
+            
+            --accent: #E06D32;
+            --accent-hover: #D05B20;
+            
+            --font-heading: "Space Grotesk", system-ui, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-dark);
+            color: var(--ink-dark);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            letter-spacing: -0.03em;
+        }
+
+        /* FLOATING GLASS NAVBAR */
+        .nav-container {
+            position: fixed;
+            top: 1.25rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1280px);
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.85rem 1.75rem;
+            background: rgba(16, 18, 23, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 100px;
+        }
+
+        .nav-brand {
+            font-family: var(--font-heading);
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--ink-dark);
+            text-decoration: none;
+            letter-spacing: -0.02em;
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 0.75rem;
+            align-items: center;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.7rem 1.4rem;
+            font-family: var(--font-body);
+            font-size: 0.9rem;
+            font-weight: 600;
+            border-radius: 100px;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            border: none;
+            white-space: nowrap;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #FFFFFF;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .btn-glass {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--ink-dark);
+            border: 1px solid var(--border-dark);
+            backdrop-filter: blur(8px);
+        }
+
+        .btn-glass:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .btn-light-outline {
+            background: transparent;
+            color: var(--ink-light);
+            border: 1px solid var(--border-light);
+        }
+
+        .btn-light-outline:hover {
+            background: rgba(21, 24, 31, 0.05);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            position: relative;
+            min-height: auto;
+            padding: clamp(6rem, 8vw, 8rem) 0 clamp(3rem, 5vw, 4.5rem) 0;
+            display: flex;
+            align-items: center;
+            background-color: var(--bg-dark);
+        }
+
+        .hero-grid {
+            width: min(92%, 1280px);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        @media(max-width: 968px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .city-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.35rem 0.9rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-dark);
+            border-radius: 100px;
+            font-size: 0.85rem;
+            color: var(--ink-muted-dark);
+            width: fit-content;
+        }
+
+        .hero-h1 {
+            font-size: clamp(2.5rem, 4.5vw, 4rem);
+            line-height: 1.08;
+            color: var(--ink-dark);
+            opacity: 0;
+            transform: translateY(20px);
+            animation: staggerIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0s forwards;
+        }
+
+        .hero-lead {
+            font-size: 1.1rem;
+            color: var(--ink-muted-dark);
+            max-width: 520px;
+            line-height: 1.6;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: staggerIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.07s forwards;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            gap: 1rem;
+            margin-top: 0.5rem;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: staggerIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.14s forwards;
+        }
+
+        @keyframes staggerIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* 3D MONOLITH CARD */
+        .monolith-wrapper {
+            perspective: 1200px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .monolith-card {
+            width: 100%;
+            max-width: 440px;
+            background: var(--surface-dark-glass);
+            border: 1px solid var(--border-dark);
+            border-radius: 28px;
+            padding: 2.25rem;
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            transform: rotateY(-9deg) rotateX(4deg);
+            transform-style: preserve-3d;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+            position: relative;
+        }
+
+        .floating-corner-badge {
+            position: absolute;
+            top: -18px;
+            right: 24px;
+            background: var(--accent);
+            color: #FFFFFF;
+            padding: 0.4rem 1rem;
+            border-radius: 100px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            transform: translateZ(48px);
+            box-shadow: 0 10px 20px rgba(224, 109, 50, 0.3);
+        }
+
+        .rating-box {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .rating-score {
+            font-family: var(--font-heading);
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--ink-dark);
+            line-height: 1;
+        }
+
+        .stars {
+            color: #F59E0B;
+            letter-spacing: 2px;
+            font-size: 1.1rem;
+        }
+
+        .rating-text {
+            font-size: 0.85rem;
+            color: var(--ink-muted-dark);
+        }
+
+        .address-box {
+            margin-top: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .address-text {
+            font-size: 0.95rem;
+            color: var(--ink-dark);
+            line-height: 1.5;
+        }
+
+        .address-actions {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        /* KINETIC TICKER BAND */
+        .ticker-band {
+            background: var(--surface-dark);
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+            padding: 1.25rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .ticker-track {
+            display: inline-block;
+            animation: ticker 35s linear infinite;
+            font-family: var(--font-heading);
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--ink-muted-dark);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .ticker-track span {
+            margin: 0 2rem;
+            color: var(--accent);
+        }
+
+        @keyframes ticker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* SECTION 2: ARCHITECTURAL LIGHT CANVAS */
+        .light-section {
+            background-color: var(--bg-light);
+            color: var(--ink-light);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            padding: clamp(5rem, 8vw, 8rem) 0;
+        }
+
+        .container {
+            width: min(92%, 1280px);
+            margin: 0 auto;
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin-bottom: 4rem;
+        }
+
+        .section-tag {
+            font-family: var(--font-heading);
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--accent);
+            margin-bottom: 0.75rem;
+            display: block;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 3.5vw, 3rem);
+            color: var(--ink-light);
+            line-height: 1.15;
+            margin-bottom: 1rem;
+        }
+
+        .section-desc {
+            font-size: 1.05rem;
+            color: var(--ink-muted-light);
+            line-height: 1.6;
+        }
+
+        /* ASYMMETRIC BENTO GRID */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1.5rem;
+        }
+
+        .bento-featured {
+            grid-column: span 7;
+            background: #15181F;
+            color: #F5F3EE;
+            border-radius: 24px;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 420px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        @media(max-width: 968px) {
+            .bento-featured {
+                grid-column: span 12;
+            }
+        }
+
+        .bento-featured h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #F5F3EE;
+        }
+
+        .bento-featured p {
+            color: rgba(245, 243, 238, 0.7);
+            max-width: 440px;
+        }
+
+        .service-column {
+            grid-column: span 5;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        @media(max-width: 968px) {
+            .service-column {
+                grid-column: span 12;
+            }
+        }
+
+        .service-block {
+            background: #FFFFFF;
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .service-block:hover {
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        .service-number {
+            font-family: var(--font-heading);
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--accent);
+            letter-spacing: 0.05em;
+        }
+
+        .service-block h4 {
+            font-size: 1.25rem;
+            color: var(--ink-light);
+        }
+
+        .service-block p {
+            font-size: 0.95rem;
+            color: var(--ink-muted-light);
+        }
+
+        /* WHY US & FAQ SECTION (DARK) */
+        .dark-section {
+            background-color: var(--bg-dark);
+            color: var(--ink-dark);
+            padding: clamp(5rem, 8vw, 8rem) 0;
+        }
+
+        .faq-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        @media(max-width: 968px) {
+            .faq-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        details {
+            border-bottom: 1px solid var(--border-dark);
+            padding: 1.5rem 0;
+            transition: border-color 0.2s ease;
+        }
+
+        details[open] {
+            border-color: var(--accent);
+        }
+
+        summary {
+            font-family: var(--font-heading);
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--ink-dark);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: "+";
+            font-size: 1.5rem;
+            color: var(--accent);
+            font-weight: 400;
+            transition: transform 0.2s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        details p {
+            margin-top: 1rem;
+            color: var(--ink-muted-dark);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* FOOTER & CONTACT BAND */
+        .footer-band {
+            background-color: var(--surface-dark);
+            border-top: 1px solid var(--border-dark);
+            padding: clamp(4rem, 6vw, 6rem) 0 3rem 0;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 700px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .footer-address {
+            font-size: 1.1rem;
+            color: var(--ink-muted-dark);
+            line-height: 1.6;
+        }
+
+        .legal-disclaimer {
+            font-size: 0.8rem;
+            color: rgba(245, 243, 238, 0.4);
+            max-width: 600px;
+            margin-top: 3rem;
+            line-height: 1.5;
+            border-top: 1px solid var(--border-dark);
+            padding-top: 2rem;
+        }
+
+        /* MOBILE BOTTOM BAR */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(16, 18, 23, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.85rem 1.25rem;
+            z-index: 1000;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        @media(max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 70px;
+            }
+        }
+
+        .mobile-btn {
+            flex: 1;
+            padding: 0.75rem;
+            text-align: center;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-decoration: none;
+        }
+
+        .mobile-btn-call {
+            background: var(--accent);
+            color: #FFFFFF;
+        }
+
+        .mobile-btn-route {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--ink-dark);
+            border: 1px solid var(--border-dark);
+        }
+
+        /* TOAST NOTIFICATION */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--accent);
+            color: #FFFFFF;
+            padding: 0.75rem 1.5rem;
+            border-radius: 100px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 2000;
+            pointer-events: none;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#E06D32;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#101217!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/auto-repair.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#101217 68%,transparent) 0%,color-mix(in srgb,#101217 58%,transparent) 46%,color-mix(in srgb,#101217 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#E06D32;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#E06D32 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="nav-container">
+        <a href="#" class="nav-brand">Stimmer & Sohn GmbH</a>
+        <div class="nav-actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=Autoreparaturwerkstatt%20Stimmer%20%26%20Sohn%20GmbH&query_place_id=ChIJq0Yyr0F0nkcRGu2o2j3GZO4" target="_blank" rel="noopener noreferrer" class="btn btn-glass" style="display: none; @media(min-width: 768px){display:inline-flex;}">Route auf Google Maps</a>
+            <a href="tel:+4989348440" class="btn btn-primary">Jetzt anrufen</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-grid">
+            
+            <!-- LEFT COLUMN -->
+            <div class="hero-content">
+                <div class="city-badge">
+                    München-Schwabing-Freimann
+                </div>
+                <h1 class="hero-h1">KFZ-Werkstatt & technischer Service.</h1>
+                <p class="hero-lead">Präzise Fahrzeugdiagnose und fachgerechte Instandsetzung direkt in München-Schwabing-Freimann. Verlässliche Arbeit und direkte Kommunikation ohne Umwege.</p>
+                <div class="hero-cta-group">
+                    <a href="tel:+4989348440" class="btn btn-primary">Jetzt anrufen</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Autoreparaturwerkstatt%20Stimmer%20%26%20Sohn%20GmbH&query_place_id=ChIJq0Yyr0F0nkcRGu2o2j3GZO4" target="_blank" rel="noopener noreferrer" class="btn btn-glass">Route starten</a>
+                </div>
+            </div>
+
+            <!-- RIGHT COLUMN: 3D MONOLITH -->
+            <div class="monolith-wrapper">
+                <div class="monolith-card">
+                    <div class="floating-corner-badge">Meisterhaft</div>
+                    
+                    <!-- PFLICHT-PLATZHALTER -->
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="KFZ-Werkstatt &amp; Service">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 4" stroke-opacity="0.38"/><g class="tv10-sway"><path d="M41.5 18.5a9.5 9.5 0 0 0-12.1 11.4L17 42.3a3.2 3.2 0 1 0 4.5 4.5l12.4-12.4a9.5 9.5 0 0 0 11.4-12.1l-5 5-3.8-3.8 5-5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></g><circle cx="20" cy="44" r="2" fill="#E06D32" class="tv10-pulse"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">KFZ-Werkstatt &amp; Service</span>
+      <span class="tv10-sub">Diagnose · Wartung · Reparatur</span>
+    </div>
+  </div>
+
+                    <div class="rating-box">
+                        <div>
+                            <div class="rating-score">4.8</div>
+                        </div>
+                        <div>
+                            <div class="stars">★★★★★</div>
+                            <div class="rating-text">Aus 160 Google-Bewertungen</div>
+                        </div>
+                    </div>
+
+                    <div class="address-box">
+                        <div class="address-text">
+                            <strong>Autoreparaturwerkstatt Stimmer & Sohn GmbH</strong><br>
+                            Lindberghstraße 20<br>
+                            80939 München-Schwabing-Freimann
+                        </div>
+                        <div class="address-actions">
+                            <button type="button" class="btn btn-glass" style="flex: 1;" onclick="copyAddress()">Adresse kopieren</button>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Autoreparaturwerkstatt%20Stimmer%20%26%20Sohn%20GmbH&query_place_id=ChIJq0Yyr0F0nkcRGu2o2j3GZO4" target="_blank" rel="noopener noreferrer" class="btn btn-glass" style="flex: 1;">Google Maps</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- KINETIC TICKER BAND -->
+    <div class="ticker-band">
+        <div class="ticker-track">
+            <span>KFZ-Werkstatt</span> ✦ <span>Fachgerechter Service</span> ✦ <span>Präzise Diagnose</span> ✦ <span>München-Schwabing-Freimann</span> ✦ <span>Zuverlässige Instandsetzung</span> ✦ <span>KFZ-Werkstatt</span> ✦ <span>Fachgerechter Service</span> ✦ <span>Präzise Diagnose</span> ✦ <span>München-Schwabing-Freimann</span> ✦ <span>Zuverlässige Instandsetzung</span>
+        </div>
+    </div>
+
+    <!-- SECTION 2: ARCHITECTURAL LIGHT CANVAS -->
+    <section class="light-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Leistungsspektrum</span>
+                <h2 class="section-title">Fachkompetenz für Ihr Fahrzeug.</h2>
+                <p class="section-desc">Wir bieten strukturierte Instandsetzung und präzise Fehlersuche für sämtliche technische Fahrzeugkomponenten in unserer Werkstatt in München.</p>
+            </div>
+
+            <div class="bento-grid">
+                <!-- FEATURED CARD -->
+                <div class="bento-featured">
+                    <div>
+                        <span class="section-tag" style="color: #E06D32;">Kernkompetenz</span>
+                    </div>
+                    <div>
+                        <h3>Präzision & Fehlersuche</h3>
+                        <p>Moderne Diagnoseverfahren ermöglichen eine exakte Identifikation technischer Ursachen. Wir prüfen systematisch und setzen zielgerichtet instand, um die Sicherheit Ihres Fahrzeugs zu gewährleisten.</p>
+                    </div>
+                </div>
+
+                <!-- SERVICE COLUMN -->
+                <div class="service-column">
+                    <div class="service-block">
+                        <div class="service-number">01</div>
+                        <h4>Technische Diagnose</h4>
+                        <p>Auslesen von Steuergeräten und detaillierte Prüfung elektronischer sowie mechanischer Baugruppen.</p>
+                    </div>
+
+                    <div class="service-block">
+                        <div class="service-number">02</div>
+                        <h4>Reparatur & Service</h4>
+                        <p>Fachgerechte Instandsetzung von Verschleißteilen, Bremsen, Fahrwerk und Motorkomponenten.</p>
+                    </div>
+
+                    <div class="service-block">
+                        <div class="service-number">03</div>
+                        <h4>Fahrzeugcheck</h4>
+                        <p>Umfassende Durchsicht zur Werterhaltung und Vorbereitung auf kommende Fahrten oder Prüfungen.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DARK WHY US & FAQ SECTION -->
+    <section class="dark-section">
+        <div class="container">
+            <div class="faq-grid">
+                <div>
+                    <span class="section-tag">Transparenz & Vertrauen</span>
+                    <h2 class="section-title" style="color: var(--ink-dark); margin-bottom: 1.5rem;">Häufig gestellte Fragen.</h2>
+                    <p class="section-desc" style="color: var(--ink-muted-dark);">Hier finden Sie klare Antworten auf wesentliche Fragen rund um unsere KFZ-Werkstatt in München-Schwabing-Freimann.</p>
+                </div>
+
+                <div>
+                    <details>
+                        <summary>Wie vereinbare ich am besten einen Termin?</summary>
+                        <p>Sie erreichen uns am schnellsten direkt telefonisch während unserer Arbeitszeiten. Besprechen Sie Ihr Anliegen direkt mit unserem Werkstatt-Team in München-Schwabing-Freimann.</p>
+                    </details>
+
+                    <details>
+                        <summary>Wo befindet sich die Werkstatt genau?</summary>
+                        <p>Unsere Adresse lautet Lindberghstraße 20, 80939 München-Schwabing-Freimann. Über den Google-Maps-Link in unserem Header und Footer starten Sie die Navigation direkt auf Ihrem Mobilgerät.</p>
+                    </details>
+
+                    <details>
+                        <summary>Werden Kostenvoranschläge erstellt?</summary>
+                        <p>Vor jeder Instandsetzung besprechen und kalkulieren wir die notwendigen Arbeiten transparent mit Ihnen, damit Sie stets die volle Übersicht behalten.</p>
+                    </details>
+
+                    <details>
+                        <summary>Welche Automarken werden betreut?</summary>
+                        <p>Wir arbeiten marktoffen und verfügen über das technische Equipment sowie die Erfahrung für verschiedenste Fahrzeugmodelle und Hersteller.</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER & CONTACT BAND -->
+    <footer class="footer-band">
+        <div class="container">
+            <div class="footer-content">
+                <span class="section-tag">Direkter Kontakt</span>
+                <h2 class="section-title" style="color: var(--ink-dark);">Bereit für Ihren Werkstatt-Termin?</h2>
+                <div class="footer-address">
+                    <strong>Autoreparaturwerkstatt Stimmer & Sohn GmbH</strong><br>
+                    Lindberghstraße 20 · 80939 München-Schwabing-Freimann<br>
+                    Telefon: <a href="tel:+4989348440" style="color: var(--ink-dark); text-decoration: underline;">+49 89 348440</a>
+                </div>
+
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; margin-top: 1rem;">
+                    <a href="tel:+4989348440" class="btn btn-primary">Jetzt anrufen</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Autoreparaturwerkstatt%20Stimmer%20%26%20Sohn%20GmbH&query_place_id=ChIJq0Yyr0F0nkcRGu2o2j3GZO4" target="_blank" rel="noopener noreferrer" class="btn btn-glass">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                </div>
+
+                <div class="legal-disclaimer">
+                    Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+4989348440" class="mobile-btn mobile-btn-call">Anrufen</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Autoreparaturwerkstatt%20Stimmer%20%26%20Sohn%20GmbH&query_place_id=ChIJq0Yyr0F0nkcRGu2o2j3GZO4" target="_blank" rel="noopener noreferrer" class="mobile-btn mobile-btn-route">Route</a>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="toast">Adresse in die Zwischenablage kopiert</div>
+
+    <script>
+        function copyAddress() {
+            const addressText = "Autoreparaturwerkstatt Stimmer & Sohn GmbH, Lindberghstraße 20, 80939 München-Schwabing-Freimann";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
