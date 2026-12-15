@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Auto Classic UG — KFZ-Werkstatt in München-Milbertshofen-Am Hart">
+  <meta property="og:description" content="Auto Classic UG in München-Milbertshofen-Am Hart. Bewertet mit 5★ (55 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EA%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Classic UG — KFZ-Werkstatt & Service in München-Milbertshofen-Am Hart</title>
+    <meta name="description" content="Präzise KFZ-Werkstatt und technischer Service in München-Milbertshofen-Am Hart. Fachgerechte Diagnose, Reparatur und Instandhaltung direkt in der Bremer Straße.">
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-dark: #101217;
+            --surface-dark: #191D26;
+            --surface-light: #F4F5F7;
+            --card-light: #EAECEF;
+            --text-light: #F5F3EE;
+            --text-dark: #15181F;
+            --muted-dark: #9BA1B0;
+            --muted-light: #686D7A;
+            --accent: #E06D32;
+            --accent-hover: #C55B26;
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(21, 24, 31, 0.12);
+            --font-heading: "Space Grotesk", system-ui, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            letter-spacing: -0.03em;
+            font-weight: 700;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            background-color: var(--bg-dark);
+            padding: clamp(4.5rem, 7.5vw, 6.5rem) 1.5rem clamp(3rem, 5vw, 4.5rem);
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(16,18,23,0.7) 0%, rgba(16,18,23,0.92) 100%), radial-gradient(circle at 80% 20%, rgba(224,109,50,0.15) 0%, transparent 50%);
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .hero > * {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Navbar */
+        .nav-container {
+            max-width: 1320px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(25, 29, 38, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            padding: 0.85rem 1.5rem;
+            border-radius: 9999px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.1rem;
+            letter-spacing: -0.02em;
+        }
+
+        .brand-monogram {
+            width: 36px;
+            height: 36px;
+            background: var(--accent);
+            color: var(--text-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 0.9rem;
+            font-weight: 700;
+        }
+
+        .nav-links {
+            display: none;
+            gap: 2rem;
+            font-size: 0.95rem;
+            color: var(--muted-dark);
+            font-weight: 500;
+        }
+
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+        }
+
+        .nav-links a:hover {
+            color: var(--text-light);
+        }
+
+        .btn-accent {
+            background-color: var(--accent);
+            color: var(--text-light);
+            padding: 0.65rem 1.4rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: background 0.2s ease, transform 0.2
+s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-accent:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-glass {
+            background: rgba(25, 29, 38, 0.6);
+            backdrop-filter: blur(10px);
+            color: var(--text-light);
+            border: 1px solid var(--border-dark);
+            padding: 0.65rem 1.4rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-glass:hover {
+            background: rgba(25, 29, 38, 0.9);
+            border-color: rgba(245, 243, 238, 0.3);
+        }
+
+        /* Hero Content */
+        .hero-content {
+            max-width: 1000px;
+            margin: 4rem auto 3rem;
+            text-align: center;
+        }
+
+        .rating-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            background: rgba(25, 29, 38, 0.8);
+            border: 1px solid var(--border-dark);
+            padding: 0.4rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            margin-bottom: 1.75rem;
+            color: var(--muted-dark);
+        }
+
+        .rating-badge strong {
+            color: var(--text-light);
+            font-weight: 600;
+        }
+
+        .stars {
+            color: #FBBF24;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 4.8rem);
+            line-height: 1.05;
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            animation: fadeInStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .hero p.promise {
+            font-size: clamp(1.05rem, 2vw, 1.25rem);
+            color: var(--muted-dark);
+            max-width: 680px;
+            margin: 0 auto 2.5rem;
+            line-height: 1.5;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+
+        /* Hero Dock */
+        .hero-dock {
+            max-width: 1320px;
+            margin: 0 auto;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+        }
+
+        @media (min-width: 900px) {
+            .hero-dock {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .dock-card {
+            background: rgba(25, 29, 38, 0.65);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 20px;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 140px;
+        }
+
+        .dock-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--muted-dark);
+            margin-bottom: 0.5rem;
+            font-family: var(--font-heading);
+            font-weight: 600;
+        }
+
+        .dock-value {
+            font-size: 1rem;
+            color: var(--text-light);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .copy-btn {
+            background: transparent;
+            border: 1px solid var(--border-dark);
+            color: var(--muted-dark);
+            padding: 0.3rem 0.7rem;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .copy-btn:hover {
+            color: var(--text-light);
+            border-color: var(--text-light);
+        }
+
+        /* Toast */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--text-light);
+            color: var(--text-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 1000;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Section 2: Sculpted Light Canvas */
+        .sculpted-section {
+            background-color: var(--surface-light);
+            color: var(--text-dark);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            box-shadow: 0 -20px 52px rgba(0,0,0,0.28);
+            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+        }
+
+        .container {
+            max-width: 1320px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            margin-bottom: 4rem;
+            max-width: 700px;
+        }
+
+        .section-tag {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            font-family: var(--font-heading);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+            line-height: 1.1;
+            color: var(--text-dark);
+            margin-bottom: 1.2rem;
+        }
+
+        .section-header p {
+            color: var(--muted-light);
+            font-size: 1.1rem;
+        }
+
+        /* Service Showcase Grid */
+        .service-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .service-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .service-card {
+            background: #FFFFFF;
+            border: 1px solid var(--border-light);
+            border-radius: 24px;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 32px rgba(21, 24, 31, 0.06);
+        }
+
+        .service-card.highlight {
+            background: var(--text-dark);
+            color: var(--text-light);
+        }
+
+        .service-card.highlight .service-desc {
+            color: var(--muted-dark);
+        }
+
+        .service-card.highlight .service-num {
+            color: var(--accent);
+        }
+
+        .service-num {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 2rem;
+        }
+
+        .service-title {
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+            letter-spacing: -0.02em;
+        }
+
+        .service-desc {
+            color: var(--muted-light);
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background: var(--bg-dark);
+            color: var(--text-light);
+            padding: 5rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: scrollText 30s linear infinite;
+            font-family: var(--font-heading);
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            text-transform: uppercase;
+        }
+
+        .kinetic-track span {
+            color: var(--accent);
+            margin: 0 1.5rem;
+        }
+
+        @keyframes scrollText {
+            from { transform: translateX(0); }
+            to { transform: translateX(-50%); }
+        }
+
+        /* Info & FAQ Section */
+        .info-faq-section {
+            background-color: var(--surface-light);
+            color: var(--text-dark);
+            padding: 7rem 1.5rem;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+        }
+
+        @media (min-width: 992px) {
+            .info-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 6rem;
+            }
+        }
+
+        .info-box {
+            background: #FFFFFF;
+            border: 1px solid var(--border-light);
+            border-radius: 24px;
+            padding: 3rem;
+        }
+
+        .info-box h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .info-box p {
+            color: var(--muted-light);
+            margin-bottom: 2rem;
+            font-size: 1.05rem;
+        }
+
+        .faq-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details {
+            background: #FFFFFF;
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: background 0.2s;
+        }
+
+        details[open] {
+            background: #FFFFFF;
+            border-color: var(--text-dark);
+        }
+
+        summary {
+            padding: 1.5rem;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '+';
+            font-size: 1.4rem;
+            font-weight: 400;
+            color: var(--accent);
+            transition: transform 0.2s;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-content {
+            padding: 0 1.5rem 1.5rem;
+            color: var(--muted-light);
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        /* Closing Contact & Map Band */
+        .closing-section {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            padding: 8rem 1.5rem 6rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .closing-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .closing-section h2 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            margin-bottom: 1.5rem;
+        }
+
+        .closing-section p {
+            color: var(--muted-dark);
+            font-size: 1.2rem;
+            margin-bottom: 3rem;
+        }
+
+        .closing-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.2rem;
+            margin-bottom: 4rem;
+        }
+
+        /* Footer / Legal note */
+        .site-footer {
+            border-top: 1px solid var(--border-dark);
+            padding: 3rem 1.5rem;
+            text-align: center;
+            color: var(--muted-dark);
+            font-size: 0.85rem;
+            background-color: var(--bg-dark);
+        }
+
+        .site-footer p {
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Mobile Bottom Bar */
+        .mobile-bar {
+            display: flex;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(16, 18, 23, 0.95);
+            backdrop-filter: blur(12px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.8rem 1rem;
+            z-index: 999;
+            gap: 0.8rem;
+        }
+
+        @media (min-width: 769px) {
+            .mobile-bar {
+                display: none;
+            }
+        }
+
+        .mobile-bar a {
+            flex: 1;
+            text-align: center;
+            padding: 0.75rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .mobile-bar .mb-call {
+            background-color: var(--accent);
+            color: var(--text-light);
+        }
+
+        .mobile-bar .mb-route {
+            background: rgba(25, 29, 38, 0.9);
+            color: var(--text-light);
+            border: 1px solid var(--border-dark);
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#E06D32;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#101217!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/auto-repair.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#101217 68%,transparent) 0%,color-mix(in srgb,#101217 58%,transparent) 46%,color-mix(in srgb,#101217 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#E06D32;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#E06D32 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <section class="hero" data-hero-bg="true">
+        <div class="nav-container">
+            <header class="navbar">
+                <a href="#" class="brand">
+                    <span class="brand-monogram">AC</span>
+                    <span>Auto Classic UG</span>
+                </a>
+                <nav class="nav-links">
+                    <a href="#leistungen">Leistungen</a>
+                    <a href="#standort">Standort & Info</a>
+                    <a href="#faq">Häufige Fragen</a>
+                </nav>
+                <a href="tel:+498912478958" class="btn-accent">
+                    Jetzt anrufen
+                </a>
+            </header>
+        </div>
+
+        <div class="hero-content">
+            <div class="rating-badge">
+                <span class="stars">★★★★★</span>
+                <span><strong>5.0 / 5</strong> aus 55 Bewertungen</span>
+            </div>
+            <h1>Präzise KFZ-Werkstatt in München-Milbertshofen</h1>
+            <p class="promise">Fachgerechte Diagnose, professionelle Instandhaltung und kompromisslose Zuverlässigkeit für Ihr Fahrzeug in der Bremer Straße.</p>
+            <div class="hero-cta-group">
+                <a href="tel:+498912478958" class="btn-accent" style="padding: 0.9rem 2rem; font-size: 1rem;">
+                    Jetzt anrufen
+                </a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Auto%20Classic%20UG&query_place_id=ChIJ6yegKZF2nkcRC0Xn9MKuJsc" target="_blank" rel="noopener noreferrer" class="btn-glass" style="padding: 0.9rem 2rem; font-size: 1rem;">
+                    Route starten
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-dock">
+            <div class="dock-card">
+                <div class="dock-label">Fachbereich & Diagnose</div>
+                <div class="dock-value">
+                    <span>KFZ-Werkstatt & Service</span>
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="KFZ-Werkstatt &amp; Service">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 4" stroke-opacity="0.38"/><g class="tv10-sway"><path d="M41.5 18.5a9.5 9.5 0 0 0-12.1 11.4L17 42.3a3.2 3.2 0 1 0 4.5 4.5l12.4-12.4a9.5 9.5 0 0 0 11.4-12.1l-5 5-3.8-3.8 5-5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></g><circle cx="20" cy="44" r="2" fill="#E06D32" class="tv10-pulse"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">KFZ-Werkstatt &amp; Service</span>
+      <span class="tv10-sub">Diagnose · Wartung · Reparatur</span>
+    </div>
+  </div>
+                </div>
+            </div>
+            <div class="dock-card">
+                <div class="dock-label">Standort</div>
+                <div class="dock-value">
+                    <span id="address-text">Bremer Str. 7, 80807 München</span>
+                    <button class="copy-btn" onclick="copyAddress()">Adresse kopieren</button>
+                </div>
+            </div>
+            <div class="dock-card">
+                <div class="dock-label">Direktkontakt</div>
+                <div class="dock-value">
+                    <span>+49 89 12478958</span>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Auto%20Classic%20UG&query_place_id=ChIJ6yegKZF2nkcRC0Xn9MKuJsc" target="_blank" rel="noopener noreferrer" class="copy-btn">Karte öffnen</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: SCULPTED LIGHT CANVAS & SERVICE SHOWCASE -->
+    <section class="sculpted-section" id="leistungen">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Leistungsspektrum</span>
+                <h2>Przision in jedem Arbeitsschritt.</h2>
+                <p>Wir bieten fundierte Diagnose und fachgerechte Instandhaltung direkt in München-Milbertshofen-Am Hart.</p>
+            </div>
+
+            <div class="service-grid">
+                <div class="service-card">
+                    <div>
+                        <div class="service-num">01</div>
+                        <h3 class="service-title">Fahrzeugdiagnose</h3>
+                        <p class="service-desc">Modernste Prüftechnik zur präzisen Fehlerermittlung an Motor, Elektronik und allen sicherheitsrelevanten Baugruppen Ihres Fahrzeugs.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div>
+                        <div class="service-num">02</div>
+                        <h3 class="service-title">Mechanische Instandhaltung</h3>
+                        <p class="service-desc">Fachgerechte Reparaturarbeiten von Bremsen über Fahrwerk bis hin zum Motorenservice – zuverlässig und werterhaltend.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div>
+                        <div class="service-num">03</div>
+                        <h3 class="service-title">Inspektion & Service</h3>
+                        <p class="service-desc">Regelmäßige Wartungsarbeiten nach Herstellervorgaben zur Sicherung der Langlebigkeit und des optimalen Fahrverhaltens.</p>
+                    </div>
+                </div>
+
+                <div class="service-card highlight">
+                    <div>
+                        <div class="service-num">04</div>
+                        <h3 class="service-title" style="color: var(--text-light);">Direkte Beratung</h3>
+                        <p class="service-desc">Persönlicher Ansprechpartner für Ihr Anliegen. Wir besprechen jeden Arbeitsschritt transparent und fair mit Ihnen vor Ort.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KINETIC TYPOGRAPHY BAND -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            KFZ-Werkstatt München <span>•</span> Präzision <span>•</span> Service <span>•</span> Bremer Straße <span>•</span> Auto Classic UG <span>•</span> 
+            KFZ-Werkstatt München <span>•</span> Präzision <span>•</span> Service <span>•</span> Bremer Straße <span>•</span> Auto Classic UG <span>•</span>
+        </div>
+    </div>
+
+    <!-- INFO & FAQ SECTION -->
+    <section class="info-faq-section" id="standort">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-box" id="faq">
+                    <h3>Häufig gestellte Fragen</h3>
+                    <p>Hier finden Sie Antworten auf wesentliche Fragen rund um unseren Standort und die Anfahrt in Milbertshofen.</p>
+                    
+                    <div class="faq-container">
+                        <details>
+                            <summary>Wie finde ich den Weg zur Werkstatt?</summary>
+                            <div class="faq-content">
+                                Sie finden uns in der Bremer Str. 7 in 80807 München-Milbertshofen-Am Hart. Nutzen Sie einfach den Routenplaner direkt über Google Maps für eine exakte Navigation.
+                            </div>
+                        </details>
+                        <details>
+                            <summary>Wie kann ich am besten Kontakt aufnehmen?</summary>
+                            <div class="faq-content">
+                                Am schnellsten erreichen Sie uns telefonisch unter +49 89 12478958 für eine direkte Absprache Ihres Anliegens.
+                            </div>
+                        </details>
+                        <details>
+                            <summary>Muss ich vorab einen Termin vereinbaren?</summary>
+                            <div class="faq-content">
+                                Um Wartezeiten zu vermeiden und eine zügige Bearbeitung Ihres Fahrzeugs zu gewährleisten, empfehlen wir eine vorherige telefonische Absprache.
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <h3>Standort & Erreichbarkeit</h3>
+                    <p>Unsere Werkstatt ist zentral in München-Milbertshofen-Am Hart gelegen und gut erreichbar. Aktuelle Öffnungszeiten sowie direkte Routenhinweise können Sie jederzeit unkompliziert einsehen.</p>
+                    <div style="margin-top: 2rem;">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Auto%20Classic%20UG&query_place_id=ChIJ6yegKZF2nkcRC0Xn9MKuJsc" target="_blank" rel="noopener noreferrer" class="btn-accent" style="width: 100%; justify-content: center; padding: 1rem;">
+                            Aktuelle Öffnungszeiten & Route auf Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEEP DARK CLOSING CONTACT & MAP BAND -->
+    <section class="closing-section">
+        <div class="closing-container">
+            <h2>Bereit für zuverlässigen Service?</h2>
+            <p>Sprechen Sie direkt mit unserem Team in München oder planen Sie Ihre Route direkt zu uns in die Bremer Straße.</p>
+            <div class="closing-actions">
+                <a href="tel:+498912478958" class="btn-accent" style="padding: 1rem 2.5rem; font-size: 1.05rem;">
+                    Jetzt anrufen: +49 89 12478958
+                </a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Auto%20Classic%20UG&query_place_id=ChIJ6yegKZF2nkcRC0Xn9MKuJsc" target="_blank" rel="noopener noreferrer" class="btn-glass" style="padding: 1rem 2.5rem; font-size: 1.05rem;">
+                    Route auf Google Maps starten
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.<br><br>&copy; Auto Classic UG, München-Milbertshofen-Am Hart. Alle Rechte vorbehalten.</p>
+    </footer>
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bar">
+        <a href="tel:+498912478958" class="mb-call">Anrufen</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Auto%20Classic%20UG&query_place_id=ChIJ6yegKZF2nkcRC0Xn9MKuJsc" target="_blank" rel="noopener noreferrer" class="mb-route">Route</a>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast" id="toast">Adresse in die Zwischenablage kopiert!</div>
+
+    <script>
+        function copyAddress() {
+            const addressText = document.getElementById('address-text').innerText;
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
