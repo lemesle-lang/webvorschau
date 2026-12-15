@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Bike Station — Fahrradwerkstatt in München-Schwabing-West">
+  <meta property="og:description" content="Bike Station in München-Schwabing-West. Bewertet mit 4.7★ (168 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bike Station – Fahrradwerkstatt in München-Schwabing-West</title>
+    <meta name="description" content="Ihre verlässliche Fahrradwerkstatt in München-Schwabing-West. Professioneller Zweirad- und Fahrradservice in der Schleißheimer Straße 151.">
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-dark: #101718;
+            --surface-dark: #192426;
+            --border-dark: rgba(245, 243, 238, 0.12);
+            
+            --bg-light: #F3F6F6;
+            --surface-light: #E5ECEC;
+            --border-light: rgba(21, 24, 31, 0.12);
+            
+            --accent: #4A9E8E;
+            --accent-hover: #3d8375;
+            
+            --text-light: #F5F3EE;
+            --text-dark: #15181F;
+            --text-muted-light: rgba(245, 243, 238, 0.7);
+            --text-muted-dark: rgba(21, 24, 31, 0.7);
+            
+            --font-heading: "Space Grotesk", system-ui, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            letter-spacing: -0.03em;
+            font-weight: 600;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed;
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(90%, 1200px);
+            background: rgba(16, 23, 24, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 100px;
+            padding: 0.875rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            z-index: 100;
+        }
+
+        .nav-brand {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.125rem;
+            letter-spacing: -0.03em;
+            color: var(--text-light);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            font-size: 0.9375rem;
+        }
+
+        .nav-links a {
+            color: var(--text-muted-light);
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-light);
+        }
+
+        .nav-cta {
+            background-color: var(--accent);
+            color: var(--text-light);
+            padding: 0.625rem 1.25rem;
+            border-radius: 100px;
+            font-weight: 500;
+            font-size: 0.9375rem;
+            transition: background-color 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            background-color: var(--accent-hover);
+        }
+
+        /* Hero */
+        .hero {
+            position: relative;
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 10rem 1rem 6rem;
+            background-color: var(--bg-dark);
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(16,23,24,0.6) 0%, rgba(16,23,24,0.92) 100%);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .trust-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--border-dark);
+            padding: 0.5rem 1.25rem;
+            border-radius: 100px;
+            font-size: 0.875rem;
+            color: var(--text-muted-light);
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards 0ms;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            line-height: 1.1;
+            color: var(--text-light);
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards 120ms;
+        }
+
+        .hero p {
+            font-size: clamp(1rem, 1.5vw, 1.25rem);
+            color: var(--text-muted-light);
+            max-width: 55ch;
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards 200ms;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            gap: 1rem;
+            margin-top: 0.5rem;
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards 280ms;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: var(--text-light);
+            padding: 0.875rem 2rem;
+            border-radius: 100px;
+            font-weight: 500;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-dark);
+            color: var(--text-light);
+            padding: 0.875rem 2rem;
+            border-radius: 100px;
+            font-weight: 500;
+            backdrop-filter: blur(10px);
+            transition: background 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        /* 3D Dock */
+        .hero-dock {
+            position: relative;
+            z-index: 2;
+            width: min(90%, 1000px);
+            margin-top: 4rem;
+            background: rgba(25, 36, 38, 0.6);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--border-dark);
+            border-radius: 24px;
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 2rem;
+            align-items: center;
+            transform: perspective(1400px) rotateX(5deg);
+            transform-origin: bottom;
+            transition: transform 0.4s ease;
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards 360ms;
+        }
+
+        .hero-dock:hover {
+            transform: perspective(1400px) rotateX(0deg);
+        }
+
+        [data-trade-visual="true"] {
+            width: 100%;
+            height: 180px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 16px;
+            border: 1px solid var(--border-dark);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        [data-trade-visual="true"]::after {
+            content: "Zweirad-Kompetenz";
+            font-family: var(--font-heading);
+            color: var(--text-muted-light);
+            font-size: 0.875rem;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .dock-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .dock-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border-dark);
+            padding-bottom: 0.875rem;
+            font-size: 0.9375rem;
+        }
+
+        .dock-row span:last-child {
+            font-variant-numeric: tabular-nums;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        .copy-address-btn {
+            background: none;
+            border: none;
+            color: var(--accent);
+            cursor: pointer;
+            font-family: inherit;
+            font-size: inherit;
+            padding: 0;
+            text-align: right;
+        }
+
+        .copy-address-btn:hover {
+            text-decoration: underline;
+        }
+
+        /* Section 2: Light Architectural Canvas */
+        .section-light {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            padding: 6rem 1rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 3.5vw, 3rem);
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            color: var(--text-muted-dark);
+            font-size: 1.125rem;
+        }
+
+        /* Service Switcher Tabs */
+        .switcher-container {
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .switcher-tabs {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: none;
+            border-left: 2px solid var(--border-light);
+            padding: 1rem 1.5rem;
+            text-align: left;
+            font-family: var(--font-heading);
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: var(--text-muted-dark);
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .tab-btn.active {
+            border-left-color: var(--accent);
+            color: var(--text-dark);
+            background: var(--surface-light);
+            border-radius: 0 12px 12px 0;
+        }
+
+        .tab-content-panel {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 24px;
+            padding: 3rem;
+            min-height: 320px;
+            display: none;
+        }
+
+        .tab-content-panel.active {
+            display: block;
+            animation: fadeIn 0.4s ease forwards;
+        }
+
+        .tab-content-panel h3 {
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .tab-content-panel p {
+            color: var(--text-muted-dark);
+            font-size: 1.0625rem;
+            line-height: 1.7;
+            margin-bottom: 2rem;
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background: var(--bg-dark);
+            color: var(--text-light);
+            padding: 3rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: marquee 25s linear infinite;
+            font-family: var(--font-heading);
+            font-size: clamp(1.5rem, 3vw, 2.5rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+        }
+
+        .kinetic-track span {
+            margin-right: 2rem;
+            color: var(--text-muted-light);
+        }
+
+        .kinetic-track span.highlight {
+            color: var(--accent);
+        }
+
+        /* Practical Info & FAQ */
+        .section-info {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            padding: 6rem 1rem;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .info-card {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            padding: 2.5rem;
+        }
+
+        .info-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .info-card p {
+            color: var(--text-muted-dark);
+            margin-bottom: 1.5rem;
+        }
+
+        /* Dark Direct Contact & Maps Band */
+        .dark-contact-band {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            padding: 6rem 1rem;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .contact-info-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .contact-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+            border-bottom: 1px solid var(--border-dark);
+            padding-bottom: 1rem;
+        }
+
+        .contact-label {
+            font-size: 0.875rem;
+            color: var(--text-muted-light);
+            font-family: var(--font-heading);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .contact-value {
+            font-size: 1.125rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        .map-wrapper {
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            border-radius: 24px;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            text-align: center;
+            align-items: center;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--bg-dark);
+            color: var(--text-muted-light);
+            border-top: 1px solid var(--border-dark);
+            padding: 3rem 1rem;
+            font-size: 0.875rem;
+            text-align: center;
+        }
+
+        .footer p {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Mobile Bottom Bar */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(16, 23, 24, 0.95);
+            backdrop-filter: blur(14px);
+            border-top: 1px solid var(--border-dark);
+            padding: 1rem;
+            z-index: 1000;
+            gap: 1rem;
+        }
+
+        .mobile-bottom-bar a {
+            flex: 1;
+            text-align: center;
+            padding: 0.75rem;
+            border-radius: 100px;
+            font-weight: 500;
+            font-size: 0.9375rem;
+        }
+
+        .m-btn-call {
+            background-color: var(--accent);
+            color: var(--text-light);
+        }
+
+        .m-btn-route {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid var(--border-dark);
+            color: var(--text-light);
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        @media (max-width: 768px) {
+            .navbar .nav-links, .navbar .nav-cta {
+                display: none;
+            }
+            .hero-dock {
+                grid-template-columns: 1fr;
+            }
+            .switcher-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .switcher-tabs {
+                flex-direction: row;
+                overflow-x: auto;
+            }
+            .tab-btn {
+                border-left: none;
+                border-bottom: 2px solid var(--border-light);
+                white-space: nowrap;
+            }
+            .tab-btn.active {
+                border-left-color: transparent;
+                border-bottom-color: var(--accent);
+                border-radius: 12px 12px 0 0;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 5rem;
+            }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#4A9E8E;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#101718!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/moto-bike.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#101718 68%,transparent) 0%,color-mix(in srgb,#101718 58%,transparent) 46%,color-mix(in srgb,#101718 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#4A9E8E;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#4A9E8E 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="#" class="nav-brand">Bike Station</a>
+        <ul class="nav-links">
+            <li><a href="#leistungen">Leistungen</a></li>
+            <li><a href="#infos">Standort</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+        <a href="tel:+498930764469" class="nav-cta">Jetzt anrufen</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="trust-pill">
+                <span>München-Schwabing-West</span>
+                <span>•</span>
+                <span>4.7 von 5 Sternen (168 Bewertungen)</span>
+            </div>
+            <h1>Präziser Zweiradservice in Schwabing</h1>
+            <p>Ihre Fachwerkstatt für zuverlässige Reparaturen, professionelle Inspektionen und umfassende Pflege Ihres Fahrrads direkt in der Schleißheimer Straße.</p>
+            <div class="hero-cta-group">
+                <a href="tel:+498930764469" class="btn-primary" style="color: #F5F3EE; border: 1px solid rgba(245,243,238,0.2);">Jetzt anrufen</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Bike%20Station&query_place_id=ChIJV7ifxdl1nkcRHIS1gdfh5JI" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="color: #F5F3EE; border: 1px solid rgba(245,243,238,0.2);">Route starten</a>
+            </div>
+        </div>
+
+        <!-- 3D Dock -->
+        <div class="hero-dock">
+            <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Zweirad- &amp; Fahrradservice">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><g class="tv10-wheel-spin"><circle cx="17" cy="42" r="10" stroke="currentColor" stroke-width="2"/><line x1="17" y1="32" x2="17" y2="52" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.45"/><line x1="7" y1="42" x2="27" y2="42" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.45"/></g><g class="tv10-wheel-spin"><circle cx="47" cy="42" r="10" stroke="currentColor" stroke-width="2"/><line x1="47" y1="32" x2="47" y2="52" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.45"/><line x1="37" y1="42" x2="57" y2="42" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.45"/></g><path d="M17 42 L29 24 H41 L47 42 M29 24 L34 42 H17 M41 24 L45 18 H50" stroke="#4A9E8E" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Zweirad- &amp; Fahrradservice</span>
+      <span class="tv10-sub">Inspektion · Reparatur · Technik</span>
+    </div>
+  </div>
+            <div class="dock-info">
+                <div class="dock-row">
+                    <span style="color: #F5F3EE;">Adresse</span>
+                    <button class="copy-address-btn" onclick="copyAddress()" style="color: #F5F3EE;">Schleißheimer Str. 151, München</button>
+                </div>
+                <div class="dock-row">
+                    <span style="color: #F5F3EE;">Telefon</span>
+                    <a href="tel:+498930764469" style="color: #F5F3EE;">+49 89 30764469</a>
+                </div>
+                <div class="dock-row">
+                    <span style="color: #F5F3EE;">Google Bewertung</span>
+                    <span style="color: #F5F3EE;">4.7 ★ (168 Rezensionen)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Light Architectural Canvas & Service Switcher -->
+    <section class="section-light" id="leistungen">
+        <div class="container">
+            <div class="section-header">
+                <h2>Fachkompetenz für Ihr Zweirad</h2>
+                <p>Jedes Fahrrad erfordert individuelle Aufmerksamkeit. Unser Service deckt sämtliche Bereiche der modernen Zweiradtechnik ab.</p>
+            </div>
+
+            <div class="switcher-container">
+                <div class="switcher-tabs">
+                    <button class="tab-btn active" onclick="switchTab(event, 'tab-1')">Inspektion & Wartung</button>
+                    <button class="tab-btn" onclick="switchTab(event, 'tab-2')">Reparaturen</button>
+                    <button class="tab-btn" onclick="switchTab(event, 'tab-3')">Komponentenservice</button>
+                </div>
+
+                <div class="tab-content-panel active" id="tab-1">
+                    <h3>Regelmäßige Inspektion</h3>
+                    <p>Sicherheit geht vor. Wir überprüfen sämtliche sicherheitsrelevanten Bauteile Ihres Fahrrads, von der Bremsanlage bis zum Steuersatz, um eine reibungslose und sichere Fahrt zu gewährleisten.</p>
+                    <a href="tel:+498930764469" class="btn-primary" style="display: inline-block; color: #F5F3EE;">Termin anfragen</a>
+                </div>
+
+                <div class="tab-content-panel" id="tab-2">
+                    <h3>Fachgerechte Reparaturen</h3>
+                    <p>Ob Reifenwechsel, Schlauchreparatur, zentrierte Laufräder oder die Instandsetzung von Schaltsystemen – wir kümmern uns schnell und zuverlässig um die Behebung von Defekten aller Art.</p>
+                    <a href="tel:+498930764469" class="btn-primary" style="display: inline-block; color: #F5F3EE;">Reparatur besprechen</a>
+                </div>
+
+                <div class="tab-content-panel" id="tab-3">
+                    <h3>Komponenten & Anpassung</h3>
+                    <p>Optimieren Sie Ihre Sitzposition und die Leistung Ihres Fahrrads. Wir beraten Sie zu passenden Anbauteilen, ergonomischen Anpassungen und dem Austausch verschlissener Teile.</p>
+                    <a href="tel:+498930764469" class="btn-primary" style="display: inline-block; color: #F5F3EE;">Beratung vereinbaren</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Typography Band -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            <span>Zuverlässiger Service</span>
+            <span class="highlight">•</span>
+            <span>Schwabing-West</span>
+            <span class="highlight">•</span>
+            <span>Zweirad-Kompetenz</span>
+            <span class="highlight">•</span>
+            <span>Präzise Handarbeit</span>
+            <span class="highlight">•</span>
+            <span>Zuverlässiger Service</span>
+            <span class="highlight">•</span>
+            <span>Schwabing-West</span>
+            <span class="highlight">•</span>
+            <span>Zweirad-Kompetenz</span>
+            <span class="highlight">•</span>
+            <span>Präzise Handarbeit</span>
+            <span class="highlight">•</span>
+        </div>
+    </div>
+
+    <!-- Practical Info & FAQ -->
+    <section class="section-info" id="infos">
+        <div class="container">
+            <div class="section-header">
+                <h2>Wissenswertes für Ihren Besuch</h2>
+                <p>Alles, was Sie für den Weg zu unserer Werkstatt in München wissen müssen.</p>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Anfahrt & Standort</h3>
+                    <p>Sie finden uns zentral gelegen in der Schleißheimer Straße 151 im Herzen von München-Schwabing-West. Gut erreichbar mit dem Fahrrad oder den öffentlichen Verkehrsmitteln.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Bike%20Station&query_place_id=ChIJV7ifxdl1nkcRHIS1gdfh5JI" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="display: inline-block; color: var(--text-dark); border-color: var(--border-light);">Route auf Google Maps</a>
+                </div>
+
+                <div class="info-card">
+                    <h3>Persönliche Absprache</h3>
+                    <p>Für eine reibungslose Abwicklung und kurze Standzeiten Ihres Fahrrads empfehlen wir eine kurze telefonische Abstimmung vorab.</p>
+                    <a href="tel:+498930764469" class="btn-primary" style="display: inline-block; color: #F5F3EE;">Direkt anrufen</a>
+                </div>
+
+                <div class="info-card">
+                    <h3>Qualität & Erfahrung</h3>
+                    <p>Zahlreiche zufriedene Kundinnen und Kunden bewerten unseren Service konstant mit 4.7 von 5 Sternen auf Google Maps.</p>
+                    <span style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 700; color: var(--accent);">4.7 ★★★★★</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deep Dark Direct Contact & Google Maps Band -->
+    <section class="dark-contact-band" id="kontakt">
+        <div class="container">
+            <div class="contact-grid">
+                <div>
+                    <h2 style="font-size: clamp(2rem, 3vw, 2.5rem); color: #F5F3EE; margin-bottom: 1rem;">Bereit für Ihre nächste Tour?</h2>
+                    <p style="color: var(--text-muted-light); font-size: 1.125rem;">Nehmen Sie direkt Kontakt mit uns auf oder besuchen Sie uns direkt in der Werkstatt in Schwabing.</p>
+
+                    <div class="contact-info-list">
+                        <div class="contact-item">
+                            <span class="contact-label" style="color: #F5F3EE;">Unternehmen</span>
+                            <span class="contact-value" style="color: #F5F3EE;">Bike Station</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label" style="color: #F5F3EE;">Adresse</span>
+                            <span class="contact-value" style="color: #F5F3EE;">Schleißheimer Str. 151, 80797 München-Schwabing-West</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label" style="color: #F5F3EE;">Telefon</span>
+                            <span class="contact-value" style="color: #F5F3EE;">+49 89 30764469</span>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 1rem;">
+                        <a href="tel:+498930764469" class="btn-primary" style="color: #F5F3EE; border: 1px solid rgba(245,243,238,0.2);">Jetzt anrufen</a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Bike%20Station&query_place_id=ChIJV7ifxdl1nkcRHIS1gdfh5JI" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="color: #F5F3EE; border: 1px solid rgba(245,243,238,0.2);">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                    </div>
+                </div>
+
+                <div class="map-wrapper" style="border: 1px solid rgba(245,243,238,0.12);">
+                    <h3 style="color: #F5F3EE; font-size: 1.5rem;">Besuchen Sie uns in Schwabing</h3>
+                    <p style="color: var(--text-muted-light);">Planen Sie Ihre direkte Anfahrt zu unserer Fahrradwerkstatt über Google Maps.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Bike%20Station&query_place_id=ChIJV7ifxdl1nkcRHIS1gdfh5JI" target="_blank" rel="noopener noreferrer" class="btn-primary" style="color: #F5F3EE; border: 1px solid rgba(245,243,238,0.2);">Route starten</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+    </footer>
+
+    <!-- Mobile Bottom Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+498930764469" class="m-btn-call">Jetzt anrufen</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Bike%20Station&query_place_id=ChIJV7ifxdl1nkcRHIS1gdfh5JI" target="_blank" rel="noopener noreferrer" class="m-btn-route">Route</a>
+    </div>
+
+    <script>
+        function switchTab(evt, tabId) {
+            const panels = document.querySelectorAll('.tab-content-panel');
+            panels.forEach(panel => panel.classList.remove('active'));
+
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+
+            document.getElementById(tabId).classList.add('active');
+            evt.currentTarget.classList.add('active');
+        }
+
+        function copyAddress() {
+            const address = "Schleißheimer Str. 151, 80797 München";
+            navigator.clipboard.writeText(address).then(() => {
+                const btn = document.querySelector('.copy-address-btn');
+                const originalText = btn.innerText;
+                btn.innerText = "Adresse kopiert!";
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                }, 2000);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>

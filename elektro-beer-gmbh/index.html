@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Elektro Beer GmbH — Elektro-Fachbetrieb in München">
+  <meta property="og:description" content="Elektro Beer GmbH in München. Bewertet mit 4.7★ (253 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EE%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elektro Beer GmbH — Elektro-Fachbetrieb in München</title>
+    <meta name="description" content="Ihr präziser Elektro-Fachbetrieb in München. Professionelle Installationen, zuverlässige Fehlersuche und sichere Technik am Petuelring 92." />
+    
+    <!-- LOKALE TYPOGRAFIE (DSGVO-konform ohne externe CDN-Anfragen) -->
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    
+    <style>
+        /* FALLBACK FÜR LOKALE FONTS (falls ../fonts/fonts.css nicht lokal existiert, System-Stack nutzen) */
+        :root {
+            --font-heading: "Space Grotesk", system-ui, -apple-system, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+            
+            --color-dark-bg: #10141C;
+            --color-dark-surface: #19202D;
+            --color-light-bg: #F6F7F9;
+            --color-light-surface: #EAEDF2;
+            --color-accent: #E0A93B;
+            --color-accent-hover: #c99532;
+            --color-bright-ink: #F5F3EE;
+            --color-dark-ink: #15181F;
+            --color-muted: #8C94A4;
+            --color-border-dark: rgba(245, 243, 238, 0.12);
+            --color-border-light: rgba(21, 24, 31, 0.1);
+            
+            --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--color-dark-bg);
+            color: var(--color-bright-ink);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            letter-spacing: -0.03em;
+            font-weight: 700;
+        }
+
+        /* FLOATING NAVBAR */
+        .nav-container {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1280px);
+            z-index: 100;
+            background: rgba(16, 20, 28, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--color-border-dark);
+            border-radius: 9999px;
+            padding: 12px 28px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            transition: var(--transition-smooth);
+        }
+
+        .nav-logo {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--color-bright-ink);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-logo span {
+            color: var(--color-accent);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--color-bright-ink);
+            text-decoration: none;
+            font-size: 0.92rem;
+            font-weight: 500;
+            opacity: 0.85;
+            transition: opacity 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            opacity: 1;
+            color: var(--color-accent);
+        }
+
+        .nav-cta {
+            background-color: var(--color-accent);
+            color: var(--color-dark-ink);
+            padding: 10px 22px;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+
+        .nav-cta:hover {
+            background-color: var(--color-accent-hover);
+            transform: translateY(-1px);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            position: relative;
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 140px 5% 60px;
+            background-color: var(--color-dark-bg);
+            isolation: isolate;
+        }
+
+        /* STAGGERED HERO ANIMATION */
+        @keyframes heroReveal {
+            from {
+                opacity: 0;
+                transform: translateY(24px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto 60px auto;
+            text-align: center;
+            width: 100%;
+        }
+
+        .hero-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--color-border-dark);
+            padding: 8px 18px;
+            border-radius: 9999px;
+            font-size: 0.88rem;
+            color: var(--color-bright-ink);
+            margin-bottom: 24px;
+            animation: heroReveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0ms forwards;
+            opacity: 0;
+        }
+
+        .hero-pill svg {
+            color: var(--color-accent);
+        }
+
+        .hero h1 {
+            font-size: clamp(2.8rem, 6vw, 5.2rem);
+            line-height: 1.05;
+            color: var(--color-bright-ink);
+            margin-bottom: 24px;
+            animation: heroReveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) 120ms forwards;
+            opacity: 0;
+        }
+
+        .hero h1 span {
+            color: var(--color-accent);
+        }
+
+        .hero p {
+            font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+            color: var(--color-muted);
+            max-width: 60ch;
+            margin: 0 auto 36px auto;
+            animation: heroReveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) 70ms forwards;
+            opacity: 0;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            align-items: center;
+            animation: heroReveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) 180ms forwards;
+            opacity: 0;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background-color: var(--color-accent);
+            color: var(--color-dark-ink);
+            padding: 16px 32px;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--color-bright-ink);
+            border: 1px solid var(--color-border-dark);
+            padding: 16px 32px;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            backdrop-filter: blur(10px);
+            transition: var(--transition-smooth);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(245, 243, 238, 0.3);
+            transform: translateY(-2px);
+        }
+
+        /* HERO 3D DOCK */
+        .hero-dock {
+            width: min(100%, 1280px);
+            margin: 0 auto;
+            background: rgba(25, 32, 45, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--color-border-dark);
+            border-radius: 24px;
+            padding: 32px;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr 1fr;
+            gap: 32px;
+            align-items: center;
+            transform: perspective(1400px) rotateX(5deg);
+            transform-origin: bottom center;
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+            animation: heroReveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) 240ms forwards;
+            opacity: 0;
+        }
+
+        .hero-dock:hover {
+            transform: perspective(1400px) rotateX(0deg);
+        }
+
+        .dock-col {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .dock-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--color-muted);
+            font-weight: 600;
+        }
+
+        .dock-value {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--color-bright-ink);
+        }
+
+        .dock-subtext {
+            font-size: 0.88rem;
+            color: var(--color-muted);
+        }
+
+        .copy-trigger {
+            background: none;
+            border: none;
+            color: var(--color-accent);
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 600;
+            padding: 0;
+            text-align: left;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 4px;
+            transition: opacity 0.2s;
+        }
+
+        .copy-trigger:hover {
+            opacity: 0.8;
+        }
+
+        /* SECTION 2: SCULPTED LIGHT ARCHITECTURAL CANVAS */
+        .sculpted-section {
+            background-color: var(--color-light-bg);
+            color: var(--color-dark-ink);
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            padding: 120px 5% 100px;
+        }
+
+        .section-header {
+            max-width: 800px;
+            margin: 0 auto 80px auto;
+            text-align: center;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2.2rem, 4vw, 3.6rem);
+            color: var(--color-dark-ink);
+            margin-bottom: 20px;
+        }
+
+        .section-header p {
+            font-size: 1.15rem;
+            color: #525B6C;
+        }
+
+        /* INTERACTIVE SERVICE SWITCHER */
+        .service-switcher {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            background: #FFFFFF;
+            border: 1px solid var(--color-border-light);
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.03);
+        }
+
+        .switcher-tabs {
+            display: flex;
+            flex-direction: column;
+            background: var(--color-light-surface);
+            border-right: 1px solid var(--color-border-light);
+            padding: 16px;
+            gap: 8px;
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: none;
+            padding: 20px 24px;
+            text-align: left;
+            font-family: var(--font-heading);
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #525B6C;
+            border-radius: 14px;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .tab-btn:hover {
+            background: rgba(0,0,0,0.03);
+            color: var(--color-dark-ink);
+        }
+
+        .tab-btn.active {
+            background: #FFFFFF;
+            color: var(--color-dark-ink);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.04);
+        }
+
+        .tab-content-area {
+            padding: 48px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .service-panel {
+            display: none;
+            animation: heroReveal 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .service-panel.active {
+            display: block;
+        }
+
+        .service-panel h3 {
+            font-size: 2rem;
+            margin-bottom: 16px;
+            color: var(--color-dark-ink);
+        }
+
+        .service-panel p {
+            font-size: 1.1rem;
+            color: #525B6C;
+            margin-bottom: 32px;
+            line-height: 1.7;
+        }
+
+        .service-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            list-style: none;
+        }
+
+        .service-features li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--color-dark-ink);
+        }
+
+        .service-features svg {
+            color: var(--color-accent);
+            flex-shrink: 0;
+        }
+
+        /* KINETIC TYPOGRAPHY BAND */
+        .kinetic-band {
+            background-color: var(--color-dark-bg);
+            color: var(--color-bright-ink);
+            padding: 60px 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            border-top: 1px solid var(--color-border-dark);
+            border-bottom: 1px solid var(--color-border-dark);
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: scrollText 30s linear infinite;
+            font-family: var(--font-heading);
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+        }
+
+        .kinetic-track span {
+            color: var(--color-accent);
+            margin: 0 24px;
+        }
+
+        @keyframes scrollText {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* PRACTICAL INFO & FAQ */
+        .info-section {
+            padding: 120px 5%;
+            background-color: #FFFFFF;
+            color: var(--color-dark-ink);
+        }
+
+        .info-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+        }
+
+        .info-card {
+            background: var(--color-light-bg);
+            border: 1px solid var(--color-border-light);
+            border-radius: 24px;
+            padding: 48px;
+        }
+
+        .info-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 24px;
+            color: var(--color-dark-ink);
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--color-border-light);
+            padding: 20px 0;
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+
+        .faq-question {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--color-dark-ink);
+            margin-bottom: 8px;
+        }
+
+        .faq-answer {
+            color: #525B6C;
+            font-size: 0.98rem;
+        }
+
+        /* DIRECT CONTACT & GOOGLE MAPS BAND (DARK SECTION) */
+        .contact-band {
+            background-color: var(--color-dark-bg);
+            color: var(--color-bright-ink);
+            padding: 140px 5% 100px;
+            position: relative;
+        }
+
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            align-items: center;
+        }
+
+        .contact-info h2 {
+            font-size: clamp(2.5rem, 4vw, 3.8rem);
+            color: var(--color-bright-ink);
+            margin-bottom: 24px;
+        }
+
+        .contact-info p {
+            color: var(--color-muted);
+            font-size: 1.15rem;
+            margin-bottom: 40px;
+            max-width: 50ch;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            margin-bottom: 40px;
+        }
+
+        .detail-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+        }
+
+        .detail-row svg {
+            color: var(--color-accent);
+            flex-shrink: 0;
+            margin-top: 4px;
+        }
+
+        .detail-content span {
+            display: block;
+            font-size: 0.85rem;
+            color: var(--color-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 4px;
+        }
+
+        .detail-content strong, .detail-content a {
+            font-size: 1.15rem;
+            color: var(--color-bright-ink);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .detail-content a:hover {
+            color: var(--color-accent);
+        }
+
+        .map-wrapper {
+            background: var(--color-dark-surface);
+            border: 1px solid var(--color-border-dark);
+            border-radius: 24px;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+        }
+
+        .map-wrapper h3 {
+            font-size: 1.5rem;
+            color: var(--color-bright-ink);
+        }
+
+        .map-wrapper p {
+            color: var(--color-muted);
+            font-size: 0.98rem;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #0A0D14;
+            color: var(--color-muted);
+            padding: 60px 5% 40px;
+            border-top: 1px solid var(--color-border-dark);
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* MOBILE BOTTOM BAR */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(16, 20, 28, 0.95);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-top: 1px solid var(--color-border-dark);
+            padding: 12px 16px;
+            z-index: 1000;
+            gap: 12px;
+        }
+
+        .mobile-bottom-bar a {
+            flex: 1;
+            text-align: center;
+            padding: 12px 0;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+        }
+
+        .m-btn-call {
+            background-color: var(--color-accent);
+            color: var(--color-dark-ink);
+        }
+
+        .m-btn-route {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--color-bright-ink);
+            border: 1px solid var(--color-border-dark);
+        }
+
+        /* TOAST NOTIFICATION */
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--color-bright-ink);
+            color: var(--color-dark-ink);
+            padding: 12px 24px;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 2000;
+            pointer-events: none;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 1024px) {
+            .hero-dock {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+            .service-switcher {
+                grid-template-columns: 1fr;
+            }
+            .switcher-tabs {
+                border-right: none;
+                border-bottom: 1px solid var(--color-border-light);
+            }
+            .info-grid, .contact-container {
+                grid-template-columns: 1fr;
+                gap: 48px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links, .nav-cta {
+                display: none;
+            }
+            .nav-container {
+                justify-content: center;
+            }
+            .hero {
+                padding-top: 120px;
+            }
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 70px;
+            }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#E0A93B;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#10141C!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/electrician.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#10141C 68%,transparent) 0%,color-mix(in srgb,#10141C 58%,transparent) 46%,color-mix(in srgb,#10141C 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#E0A93B;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#E0A93B 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- FLOATING NAVBAR -->
+    <header>
+        <nav class="nav-container">
+            <a href="#" class="nav-logo">
+                Elektro Beer <span>GmbH</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#leistungen">Leistungen</a></li>
+                <li><a href="#fachbereich">Fachbereich</a></li>
+                <li><a href="#kontakt">Kontakt & Standort</a></li>
+            </ul>
+            <a href="tel:+4989474031" class="nav-cta">Jetzt anrufen</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION (PFLICHT: data-hero-bg="true") -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="hero-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                München · 4.7 von 5 Sternen aus 253 Google-Bewertungen
+            </div>
+            <h1>Präziser Elektro-Fachbetrieb <span>in München</span></h1>
+            <p>Ihr zuverlässiger Partner für professionelle Elektroinstallationen, fachgerechte Fehlersuche und sichere technische Lösungen direkt am Petuelring.</p>
+            <div class="hero-actions">
+                <a href="tel:+4989474031" class="btn-primary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    Jetzt anrufen
+                </a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Elektro%20Beer%20GmbH%20Petuelring%2092%2C%2080807%20M%C3%BCnchen" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                    Route starten
+                </a>
+            </div>
+        </div>
+
+        <!-- HERO 3D DOCK (PFLICHT-PLATZHALTER INJIZIERT) -->
+        <div class="hero-dock">
+            <div class="dock-col">
+                <!-- PFLICHT-PLATZHALTER: Exakt dieses Tag muss leer im Hero-Dock oder oben in der 3D-Karte liegen -->
+                <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Elektro-Fachbetrieb">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="23" stroke="currentColor" stroke-width="1.8"/><circle cx="32" cy="32" r="18" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" stroke-opacity="0.45"/><path d="M35 14 L22 34 H32 L29 50 L42 30 H32 Z" fill="#E0A93B" class="tv10-pulse"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Elektro-Fachbetrieb</span>
+      <span class="tv10-sub">Installation · Prüfung · Service</span>
+    </div>
+  </div>
+                <span class="dock-label">Fachbereich</span>
+                <span class="dock-value">Elektro-Fachbetrieb</span>
+                <span class="dock-subtext">Sicher & Zertifiziert</span>
+            </div>
+            <div class="dock-col">
+                <span class="dock-label">Standort München</span>
+                <span class="dock-value">Petuelring 92, 80807 München</span>
+                <button class="copy-trigger" onclick="copyAddress()">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                    Adresse kopieren
+                </button>
+            </div>
+            <div class="dock-col">
+                <span class="dock-label">Kundenvertrauen</span>
+                <span class="dock-value">4.7 / 5.0 (253 Bewertungen)</span>
+                <a href="https://www.google.com/maps/search/?api=1&query=Elektro%20Beer%20GmbH%20Petuelring%2092%2C%2080807%20M%C3%BCnchen" target="_blank" rel="noopener noreferrer" class="copy-trigger" style="text-decoration:none;">
+                    Auf Google ansehen →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: SCULPTED OVERLAPPING LIGHT SECTION -->
+    <section class="sculpted-section" id="leistungen">
+        <div class="section-header">
+            <h2>Präzision in jeder Leitung</h2>
+            <p>Entdecken Sie unser Leistungsspektrum im Bereich moderner Elektrotechnik. Wählen Sie eine Kategorie, um mehr zu erfahren.</p>
+        </div>
+
+        <!-- INTERACTIVE SERVICE SWITCHER -->
+        <div class="service-switcher">
+            <div class="switcher-tabs">
+                <button class="tab-btn active" onclick="switchTab(0)">
+                    <span>Installation & Montage</span>
+                    <span>→</span>
+                </button>
+                <button class="tab-btn" onclick="switchTab(1)">
+                    <span>Fehlersuche & Prüfung</span>
+                    <span>→</span>
+                </button>
+                <button class="tab-btn" onclick="switchTab(2)">
+                    <span>Sicherheitstechnik</span>
+                    <span>→</span>
+                </button>
+            </div>
+            <div class="tab-content-area">
+                <!-- Panel 1 -->
+                <div class="service-panel active">
+                    <h3>Professionelle Installation</h3>
+                    <p>Wir übernehmen die fachgerechte Verlegung, den Anschluss von elektrischen Anlagen und die moderne Beleuchtungsplanung für Wohn- und Gewerbeobjekte in ganz München.</p>
+                    <ul class="service-features">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Neuinstallationen
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Verteilerbau
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Beleuchtungskonzepte
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Modernisierung
+                        </li>
+                    </ul>
+                </div>
+                <!-- Panel 2 -->
+                <div class="service-panel">
+                    <h3>Zuverlässige Fehlersuche</h3>
+                    <p>Mit modernster Mess- und Prüftechnik spüren wir Störungen im Stromnetz schnell auf, analysieren Ursachen und beheben Defekte fachmännisch und sicher.</p>
+                    <ul class="service-features">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Kurzschlussanalyse
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Netzwerkprüfung
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Reparaturservice
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Instandhaltung
+                        </li>
+                    </ul>
+                </div>
+                <!-- Panel 3 -->
+                <div class="service-panel">
+                    <h3>Sicherheit & Schutz</h3>
+                    <p>Der Schutz von Mensch und Gebäude steht an erster Stelle. Wir installieren und warten Schutzeinrichtungen, FI-Schalter und moderne Sicherheitskomponenten.</p>
+                    <ul class="service-features">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            FI-Schutzschalter
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Überspannungsschutz
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Rauchwarnmelder
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Anlagencheck
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FULL-WIDTH DARK SCROLL-LINKED KINETIC TYPOGRAPHY BAND -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            Elektro Beer GmbH <span>•</span> Fachbetrieb München <span>•</span> Petuelring 92 <span>•</span> Sicherheit & Präzision <span>•</span> Elektro Beer GmbH <span>•</span> Fachbetrieb München <span>•</span> Petuelring 92 <span>•</span> Sicherheit & Präzision <span>•</span>
+        </div>
+    </div>
+
+    <!-- LIGHT PRACTICAL INFO & FAQ -->
+    <section class="info-section" id="fachbereich">
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Fachbereich & Kompetenz</h3>
+                <p style="color: #525B6C; margin-bottom: 24px;">Als etablierter Elektro-Fachbetrieb in München legen wir höchsten Wert auf normgerechte Ausführung, saubere Handwerksarbeit und individuelle Beratung für Privat- und Geschäftskunden.</p>
+                <p style="color: #525B6C;">Unsere langjährige Erfahrung garantiert Ihnen reibungslose Abläufe bei allen elektrotechnischen Fragestellungen.</p>
+            </div>
+            <div class="info-card">
+                <h3>Häufige Fragen</h3>
+                <div class="faq-item">
+                    <div class="faq-question">Wie nehme ich am besten Kontakt auf?</div>
+                    <div class="faq-answer">Sie erreichen uns am schnellsten telefonisch unter der Nummer +49 89 474031 für eine direkte und persönliche Besprechung Ihres Anliegens.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Wo befindet sich der Firmensitz?</div>
+                    <div class="faq-answer">Unser Betrieb ist zentral gelegen am Petuelring 92 in 80807 München.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Welche Leistungen werden angeboten?</div>
+                    <div class="faq-answer">Wir sind Ihr kompetenter Fachbetrieb für sämtliche Elektroinstallationen, Fehlersuchen und sicherheitstechnische Überprüfungen.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEEP DARK DIRECT CONTACT & GOOGLE MAPS BAND -->
+    <section class="contact-band" id="kontakt">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Sprechen Sie direkt mit Ihrem Fachbetrieb</h2>
+                <p>Haben Sie Fragen zu unseren Leistungen oder planen Sie ein konkretes Projekt in München? Kontaktieren Sie uns direkt.</p>
+                
+                <div class="contact-details">
+                    <div class="detail-row">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        <div class="detail-content">
+                            <span>Telefonischer Kontakt</span>
+                            <a href="tel:+4989474031">+49 89 474031</a>
+                        </div>
+                    </div>
+                    <div class="detail-row">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <div class="detail-content">
+                            <span>Anschrift</span>
+                            <strong>Petuelring 92, 80807 München</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="tel:+4989474031" class="btn-primary" style="color: var(--color-dark-ink);">
+                    Jetzt anrufen
+                </a>
+            </div>
+
+            <div class="map-wrapper">
+                <h3>Standort & Anfahrt</h3>
+                <p>Besuchen Sie uns am Petuelring in München oder informieren Sie sich direkt über die optimale Route auf Google Maps.</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=Elektro%20Beer%20GmbH%20Petuelring%2092%2C%2080807%20M%C3%BCnchen" target="_blank" rel="noopener noreferrer" class="btn-primary" style="justify-content: center; text-align: center; color: var(--color-dark-ink);">
+                    Aktuelle Öffnungszeiten & Route auf Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.<br><br>
+        © Elektro Beer GmbH. Alle Rechte vorbehalten.</p>
+    </footer>
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+4989474031" class="m-btn-call">Jetzt anrufen</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Elektro%20Beer%20GmbH%20Petuelring%2092%2C%2080807%20M%C3%BCnchen" target="_blank" rel="noopener noreferrer" class="m-btn-route">Route starten</a>
+    </div>
+
+    <!-- TOAST NOTIFICATION ELEMENT -->
+    <div id="toast" class="toast">Adresse in die Zwischenablage kopiert!</div>
+
+    <!-- JAVASCRIPT LOGIK -->
+    <script>
+        function copyAddress() {
+            const addressText = "Petuelring 92, 80807 München";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
+            });
+        }
+
+        function switchTab(index) {
+            const tabs = document.querySelectorAll('.tab-btn');
+            const panels = document.querySelectorAll('.service-panel');
+
+            tabs.forEach((tab, i) => {
+                if (i === index) {
+                    tab.classList.add('active');
+                } else {
+                    tab.classList.remove('active');
+                }
+            });
+
+            panels.forEach((panel, i) => {
+                if (i === index) {
+                    panel.classList.add('active');
+                } else {
+                    panel.classList.remove('active');
+                }
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
