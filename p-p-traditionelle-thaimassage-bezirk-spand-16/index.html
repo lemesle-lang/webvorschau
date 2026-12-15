@@ -727,43 +727,6 @@
     header, nav, main, section, footer { mask-image: none !important; -webkit-mask-image: none !important; }
     .pulse-dot, .status-dot, [class*="pulse-dot"], [class*="ping-dot"] { display: none !important; }
     
-    [data-hero-bg="true"] {
-      position: relative !important;
-      isolation: isolate !important;
-      background-color: #141715 !important;
-      overflow: clip !important;
-    }
-    [data-hero-bg="true"]::before {
-      content: "" !important;
-      position: absolute !important;
-      inset: 0 !important;
-      z-index: 0 !important;
-      pointer-events: none !important;
-      background-image:url("../assets/massage.jpg") !important;
-      background-size: cover !important;
-      background-position: center center !important;
-      background-repeat: no-repeat !important;
-      opacity: 0.27 !important;
-      filter: saturate(0.76) contrast(1.06) !important;
-      transform: scale(1.03);
-    }
-    [data-hero-bg="true"]::after {
-      content: "" !important;
-      position: absolute !important;
-      inset: 0 !important;
-      z-index: 1 !important;
-      pointer-events: none !important;
-      background: linear-gradient(
-        180deg,
-        color-mix(in srgb, #141715 68%, transparent) 0%,
-        color-mix(in srgb, #141715 58%, transparent) 46%,
-        color-mix(in srgb, #141715 94%, transparent) 100%
-      ) !important;
-    }
-    [data-hero-bg="true"] > * {
-      position: relative !important;
-      z-index: 2 !important;
-    }
     body::after {
       content: "";
       position: fixed;
@@ -906,7 +869,14 @@
         scroll-behavior: auto !important;
       }
     }
-  </style>
+  
+
+    /*v10.8-fullbleed*/
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background:transparent!important;overflow:visible!important;border-radius:0!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;top:0!important;bottom:0!important;left:50%!important;right:auto!important;width:100vw!important;transform:translateX(-50%)!important;z-index:0!important;pointer-events:none!important;background-color:#151714!important;background-image:linear-gradient(180deg,color-mix(in srgb,#151714 82%,transparent) 0%,color-mix(in srgb,#151714 74%,transparent) 46%,color-mix(in srgb,#151714 95%,transparent) 100%),url("../assets/massage.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:1!important;filter:none!important;}
+    [data-hero-bg="true"]::after{content:none!important;display:none!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+</style>
 </head>
 <body>
 
