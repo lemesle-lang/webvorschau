@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Style House Salon — Friseursalon in München">
+  <meta property="og:description" content="Style House Salon in München. Bewertet mit 4.8★ (69 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ES%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style House Salon | Friseursalon & Styling München</title>
+    <meta name="description" content="Ihr exklusiver Friseursalon in der Gollierstraße 32, München. Präzise Haarschnitte, individuelle Farbharmonie und professionelles Styling in entspannter Atmosphäre.">
+    
+    <!-- LOKAL GEHOSTETE TYPOGRAFIE (DSGVO-konform) -->
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    
+    <!-- Fallback font declaration for styling consistency -->
+    <style>
+        @font-face {
+            font-family: 'Cormorant Garamond';
+            src: local('Cormorant Garamond'), local('Georgia'), serif;
+            font-weight: 600 700;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'Plus Jakarta Sans';
+            src: local('Plus Jakarta Sans'), local('system-ui'), sans-serif;
+            font-weight: 400 500 600;
+            font-display: swap;
+        }
+
+        :root {
+            --bg-dark: #181412;
+            --surface-dark: #231D1A;
+            --ink-dark: #F5F3EE;
+            
+            --bg-light: #F8F5F0;
+            --surface-light: #EFE9E0;
+            --ink-light: #15181F;
+            
+            --accent: #D8A87A;
+            --accent-hover: #C59467;
+            
+            --font-serif: 'Cormorant Garamond', Georgia, serif;
+            --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-dark);
+            color: var(--ink-dark);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--font-serif);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        /* FLOATING PILL NAVBAR */
+        .nav-container {
+            position: fixed;
+            top: 1.25rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.75rem 1.5rem;
+            background: rgba(24, 20, 18, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(245, 243, 238, 0.12);
+            border-radius: 9999px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--ink-dark);
+        }
+
+        .nav-monogram {
+            width: 32px;
+            height: 32px;
+            background: var(--accent);
+            color: var(--bg-dark);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-serif);
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        .nav-title {
+            font-family: var(--font-serif);
+            font-size: 1.1rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+        }
+
+        .nav-links {
+            display: none;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+        }
+
+        .nav-links a {
+            color: rgba(245, 243, 238, 0.8);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--ink-dark);
+        }
+
+        .nav-cta {
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.5rem 1.25rem;
+            border-radius: 9999px;
+            text-decoration: none;
+            font-size: 0.875rem;
+            font-weight: 600;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            background: var(--accent-hover);
+            transform: scale(1.02);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            position: relative;
+            min-height: auto;
+            padding: clamp(6.5rem, 10vw, 8.5rem) 1.5rem clamp(3rem, 5vw, 4.5rem);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            background-color: var(--bg-dark);
+        }
+
+        [data-hero-bg="true"]::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at center, rgba(24, 20, 18, 0.4) 0%, rgba(24, 20, 18, 0.88) 100%);
+            z-index: 1;
+        }
+
+        .hero > * {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        .hero-content {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        /* Staggered Hero Entrance */
+        .hero h1 {
+            font-size: clamp(2.75rem, 6vw, 5.25rem);
+            line-height: 1.05;
+            color: var(--ink-dark);
+            animation: fadeInSlide 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .rating-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(245, 243, 238, 0.12);
+            padding: 0.4rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--ink-dark);
+            animation: fadeInSlide 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.12s forwards;
+            opacity: 0;
+        }
+
+        .rating-stars {
+            color: var(--accent);
+            letter-spacing: 0.1em;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.05rem, 2vw, 1.25rem);
+            color: rgba(245, 243, 238, 0.8);
+            max-width: 600px;
+            font-weight: 400;
+            animation: fadeInSlide 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards;
+            opacity: 0;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 0.5rem;
+            animation: fadeInSlide 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.28s forwards;
+            opacity: 0;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.875rem 2rem;
+            border-radius: 9999px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary-glass {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--ink-dark);
+            border: 1px solid rgba(245, 243, 238, 0.2);
+            padding: 0.875rem 2rem;
+            border-radius: 9999px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+            backdrop-filter: blur(10px);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-secondary-glass:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(245, 243, 238, 0.4);
+            transform: translateY(-2px);
+        }
+
+        @keyframes fadeInSlide {
+            from {
+                opacity: 0;
+                transform: translateY(16px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* INFO DOCK */
+        .info-dock {
+            margin-top: 4rem;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            background: rgba(35, 29, 26, 0.6);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(245, 243, 238, 0.1);
+            border-radius: 20px;
+            padding: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .info-dock {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 1.5rem;
+                padding: 1.75rem;
+            }
+        }
+
+        .dock-item {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 0.4rem;
+            padding: 0.75rem;
+            border-left: 1px solid rgba(245, 243, 238, 0.1);
+        }
+
+        .dock-item:first-child {
+            border-left: none;
+        }
+
+        @media (max-width: 767px) {
+            .dock-item {
+                border-left: none;
+                border-top: 1px solid rgba(245, 243, 238, 0.1);
+                padding-top: 1rem;
+            }
+            .dock-item:first-child {
+                border-top: none;
+                padding-top: 0.75rem;
+            }
+        }
+
+        .dock-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .dock-value {
+            font-size: 0.95rem;
+            color: var(--ink-dark);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .copy-btn {
+            background: none;
+            border: none;
+            color: var(--accent);
+            cursor: pointer;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            transition: background 0.2s;
+        }
+
+        .copy-btn:hover {
+            background: rgba(216, 168, 122, 0.15);
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--ink-dark);
+            color: var(--bg-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            z-index: 1000;
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* SECTION 2: SCULPTED LIGHT ARCHITECTURAL CANVAS */
+        .sculpted-section {
+            background-color: var(--bg-light);
+            color: var(--ink-light);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            box-shadow: 0 -20px 52px rgba(0,0,0,0.28);
+            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+        }
+
+        .section-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            margin-bottom: 4rem;
+            max-width: 700px;
+        }
+
+        .section-tag {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .section-title {
+            font-size: clamp(2.25rem, 4.5vw, 3.75rem);
+            line-height: 1.1;
+            color: var(--ink-light);
+        }
+
+        /* ASYMMETRIC EDITORIAL SERVICE SHOWCASE */
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            border-top: 1px solid rgba(21, 24, 31, 0.15);
+        }
+
+        @media (min-width: 900px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .service-card {
+            padding: 3rem 2rem;
+            border-bottom: 1px solid rgba(21, 24, 31, 0.15);
+            position: relative;
+            transition: background 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+
+        @media (min-width: 900px) {
+            .service-card:nth-child(odd) {
+                border-right: 1px solid rgba(21, 24, 31, 0.15);
+            }
+        }
+
+        .service-card:hover {
+            background: rgba(216, 168, 122, 0.05);
+        }
+
+        .service-card.highlight {
+            background: var(--surface-light);
+            border-radius: 16px;
+            border: none;
+            padding: 3.5rem 2.5rem;
+            margin: 1rem 0;
+        }
+
+        @media (min-width: 900px) {
+            .service-card.highlight {
+                grid-column: span 2;
+            }
+        }
+
+        .service-number {
+            font-family: var(--font-serif);
+            font-size: 1.1rem;
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .service-info h3 {
+            font-size: clamp(1.5rem, 2.5vw, 2rem);
+            margin-bottom: 0.75rem;
+            color: var(--ink-light);
+        }
+
+        .service-info p {
+            font-size: 1rem;
+            color: rgba(21, 24, 31, 0.75);
+            line-height: 1.6;
+        }
+
+        /* KINETIC TYPOGRAPHY BAND */
+        .kinetic-band {
+            background: var(--bg-dark);
+            color: var(--ink-dark);
+            padding: 5rem 0;
+            overflow: hidden;
+            position: relative;
+            margin: 6rem calc(-50vw + 50%);
+            width: 100vw;
+        }
+
+        .kinetic-track {
+            display: flex;
+            white-space: nowrap;
+            gap: 3rem;
+            animation: scrollTicker 25s linear infinite;
+        }
+
+        .kinetic-item {
+            font-family: var(--font-serif);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 600;
+            color: var(--ink-dark);
+            display: inline-flex;
+            align-items: center;
+            gap: 3rem;
+        }
+
+        .kinetic-item span {
+            color: var(--accent);
+            font-size: 2rem;
+        }
+
+        @keyframes scrollTicker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* PRACTICAL INFO & FAQ SECTION */
+        .info-faq-section {
+            padding: 4rem 0;
+        }
+
+        .faq-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+
+        @media (min-width: 900px) {
+            .faq-grid {
+                grid-template-columns: 1fr 1.5fr;
+                gap: 5rem;
+            }
+        }
+
+        .info-box {
+            background: var(--surface-light);
+            padding: 2.5rem;
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .info-box h3 {
+            font-size: 1.75rem;
+            color: var(--ink-light);
+        }
+
+        .info-box p {
+            color: rgba(21, 24, 31, 0.75);
+        }
+
+        .accordion {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details {
+            background: var(--surface-light);
+            border-radius: 12px;
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(21, 24, 31, 0.08);
+        }
+
+        details[open] {
+            background: #fff;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        summary {
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--ink-light);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '+';
+            font-size: 1.5rem;
+            color: var(--accent);
+            font-weight: 400;
+            transition: transform 0.3s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        details p {
+            margin-top: 1rem;
+            color: rgba(21, 24, 31, 0.75);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* DEEP DARK CLOSING CONTACT & MAPS BAND */
+        .closing-band {
+            background-color: var(--bg-dark);
+            color: var(--ink-dark);
+            padding: clamp(6rem, 10vw, 9rem) 1.5rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            margin-top: -24px;
+            z-index: 4;
+        }
+
+        .closing-content {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .closing-title {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            line-height: 1.1;
+            color: var(--ink-dark);
+        }
+
+        .closing-subtitle {
+            font-size: 1.15rem;
+            color: rgba(245, 243, 238, 0.8);
+            max-width: 600px;
+        }
+
+        .footer-note {
+            margin-top: 4rem;
+            font-size: 0.8rem;
+            color: rgba(245, 243, 238, 0.4);
+            max-width: 500px;
+            line-height: 1.5;
+        }
+
+        /* MOBILE BOTTOM BAR */
+        .mobile-bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(24, 20, 18, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid rgba(245, 243, 238, 0.12);
+            padding: 0.875rem 1.25rem;
+            display: flex;
+            gap: 1rem;
+            z-index: 1000;
+        }
+
+        @media (min-width: 769px) {
+            .mobile-bottom-bar {
+                display: none;
+            }
+        }
+
+        .mobile-btn {
+            flex: 1;
+            padding: 0.75rem;
+            border-radius: 9999px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.875rem;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .mobile-btn-primary {
+            background: var(--accent);
+            color: var(--bg-dark);
+        }
+
+        .mobile-btn-secondary {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--ink-dark);
+            border: 1px solid rgba(245, 243, 238, 0.15);
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#D8A87A;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#181412!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/hair-salon.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#181412 68%,transparent) 0%,color-mix(in srgb,#181412 58%,transparent) 46%,color-mix(in srgb,#181412 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#D8A87A;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#D8A87A 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- FLOATING PILL NAVBAR -->
+    <nav class="nav-container">
+        <a href="#" class="nav-brand">
+            <div class="nav-monogram">S</div>
+            <span class="nav-title">Style House Salon</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#leistungen">Leistungen</a></li>
+            <li><a href="#beratung">Philosophie</a></li>
+            <li><a href="#kontakt">Kontakt & Anfahrt</a></li>
+        </ul>
+        <a href="tel:+498924637725" class="nav-cta">Jetzt anrufen</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="rating-pill">
+                <span class="rating-stars">★★★★★</span>
+                <span>4.8 von 5 Sternen (69 Google-Bewertungen)</span>
+            </div>
+            <h1>Präzises Handwerk. Perfekte Farbharmonie.</h1>
+            <p class="hero-subtitle">Erleben Sie exklusive Haarschnitte und maßgeschneidertes Styling in entspannter, persönlicher Atmosphäre mitten in München.</p>
+            <div class="hero-cta-group">
+                <a href="tel:+498924637725" class="btn-primary">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    Jetzt anrufen
+                </a>
+                <a href="https://www.google.com/maps/place/Style+House+Salon/@48.1357723,11.5412365,14z/data=!4m8!1m2!2m1!1sStyle+House+Salon!3m4!1s0x479dd911717a8fcd:0x3e4571760ba8c0b2!8m2!3d48.1357723!4d11.5412365" target="_blank" rel="noopener noreferrer" class="btn-secondary-glass">
+                    Route starten
+                </a>
+            </div>
+        </div>
+
+        <!-- INFO DOCK -->
+        <div class="info-dock">
+            <div class="dock-item">
+                <span class="dock-label">Fachbereich</span>
+                <span class="dock-value">Friseursalon & Styling <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Friseursalon &amp; Styling">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="26" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 4" stroke-opacity="0.35"/><g class="tv10-snip-top"><line x1="21" y1="22" x2="50" y2="39" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="17" cy="20" r="5" stroke="currentColor" stroke-width="1.9"/></g><g class="tv10-snip-bot"><line x1="21" y1="42" x2="50" y2="25" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="17" cy="44" r="5" stroke="currentColor" stroke-width="1.9"/></g><circle cx="34.5" cy="32" r="2.6" fill="#D8A87A"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Friseursalon &amp; Styling</span>
+      <span class="tv10-sub">Schnitt · Farbe · Beratung</span>
+    </div>
+  </div></span>
+            </div>
+            <div class="dock-item">
+                <span class="dock-label">Standort</span>
+                <div class="dock-value">
+                    <span id="address-text">Gollierstraße 32, 80339 München</span>
+                    <button class="copy-btn" onclick="copyAddress()">Kopieren</button>
+                </div>
+            </div>
+            <div class="dock-item">
+                <span class="dock-label">Direktkontakt</span>
+                <div class="dock-value">
+                    <a href="tel:+498924637725" style="color: inherit; text-decoration: none;">+49 89 24637725</a>
+                    <a href="https://www.google.com/maps/place/Style+House+Salon/@48.1357723,11.5412365,14z/data=!4m8!1m2!2m1!1sStyle+House+Salon!3m4!1s0x479dd911717a8fcd:0x3e4571760ba8c0b2!8m2!3d48.1357723!4d11.5412365" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none; font-size: 0.85rem;">Google Maps →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: SCULPTED LIGHT ARCHITECTURAL CANVAS -->
+    <section class="sculpted-section" id="leistungen">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Unsere Expertise</span>
+                <h2 class="section-title">Maßgeschneiderte Ästhetik für Ihr Haar.</h2>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-number">01</span>
+                    <div class="service-info">
+                        <h3>Präzisionsschnitt</h3>
+                        <p>Individuell auf Ihre Gesichtsform und Haarstruktur abgestimmte Schnitte, die Eleganz mit unkomplizierter Alltagstauglichkeit verbinden.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <span class="service-number">02</span>
+                    <div class="service-info">
+                        <h3>Farbharmonie & Tönung</h3>
+                        <p>Von sanften Reflexen bis zu ausdrucksstarken Farbnuancen – wir kreieren lebendige, gesunde Farbergebnisse mit höchster Sorgfalt.</p>
+                    </div>
+                </div>
+                <div class="service-card highlight">
+                    <span class="service-number">03</span>
+                    <div class="service-info">
+                        <h3>Styling & Event-Looks</h3>
+                        <p>Ob eleganter Look für besondere Anlässe oder moderne Wellen – unser Styling bringt Ihre Persönlichkeit zum Strahlen und hält zuverlässig.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <span class="service-number">04</span>
+                    <div class="service-info">
+                        <h3>Pflege & Beratung</h3>
+                        <p>Tiefenwirksame Pflegebehandlungen und eine ehrliche, typgerechte Beratung für langanhaltend gesundes und glänzendes Haar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- KINETIC TYPOGRAPHY BAND -->
+        <div class="kinetic-band">
+            <div class="kinetic-track">
+                <div class="kinetic-item">Style House Salon <span>✦</span> Gollierstraße 32 <span>✦</span> München <span>✦</span> Präzision & Stil <span>✦</span></div>
+                <div class="kinetic-item">Style House Salon <span>✦</span> Gollierstraße 32 <span>✦</span> München <span>✦</span> Präzision & Stil <span>✦</span></div>
+            </div>
+        </div>
+
+        <!-- PRACTICAL INFO & FAQ -->
+        <div class="section-container info-faq-section" id="beratung">
+            <div class="faq-grid">
+                <div class="info-box">
+                    <h3>Besuchen Sie uns in München</h3>
+                    <p>Unser Salon befindet sich zentral in der Gollierstraße 32 im Herzen von München. Wir freuen uns darauf, Sie in entspannter Atmosphäre willkommen zu heißen.</p>
+                    <p>Für Terminvereinbarungen oder persönliche Fragen sind wir direkt telefonisch für Sie erreichbar.</p>
+                    <a href="https://www.google.com/maps/place/Style+House+Salon/@48.1357723,11.5412365,14z/data=!4m8!1m2!2m1!1sStyle+House+Salon!3m4!1s0x479dd911717a8fcd:0x3e4571760ba8c0b2!8m2!3d48.1357723!4d11.5412365" target="_blank" rel="noopener noreferrer" class="btn-primary" style="align-self: flex-start; margin-top: 0.5rem;">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                </div>
+
+                <div class="accordion">
+                    <details open>
+                        <summary>Wie vereinbare ich am besten einen Termin?</summary>
+                        <p>Am schnellsten und unkompliziertesten erreichen Sie uns telefonisch während unserer Besuchs- und Öffnungszeiten. Gerne besprechen wir Ihr Anliegen direkt im persönlichen Gespräch.</p>
+                    </details>
+                    <details>
+                        <summary>Bieten Sie eine individuelle Typberatung an?</summary>
+                        <p>Ja, vor jeder Behandlung nehmen wir uns Zeit für ein ausführliches Beratungsgespräch, um Schnitt und Farbe optimal auf Ihren Typ und Ihre Wünsche abzustimmen.</p>
+                    </details>
+                    <details>
+                        <summary>Wo befindet sich der Salon genau?</summary>
+                        <p>Sie finden uns in der Gollierstraße 32 in 80339 München. Der Standort ist sowohl mit öffentlichen Verkehrsmitteln als auch mit dem Auto gut erreichbar.</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEEP DARK CLOSING CONTACT & MAPS BAND -->
+    <section class="closing-band" id="kontakt">
+        <div class="closing-content">
+            <span class="section-tag">Ihr Termin</span>
+            <h2 class="closing-title">Bereit für Ihren neuen Look?</h2>
+            <p class="closing-subtitle">Rufen Sie uns an oder besuchen Sie uns direkt in der Gollierstraße 32 in München. Wir freuen uns auf Sie.</p>
+            
+            <div class="hero-cta-group">
+                <a href="tel:+498924637725" class="btn-primary">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    Jetzt anrufen: +49 89 24637725
+                </a>
+                <a href="https://www.google.com/maps/place/Style+House+Salon/@48.1357723,11.5412365,14z/data=!4m8!1m2!2m1!1sStyle+House+Salon!3m4!1s0x479dd911717a8fcd:0x3e4571760ba8c0b2!8m2!3d48.1357723!4d11.5412365" target="_blank" rel="noopener noreferrer" class="btn-secondary-glass">
+                    Route auf Google Maps öffnen
+                </a>
+            </div>
+
+            <div class="footer-note">
+                Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+            </div>
+        </div>
+    </section>
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+498924637725" class="mobile-btn mobile-btn-primary">
+            Jetzt anrufen
+        </a>
+        <a href="https://www.google.com/maps/place/Style+House+Salon/@48.1357723,11.5412365,14z/data=!4m8!1m2!2m1!1sStyle+House+Salon!3m4!1s0x479dd911717a8fcd:0x3e4571760ba8c0b2!8m2!3d48.1357723!4d11.5412365" target="_blank" rel="noopener noreferrer" class="mobile-btn mobile-btn-secondary">
+            Route starten
+        </a>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="toast">Adresse in Zwischenablage kopiert!</div>
+
+    <script>
+        function copyAddress() {
+            const addressText = document.getElementById('address-text').innerText;
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>

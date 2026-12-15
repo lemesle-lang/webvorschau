@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Hand &amp; Fuß Studio Isabelle Schubert in Frankfurt-Mitte-Nord. Bewertet mit 4.8★ (10 Google-Bewertungen).">
+  <meta property="og:title" content="Hand &amp; Fuß Studio Isabelle Schubert — Kosmetikstudio in Frankfurt-Mitte-Nord">
+  <meta property="og:description" content="Hand &amp; Fuß Studio Isabelle Schubert in Frankfurt-Mitte-Nord. Bewertet mit 4.8★ (10 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EH%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hand & Fuß Studio Isabelle Schubert | Kosmetik Frankfurt-Mitte-Nord</title>
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-dark: #141715;
+            --surface-dark: #1E2420;
+            --text-dark-primary: #F5F3EE;
+            --text-dark-secondary: #B5B9B2;
+            
+            --bg-light: #F6F7F4;
+            --surface-light: #ECEEE9;
+            --text-light-primary: #15181F;
+            --text-light-secondary: #5A5F68;
+            
+            --accent: #DEC092;
+            --accent-hover: #C5A473;
+            
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(21, 24, 31, 0.12);
+            
+            --font-serif: "Cormorant Garamond", Georgia, serif;
+            --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+            
+            --radius-sculpted: clamp(24px, 3vw, 40px);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-dark);
+            color: var(--text-dark-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, .serif-font {
+            font-family: var(--font-serif);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        /* --- STAGGERED ENTRANCE --- */
+        @keyframes fadeInSlide {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-h1 { animation: fadeInSlide 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+        .animate-sub { animation: fadeInSlide 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.12s forwards; opacity: 0; }
+        .animate-cta { animation: fadeInSlide 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.24s forwards; opacity: 0; }
+
+        /* --- FLOATING NAVBAR --- */
+        .nav-container {
+            position: fixed;
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            z-index: 100;
+            background: rgba(20, 23, 21, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 9999px;
+            padding: 0.85rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-brand {
+            font-family: var(--font-serif);
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text-dark-primary);
+            text-decoration: none;
+            letter-spacing: -0.01em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text-dark-secondary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-dark-primary);
+        }
+
+        .nav-cta {
+            background-color: var(--accent);
+            color: #141715;
+            padding: 0.6rem 1.25rem;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero-section {
+            position: relative;
+            min-height: auto;
+            padding: clamp(6rem, 10vw, 8rem) 5% clamp(3rem, 5vw, 4.5rem);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .hero-grid {
+            width: min(100%, 1300px);
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .city-tag {
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--accent);
+            padding-bottom: 0.25rem;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(2.75rem, 5.5vw, 5rem);
+            line-height: 1.05;
+            margin-bottom: 1.5rem;
+            color: var(--text-dark-primary);
+        }
+
+        .hero-content p {
+            font-size: clamp(1.05rem, 1.2vw, 1.25rem);
+            color: var(--text-dark-secondary);
+            margin-bottom: 2.5rem;
+            max-width: 38ch;
+            line-height: 1.6;
+        }
+
+        .hero-ctas {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #141715;
+            padding: 0.9rem 2rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.2s ease;
+            font-size: 0.95rem;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-dark-primary);
+            border: 1px solid var(--border-dark);
+            padding: 0.9rem 2rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            backdrop-filter: blur(10px);
+            transition: all 0.2s ease;
+            font-size: 0.95rem;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(245, 243, 238, 0.3);
+            transform: translateY(-2px);
+        }
+
+        /* --- 3D MONOLITH CARD --- */
+        .hero-stage {
+            perspective: 1200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .monolith-card {
+            width: 100%;
+            max-width: 440px;
+            background: rgba(20, 22, 26, 0.78);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--border-dark);
+            border-radius: 24px;
+            padding: 2.5rem;
+            transform: rotateY(-9deg) rotateX(4deg);
+            transform-style: preserve-3d;
+            position: relative;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+        }
+
+        .floating-badge {
+            position: absolute;
+            top: -1.25rem;
+            right: 2rem;
+            background: var(--accent);
+            color: #141715;
+            padding: 0.5rem 1.25rem;
+            border-radius: 9999px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            transform: translateZ(48px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .rating-box {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.75rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .rating-score {
+            font-family: var(--font-serif);
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--text-dark-primary);
+            line-height: 1;
+        }
+
+        .stars {
+            color: var(--accent);
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            margin-bottom: 0.2rem;
+        }
+
+        .rating-count {
+            font-size: 0.85rem;
+            color: var(--text-dark-secondary);
+        }
+
+        .address-box {
+            font-size: 0.95rem;
+            color: var(--text-dark-secondary);
+            margin-bottom: 1.5rem;
+        }
+
+        .address-box strong {
+            display: block;
+            color: var(--text-dark-primary);
+            font-size: 1.1rem;
+            margin-bottom: 0.3rem;
+            font-family: var(--font-serif);
+        }
+
+        .card-actions {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .action-btn {
+            flex: 1;
+            padding: 0.75rem 1rem;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-align: center;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            border: 1px solid var(--border-dark);
+            background: rgba(255,255,255,0.03);
+            color: var(--text-dark-primary);
+        }
+
+        .action-btn:hover {
+            background: rgba(255,255,255,0.08);
+            border-color: var(--accent);
+        }
+
+        /* --- TOAST NOTIFICATION --- */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--text-dark-primary);
+            color: var(--bg-dark);
+            padding: 0.75rem 1.75rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            z-index: 1000;
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* --- KINETIC TYPOGRAPHY BAND --- */
+        .kinetic-band {
+            background: var(--surface-dark);
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+            padding: 2.5rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .kinetic-track {
+            display: inline-flex;
+            gap: 3rem;
+            animation: scrollTicker 25s linear infinite;
+        }
+
+        .kinetic-item {
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--text-dark-secondary);
+            display: inline-flex;
+            align-items: center;
+            gap: 3rem;
+        }
+
+        .kinetic-item span {
+            color: var(--accent);
+            font-size: 1rem;
+        }
+
+        @keyframes scrollTicker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* --- SECTION 2: LIGHT ARCHITECTURAL CANVAS --- */
+        .light-section {
+            background-color: var(--bg-light);
+            color: var(--text-light-primary);
+            border-radius: var(--radius-sculpted) var(--radius-sculpted) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            padding: clamp(5rem, 8vw, 8rem) 5%;
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin-bottom: 4rem;
+        }
+
+        .section-header span {
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: #8C734B;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2.25rem, 4vw, 3.5rem);
+            line-height: 1.15;
+            color: var(--text-light-primary);
+        }
+
+        /* --- ASYMMETRIC BENTO EDITORIAL --- */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 2rem;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .bento-featured {
+            background: var(--text-light-primary);
+            color: var(--bg-light);
+            padding: 3.5rem;
+            border-radius: 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bento-featured h3 {
+            font-size: clamp(1.75rem, 3vw, 2.5rem);
+            margin-bottom: 1.5rem;
+            color: #F6F7F4;
+        }
+
+        .bento-featured p {
+            color: #C5C8C1;
+            font-size: 1.05rem;
+            line-height: 1.7;
+            max-width: 40ch;
+        }
+
+        .services-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .service-card {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            padding: 2rem 2.5rem;
+            border-radius: 20px;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-3px);
+            border-color: rgba(21, 24, 31, 0.3);
+        }
+
+        .service-card h4 {
+            font-size: 1.35rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-light-primary);
+        }
+
+        .service-card p {
+            color: var(--text-light-secondary);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* --- DARK WHY-US & FAQ SECTION --- */
+        .dark-details-section {
+            background-color: var(--bg-dark);
+            color: var(--text-dark-primary);
+            padding: clamp(5rem, 8vw, 8rem) 5%;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--border-dark);
+            padding: 1.75rem 0;
+        }
+
+        .faq-item summary {
+            font-family: var(--font-serif);
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: var(--text-dark-primary);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq-item summary::after {
+            content: "+";
+            font-size: 1.5rem;
+            color: var(--accent);
+            font-family: var(--font-sans);
+            font-weight: 300;
+            transition: transform 0.2s ease;
+        }
+
+        .faq-item[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            color: var(--text-dark-secondary);
+            margin-top: 1rem;
+            font-size: 1rem;
+            line-height: 1.7;
+            max-width: 75ch;
+        }
+
+        /* --- CONTACT & FOOTER BAND --- */
+        .footer-band {
+            background-color: #0E100E;
+            color: var(--text-dark-primary);
+            padding: clamp(5rem, 8vw, 8rem) 5% 3rem;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .footer-grid {
+            max-width: 1300px;
+            margin: 0 auto 5rem;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .footer-info h2 {
+            font-size: clamp(2.25rem, 4vw, 3.5rem);
+            margin-bottom: 1.5rem;
+            color: var(--text-dark-primary);
+        }
+
+        .footer-info p {
+            color: var(--text-dark-secondary);
+            font-size: 1.1rem;
+            margin-bottom: 2.5rem;
+            max-width: 45ch;
+        }
+
+        .footer-meta {
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            padding: 2.5rem;
+            border-radius: 20px;
+        }
+
+        .footer-meta h4 {
+            font-family: var(--font-serif);
+            font-size: 1.35rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark-primary);
+        }
+
+        .footer-meta p {
+            color: var(--text-dark-secondary);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .legal-notice {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border-dark);
+            font-size: 0.8rem;
+            color: var(--text-dark-secondary);
+            text-align: center;
+        }
+
+        /* --- MOBILE BOTTOM BAR --- */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(20, 23, 21, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.75rem 1rem;
+            z-index: 1000;
+            justify-content: space-around;
+            gap: 0.75rem;
+        }
+
+        .mobile-btn {
+            flex: 1;
+            padding: 0.75rem;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-align: center;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+        }
+
+        .mobile-btn-call {
+            background: var(--accent);
+            color: #141715;
+        }
+
+        .mobile-btn-map {
+            background: rgba(255,255,255,0.08);
+            color: var(--text-dark-primary);
+            border: 1px solid var(--border-dark);
+        }
+
+        @media (max-width: 968px) {
+            .hero-grid, .bento-grid, .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            .nav-links {
+                display: none;
+            }
+            .hero-stage {
+                order: -1;
+            }
+            .monolith-card {
+                transform: none;
+                max-width: 100%;
+            }
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 70px;
+            }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#DEC092;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#141715!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/beauty-spa.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#141715 68%,transparent) 0%,color-mix(in srgb,#141715 58%,transparent) 46%,color-mix(in srgb,#141715 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#DEC092;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#DEC092 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- FLOATING NAVBAR -->
+    <nav class="nav-container">
+        <a href="#" class="nav-brand">Hand & Fuß Studio Isabelle Schubert</a>
+        <ul class="nav-links">
+            <li><a href="#leistungen">Leistungen</a></li>
+            <li><a href="#philosophie">Philosophie</a></li>
+            <li><a href="#kontakt">Kontakt & Route</a></li>
+        </ul>
+        <a href="tel:+496997204999" class="nav-cta">Jetzt anrufen</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" data-hero-bg="true">
+        <div class="hero-grid">
+            
+            <!-- Left Column -->
+            <div class="hero-content">
+                <span class="city-tag animate-h1">Frankfurt-Mitte-Nord</span>
+                <h1 class="animate-h1">Zeitlose Ästhetik & bewusste Hautpflege</h1>
+                <p class="animate-sub">Erleben Sie hochwirksame Kosmetik und professionelle Pflege in einer ruhigen, entspannten Atmosphäre im Herzen von Frankfurt. Isabelle Schubert widmet sich ganz Ihrer natürlichen Ausstrahlung.</p>
+                <div class="hero-ctas animate-cta">
+                    <a href="tel:+496997204999" class="btn-primary">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Jetzt anrufen
+                    </a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Hand%20%26%20Fu%C3%9F%20Studio%20Isabelle%20Schubert%20K810%20478%2C%2060433%20Frankfurt-Mitte-Nord" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                        Route starten
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Column: 3D Monolith Card -->
+            <div class="hero-stage">
+                <div class="monolith-card">
+                    <div class="floating-badge">Exzellenz</div>
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Kosmetik &amp; Hautpflege">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.28" class="tv10-ripple-1"/><circle cx="32" cy="32" r="17" stroke="#DEC092" stroke-width="1.4" stroke-opacity="0.55" class="tv10-ripple-2"/><path d="M32 18 C39 24, 41 34, 32 45 C23 34, 25 24, 32 18 Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><line x1="32" y1="23" x2="32" y2="45" stroke="#DEC092" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Kosmetik &amp; Hautpflege</span>
+      <span class="tv10-sub">Gesichtspflege · Ruhe · Regeneration</span>
+    </div>
+  </div>
+                    
+                    <div class="rating-box" style="margin-top: 1.5rem;">
+                        <div class="rating-score">4.8</div>
+                        <div>
+                            <div class="stars">★★★★★</div>
+                            <div class="rating-count">Basierend auf 10 Bewertungen</div>
+                        </div>
+                    </div>
+
+                    <div class="address-box">
+                        <strong>Standort Frankfurt</strong>
+                        <span>K810 478<br>60433 Frankfurt-Mitte-Nord</span>
+                    </div>
+
+                    <div class="card-actions">
+                        <button class="action-btn" onclick="copyAddress()">Adresse kopieren</button>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Hand%20%26%20Fu%C3%9F%20Studio%20Isabelle%20Schubert%20K810%20478%2C%2060433%20Frankfurt-Mitte-Nord" target="_blank" rel="noopener noreferrer" class="action-btn">Auf Karte ansehen</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- KINETIC TYPOGRAPHY BAND -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            <div class="kinetic-item">Kosmetik & Hautpflege <span>/</span></div>
+            <div class="kinetic-item">Individuelle Betreuung <span>/</span></div>
+            <div class="kinetic-item">Frankfurt-Mitte-Nord <span>/</span></div>
+            <div class="kinetic-item">Hand & Fuß Studio <span>/</span></div>
+            <div class="kinetic-item">Kosmetik & Hautpflege <span>/</span></div>
+            <div class="kinetic-item">Individuelle Betreuung <span>/</span></div>
+            <div class="kinetic-item">Frankfurt-Mitte-Nord <span>/</span></div>
+            <div class="kinetic-item">Hand & Fuß Studio <span>/</span></div>
+        </div>
+    </div>
+
+    <!-- SECTION 2: LIGHT ARCHITECTURAL CANVAS -->
+    <section class="light-section" id="leistungen">
+        <div class="section-header">
+            <span>Fachbereich & Philosophie</span>
+            <h2>Ästhetische Präzision trifft auf spürbare Regeneration.</h2>
+        </div>
+
+        <div class="bento-grid">
+            <!-- Featured Bento Card -->
+            <div class="bento-featured">
+                <div>
+                    <span style="font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); margin-bottom: 1rem; display: block;">Hautgesundheit</span>
+                    <h3>Ganzheitliche Pflege für Hände, Füße und Gesicht</h3>
+                    <p>Jede Behandlung im Studio Isabelle Schubert ist exakt auf die individuellen Bedürfnisse Ihrer Haut abgestimmt. Mit feinem Gespür für Details und hochwertigen Pflegeprodukten sorgen wir für langanhaltendes Wohlbefinden.</p>
+                </div>
+                <div style="margin-top: 3rem;">
+                    <a href="tel:+496997204999" style="color: var(--accent); text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.95rem;">
+                        Persönliche Beratung anfragen &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <!-- Airy Hairline-Divided Service Blocks -->
+            <div class="services-stack">
+                <div class="service-card">
+                    <h4>Fachkosmetik</h4>
+                    <p>Gezielte Gesichtsbehandlungen zur Stärkung der Hautbarriere, für ein klares, ausgeglichenes und strahlendes Hautbild.</p>
+                </div>
+                <div class="service-card">
+                    <h4>Intensive Fußpflege</h4>
+                    <p>Sorgfältige und wohltuende Pflege für beanspruchte Füße – für Gesundheit und Leichtigkeit bei jedem Schritt.</p>
+                </div>
+                <div class="service-card">
+                    <h4>Ästhetische Handpflege</h4>
+                    <p>Klassische Maniküre und feine Nagelpflege für ein gepflegtes, professionelles Auftreten im Alltag.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DARK WHY-US & FAQ SECTION -->
+    <section class="dark-details-section" id="philosophie">
+        <div class="section-header" style="margin-bottom: 3rem;">
+            <span style="color: var(--accent);">Häufige Fragen</span>
+            <h2>Transparenz & Vertrauen</h2>
+        </div>
+
+        <div class="faq-container">
+            <details class="faq-item">
+                <summary>Wie kann ich einen Termin vereinbaren?</summary>
+                <div class="faq-answer">
+                    Termine werden ganz unkompliziert telefonisch vereinbart. Rufen Sie uns einfach direkt an, um Ihr persönliches Anliegen und Ihren Wunschtermin zu besprechen.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>Wo befindet sich das Studio in Frankfurt?</summary>
+                <div class="faq-answer">
+                    Unser Studio liegt zentral in Frankfurt-Mitte-Nord unter der Adresse K810 478, 60433 Frankfurt-Mitte-Nord. Detaillierte Routeninformationen finden Sie direkt über Google Maps.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>Welche Behandlungen werden angeboten?</summary>
+                <div class="faq-answer">
+                    Wir konzentrieren uns auf professionelle Kosmetik, Hautpflege sowie anspruchsvolle Hand- und Fußpflege, stets abgestimmt auf Ihren persönlichen Hauttyp.
+                </div>
+            </details>
+        </div>
+    </section>
+
+    <!-- CONTACT & FOOTER BAND -->
+    <footer class="footer-band" id="kontakt">
+        <div class="footer-grid">
+            <div class="footer-info">
+                <h2>Lassen Sie sich verwöhnen.</h2>
+                <p>Wir freuen uns darauf, Sie persönlich im Studio Isabelle Schubert in Frankfurt-Mitte-Nord willkommen zu heißen.</p>
+                <div class="hero-ctas">
+                    <a href="tel:+496997204999" class="btn-primary">
+                        Jetzt anrufen: +49 69 97204999
+                    </a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Hand%20%26%20Fu%C3%9F%20Studio%20Isabelle%20Schubert%20K810%20478%2C%2060433%20Frankfurt-Mitte-Nord" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                        Aktuelle Öffnungszeiten & Route auf Google Maps
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-meta">
+                <h4>Hand & Fuß Studio Isabelle Schubert</h4>
+                <p>K810 478<br>60433 Frankfurt-Mitte-Nord</p>
+                <p>Telefon: +49 69 97204999</p>
+                <p style="margin-bottom: 0;">Google Bewertung: 4.8 / 5 Sternen (aus 10 Bewertungen)</p>
+            </div>
+        </div>
+
+        <div class="legal-notice">
+            Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+        </div>
+    </footer>
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+496997204999" class="mobile-btn mobile-btn-call">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Anrufen
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Hand%20%26%20Fu%C3%9F%20Studio%20Isabelle%20Schubert%20K810%20478%2C%2060433%20Frankfurt-Mitte-Nord" target="_blank" rel="noopener noreferrer" class="mobile-btn mobile-btn-map">
+            Route
+        </a>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="toast">Adresse in Zwischenablage kopiert</div>
+
+    <script>
+        function copyAddress() {
+            const addressText = "Hand & Fuß Studio Isabelle Schubert, K810 478, 60433 Frankfurt-Mitte-Nord";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 3000);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Allhair — Friseursalon in München-Laim">
+  <meta property="og:description" content="Allhair in München-Laim. Bewertet mit 4.8★ (45 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EA%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allhair – Friseursalon & Styling in München-Laim</title>
+    <meta name="description" content="Ihr exklusiver Friseursalon für präzise Schnitte und individuelle Farbharmonien in München-Laim. Westendstraße 240.">
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-dark: #181412;
+            --surface-dark: #231D1A;
+            --text-light: #F5F3EE;
+            --bg-light: #F8F5F0;
+            --surface-light: #EFE9E0;
+            --text-dark: #15181F;
+            --accent: #D8A87A;
+            --accent-hover: #C59367;
+            --border-light: rgba(21, 24, 31, 0.12);
+            --border-dark: rgba(245, 243, 238, 0.15);
+            --font-heading: "Cormorant Garamond", Georgia, serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* Floating Nav */
+        .nav-container {
+            position: fixed;
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.85rem 1.75rem;
+            background: rgba(35, 29, 26, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 9999px;
+        }
+
+        .nav-logo {
+            font-family: var(--font-heading);
+            font-size: 1.35rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            color: var(--text-light);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .nav-links a {
+            color: var(--text-light);
+            opacity: 0.8;
+            transition: opacity 0.3s var(--transition-smooth);
+        }
+
+        .nav-links a:hover {
+            opacity: 1;
+        }
+
+        .nav-cta {
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.5rem 1.25rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            transition: background 0.3s var(--transition-smooth);
+        }
+
+        .nav-cta:hover {
+            background: var(--accent-hover);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: auto;
+            display: flex;
+            align-items: center;
+            padding: clamp(7rem, 9.5vw, 9rem) 5% clamp(3rem, 5vw, 4.5rem);
+            background-color: var(--bg-dark);
+        }
+
+        .hero-grid {
+            width: min(100%, 1300px);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+        }
+
+        .hero-city-tag {
+            align-self: flex-start;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--accent);
+            font-weight: 600;
+            border-bottom: 1px solid var(--accent);
+            padding-bottom: 0.2rem;
+            animation: fadeIn 0.8s var(--transition-smooth) forwards;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.75rem, 5.5vw, 4.75rem);
+            line-height: 1.05;
+            color: var(--text-light);
+            animation: fadeIn 0.8s 0.12s var(--transition-smooth) both;
+        }
+
+        .hero p {
+            font-size: clamp(1rem
+, 1.2vw, 1.15rem);
+            color: rgba(245, 243, 238, 0.8);
+            max-width: 520px;
+            animation: fadeIn 0.8s 0.2s var(--transition-smooth) both;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 0.5rem;
+            animation: fadeIn 0.8s 0.28s var(--transition-smooth) both;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.9rem 2rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.3s var(--transition-smooth);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-light);
+            border: 1px solid var(--border-dark);
+            padding: 0.9rem 2rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s var(--transition-smooth);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+        }
+
+        /* 3D Monolith Card */
+        .hero-visual-container {
+            perspective: 1200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-card {
+            width: 100%;
+            max-width: 440px;
+            background: rgba(20, 22, 26, 0.78);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--border-dark);
+            border-radius: 24px;
+            padding: 2.5rem;
+            transform: rotateY(-9deg) rotateX(4deg);
+            transform-style: preserve-3d;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+            position: relative;
+            animation: cardFloat 6s ease-in-out infinite alternate;
+        }
+
+        .floating-badge {
+            position: absolute;
+            top: -1.25rem;
+            right: 2rem;
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.5rem 1.25rem;
+            border-radius: 9999px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transform: translateZ(48px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .card-inner {
+            transform: translateZ(20px);
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .rating-box {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding-bottom: 1.25rem;
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .rating-score {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--text-light);
+            line-height: 1;
+        }
+
+        .stars {
+            color: #E6C594;
+            letter-spacing: 0.1em;
+            font-size: 1.1rem;
+        }
+
+        .rating-text {
+            font-size: 0.85rem;
+            color: rgba(245, 243, 238, 0.7);
+        }
+
+        .address-box {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .address-title {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+        }
+
+        .address-content {
+            font-size: 1.05rem;
+            font-weight: 500;
+            color: var(--text-light);
+        }
+
+        .address-actions {
+            display: flex;
+            gap: 0.75rem;
+            margin-top: 0.5rem;
+        }
+
+        .action-btn {
+            flex: 1;
+            padding: 0.65rem 1rem;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            border: 1px solid var(--border-dark);
+            background: rgba(255, 255, 255, 0.03);
+            color: var(--text-light);
+            transition: all 0.2s ease;
+            text-align: center;
+        }
+
+        .action-btn:hover {
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--text-light);
+            color: var(--bg-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.4s var(--transition-smooth);
+            z-index: 1000;
+            pointer-events: none;
+        }
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background: var(--surface-dark);
+            padding: 1.5rem 0;
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: marquee 25s linear infinite;
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: rgba(245, 243, 238, 0.7);
+            letter-spacing: 0.05em;
+        }
+
+        .kinetic-track span {
+            margin: 0 2rem;
+            color: var(--accent);
+        }
+
+        /* Section 2: Crisp Light Architectural Canvas */
+        .light-section {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            padding: clamp(5rem, 8vw, 8rem) 5%;
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+        }
+
+        .section-header {
+            max-width: 1200px;
+            margin: 0 auto 4rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            flex-wrap: wrap;
+            gap: 2rem;
+            border-bottom: 1px solid var(--border-light);
+            padding-bottom: 2rem;
+        }
+
+        .section-title-group h2 {
+            font-size: clamp(2.25rem, 4vw, 3.5rem);
+            line-height: 1.1;
+            color: var(--text-dark);
+        }
+
+        .section-title-group p {
+            font-size: 1.05rem;
+            color: rgba(21, 24, 31, 0.7);
+            margin-top: 0.75rem;
+        }
+
+        .section-badge {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: #8C6A48;
+            font-weight: 600;
+        }
+
+        /* Bento Grid */
+        .bento-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1.5rem;
+        }
+
+        .bento-card {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.3s var(--transition-smooth);
+        }
+
+        .bento-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .bento-featured {
+            grid-column: span 7;
+            background: #15181F;
+            color: var(--text-light);
+            border: none;
+        }
+
+        .bento-standard {
+            grid-column: span 5;
+        }
+
+        .bento-row {
+            grid-column: span 4;
+        }
+
+        .bento-card h3 {
+            font-size: clamp(1.5rem, 2vw, 2rem);
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .bento-card p {
+            font-size: 0.95rem;
+            opacity: 0.8;
+            line-height: 1.6;
+        }
+
+        .bento-featured p {
+            color: rgba(245, 243, 238, 0.8);
+        }
+
+        .bento-standard p, .bento-row p {
+            color: rgba(21, 24, 31, 0.75);
+        }
+
+        .service-number {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .bento-featured .service-number {
+            color: var(--accent);
+        }
+
+        /* Dark Why-Us & FAQ Section */
+        .dark-details-section {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            padding: clamp(5rem, 8vw, 8rem) 5%;
+            position: relative;
+        }
+
+        .details-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .faq-accordion {
+            margin-top: 3rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details {
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            border-radius: 16px;
+            padding: 1.5rem 2rem;
+            transition: all 0.3s ease;
+        }
+
+        details[open] {
+            border-color: var(--accent);
+        }
+
+        summary {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--text-light);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: "+";
+            font-size: 1.5rem;
+            color: var(--accent);
+            transition: transform 0.3s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        details p {
+            margin-top: 1rem;
+            color: rgba(245, 243, 238, 0.75);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            padding: 5rem 5% 3rem;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .footer-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 4rem;
+            padding-bottom: 4rem;
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .footer-col h4 {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+            color: var(--accent);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .footer-col p, .footer-col a {
+            color: rgba(245, 243, 238, 0.7);
+            font-size: 0.95rem;
+            display: block;
+            margin-bottom: 0.75rem;
+            transition: color 0.2s ease;
+        }
+
+        .footer-col a:hover {
+            color: var(--text-light);
+        }
+
+        .legal-notice {
+            max-width: 1200px;
+            margin: 2rem auto 0;
+            font-size: 0.8rem;
+            color: rgba(245, 243, 238, 0.4);
+            text-align: center;
+            line-height: 1.5;
+        }
+
+        /* Mobile Bottom Bar */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(24, 20, 18, 0.95);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-top: 1px solid var(--border-dark);
+            padding: 1rem 5%;
+            z-index: 1000;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .mobile-bar-btn {
+            flex: 1;
+            text-align: center;
+            padding: 0.75rem;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            border: 1px solid var(--border-dark);
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-light);
+        }
+
+        .mobile-bar-btn.primary {
+            background: var(--accent);
+            color: var(--bg-dark);
+            border-color: var(--accent);
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes cardFloat {
+            0% {
+                transform: rotateY(-9deg) rotateX(4deg) translateY(0);
+            }
+            100% {
+                transform: rotateY(-9deg) rotateX(4deg) translateY(-10px);
+            }
+        }
+
+        @keyframes marquee {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            .hero-visual-container {
+                perspective: none;
+            }
+            .hero-card {
+                transform: none !important;
+                max-width: 100%;
+            }
+            .bento-featured, .bento-standard, .bento-row {
+                grid-column: span 12;
+            }
+            .nav-links {
+                display: none;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 80px;
+            }
+            .hero {
+                padding-top: 6rem;
+            }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#D8A87A;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#181412!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/hair-salon.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#181412 68%,transparent) 0%,color-mix(in srgb,#181412 58%,transparent) 46%,color-mix(in srgb,#181412 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#D8A87A;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#D8A87A 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- Floating Navbar -->
+    <header>
+        <nav class="nav-container">
+            <a href="#" class="nav-logo">Allhair</a>
+            <ul class="nav-links">
+                <li><a href="#leistungen">Leistungen</a></li>
+                <li><a href="#salon">Salon & Atmosphäre</a></li>
+                <li><a href="#kontakt">Kontakt & Route</a></li>
+            </ul>
+            <a href="tel:+498921905623" class="nav-cta">Jetzt anrufen</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <span class="hero-city-tag">München-Laim</span>
+                <h1>Präzision & Stil für Ihr Haar.</h1>
+                <p>Erleben Sie maßgeschneiderte Haarschnitte und feinfühlige Farbberatung in entspannter Atmosphäre mitten in München-Laim. Wir bringen Ihre individuelle Persönlichkeit zum Strahlen.</p>
+                <div class="hero-actions">
+                    <a href="tel:+498921905623" class="btn-primary">Jetzt anrufen</a>
+                    <a href="https://www.google.com/maps/place/Allhair/@48.130153199999995,11.5170225,14z/data=!4m8!1m2!2m1!1sAllhair!3m4!1s0x410901e48be68ca9:0x3ec8cefc4b348007!8m2!3d48.130153199999995!4d11.5170225" target="_blank" rel="noopener noreferrer" class="btn-secondary">Route starten</a>
+                </div>
+            </div>
+
+            <!-- 3D Monolith Card -->
+            <div class="hero-visual-container">
+                <div class="hero-card">
+                    <div class="floating-badge">Empfohlen</div>
+                    <div class="card-inner">
+                        <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Friseursalon &amp; Styling">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="26" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 4" stroke-opacity="0.35"/><g class="tv10-snip-top"><line x1="21" y1="22" x2="50" y2="39" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="17" cy="20" r="5" stroke="currentColor" stroke-width="1.9"/></g><g class="tv10-snip-bot"><line x1="21" y1="42" x2="50" y2="25" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="17" cy="44" r="5" stroke="currentColor" stroke-width="1.9"/></g><circle cx="34.5" cy="32" r="2.6" fill="#D8A87A"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Friseursalon &amp; Styling</span>
+      <span class="tv10-sub">Schnitt · Farbe · Beratung</span>
+    </div>
+  </div>
+                        <div class="rating-box">
+                            <div class="rating-score">4.8</div>
+                            <div>
+                                <div class="stars">★★★★★</div>
+                                <div class="rating-text">Basierend auf 45 Google-Bewertungen</div>
+                            </div>
+                        </div>
+                        <div class="address-box">
+                            <span class="address-title">Standort München-Laim</span>
+                            <span class="address-content" id="salonAddress">Westendstraße 240, 80686 München</span>
+                            <div class="address-actions">
+                                <button class="action-btn" onclick="copyAddress()">Adresse kopieren</button>
+                                <a href="https://www.google.com/maps/place/Allhair/@48.130153199999995,11.5170225,14z/data=!4m8!1m2!2m1!1sAllhair!3m4!1s0x410901e48be68ca9:0x3ec8cefc4b348007!8m2!3d48.130153199999995!4d11.5170225" target="_blank" rel="noopener noreferrer" class="action-btn" style="display:inline-block; line-height:inherit;">Google Maps</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Typography Band -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            Haarschnitt <span>•</span> Farbharmonie <span>•</span> Styling <span>•</span> München-Laim <span>•</span> Allhair <span>•</span> Haarschnitt <span>•</span> Farbharmonie <span>•</span> Styling <span>•</span> München-Laim <span>•</span> Allhair <span>•</span>
+        </div>
+    </div>
+
+    <!-- Section 2: Light Architectural Canvas -->
+    <section class="light-section" id="leistungen">
+        <div class="section-header">
+            <div class="section-title-group">
+                <span class="section-badge">Handwerkskunst & Ästhetik</span>
+                <h2>Unsere Expertise für Ihr Haar</h2>
+                <p>Jedes Haar ist einzigartig. Wir widmen uns Ihrem Look mit feinem Gespür für Details und modernem Handwerk.</p>
+            </div>
+        </div>
+
+        <div class="bento-grid">
+            <div class="bento-card bento-featured">
+                <div>
+                    <div class="service-number">01</div>
+                    <h3>Individuelle Farbberatung & Coloration</h3>
+                    <p>Ob sanfte Reflexe, ausdrucksstarke Strähnen oder eine komplette Farbveränderung: Wir entwickeln ein harmonisches Farbkonzept, das perfekt zu Ihrem Teint und Ihrem Typ passt. Hochwertige Pflegeprodukte schützen dabei die Haarstruktur.</p>
+                </div>
+            </div>
+
+            <div class="bento-card bento-standard">
+                <div>
+                    <div class="service-number">02</div>
+                    <h3>Präzisionsschnitt</h3>
+                    <p>Ein guter Schnitt fällt natürlich und lässt sich im Alltag unkompliziert frisieren. Wir analysieren Ihren Wuchs und kreieren Formen, die Ihre natürliche Ausstrahlung unterstreichen.</p>
+                </div>
+            </div>
+
+            <div class="bento-card bento-row">
+                <div>
+                    <div class="service-number">03</div>
+                    <h3>Styling & Anlässe</h3>
+                    <p>Vom eleganten Abendstyling bis zum natürlichen Look für den Tag – wir sorgen dafür, dass Ihr Haar sitzt.</p>
+                </div>
+            </div>
+
+            <div class="bento-card bento-row">
+                <div>
+                    <div class="service-number">04</div>
+                    <h3>Pflege & Beratung</h3>
+                    <p>Gesundes Haar beginnt an der Wurzel. Wir beraten Sie zu den idealen Pflege- und Stylingroutinen für zu Hause.</p>
+                </div>
+            </div>
+
+            <div class="bento-card bento-row">
+                <div>
+                    <div class="service-number">05</div>
+                    <h3>Wohlfühlatmosphäre</h3>
+                    <p>Genießen Sie Ihre Auszeit vom Alltag in unserem stilvollen Salon im Herzen von München-Laim.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dark Why-Us & FAQ Section -->
+    <section class="dark-details-section" id="salon">
+        <div class="details-container">
+            <div class="section-title-group">
+                <span class="section-badge" style="color: var(--accent);">Häufige Fragen</span>
+                <h2 style="color: var(--text-light); margin-top: 0.5rem;">Wissenswertes für Ihren Besuch</h2>
+            </div>
+
+            <div class="faq-accordion">
+                <details>
+                    <summary>Wie vereinbare ich am besten einen Termin?</summary>
+                    <p>Am schnellsten und einfachsten erreichen Sie uns direkt telefonisch während unserer Öffnungszeiten. Gerne besprechen wir Ihr Anliegen persönlich am Telefon.</p>
+                </details>
+
+                <details>
+                    <summary>Wo befindet sich der Salon genau?</summary>
+                    <p>Sie finden uns zentral gelegen in der Westendstraße 240 in 80686 München-Laim. Der Salon ist gut erreichbar.</p>
+                </details>
+
+                <details>
+                    <summary>Bieten Sie auch Beratungen vorab an?</summary>
+                    <p>Selbstverständlich. Vor jeder Behandlung besprechen wir Ihre Wünsche und Vorstellungen ausführlich, um das optimale Ergebnis für Sie zu erzielen.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="kontakt">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4 style="font-family: var(--font-heading); font-size: 1.5rem; letter-spacing: 0.05em; color: var(--text-light);">Allhair</h4>
+                <p>Ihr Friseursalon für anspruchsvolles Hairstyling und individuelle Farbkonzepte in München-Laim.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Kontakt</h4>
+                <p>Westendstraße 240<br>80686 München-Laim</p>
+                <p style="margin-top: 1rem;">Telefon: <a href="tel:+498921905623" style="display:inline; color: var(--accent);">+49 89 21905623</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Öffnungszeiten & Route</h4>
+                <p>Informationen zu unseren aktuellen Öffnungszeiten sowie direkte Routenplanungen finden Sie auf Google Maps.</p>
+                <a href="https://www.google.com/maps/place/Allhair/@48.130153199999995,11.5170225,14z/data=!4m8!1m2!2m1!1sAllhair!3m4!1s0x410901e48be68ca9:0x3ec8cefc4b348007!8m2!3d48.130153199999995!4d11.5170225" target="_blank" rel="noopener noreferrer" style="color: var(--accent); margin-top: 0.75rem; font-weight: 600;">Aktuelle Öffnungszeiten & Route auf Google Maps →</a>
+            </div>
+        </div>
+        <div class="legal-notice">
+            Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+498921905623" class="mobile-bar-btn primary">Jetzt anrufen</a>
+        <a href="https://www.google.com/maps/place/Allhair/@48.130153199999995,11.5170225,14z/data=!4m8!1m2!2m1!1sAllhair!3m4!1s0x410901e48be68ca9:0x3ec8cefc4b348007!8m2!3d48.130153199999995!4d11.5170225" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">Route starten</a>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">Adresse in die Zwischenablage kopiert!</div>
+
+    <script>
+        function copyAddress() {
+            const addressText = document.getElementById('salonAddress').innerText;
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
