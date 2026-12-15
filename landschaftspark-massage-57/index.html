@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Landschaftspark Massage in Berlin-Spandau. Bewertet mit 5★ (29 Google-Bewertungen).">
+  <meta property="og:title" content="Landschaftspark Massage — Massagestudio in Berlin-Spandau">
+  <meta property="og:description" content="Landschaftspark Massage in Berlin-Spandau. Bewertet mit 5★ (29 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EL%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landschaftspark Massage – Fachbereich Massage & Entspannung in Berlin-Spandau</title>
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-dark: #181513;
+            --surface-dark: #25201D;
+            --text-light: #F5F3EE;
+            --muted-light: #C4BEB5;
+            
+            --bg-light: #F8F5F0;
+            --surface-light: #EEE8DF;
+            --text-dark: #15181F;
+            --muted-dark: #5C6270;
+            
+            --accent: #CFA07A;
+            --accent-hover: #BE8E68;
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(21, 24, 31, 0.1);
+            
+            --font-serif: "Fraunces", Georgia, serif;
+            --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+            
+            --radius-card: clamp(24px, 3vw, 40px);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--font-serif);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        /* FLOATING NAVBAR */
+        .nav-wrapper {
+            position: fixed;
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1280px);
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(24, 21, 19, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 999px;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--text-light);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .nav-monogram {
+            width: 32px;
+            height: 32px;
+            background: var(--accent);
+            color: var(--bg-dark);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-family: var(--font-serif);
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        .nav-links {
+            display: none;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        @media(min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+        }
+
+        .nav-links a {
+            color: var(--muted-light);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-light);
+        }
+
+        .nav-cta {
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.5rem 1.25rem;
+            border-radius: 999px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.85rem;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            background: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        /* HERO SECTION */
+        .hero-section {
+            position: relative;
+            padding: clamp(4.5rem, 7.5vw, 6.5rem) 1rem clamp(3rem, 5vw, 4.5rem);
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: var(--bg-dark);
+        }
+
+        .hero-content {
+            width: min(100%, 1100px);
+            margin: 0 auto;
+            text-align: center;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .rating-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-dark);
+            padding: 0.4rem 1rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            color: var(--muted-light);
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0ms forwards;
+            opacity: 0;
+        }
+
+        .rating-stars {
+            color: var(--accent);
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 6vw, 4.8rem);
+            line-height: 1.1;
+            color: var(--text-light);
+            max-width: 900px;
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 120ms forwards;
+            opacity: 0;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 1.8vw, 1.25rem);
+            color: var(--muted-light);
+            max-width: 650px;
+            line-height: 1.5;
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 200ms forwards;
+            opacity: 0;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 0.5rem;
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 280ms forwards;
+            opacity: 0;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.9rem 2rem;
+            border-radius: 999px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-light);
+            border: 1px solid var(--border-dark);
+            padding: 0.9rem 2rem;
+            border-radius: 999px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95s;
+            backdrop-filter: blur(10px);
+            transition: all 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(245, 243, 238, 0.25);
+            transform: translateY(-2px);
+        }
+
+        /* HERO INFO DOCK */
+        .hero-dock {
+            width: min(100%, 1100px);
+            margin: 4rem auto 0;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            background: rgba(37, 32, 29, 0.6);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 20px;
+            padding: 1.5rem;
+            z-index: 2;
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 360ms forwards;
+            opacity: 0;
+        }
+
+        @media(min-width: 768px) {
+            .hero-dock {
+                grid-template-columns: 1.2fr 1fr 1fr;
+                gap: 1.5rem;
+                align-items: center;
+            }
+        }
+
+        .dock-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            padding: 0.5rem;
+        }
+
+        @media(min-width: 768px) {
+            .dock-item:not(:last-child) {
+                border-right: 1px solid var(--border-dark);
+                padding-right: 1.5rem;
+            }
+        }
+
+        .dock-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--muted-light);
+        }
+
+        .dock-value {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .copy-btn {
+            background: none;
+            border: none;
+            color: var(--accent);
+            cursor: pointer;
+            font-size: 0.8rem;
+            font-family: inherit;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            transition: background 0.2s;
+        }
+
+        .copy-btn:hover {
+            background: rgba(207, 160, 122, 0.1);
+        }
+
+        /* SECTION 2: LIGHT ARCHITECTURAL CANVAS */
+        .light-section {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            border-radius: var(--radius-card) var(--radius-card) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            box-shadow: 0 -20px 52px rgba(0,0,0,0.28);
+            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+        }
+
+        .container {
+            width: min(100%, 1200px);
+            margin: 0 auto;
+        }
+
+        .section-header {
+            margin-bottom: 4rem;
+        }
+
+        .section-tag {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--muted-dark);
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            color: var(--text-dark);
+            max-width: 700px;
+            line-height: 1.15;
+        }
+
+        /* ASYMMETRIC SERVICE SHOWCASE */
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            border-top: 1px solid var(--border-light);
+        }
+
+        .service-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            padding: 2.5rem 0;
+            border-bottom: 1px solid var(--border-light);
+            gap: 1.5rem;
+            transition: background 0.3s ease;
+        }
+
+        @media(min-width: 900px) {
+            .service-row {
+                grid-template-columns: 80px 1.5fr 2fr 120px;
+                align-items: center;
+                padding: 3rem 1.5rem;
+            }
+            .service-row:hover {
+                background: rgba(0,0,0,0.02);
+            }
+        }
+
+        .service-num {
+            font-family: var(--font-serif);
+            font-size: 1.25rem;
+            color: var(--muted-dark);
+        }
+
+        .service-name {
+            font-size: clamp(1.4rem, 2vw, 1.8rem);
+            font-family: var(--font-serif);
+            color: var(--text-dark);
+        }
+
+        .service-desc {
+            font-size: 0.95rem;
+            color: var(--muted-dark);
+            line-height: 1.6;
+        }
+
+        .service-meta {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            text-align: left;
+        }
+
+        @media(min-width: 900px) {
+            .service-meta {
+                text-align: right;
+            }
+        }
+
+        .service-highlight {
+            background: var(--surface-light);
+            border-radius: 16px;
+            padding: 3rem;
+            margin-top: 4rem;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            border: 1px solid var(--border-light);
+        }
+
+        @media(min-width: 768px) {
+            .service-highlight {
+                grid-template-columns: 1fr 1fr;
+                align-items: center;
+            }
+        }
+
+        .highlight-title {
+            font-size: clamp(1.8rem, 3vw, 2.4rem);
+            font-family: var(--font-serif);
+            margin-bottom: 1rem;
+        }
+
+        /* KINETIC TYPOGRAPHY BAND */
+        .kinetic-band {
+            background: var(--bg-dark);
+            color: var(--text-light);
+            padding: 5rem 0;
+            overflow: hidden;
+            position: relative;
+            width: 100%;
+        }
+
+        .marquee-track {
+            display: flex;
+            gap: 3rem;
+            white-space: nowrap;
+            animation: marquee 25s linear infinite;
+            font-family: var(--font-serif);
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            font-weight: 600;
+            color: rgba(245, 243, 238, 0.85);
+        }
+
+        .marquee-item {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+        }
+
+        .marquee-item span {
+            color: var(--accent);
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* PRACTICAL INFO & FAQ */
+        .info-section {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            padding: 7rem 1.5rem;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+        }
+
+        @media(min-width: 900px) {
+            .info-grid {
+                grid-template-columns: 1fr 1.5fr;
+            }
+        }
+
+        .info-card {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            height: fit-content;
+        }
+
+        .info-card h3 {
+            font-size: 1.8rem;
+        }
+
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .faq-item {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: border-color 0.2s;
+        }
+
+        .faq-item:hover {
+            border-color: rgba(21, 24, 31, 0.2);
+        }
+
+        .faq-summary {
+            padding: 1.5rem 2rem;
+            font-weight: 600;
+            font-size: 1.05rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            list-style: none;
+        }
+
+        .faq-summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq-content {
+            padding: 0 2rem 1.5rem 2rem;
+            color: var(--muted-dark);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* DEEP DARK CLOSING CONTACT */
+        .closing-section {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            padding: 8rem 1.5rem 6rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .closing-container {
+            width: min(100%, 900px);
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .closing-title {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            color: var(--text-light);
+            line-height: 1.15;
+        }
+
+        .closing-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        /* FOOTER */
+        .site-footer {
+            background-color: var(--bg-dark);
+            border-top: 1px solid var(--border-dark);
+            padding: 3rem 1.5rem;
+            color: var(--muted-light);
+            font-size: 0.85rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            width: min(100%, 1100px);
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        /* MOBILE BOTTOM BAR */
+        .mobile-bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(24, 21, 19, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--border-dark);
+            display: flex;
+            padding: 0.75rem 1rem;
+            gap: 0.75rem;
+            z-index: 1000;
+        }
+
+        @media(min-width: 769px) {
+            .mobile-bottom-bar {
+                display: none;
+            }
+        }
+
+        .m-bar-btn {
+            flex: 1;
+            padding: 0.75rem;
+            border-radius: 999px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+        }
+
+        .m-bar-primary {
+            background: var(--accent);
+            color: var(--bg-dark);
+        }
+
+        .m-bar-secondary {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text-light);
+            border: 1px solid var(--border-dark);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(16px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Toast notification */
+        .toast {
+            position: fixed;
+            bottom: 5rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.6rem 1.25rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            opacity: 0;
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 2000;
+            pointer-events: none;
+        }
+        .toast.show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#CFA07A;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#181513!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/massage.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#181513 68%,transparent) 0%,color-mix(in srgb,#181513 58%,transparent) 46%,color-mix(in srgb,#181513 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#CFA07A;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#CFA07A 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- FLOATING NAVBAR -->
+    <nav class="nav-wrapper">
+        <div class="nav-container">
+            <a href="#" class="nav-brand">
+                <div class="nav-monogram">LP</div>
+                <span>Landschaftspark Massage</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#leistungen">Leistungen</a></li>
+                <li><a href="#philosophie">Philosophie</a></li>
+                <li><a href="#kontakt">Kontakt & Standort</a></li>
+            </ul>
+            <a href="tel:+491777619294" class="nav-cta">Jetzt anrufen</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="rating-pill">
+                <span class="rating-stars">★★★★★</span>
+                <span>5.0 / 5 Bewertung (29 Google-Rezensionen)</span>
+            </div>
+            
+            <h1 class="hero-title">Innere Ruhe finden im Herzen von Berlin-Spandau</h1>
+            
+            <p class="hero-subtitle">
+                Erleben Sie professionelle Massage & Entspannung in einer Atmosphäre vollkommener Geborgenheit. Gönnen Sie Ihrem Körper die wohltuende Auszeit, die er verdient.
+            </p>
+            
+            <div class="hero-actions">
+                <a href="https://wa.me/491777619294" target="_blank" rel="noopener noreferrer" class="btn-primary">Per WhatsApp schreiben</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Landschaftspark%2520Massage&query_place_id=ChIJTbm6lrf3qEcR4db5eINxEpo" target="_blank" rel="noopener noreferrer" class="btn-secondary">Route starten</a>
+            </div>
+        </div>
+
+        <!-- HERO INFO DOCK -->
+        <div class="hero-dock">
+            <div class="dock-item">
+                <div class="dock-label">Atmosphäre</div>
+                <div class="dock-value">
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Massage &amp; Entspannung">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="34" r="22" stroke="#CFA07A" stroke-width="1.2" stroke-opacity="0.35" class="tv10-ripple-1"/><ellipse cx="32" cy="45" rx="16" ry="5.5" stroke="currentColor" stroke-width="1.9"/><ellipse cx="32" cy="35.5" rx="12" ry="4.5" stroke="currentColor" stroke-width="1.9"/><ellipse cx="32" cy="27" rx="8" ry="3.5" stroke="#CFA07A" stroke-width="2"/><path d="M32 14 C35 17, 35 20, 32 22 C29 20, 29 17, 32 14 Z" fill="#CFA07A" class="tv10-pulse"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Massage &amp; Entspannung</span>
+      <span class="tv10-sub">Wohlbefinden · Lockerung · Ruhe</span>
+    </div>
+  </div>
+                    <span>Fachbereich Entspannung</span>
+                </div>
+            </div>
+            <div class="dock-item">
+                <div class="dock-label">Standort</div>
+                <div class="dock-value">
+                    <span id="address-text">Am Landschaftspark Gatow 54, 14089 Berlin</span>
+                    <button class="copy-btn" onclick="copyAddress()">Kopieren</button>
+                </div>
+            </div>
+            <div class="dock-item">
+                <div class="dock-label">Direktkontakt</div>
+                <div class="dock-value">
+                    <a href="tel:+491777619294" style="color: var(--text-light); text-decoration: none;">+49 177 7619294</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: LIGHT ARCHITECTURAL CANVAS -->
+    <section class="light-section" id="leistungen">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">01 / Fachbereich & Anwendungen</span>
+                <h2 class="section-title">Maßgeschneiderte Behandlungen für tiefe Regeneration</h2>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-row">
+                    <div class="service-num">01</div>
+                    <div class="service-name">Klassische Ganzkörpermassage</div>
+                    <div class="service-desc">Lösung von muskulären Verspannungen, Förderung der Durchblutung und sanfte Beruhigung des Nervensystems durch gezielte Grifftechniken.</div>
+                    <div class="service-meta">Individuell</div>
+                </div>
+                <div class="service-row">
+                    <div class="service-num">02</div>
+                    <div class="service-name">Aromaöl-Entspannung</div>
+                    <div class="service-desc">Harmonisierende Duftöle verbinden sich mit fließenden, rhythmischen Bewegungen zu einem ganzheitlichen Wohlfühlerlebnis für alle Sinne.</div>
+                    <div class="service-meta">Harmonisierend</div>
+                </div>
+                <div class="service-row">
+                    <div class="service-num">03</div>
+                    <div class="service-name">Rücken- & Nackenfokus</div>
+                    <div class="service-desc">Intensive Behandlung der Hauptschmerzzonen des modernen Alltags. Befreit effektiv von chronischem Alltagsstress im Schultergürtel.</div>
+                    <div class="service-meta">Gezielt</div>
+                </div>
+                <div class="service-row">
+                    <div class="service-num">04</div>
+                    <div class="service-name">Regenerative Tiefenbehandlung</div>
+                    <div class="service-desc">Spezielle Techniken zur Bearbeitung tiefer Gewebeschichten, um hartnäckige Blockaden zu lösen und die Beweglichkeit zu steigern.</div>
+                    <div class="service-meta">Restaurativ</div>
+                </div>
+            </div>
+
+            <div class="service-highlight">
+                <div>
+                    <span class="section-tag">02 / Unsere Philosophie</span>
+                    <h3 class="highlight-title">Ein geschützter Raum für Ihre Erholung in Spandau</h3>
+                    <p class="service-desc">
+                        Fernab des städtischen Trubels erwartet Sie in direkter Nachbarschaft zum Landschaftspark Gatow eine Oase der Ruhe. Jede Behandlung wird individuell auf Ihre körperlichen Bedürfnisse und Ihre aktuelle Verfassung abgestimmt.
+                    </p>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 1rem;">
+                    <a href="https://wa.me/491777619294" target="_blank" rel="noopener noreferrer" class="btn-primary" style="text-align: center;">Termin per WhatsApp anfragen</a>
+                    <a href="tel:+491777619294" class="btn-secondary" style="text-align: center; color: var(--text-dark); border-color: var(--border-light);">Direkt anrufen</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KINETIC TYPOGRAPHY BAND -->
+    <div class="kinetic-band">
+        <div class="marquee-track">
+            <div class="marquee-item">Landschaftspark Massage <span>•</span> Berlin-Spandau <span>•</span> Tiefenentspannung <span>•</span> Ruhe & Wohlbefinden <span>•</span></div>
+            <div class="marquee-item">Landschaftspark Massage <span>•</span> Berlin-Spandau <span>•</span> Tiefenentspannung <span>•</span> Ruhe & Wohlbefinden <span>•</span></div>
+        </div>
+    </div>
+
+    <!-- PRACTICAL INFO & FAQ -->
+    <section class="info-section" id="philosophie">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Wichtige Hinweise für Ihren Besuch</h3>
+                    <p class="service-desc">
+                        Um Ihnen die ungestörte Aufmerksamkeit schenken zu können, finden Behandlungen ausschließlich nach vorheriger Absprache statt. 
+                    </p>
+                    <p class="service-desc">
+                        Für aktuelle Öffnungszeiten, Routenplanungen und spontane Verfügbarkeiten nutzen Sie bitte unseren Google-Maps-Eintrag oder kontaktieren Sie uns direkt.
+                    </p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Landschaftspark%2520Massage&query_place_id=ChIJTbm6lrf3qEcR4db5eINxEpo" target="_blank" rel="noopener noreferrer" class="btn-primary" style="text-align: center;">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                </div>
+
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary class="faq-summary">Wie kann ich einen Termin vereinbaren?<span style="color: var(--accent);">+</span></summary>
+                        <div class="faq-content">
+                            Sie erreichen uns am schnellsten telefonisch unter +49 177 7619294 oder bequem per WhatsApp-Nachricht, um Ihren Wunschtermin abzustimmen.
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-summary">Wo befindet sich das Studio genau?<span style="color: var(--accent);">+</span></summary>
+                        <div class="faq-content">
+                            Das Studio liegt in 14089 Berlin-Spandau am Landschaftspark Gatow 54. Detaillierte Navigationsdaten finden Sie direkt über unseren Google-Maps-Link.
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-summary">Was sollte ich zu meiner Massage mitbringen?<span style="color: var(--accent);">+</span></summary>
+                        <div class="faq-content">
+                            Sie müssen nichts mitbringen. Handtücher und eine ruhige, entspannte Umgebung stehen für Sie bereit. Genießen Sie einfach Ihre Auszeit.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEEP DARK CLOSING CONTACT -->
+    <section class="closing-section" id="kontakt">
+        <div class="closing-container">
+            <span class="section-tag" style="color: var(--muted-light);">03 / Bereit für Entspannung?</span>
+            <h2 class="closing-title">Schenken Sie Ihrem Körper neue Leichtigkeit.</h2>
+            <p class="hero-subtitle">
+                Kontaktieren Sie uns jetzt für Ihre persönliche Auszeit im Landschaftspark Gatow.
+            </p>
+            <div class="closing-actions">
+                <a href="https://wa.me/491777619294" target="_blank" rel="noopener noreferrer" class="btn-primary">Per WhatsApp schreiben</a>
+                <a href="tel:+491777619294" class="btn-secondary">Jetzt anrufen</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Landschaftspark%2520Massage&query_place_id=ChIJTbm6lrf3qEcR4db5eINxEpo" target="_blank" rel="noopener noreferrer" class="btn-secondary">Route starten</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p><strong>Landschaftspark Massage</strong> &bull; Am Landschaftspark Gatow 54, 14089 Berlin-Spandau</p>
+            <p>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+        </div>
+    </footer>
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+491777619294" class="m-bar-btn m-bar-secondary">Anrufen</a>
+        <a href="https://wa.me/491777619294" target="_blank" rel="noopener noreferrer" class="m-bar-btn m-bar-primary">WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Landschaftspark%2520Massage&query_place_id=ChIJTbm6lrf3qEcR4db5eINxEpo" target="_blank" rel="noopener noreferrer" class="m-bar-btn m-bar-secondary">Route</a>
+    </div>
+
+    <!-- TOAST -->
+    <div id="toast" class="toast">Adresse in die Zwischenablage kopiert!</div>
+
+    <script>
+        function copyAddress() {
+            const addressText = document.getElementById('address-text').innerText;
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren der Adresse: ', err);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>

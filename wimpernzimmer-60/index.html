@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Wimpernzimmer — Kosmetikstudio in Berlin-Spandau">
+  <meta property="og:description" content="Wimpernzimmer in Berlin-Spandau. Bewertet mit 5★ (28 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EW%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wimpernzimmer Berlin-Spandau — Exklusive Wimpern- & Ästhetikstudios</title>
+    <meta name="description" content="Ihr exklusives Kosmetikstudio für präzise Wimpernverlängerung und ästhetische Behandlungen in Berlin-Spandau. Höchste Perfektion und individuelle Natürlichkeit.">
+    
+    <!-- LOKAL GEHOSTETE TYPOGRAFIE (100% DSGVO-konform) -->
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    
+    <style>
+        /* CSS RESET & DESIGN TOKENS */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --bg-dark: #181316;
+            --surface-dark: #241C21;
+            --text-light: #F5F3EE;
+            --text-muted: #B8B2AA;
+            
+            --bg-light: #FAF6F4;
+            --surface-light: #F1E9E6;
+            --text-dark: #15181F;
+            --text-dark-muted: #5A544F;
+            
+            --accent: #DFB68C;
+            --accent-hover: #C89F75;
+            --accent-subtle: rgba(223, 182, 140, 0.12);
+            
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(21, 24, 31, 0.12);
+            
+            --font-heading: "Cormorant Garamond", Georgia, serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            
+            --radius-pill: 9999px;
+            --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, .font-serif {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        /* UTILITY CLASSES */
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 clamp(1.25rem, 3vw, 2.5rem);
+        }
+
+        /* STAGGERED HERO ENTRANCE ANIMATION */
+        @keyframes fadeSlideDown {
+            from { opacity: 0; transform: translateY(-16px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeSlideUp {
+            from { opacity: 0; transform: translateY(24px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero-animate-1 { animation: fadeSlideDown 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+        .hero-animate-2 { animation: fadeSlideUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.07s forwards; opacity: 0; }
+        .hero-animate-3 { animation: fadeSlideUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.12s forwards; opacity: 0; }
+
+        /* FLOATING PILL NAVBAR */
+        .nav-wrapper {
+            position: fixed;
+            top: 1.25rem;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: center;
+            padding: 0 1rem;
+        }
+
+        .nav-pill {
+            background: rgba(36, 28, 33, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: var(--radius-pill);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            max-width: 1100px;
+            box-shadow: 0 16px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        .brand-logo {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-light);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            letter-spacing: -0.01em;
+        }
+
+        .brand-monogram {
+            width: 28px;
+            height: 28px;
+            background: var(--accent);
+            color: var(--bg-dark);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-heading);
+            font-size: 0.9rem;
+            font-weight: 700;
+        }
+
+        .nav-links {
+            display: none;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        @media (min-width: 768px) {
+            .nav-links { display: flex; }
+        }
+
+        .nav-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--text-light);
+        }
+
+        .btn-accent {
+            background-color: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.6rem 1.25rem;
+            border-radius: var(--radius-pill);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.875rem;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-accent:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-glass {
+            background: rgba(245, 243, 238, 0.06);
+            color: var(--text-light);
+            padding: 0.6rem 1.25rem;
+            border-radius: var(--radius-pill);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.875rem;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: 1px solid var(--border-dark);
+            backdrop-filter: blur(8px);
+        }
+
+        .btn-glass:hover {
+            background: rgba(245, 243, 238, 0.12);
+            color: var(--text-light);
+            transform: translateY(-1px);
+        }
+
+        /* HERO SECTION */
+        .hero-section {
+            position: relative;
+            min-height: 92vh;
+            padding: clamp(6.5rem, 9.5vw, 8.5rem) 0 clamp(3rem, 5vw, 4.5rem);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .hero-content {
+            max-width: 820px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .rating-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(245, 243, 238, 0.05);
+            border: 1px solid var(--border-dark);
+            padding: 0.4rem 1rem;
+            border-radius: var(--radius-pill);
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .rating-stars {
+            color: #DFB68C;
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+        }
+
+        .hero-title {
+            font-size: clamp(2.75rem, 6.5vw, 5.5rem);
+            line-height: 1.08;
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto 2.5rem;
+            line-height: 1.5;
+            font-weight: 400;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-bottom: 3.5rem;
+        }
+
+        /* INFO DOCK */
+        .info-dock {
+            background: rgba(36, 28, 33, 0.65);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 20px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            padding: 1.5rem;
+            margin-top: auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        @media (min-width: 768px) {
+            .info-dock {
+                grid-template-columns: 1fr 1fr 1fr;
+                align-items: center;
+            }
+        }
+
+        .dock-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .dock-item strong {
+            color: var(--text-light);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .dock-action-row {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-top: 0.25rem;
+        }
+
+        .copy-btn {
+            background: none;
+            border: 1px solid var(--border-dark);
+            color: var(--accent);
+            padding: 0.25rem 0.6rem;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .copy-btn:hover {
+            background: var(--accent-subtle);
+            border-color: var(--accent);
+        }
+
+        /* TOAST NOTIFICATION */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: var(--radius-pill);
+            font-weight: 600;
+            font-size: 0.875rem;
+            z-index: 1000;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* SCULPTED LIGHT SECTION 2 */
+        .light-section {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            box-shadow: 0 -20px 52px rgba(0,0,0,0.28);
+            padding: clamp(5rem, 8vw, 8rem) 0;
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin-bottom: 4rem;
+        }
+
+        .section-tag {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--text-dark-muted);
+            margin-bottom: 1rem;
+            display: block;
+            font-weight: 600;
+        }
+
+        .section-title {
+            font-size: clamp(2.25rem, 4.5vw, 3.75rem);
+            color: var(--text-dark);
+            line-height: 1.12;
+        }
+
+        /* ASYMMETRIC EDITORIAL SERVICE SHOWCASE */
+        .services-grid {
+            display: flex;
+            flex-direction: column;
+            border-top: 1px solid var(--border-light);
+        }
+
+        .service-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            padding: 2.5rem 0;
+            border-bottom: 1px solid var(--border-light);
+            gap: 1.5rem;
+            transition: var(--transition);
+        }
+
+        @media (min-width: 900px) {
+            .service-row {
+                grid-template-columns: 80px 1fr 1.5fr auto;
+                align-items: center;
+                gap: 2.5rem;
+            }
+        }
+
+        .service-row:hover {
+            background-color: var(--surface-light);
+            padding-left: 1rem;
+            padding-right: 1rem;
+            border-radius: 12px;
+        }
+
+        .service-number {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            color: var(--text-dark-muted);
+            font-weight: 600;
+        }
+
+        .service-name {
+            font-family: var(--font-heading);
+            font-size: clamp(1.5rem, 2.2vw, 2.2rem);
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        .service-desc {
+            color: var(--text-dark-muted);
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .service-badge {
+            background-color: var(--text-dark);
+            color: var(--text-light);
+            padding: 0.5rem 1rem;
+            border-radius: var(--radius-pill);
+            font-size: 0.8rem;
+            font-weight: 500;
+            display: inline-block;
+            text-align: center;
+        }
+
+        /* KINETIC TYPOGRAPHY BAND */
+        .kinetic-band {
+            background: var(--bg-dark);
+            color: var(--text-light);
+            padding: 3.5rem 0;
+            overflow: hidden;
+            position: relative;
+            margin: 6rem 0;
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .kinetic-track {
+            display: flex;
+            white-space: nowrap;
+            gap: 3rem;
+            animation: marquee 25s linear infinite;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .kinetic-item {
+            font-family: var(--font-heading);
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+        }
+
+        .kinetic-item span {
+            color: var(--accent);
+        }
+
+        /* FAQ & PRACTICAL INFO (LIGHT SECTION CONTINUED) */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--border-light);
+            padding: 1.5rem 0;
+        }
+
+        .faq-item summary {
+            font-family: var(--font-heading);
+            font-size: clamp(1.25rem, 2vw, 1.6rem);
+            font-weight: 600;
+            color: var(--text-dark);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq-item summary::after {
+            content: "+";
+            font-size: 1.5rem;
+            font-weight: 400;
+            color: var(--accent);
+            transition: var(--transition);
+        }
+
+        .faq-item[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-content {
+            margin-top: 1rem;
+            color: var(--text-dark-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* DEEP DARK CLOSING CONTACT & MAPS BAND */
+        .closing-section {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            padding: clamp(6rem, 10vw, 9rem) 0;
+            position: relative;
+        }
+
+        .closing-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+        }
+
+        @media (min-width: 900px) {
+            .closing-grid {
+                grid-template-columns: 1fr 1fr;
+                align-items: center;
+            }
+        }
+
+        .closing-content h2 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            margin-bottom: 1.5rem;
+            color: var(--text-light);
+        }
+
+        .closing-content p {
+            color: var(--text-muted);
+            margin-bottom: 2.5rem;
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+
+        .closing-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        @media (min-width: 500px) {
+            .closing-actions {
+                flex-direction: row;
+            }
+        }
+
+        .map-card {
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            border-radius: 24px;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .map-info-row {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            border-bottom: 1px solid var(--border-dark);
+            padding-bottom: 1.25rem;
+        }
+
+        .map-info-row:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .map-info-row strong {
+            color: var(--text-light);
+            font-size: 1.1rem;
+            font-family: var(--font-heading);
+        }
+
+        /* FOOTER */
+        .site-footer {
+            background-color: #120D10;
+            color: var(--text-muted);
+            padding: 3rem 0;
+            border-top: 1px solid var(--border-dark);
+            font-size: 0.85rem;
+            text-align: center;
+        }
+
+        .site-footer p {
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* MOBILE BOTTOM BAR */
+        .mobile-bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(24, 19, 22, 0.92);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.75rem 1rem;
+            display: flex;
+            gap: 0.75rem;
+            z-index: 99;
+            box-shadow: 0 -10px 25px rgba(0,0,0,0.4);
+        }
+
+        @media (min-width: 768px) {
+            .mobile-bottom-bar { display: none; }
+        }
+
+        .mobile-btn {
+            flex: 1;
+            padding: 0.65rem 0.5rem;
+            border-radius: var(--radius-pill);
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-align: center;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem;
+            white-space: nowrap;
+        }
+
+        .mobile-btn-primary {
+            background-color: var(--accent);
+            color: var(--bg-dark);
+        }
+
+        .mobile-btn-secondary {
+            background: rgba(245, 243, 238, 0.08);
+            color: var(--text-light);
+            border: 1px solid var(--border-dark);
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#DFB68C;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#181316!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/lash-pmu.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#181316 68%,transparent) 0%,color-mix(in srgb,#181316 58%,transparent) 46%,color-mix(in srgb,#181316 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#DFB68C;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#DFB68C 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="toast">Adresse erfolgreich kopiert</div>
+
+    <!-- FLOATING NAVBAR -->
+    <header class="nav-wrapper">
+        <nav class="nav-pill">
+            <a href="#" class="brand-logo">
+                <div class="brand-monogram">W</div>
+                Wimpernzimmer
+            </a>
+            <ul class="nav-links">
+                <li><a href="#leistungen">Behandlungen</a></li>
+                <li><a href="#studio">Studio</a></li>
+                <li><a href="#faq">Fragen</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+            <a href="tel:+491733614143" class="btn-accent">Jetzt anrufen</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION (data-hero-bg & trade-visual required) -->
+    <section class="hero-section" data-hero-bg="true">
+        <div class="container">
+            <div class="hero-content">
+                <div class="rating-pill hero-animate-1">
+                    <span class="rating-stars">★★★★★</span>
+                    <span>5.0 von 5 Sternen (28 Google-Bewertungen)</span>
+                </div>
+                
+                <h1 class="hero-title hero-animate-2">Präzise Wimpernkunst & Ästhetik in Berlin-Spandau</h1>
+                
+                <p class="hero-subtitle hero-animate-3">
+                    Erleben Sie maßgeschneiderte Perfektion für Ihren Blick. Höchste Hygiene, sanfte Techniken und eine ruhige Atmosphäre im Herzen von Spandau.
+                </p>
+                
+                <div class="hero-cta-group hero-animate-3">
+                    <a href="https://wa.me/491733614143" target="_blank" rel="noopener noreferrer" class="btn-accent">
+                        Per WhatsApp schreiben
+                    </a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Wimpernzimmer&query_place_id=ChIJJSnPDWdXqEcRMv5k1zyPETY" target="_blank" rel="noopener noreferrer" class="btn-glass">
+                        Route starten
+                    </a>
+                </div>
+            </div>
+
+            <!-- INFO DOCK -->
+            <div class="info-dock hero-animate-3">
+                <div class="dock-item">
+                    <!-- VERIFIED EMPTY TRADE VISUAL TAG -->
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Wimpern- &amp; Ästhetikstudio">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M12 36 C20 23, 44 23, 52 36" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M16 33 C23 41, 41 41, 48 33" stroke="currentColor" stroke-width="1.4" stroke-opacity="0.45" stroke-linecap="round"/><line x1="20" y1="27" x2="16" y2="21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><line x1="27" y1="24" x2="25" y2="17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><line x1="35" y1="24" x2="36" y2="17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><line x1="43" y1="26" x2="47" y2="20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M48 11 L49.5 15.5 L54 17 L49.5 18.5 L48 23 L46.5 18.5 L42 17 L46.5 15.5 Z" fill="#DFB68C" class="tv10-pulse"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Wimpern- &amp; Ästhetikstudio</span>
+      <span class="tv10-sub">Präzision · Styling · Pflege</span>
+    </div>
+  </div>
+                    <span style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em;">Studio-Fachbereich</span>
+                    <strong>Wimpern- & Ästhetikstudio</strong>
+                </div>
+
+                <div class="dock-item">
+                    <span style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em;">Standort</span>
+                    <strong id="address-text">Pichelsdorfer Str. 125, 13595 Berlin</strong>
+                    <div class="dock-action-row">
+                        <span style="font-size: 0.8rem; color: var(--text-muted);">Berlin-Spandau</span>
+                        <button class="copy-btn" onclick="copyAddress()">Adresse kopieren</button>
+                    </div>
+                </div>
+
+                <div class="dock-item">
+                    <span style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em;">Direktkontakt</span>
+                    <strong>+49 173 3614143</strong>
+                    <div class="dock-action-row">
+                        <a href="tel:+491733614143" style="color: var(--accent); font-size: 0.85rem; text-decoration: none; font-weight: 600;">Anrufen &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCULPTED LIGHT SECTION 2 -->
+    <main class="light-section" id="leistungen">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Handwerkskunst & Ästhetik</span>
+                <h2 class="section-title">Ausgewählte Behandlungen für Ihren natürlichen Ausdruck</h2>
+            </div>
+
+            <!-- ASYMMETRIC EDITORIAL SERVICE SHOWCASE -->
+            <div class="services-grid">
+                <div class="service-row">
+                    <div class="service-number">01</div>
+                    <div class="service-name">Wimpernverlängerung</div>
+                    <div class="service-desc">Maßgeschneiderte Volumentechniken oder feiner Look für einen ausdrucksstarken Augenaufschlag, abgestimmt auf Ihre Gesichtsform.</div>
+                    <div><span class="service-badge">Individuell</span></div>
+                </div>
+
+                <div class="service-row">
+                    <div class="service-number">02</div>
+                    <div class="service-name">Wimpernverdichtung</div>
+                    <div class="service-desc">Verdichtung des natürlichen Wimpernkranzes für mehr Fülle, Tiefe und einen makellosen Alltags-Look ohne Mascara.</div>
+                    <div><span class="service-badge">Langanhaltend</span></div>
+                </div>
+
+                <div class="service-row">
+                    <div class="service-number">03</div>
+                    <div class="service-name">Ästhetische Pflege</div>
+                    <div class="service-desc">Sanfte Behandlungen im Augenbereich unter strengen Hygienestandards für ein gepflegtes und harmonisches Gesamtergebnis.</div>
+                    <div><span class="service-badge">Präzise</span></div>
+                </div>
+
+                <div class="service-row">
+                    <div class="service-number">04</div>
+                    <div class="service-name">Beratung & Styling</div>
+                    <div class="service-desc">Ausführliche Typberatung zur Auswahl des idealen Schwungs, der optimalen Länge und Stärke für Ihre natürlichen Wimpern.</div>
+                    <div><span class="service-badge">Persönlich</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- KINETIC TYPOGRAPHY BAND -->
+        <div class="kinetic-band">
+            <div class="kinetic-track">
+                <div class="kinetic-item">Wimpernzimmer <span>•</span> Berlin-Spandau <span>•</span> Perfektion im Detail <span>•</span></div>
+                <div class="kinetic-item">Wimpernzimmer <span>•</span> Berlin-Spandau <span>•</span> Perfektion im Detail <span>•</span></div>
+            </div>
+        </div>
+
+        <!-- PRACTICAL INFO & INTERACTIVE FAQ -->
+        <div class="container" id="faq">
+            <div class="section-header" style="margin-bottom: 3rem;">
+                <span class="section-tag">Häufige Fragen</span>
+                <h2 class="section-title">Wissenswertes vor Ihrem Besuch</h2>
+            </div>
+
+            <div class="faq-container">
+                <details class="faq-item">
+                    <summary>Wie bereite ich mich auf meinen Termin vor?</summary>
+                    <div class="faq-content">
+                        Bitte erscheinen Sie möglichst ungeschminkt und ohne Augen-Make-up im Studio. Dies garantiert eine optimale Haltbarkeit der verwendeten Materialien.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Wie vereinbare ich am besten einen Termin?</summary>
+                    <div class="faq-content">
+                        Sie können uns ganz unkompliziert per Telefon oder direkt über WhatsApp kontaktieren, um Ihren Wunschtermin in Berlin-Spandau abzustimmen.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Wo befindet sich das Studio genau?</summary>
+                    <div class="faq-content">
+                        Das Wimpernzimmer befindet sich in der Pichelsdorfer Str. 125, 13595 Berlin-Spandau. Alle Details und die direkte Routenführung finden Sie über Google Maps.
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Welche Behandlungen werden angeboten?</summary>
+                    <div class="faq-content">
+                        Unser Fachbereich liegt auf professioneller Wimpernverlängerung, Wimpernverdichtung und ästhetischen Behandlungen rund um den Augenbereich.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </main>
+
+    <!-- DEEP DARK CLOSING CONTACT & MAPS BAND -->
+    <section class="closing-section" id="kontakt">
+        <div class="container">
+            <div class="closing-grid">
+                <div class="closing-content">
+                    <span class="section-tag" style="color: var(--accent);">Besuchen Sie uns</span>
+                    <h2>Ihr Moment der Entspannung in Spandau</h2>
+                    <p>
+                        Lassen Sie sich in ruhiger Atmosphäre verwöhnen. Wir freuen uns darauf, Sie persönlich im Wimpernzimmer willkommen zu heißen.
+                    </p>
+                    <div class="closing-actions">
+                        <a href="https://wa.me/491733614143" target="_blank" rel="noopener noreferrer" class="btn-accent" style="justify-content: center;">
+                            Per WhatsApp schreiben
+                        </a>
+                        <a href="tel:+491733614143" class="btn-glass" style="justify-content: center;">
+                            Jetzt anrufen
+                        </a>
+                    </div>
+                </div>
+
+                <div class="map-card">
+                    <div class="map-info-row">
+                        <span>Standort</span>
+                        <strong>Wimpernzimmer</strong>
+                        <span style="font-size: 0.9rem;">Pichelsdorfer Str. 125, 13595 Berlin-Spandau</span>
+                    </div>
+
+                    <div class="map-info-row">
+                        <span>Telefonischer Kontakt</span>
+                        <strong>+49 173 3614143</strong>
+                    </div>
+
+                    <div class="map-info-row">
+                        <span>Öffnungszeiten & Anfahrt</span>
+                        <span style="font-size: 0.9rem; margin-bottom: 0.5rem;">Aktuelle Verfügbarkeiten und direkte Routenplanung finden Sie direkt auf Google Maps.</span>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Wimpernzimmer&query_place_id=ChIJJSnPDWdXqEcRMv5k1zyPETY" target="_blank" rel="noopener noreferrer" class="btn-accent" style="align-self: flex-start; margin-top: 0.5rem;">
+                            Aktuelle Öffnungszeiten & Route auf Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>
+                Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.<br>
+                &copy; Wimpernzimmer Berlin-Spandau. Alle Rechte vorbehalten.
+            </p>
+        </div>
+    </footer>
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+491733614143" class="mobile-btn mobile-btn-secondary">
+            Anrufen
+        </a>
+        <a href="https://wa.me/491733614143" target="_blank" rel="noopener noreferrer" class="mobile-btn mobile-btn-primary">
+            WhatsApp
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Wimpernzimmer&query_place_id=ChIJJSnPDWdXqEcRMv5k1zyPETY" target="_blank" rel="noopener noreferrer" class="mobile-btn mobile-btn-secondary">
+            Route
+        </a>
+    </div>
+
+    <!-- JAVASCRIPT FOR COPY TOAST -->
+    <script>
+        function copyAddress() {
+            const addressText = "Pichelsdorfer Str. 125, 13595 Berlin-Spandau";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById("toast");
+                toast.classList.add("show");
+                setTimeout(() => {
+                    toast.classList.remove("show");
+                }, 3000);
+            }).catch(err => {
+                console.error("Fehler beim Kopieren der Adresse: ", err);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
