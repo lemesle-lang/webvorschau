@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Moustache Barbershop by Ibo — Barbershop &amp; Herrensalon in Berlin">
+  <meta property="og:description" content="Moustache Barbershop by Ibo in Berlin. Bewertet mit 5★ (512 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moustache Barbershop by Ibo — Berlin Wedding</title>
+    <meta name="description" content="Präzise Herrenschnitte, meisterhafte Bartpflege und klassische Nassrasuren in Berlin. 5.0 Sterne bei über 500 Bewertungen in der Amsterdamer Straße.">
+    
+    <!-- Local Typography (100% DSGVO-konform, keine externen Google-Fonts-URLs) -->
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        /* Fallback / Definition für lokale Fonts */
+        @font-face {
+            font-family: 'Fraunces';
+            src: local('Fraunces'), local('Georgia'), serif;
+            font-weight: 600 700;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'Plus Jakarta Sans';
+            src: local('Plus Jakarta Sans'), local('system-ui'), sans-serif;
+            font-weight: 400 500 600;
+            font-display: swap;
+        }
+
+        :root {
+            --color-dark-bg: #12100E;
+            --color-dark-surface: #1C1915;
+            --color-light-canvas: #F6F2EA;
+            --color-light-surface: #EDE6DA;
+            --color-accent: #D4A459;
+            --color-light-ink: #F5F3EE;
+            --color-dark-ink: #15181F;
+            --font-serif: 'Fraunces', Georgia, serif;
+            --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--color-dark-bg);
+            color: var(--color-light-ink);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+        }
+
+        h1, h2, h3, h4, .font-serif {
+            font-family: var(--font-serif);
+            letter-spacing: -0.02em;
+        }
+
+        /* Utilitities */
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 clamp(1.25rem, 3vw, 2.5rem);
+        }
+
+        /* Navbar */
+        .nav-container {
+            position: fixed;
+            top: 1.25rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: calc(100% - 2.5rem);
+            max-width: 1200px;
+            z-index: 100;
+            background: rgba(28, 25, 21, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(212, 164, 89, 0.15);
+            border-radius: 9999px;
+            padding: 0.875rem 1.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            transition: border-color 0.3s ease;
+        }
+
+        .nav-brand {
+            font-family: var(--font-serif);
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--color-light-ink);
+            text-decoration: none;
+            letter-spacing: -0.01em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+        }
+
+        .nav-links a {
+            color: rgba(245, 243, 238, 0.8);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--color-accent);
+        }
+
+        .nav-cta {
+            background-color: var(--color-accent);
+            color: var(--color-dark-bg);
+            padding: 0.6rem 1.25rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            text-decoration: none;
+            transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            opacity: 0.9;
+            transform: translateY(-1px);
+        }
+
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding-top: 8rem;
+            padding-bottom: 4rem;
+            background-color: var(--color-dark-bg);
+        }
+
+        .hero-content {
+            text-align: center;
+            max-width: 860px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .trust-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: var(--color-dark-surface);
+            border: 1px solid rgba(212, 164, 89, 0.2);
+            padding: 0.5rem 1.25rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            margin-bottom: 2rem;
+            color: var(--color-light-ink);
+        }
+
+        .trust-pill span.stars {
+            color: var(--color-accent);
+            letter-spacing: 0.1em;
+        }
+
+        .hero-title {
+            font-size: clamp(2.75rem, 6vw, 5.5rem);
+            font-weight: 700;
+            line-height: 1.05;
+            color: var(--color-light-ink);
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 1.5vw, 1.2rem);
+            line-height: 1.6;
+            color: rgba(245, 243, 238, 0.75);
+            max-width: 60ch;
+            margin: 0 auto 2.5rem auto;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.12s forwards;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-bottom: 4rem;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards;
+        }
+
+        .btn-primary {
+            background-color: var(--color-accent);
+            color: var(--color-dark-bg);
+            padding: 0.9rem 2rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: transform 0.2s ease, opacity 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            opacity: 0.95;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(245, 243, 238, 0.2);
+            color: var(--color-light-ink);
+            padding: 0.9rem 2rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            backdrop-filter: blur(10px);
+            transition: background 0.2s ease, border-color 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(245, 243, 238, 0.4);
+        }
+
+        /* Perspective Dock */
+        .hero-dock {
+            perspective: 1400px;
+            width: 100%;
+            max-width: 1100px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 3;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: heroStagger 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
+        }
+
+        .dock-card {
+            background: rgba(28, 25, 21, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(212, 164, 89, 0.2);
+            border-radius: 24px;
+            padding: 2.5rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 2rem;
+            align-items: center;
+            transform: rotateX(5deg);
+            transform-origin: bottom center;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+            transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .dock-card:hover {
+            transform: rotateX(0deg);
+        }
+
+        @media (max-width: 900px) {
+            .dock-card {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+                padding: 1.75rem;
+            }
+        }
+
+        .dock-col {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .dock-col h4 {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--color-accent);
+            font-family: var(--font-sans);
+            font-weight: 600;
+        }
+
+        .dock-col p, .dock-col a {
+            font-size: 0.950rem;
+            color: var(--color-light-ink);
+            text-decoration: none;
+            line-height: 1.5;
+        }
+
+        .dock-col a:hover {
+            color: var(--color-accent);
+        }
+
+        .tabular-nums {
+            font-variant-numeric: tabular-nums;
+        }
+
+        @keyframes heroStagger {
+            to {
+                opacity: 1;
+                transform: translateY(0) rotateX(0deg);
+            }
+        }
+
+        /* Sculpted Light Section 2 */
+        .sculpted-section {
+            background-color: var(--color-light-canvas);
+            color: var(--color-dark-ink);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            padding: 7rem 0;
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin-bottom: 4rem;
+        }
+
+        .section-header span {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: #9A7B3E;
+            font-weight: 600;
+            display: block;
+            margin-bottom: 1rem;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2.25rem, 4vw, 3.5rem);
+            color: var(--color-dark-ink);
+            line-height: 1.15;
+        }
+
+        /* Interactive Service Switcher */
+        .service-switcher {
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        @media (max-width: 900px) {
+            .service-switcher {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        .service-tabs {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .service-tab {
+            background: transparent;
+            border: none;
+            text-align: left;
+            padding: 1.25rem 1.5rem;
+            border-radius: 12px;
+            font-family: var(--font-serif);
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: rgba(21, 24, 31, 0.5);
+            cursor: pointer;
+            transition: all 0.25s ease;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .service-tab.active {
+            background: var(--color-light-surface);
+            color: var(--color-dark-ink);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+        }
+
+        .service-tab:hover:not(.active) {
+            color: var(--color-dark-ink);
+        }
+
+        .service-panel-container {
+            background: var(--color-light-surface);
+            border-radius: 20px;
+            padding: 3rem;
+            min-height: 380px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border: 1px solid rgba(21, 24, 31, 0.05);
+        }
+
+        .service-panel {
+            display: none;
+            animation: fadeIn 0.4s ease forwards;
+        }
+
+        .service-panel.active {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .service-panel h3 {
+            font-size: 2rem;
+            color: var(--color-dark-ink);
+        }
+
+        .service-panel p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: rgba(21, 24, 31, 0.75);
+        }
+
+        .service-meta {
+            display: flex;
+            gap: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(21, 24, 31, 0.08);
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--color-dark-ink);
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background-color: var(--color-dark-surface);
+            color: var(--color-light-ink);
+            padding: 3.5rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            border-top: 1px solid rgba(212, 164, 89, 0.15);
+            border-bottom: 1px solid rgba(212, 164, 89, 0.15);
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: scrollText 30s linear infinite;
+            font-family: var(--font-serif);
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 600;
+            color: var(--color-light-ink);
+        }
+
+        .kinetic-track span {
+            color: var(--color-accent);
+            margin: 0 1.5rem;
+        }
+
+        @keyframes scrollText {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Info & FAQ Section */
+        .info-section {
+            padding: 7rem 0;
+            background-color: var(--color-light-canvas);
+            color: var(--color-dark-ink);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        @media (max-width: 900px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .faq-accordion {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .faq-item {
+            background: var(--color-light-surface);
+            border-radius: 12px;
+            padding: 1.5rem;
+            border: 1px solid rgba(21, 24, 31, 0.05);
+        }
+
+        .faq-item h4 {
+            font-size: 1.1rem;
+            color: var(--color-dark-ink);
+            margin-bottom: 0.5rem;
+        }
+
+        .faq-item p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: rgba(21, 24, 31, 0.7);
+        }
+
+        .location-card {
+            background: var(--color-dark-surface);
+            color: var(--color-light-ink);
+            border-radius: 20px;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            border: 1px solid rgba(212, 164, 89, 0.2);
+        }
+
+        .location-card h3 {
+            font-size: 2rem;
+            color: var(--color-light-ink);
+        }
+
+        .location-card p {
+            color: rgba(245, 243, 238, 0.8);
+            line-height: 1.6;
+        }
+
+        /* Deep Dark Contact & Map Band */
+        .contact-band {
+            background-color: var(--color-dark-bg);
+            color: var(--color-light-ink);
+            padding: 8rem 0;
+            position: relative;
+        }
+
+        .contact-content {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .contact-content h2 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            color: var(--color-light-ink);
+            line-height: 1.1;
+        }
+
+        .contact-content p {
+            font-size: 1.15rem;
+            color: rgba(245, 243, 238, 0.8);
+            line-height: 1.6;
+        }
+
+        .contact-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0c0a08;
+            color: rgba(245, 243, 238, 0.6);
+            padding: 3rem 0;
+            border-top: 1px solid rgba(212, 164, 89, 0.1);
+            font-size: 0.85rem;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        footer p {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Mobile Bottom Bar */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(28, 25, 21, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid rgba(212, 164, 89, 0.2);
+            padding: 0.875rem 1.25rem;
+            z-index: 1000;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 70px;
+            }
+        }
+
+        .mobile-btn {
+            flex: 1;
+            text-align: center;
+            padding: 0.75rem;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-decoration: none;
+            border-radius: 12px;
+        }
+
+        .mobile-btn-call {
+            background: var(--color-accent);
+            color: var(--color-dark-bg);
+            margin-right: 0.5rem;
+        }
+
+        .mobile-btn-route {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--color-light-ink);
+            border: 1px solid rgba(245, 243, 238, 0.2);
+            margin-left: 0.5rem;
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#D4A459;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#12100E!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/barbershop.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#12100E 68%,transparent) 0%,color-mix(in srgb,#12100E 58%,transparent) 46%,color-mix(in srgb,#12100E 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#D4A459;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#D4A459 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- Floating Navigation Bar -->
+    <nav class="nav-container">
+        <a href="#" class="nav-brand">Moustache Barbershop by Ibo</a>
+        <ul class="nav-links">
+            <li><a href="#leistungen">Leistungen</a></li>
+            <li><a href="#salon">Salon</a></li>
+            <li><a href="#kontakt">Kontakt & Route</a></li>
+        </ul>
+        <a href="tel:+493055615425" class="nav-cta">Jetzt anrufen</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" data-hero-bg="true">
+        <div class="container">
+            <div class="hero-content">
+                <div class="trust-pill">
+                    <span class="stars">★★★★★</span>
+                    <span>5,0 von 5 Sternen bei 512 Bewertungen in Berlin</span>
+                </div>
+                <h1 class="hero-title">Meisterhafte Haarschnitte & klassische Bartpflege.</h1>
+                <p class="hero-subtitle">Erleben Sie traditionelles Handwerk und zeitlose Ästhetik im Herzen von Berlin-Wedding. Präzision, die man sieht und spürt.</p>
+                <div class="hero-actions">
+                    <a href="https://www.google.com/maps/search/?api=1&query=Moustache%20Barbershop%20by%20Ibo&query_place_id=ChIJ9xvFa3JTqEcRQlXhprHIUTk" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                        Route starten
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="tel:+493055615425" class="btn-secondary">
+                        Direkt anrufen
+                    </a>
+                </div>
+            </div>
+
+            <!-- Perspective Dock -->
+            <div class="hero-dock">
+                <div class="dock-card">
+                    <div class="dock-col">
+                        <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Barbershop &amp; Herrenschnitt">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><defs><clipPath id="tv10-pole-clip"><rect x="23" y="15" width="18" height="34" rx="3"/></clipPath></defs><circle cx="32" cy="10" r="3.5" stroke="#D4A459" stroke-width="1.8"/><line x1="20" y1="15" x2="44" y2="15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><line x1="20" y1="49" x2="44" y2="49" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="32" cy="54" r="3.5" stroke="#D4A459" stroke-width="1.8"/><g clip-path="url(#tv10-pole-clip)"><g class="tv10-pole-scroll"><line x1="16" y1="14" x2="48" y2="2" stroke="#D4A459" stroke-width="4.2"/><line x1="16" y1="26" x2="48" y2="14" stroke="currentColor" stroke-width="3.2" stroke-opacity="0.55"/><line x1="16" y1="38" x2="48" y2="26" stroke="#D4A459" stroke-width="4.2"/><line x1="16" y1="50" x2="48" y2="38" stroke="currentColor" stroke-width="3.2" stroke-opacity="0.55"/><line x1="16" y1="62" x2="48" y2="50" stroke="#D4A459" stroke-width="4.2"/><line x1="16" y1="74" x2="48" y2="62" stroke="currentColor" stroke-width="3.2" stroke-opacity="0.55"/></g></g><rect x="23" y="15" width="18" height="34" rx="3" stroke="currentColor" stroke-width="1.8"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Barbershop &amp; Herrenschnitt</span>
+      <span class="tv10-sub">Fade · Bartpflege · Kontur</span>
+    </div>
+  </div>
+                        <h4>Handwerkskunst</h4>
+                        <p>Höchste Präzision bei jedem Herrenschnitt und perfekten Konturen.</p>
+                    </div>
+                    <div class="dock-col">
+                        <h4>Standort Berlin</h4>
+                        <p>Amsterdamer Str. 25<br>13347 Berlin (Wedding)</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Moustache%20Barbershop%20by%20Ibo&query_place_id=ChIJ9xvFa3JTqEcRQlXhprHIUTk" target="_blank" rel="noopener noreferrer" style="color: var(--color-accent); font-weight: 600; margin-top: 0.25rem;">Auf Google Maps öffnen &rarr;</a>
+                    </div>
+                    <div class="dock-col">
+                        <h4>Direkter Kontakt</h4>
+                        <p class="tabular-nums">+49 30 55615425</p>
+                        <p style="color: rgba(245, 243, 238, 0.6); font-size: 0.85rem;">Persönlich erreichbar für Ihre Terminabsprache.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sculpted Light Section 2 -->
+    <section class="sculpted-section" id="leistungen">
+        <div class="container">
+            <div class="section-header">
+                <span>Unser Handwerk</span>
+                <h2>Sorgfältig abgestimmte Pflege für den modernen Mann.</h2>
+            </div>
+
+            <div class="service-switcher">
+                <div class="service-tabs">
+                    <button class="service-tab active" onclick="switchService(0)">
+                        <span>Herrenschnitt</span>
+                        <span>01</span>
+                    </button>
+                    <button class="service-tab" onclick="switchService(1)">
+                        <span>Bartpflege & Rasur</span>
+                        <span>02</span>
+                    </button>
+                    <button class="service-tab" onclick="switchService(2)">
+                        <span>Komplettpaket</span>
+                        <span>03</span>
+                    </button>
+                </div>
+
+                <div class="service-panel-container">
+                    <div class="service-panel active" id="panel-0">
+                        <h3>Klassischer & Moderner Herrenschnitt</h3>
+                        <p>Jeder Schnitt wird individuell an Ihre Gesichtsform und Ihren persönlichen Stil angepasst. Von präzisen Fades bis hin zu zeitlosen Klassikern – wir legen Wert auf makellose Übergänge und saubere Linien.</p>
+                        <div class="service-meta">
+                            <div>Individuelle Beratung inklusive</div>
+                            <div>Perfektes Finish</div>
+                        </div>
+                    </div>
+                    <div class="service-panel" id="panel-1">
+                        <h3>Traditionelle Bartpflege & Konturen</h3>
+                        <p>Ihr Bart verdient fachkundige Hände. Wir formen, kürzen und pflegen Ihren Bart mit warmen Kompressen, hochwertigen Ölen und rasiermesserscharfen Konturen für ein gepflegtes Auftreten.</p>
+                        <div class="service-meta">
+                            <div>Mit warmer Kompresse</div>
+                            <div>Hochwertige Bartöle</div>
+                        </div>
+                    </div>
+                    <div class="service-panel" id="panel-2">
+                        <h3>Das volle Pflegeprogramm</h3>
+                        <p>Kombinieren Sie unseren präzisen Herrenschnitt mit einer professionellen Bartpflege. Genießen Sie eine Auszeit in entspannter Barbershop-Atmosphäre mit exzellentem Service vom ersten Handgriff an.</p>
+                        <div class="service-meta">
+                            <div>Kopf- & Bartpflege kombiniert</div>
+                            <div>Maximale Entspannung</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Typography Band -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            Präzisions-Haarschnitte <span>•</span> Bartpflege mit System <span>•</span> Amsterdamer Straße Berlin <span>•</span> Über 500 Top-Bewertungen <span>•</span> Meisterhafte Handwerkskunst <span>•</span> Präzisions-Haarschnitte <span>•</span> Bartpflege mit System <span>•</span> Amsterdamer Straße Berlin <span>•</span> Über 500 Top-Bewertungen <span>•</span> Meisterhafte Handwerkskunst <span>•</span>
+        </div>
+    </div>
+
+    <!-- Info & FAQ Section -->
+    <section class="info-section" id="salon">
+        <div class="container">
+            <div class="info-grid">
+                <div>
+                    <div class="section-header" style="margin-bottom: 2rem;">
+                        <span>Häufige Fragen</span>
+                        <h2>Wissenswertes für Ihren Besuch bei uns.</h2>
+                    </div>
+                    <div class="faq-accordion">
+                        <div class="faq-item">
+                            <h4>Wie kann ich einen Termin vereinbaren?</h4>
+                            <p>Am schnellsten und direktesten erreichen Sie uns telefonisch unter der Nummer +49 30 55615425, um Ihren Wunschtermin abzusprechen.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Wo befindet sich der Barbershop?</h4>
+                            <p>Wir empfangen Sie zentral gelegen in der Amsterdamer Str. 25, 13347 Berlin im Stadtteil Wedding.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Brauche ich zwingend einen Termin?</h4>
+                            <p>Um Wartezeiten zu vermeiden und Ihnen unsere ungeteilte Aufmerksamkeit zu widmen, empfehlen wir eine vorherige telefonische Absprache.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="location-card">
+                        <h3>Besuchen Sie uns in Berlin-Wedding</h3>
+                        <p>Moustache Barbershop by Ibo<br>Amsterdamer Str. 25<br>13347 Berlin</p>
+                        <p>Über 512 zufriedene Kundinnen und Kunden bewerten unseren Service mit 5,0 von 5 möglichen Sternen auf Google.</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Moustache%20Barbershop%20by%20Ibo&query_place_id=ChIJ9xvFa3JTqEcRQlXhprHIUTk" target="_blank" rel="noopener noreferrer" class="btn-primary" style="justify-content: center;">
+                            Aktuelle Öffnungszeiten & Route auf Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deep Dark Direct Contact & Maps Band -->
+    <section class="contact-band" id="kontakt">
+        <div class="container">
+            <div class="contact-content">
+                <span>Direkter Draht</span>
+                <h2>Bereit für Ihren neuen Look?</h2>
+                <p>Rufen Sie uns direkt an oder planen Sie Ihre Anfahrt direkt über Google Maps. Wir freuen uns auf Ihren Besuch in Berlin.</p>
+                <div class="contact-buttons">
+                    <a href="tel:+493055615425" class="btn-primary">
+                        Jetzt anrufen: +49 30 55615425
+                    </a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Moustache%20Barbershop%20by%20Ibo&query_place_id=ChIJ9xvFa3JTqEcRQlXhprHIUTk" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                        Route starten auf Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; Moustache Barbershop by Ibo &bull; Amsterdamer Str. 25, 13347 Berlin.<br>
+            Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+493055615425" class="mobile-btn mobile-btn-call">Anrufen</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Moustache%20Barbershop%20by%20Ibo&query_place_id=ChIJ9xvFa3JTqEcRQlXhprHIUTk" target="_blank" rel="noopener noreferrer" class="mobile-btn mobile-btn-route">Route</a>
+    </div>
+
+    <!-- JavaScript for Service Switcher -->
+    <script>
+        function switchService(index) {
+            const tabs = document.querySelectorAll('.service-tab');
+            const panels = document.querySelectorAll('.service-panel');
+
+            tabs.forEach((tab, i) => {
+                if (i === index) {
+                    tab.classList.add('active');
+                } else {
+                    tab.classList.remove('active');
+                }
+            });
+
+            panels.forEach((panel, i) => {
+                if (i === index) {
+                    panel.classList.add('active');
+                } else {
+                    panel.classList.remove('active');
+                }
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>

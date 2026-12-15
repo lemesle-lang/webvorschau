@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Arte e Colore — Malerbetrieb in München-Ludwigsvorstadt-Isarvorstadt">
+  <meta property="og:description" content="Arte e Colore in München-Ludwigsvorstadt-Isarvorstadt. Bewertet mit 5★ (170 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EA%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arte e Colore | Malerbetrieb in München-Ludwigsvorstadt-Isarvorstadt</title>
+    <meta name="description" content="Präzises Maler- und Lackierhandwerk in München-Ludwigsvorstadt-Isarvorstadt. Raumgestaltung, Lackierungen und Farbkonzepte auf höchstem Niveau.">
+    
+    <!-- 100% DSGVO-konforme lokale Fonts -->
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    
+    <style>
+        :root {
+            --bg-dark: #13181C;
+            --surface-dark: #1D252B;
+            --ink-bright: #F5F3EE;
+            
+            --bg-light: #F5F7F8;
+            --surface-light: #E8EEF0;
+            --ink-dark: #15181F;
+            
+            --accent: #68A3B8;
+            --accent-hover: #54899c;
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(21, 24, 31, 0.12);
+            
+            --font-heading: "Fraunces", Georgia, serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+            
+            --radius-section: clamp(24px, 3vw, 40px);
+            --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--bg-dark);
+            color: var(--ink-bright);
+            font-family: var(--font-body);
+            font-size: 16px;
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            overflow-x: hidden;
+        }
+
+        /* TYPOGRAPHY */
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* FLOATING NAVBAR */
+        .nav-container {
+            position: fixed;
+            top: 24px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 28px;
+            background: rgba(19, 24, 28, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 99px;
+            transition: background 0.3s var(--transition-smooth), border-color 0.3s var(--transition-smooth);
+        }
+
+        .brand-logo {
+            font-family: var(--font-heading);
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--ink-bright);
+            letter-spacing: -0.01em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-size: 0.9rem;
+            color: var(--ink-bright);
+            opacity: 0.8;
+            transition: opacity 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            opacity: 1;
+        }
+
+        .nav-cta {
+            background: var(--accent);
+            color: var(--ink-bright);
+            padding: 10px 22px;
+            border-radius: 99px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .nav-cta:hover {
+            background: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        /* HERO SECTION */
+        .hero-section {
+            position: relative;
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 160px 5% 60px 5%;
+            background-color: var(--bg-dark);
+            overflow: hidden;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto 60px auto;
+            width: 100%;
+            z-index: 2;
+        }
+
+        .trust-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 8px 18px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-dark);
+            border-radius: 99px;
+            font-size: 0.85rem;
+            color: var(--ink-bright);
+            margin-bottom: 24px;
+            opacity: 0;
+            animation: fadeInStagger 0.8s var(--transition-smooth) forwards;
+        }
+
+        .trust-pill span {
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        h1 {
+            font-size: clamp(2.8rem, 6vw, 5.5rem);
+            line-height: 1.05;
+            color: var(--ink-bright);
+            max-width: 14ch;
+            margin-bottom: 24px;
+            opacity: 0;
+            animation: fadeInStagger 0.8s 0.12s var(--transition-smooth) forwards;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 1.5vw, 1.2rem);
+            color: var(--ink-bright);
+            opacity: 0.75;
+            max-width: 58ch;
+            margin-bottom: 40px;
+            opacity: 0;
+            animation: fadeInStagger 0.8s 0.2s var(--transition-smooth) forwards;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            opacity: 0;
+            animation: fadeInStagger 0.8s 0.28s var(--transition-smooth) forwards;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--ink-bright);
+            padding: 16px 32px;
+            border-radius: 99px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: background 0.2s ease, transform 0.2s ease;
+            border: 1px solid transparent;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.04);
+            color: var(--ink-bright);
+            padding: 16px 32px;
+            border-radius: 99px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            border: 1px solid var(--border-dark);
+            backdrop-filter: blur(10px);
+            transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(245, 243, 238, 0.25);
+            transform: translateY(-2px);
+        }
+
+        /* 3D PERSPECTIVE DOCK */
+        .hero-dock {
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+            perspective: 1400px;
+            z-index: 2;
+        }
+
+        .dock-panel {
+            background: rgba(29, 37, 43, 0.75);
+            border: 1px solid var(--border-dark);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-radius: 24px;
+            padding: 32px;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr 1fr;
+            gap: 32px;
+            align-items: center;
+            transform: rotateX(5deg);
+            transform-origin: bottom center;
+            transition: transform 0.6s var(--transition-smooth);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+        }
+
+        .hero-section:hover .dock-panel {
+            transform: rotateX(0deg);
+        }
+
+        .dock-col h3 {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+
+        .dock-col p, .dock-col a {
+            font-size: 0.95rem;
+            color: var(--ink-bright);
+            opacity: 0.9;
+        }
+
+        .dock-col .tabular-data {
+            font-variant-numeric: tabular-nums;
+            font-size: 1.4rem;
+            font-family: var(--font-heading);
+            font-weight: 600;
+        }
+
+        .copy-trigger {
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--accent);
+            font-size: 0.85rem;
+            margin-top: 6px;
+            background: none;
+            border: none;
+            padding: 0;
+            font-family: inherit;
+        }
+        
+        .copy-trigger:hover {
+            text-decoration: underline;
+        }
+
+        /* ANIMATED TRADE VISUAL SLOT */
+        [data-trade-visual="true"] {
+            width: 100%;
+            height: 100px;
+            background: linear-gradient(135deg, rgba(104,163,184,0.1), rgba(29,37,43,0.3));
+            border-radius: 12px;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid var(--border-dark);
+        }
+        
+        [data-trade-visual="true"]::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(104,163,184,0.05) 10px, rgba(104,163,184,0.05) 20px);
+        }
+
+        /* SECTION 2: SCULPTED LIGHT CANVAS */
+        .light-section {
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            border-radius: var(--radius-section) var(--radius-section) 0 0;
+            background-color: var(--bg-light);
+            color: var(--ink-dark);
+            padding: 120px 5%;
+        }
+
+        .section-header {
+            max-width: 1200px;
+            margin: 0 auto 80px auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2.2rem, 4vw, 3.5rem);
+            color: var(--ink-dark);
+            max-width: 16ch;
+            line-height: 1.1;
+        }
+
+        .section-header p {
+            max-width: 40ch;
+            color: var(--ink-dark);
+            opacity: 0.7;
+            font-size: 1.05rem;
+        }
+
+        /* INTERACTIVE SERVICE SWITCHER */
+        .service-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 64px;
+            align-items: start;
+        }
+
+        .service-tabs {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .service-tab {
+            text-align: left;
+            background: transparent;
+            border: none;
+            padding: 20px 24px;
+            border-radius: 16px;
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            color: var(--ink-dark);
+            cursor: pointer;
+            transition: background 0.2s ease, transform 0.2s ease;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 1px solid transparent;
+        }
+
+        .service-tab:hover {
+            background: var(--surface-light);
+        }
+
+        .service-tab.active {
+            background: var(--surface-light);
+            border-color: var(--border-light);
+            font-weight: 700;
+        }
+
+        .service-content-wrapper {
+            background: var(--surface-light);
+            border-radius: 24px;
+            padding: 48px;
+            border: 1px solid var(--border-light);
+            min-height: 380px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .service-panel {
+            display: none;
+            animation: fadeIn 0.4s var(--transition-smooth) forwards;
+        }
+
+        .service-panel.active {
+            display: block;
+        }
+
+        .service-panel h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--ink-dark);
+        }
+
+        .service-panel p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: var(--ink-dark);
+            opacity: 0.8;
+            margin-bottom: 32px;
+        }
+
+        .service-tags {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .service-tag {
+            background: rgba(21, 24, 31, 0.06);
+            padding: 8px 16px;
+            border-radius: 99px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--ink-dark);
+        }
+
+        /* KINETIC TYPOGRAPHY BAND */
+        .kinetic-band {
+            background: var(--bg-dark);
+            color: var(--ink-bright);
+            padding: 80px 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: scrollText 25s linear infinite;
+            font-family: var(--font-heading);
+            font-size: clamp(3rem, 6vw, 6rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+            color: rgba(245, 243, 238, 0.1);
+        }
+
+        .kinetic-track span {
+            color: var(--accent);
+            margin: 0 30px;
+        }
+
+        /* PRACTICAL INFO & FAQ */
+        .info-section {
+            padding: 140px 5%;
+            background-color: var(--bg-light);
+            color: var(--ink-dark);
+        }
+
+        .info-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 48px;
+        }
+
+        .info-card {
+            background: var(--surface-light);
+            border-radius: 24px;
+            padding: 40px;
+            border: 1px solid var(--border-light);
+        }
+
+        .info-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 16px;
+            color: var(--ink-dark);
+        }
+
+        .info-card p {
+            font-size: 1.05rem;
+            opacity: 0.8;
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+
+        /* DIRECT CONTACT & MAPS BAND */
+        .contact-band {
+            background: var(--bg-dark);
+            color: var(--ink-bright);
+            padding: 140px 5% 100px 5%;
+            position: relative;
+        }
+
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .contact-info h2 {
+            font-size: clamp(2.5rem, 4vw, 4rem);
+            margin-bottom: 24px;
+            color: var(--ink-bright);
+        }
+
+        .contact-info p {
+            font-size: 1.1rem;
+            opacity: 0.8;
+            margin-bottom: 40px;
+            line-height: 1.7;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            margin-bottom: 40px;
+        }
+
+        .contact-item-row {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .contact-item-row span:first-child {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+        }
+
+        .contact-item-row span:last-child, .contact-item-row a {
+            font-size: 1.2rem;
+            color: var(--ink-bright);
+            font-family: var(--font-heading);
+        }
+
+        .map-card {
+            background: var(--surface-dark);
+            border-radius: 24px;
+            padding: 40px;
+            border: 1px solid var(--border-dark);
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .map-card h3 {
+            font-size: 1.5rem;
+            color: var(--ink-bright);
+        }
+
+        .map-card p {
+            font-size: 1rem;
+            opacity: 0.8;
+            color: var(--ink-bright);
+        }
+
+        /* FOOTER */
+        .site-footer {
+            background: var(--bg-dark);
+            color: var(--ink-bright);
+            padding: 60px 5%;
+            border-top: 1px solid var(--border-dark);
+            text-align: center;
+        }
+
+        .site-footer p {
+            font-size: 0.85rem;
+            opacity: 0.5;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* MOBILE BOTTOM BAR */
+        .mobile-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(19, 24, 28, 0.95);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-top: 1px solid var(--border-dark);
+            padding: 16px 5%;
+            z-index: 1000;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        .mobile-bar a {
+            flex: 1;
+            padding: 14px;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mobile-bar .mob-call {
+            background: var(--accent);
+            color: var(--ink-bright);
+        }
+
+        .mobile-bar .mob-route {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--ink-bright);
+            border: 1px solid var(--border-dark);
+        }
+
+        /* TOAST NOTIFICATION */
+        .toast {
+            position: fixed;
+            bottom: 32px;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--surface-dark);
+            color: var(--ink-bright);
+            padding: 12px 24px;
+            border-radius: 99px;
+            border: 1px solid var(--border-dark);
+            font-size: 0.9rem;
+            z-index: 2000;
+            transition: transform 0.3s var(--transition-smooth);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .toast.visible {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* ANIMATIONS */
+        @keyframes fadeInStagger {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes scrollText {
+            from {
+                transform: translateX(0);
+            }
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        /* RESPONSIVE */
+        @media(max-width: 968px) {
+            .dock-panel {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+            .service-container {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 48px;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+
+        @media(max-width: 768px) {
+            .mobile-bar {
+                display: flex;
+            }
+            .hero-section {
+                padding-bottom: 120px;
+            }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#68A3B8;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#13181C!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/painting.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#13181C 68%,transparent) 0%,color-mix(in srgb,#13181C 58%,transparent) 46%,color-mix(in srgb,#13181C 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#68A3B8;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#68A3B8 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- FLOATING NAVBAR -->
+    <nav class="nav-container">
+        <a href="#" class="brand-logo">Arte e Colore</a>
+        <div class="nav-links">
+            <a href="#leistungen">Leistungen</a>
+            <a href="#atelier">Atelier & Werte</a>
+            <a href="#kontakt">Kontakt</a>
+        </div>
+        <a href="tel:+4989664951" class="nav-cta">Jetzt anrufen</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="trust-pill">
+                <span>5.0 / 5.0</span> basierend auf 170 Bewertungen in München-Ludwigsvorstadt-Isarvorstadt
+            </div>
+            <h1>Handwerkliche Präzision für Ihre Räume.</h1>
+            <p class="hero-subtitle">Willkommen bei Arte e Colore in München-Ludwigsvorstadt-Isarvorstadt. Wir gestalten Oberflächen mit höchster Sorgfalt, feinstem Farbgefühl und kompromissloser handwerklicher Qualität.</p>
+            <div class="hero-cta-group">
+                <a href="tel:+4989664951" class="btn-primary">
+                    Jetzt anrufen
+                </a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Arte%20e%20Colore%20Schmellerstra%C3%9Fe%2015%2C%2080337%20M%C3%BCnchen-Ludwigsvorstadt-Isarvorstadt" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                    Route starten
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-dock">
+            <div class="dock-panel">
+                <div class="dock-col">
+                    <h3>Atelier & Visuelles</h3>
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Maler- &amp; Lackierbetrieb">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><g class="tv10-sway"><rect x="14" y="14" width="32" height="12" rx="4" stroke="currentColor" stroke-width="2"/><path d="M46 20 H51 V31 H32 V39" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="28" y="39" width="8" height="14" rx="3" stroke="#68A3B8" stroke-width="2"/></g><line x1="16" y1="20" x2="44" y2="20" stroke="#68A3B8" stroke-width="3" stroke-linecap="round" stroke-opacity="0.75"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Maler- &amp; Lackierbetrieb</span>
+      <span class="tv10-sub">Innenräume · Fassade · Gestaltung</span>
+    </div>
+  </div>
+                </div>
+                <div class="dock-col">
+                    <h3>Kundenzufriedenheit</h3>
+                    <p class="tabular-data">170 Bewertungen</p>
+                    <p style="margin-top: 4px; opacity: 0.7;">Durchgehend Höchstwertung</p>
+                </div>
+                <div class="dock-col">
+                    <h3>Standort München</h3>
+                    <p id="address-text">Schmellerstraße 15, 80337 München</p>
+                    <button class="copy-trigger" onclick="copyAddress()">Adresse kopieren</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: SCULPTED LIGHT CANVAS -->
+    <section class="light-section" id="leistungen">
+        <div class="section-header">
+            <h2>Fachbereich und meisterhaftes Handwerk.</h2>
+            <p>Entdecken Sie unser Leistungsspektrum im Bereich der professionellen Wand- und Oberflächengestaltung.</p>
+        </div>
+
+        <div class="service-container">
+            <div class="service-tabs">
+                <button class="service-tab active" onclick="switchService(0)">
+                    <span>Innenraumgestaltung</span>
+                </button>
+                <button class="service-tab" onclick="switchService(1)">
+                    <span>Lackierarbeiten</span>
+                </button>
+                <button class="service-tab" onclick="switchService(2)">
+                    <span>Farbkonzepte</span>
+                </button>
+            </div>
+
+            <div class="service-content-wrapper">
+                <div class="service-panel active">
+                    <h3>Innenraumgestaltung & Wandtechnik</h3>
+                    <p>Wir verwandeln Ihre Wohn- und Arbeitsräume durch präzise Spachtel-, Putz- und Anstrichtechniken in ästhetische Lebenswelten. Jedes Detail wird sorgfältig auf Ihre Architektur abgestimmt.</p>
+                    <div class="service-tags">
+                        <span class="service-tag">Feinputz</span>
+                        <span class="service-tag">Wandspachtelung</span>
+                        <span class="service-tag">Lasurtechnik</span>
+                    </div>
+                </div>
+                <div class="service-panel">
+                    <h3>Hochwertige Lackierungen</h3>
+                    <p>Ob Türen, Fenster, Geländer oder wertvolles Mobiliar — unsere Lackierarbeiten zeichnen sich durch makellose Oberflächen, hohe Strapazierfähigkeit und makellosen Glanz aus.</p>
+                    <div class="service-tags">
+                        <span class="service-tag">Türen & Fenster</span>
+                        <span class="service-tag">Holzschutz</span>
+                        <span class="service-tag">Metalle</span>
+                    </div>
+                </div>
+                <div class="service-panel">
+                    <h3>Individuelle Farbkonzepte</h3>
+                    <p>Farbe beeinflusst Raumgefühl und Atmosphäre maßgeblich. Wir beraten Sie umfassend bei der Auswahl harmonischer Farbpaletten, die perfekt zu Ihrem Lichtverhältnis und Interieur passen.</p>
+                    <div class="service-tags">
+                        <span class="service-tag">Farbberatung</span>
+                        <span class="service-tag">Harmoniestudien</span>
+                        <span class="service-tag">Materialabstimmung</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KINETIC TYPOGRAPHY BAND -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            Präzision <span>•</span> Farbe <span>•</span> Handwerk <span>•</span> Ästhetik <span>•</span> München <span>•</span> Präzision <span>•</span> Farbe <span>•</span> Handwerk <span>•</span> Ästhetik <span>•</span> München <span>•</span>
+        </div>
+    </div>
+
+    <!-- PRACTICAL INFO & FAQ -->
+    <section class="info-section" id="atelier">
+        <div class="section-header">
+            <h2>Werte, Verlässlichkeit und Qualität.</h2>
+            <p>Erfahren Sie, worauf wir bei jedem einzelnen Projekt großen Wert legen.</p>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Saubere Ausführung</h3>
+                <p>Wir hinterlassen Ihre Räumlichkeiten stets besenrein und geschützt. Ihre Möbel und Böden werden vor Beginn der Arbeiten fachmännisch abgedeckt.</p>
+            </div>
+            <div class="info-card">
+                <h3>Hochwertige Materialien</h3>
+                <p>Wir verwenden ausschließlich langlebige, atmungsaktive und emissionsarme Farben sowie Lacke namhafter Hersteller für ein gesundes Raumklima.</p>
+            </div>
+            <div class="info-card">
+                <h3>Persönliche Beratung</h3>
+                <p>Jedes Projekt beginnt mit einem genauen Gespräch vor Ort in München oder Umgebung, um Ihre Wünsche exakt zu verstehen und umzusetzen.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEEP DARK DIRECT CONTACT & MAPS BAND -->
+    <section class="contact-band" id="kontakt">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Sprechen wir über Ihr Projekt.</h2>
+                <p>Sie planen eine Renovierung oder wünschen eine professionelle Farbberatung in München? Nehmen Sie direkt telefonisch Kontakt mit uns auf.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item-row">
+                        <span>Telefonischer Kontakt</span>
+                        <a href="tel:+4989664951">+49 89 664951</a>
+                    </div>
+                    <div class="contact-item-row">
+                        <span>Standort</span>
+                        <span>Schmellerstraße 15, 80337 München-Ludwigsvorstadt-Isarvorstadt</span>
+                    </div>
+                </div>
+
+                <a href="tel:+4989664951" class="btn-primary">Jetzt anrufen</a>
+            </div>
+
+            <div class="map-card">
+                <h3>Besuchen Sie uns vor Ort</h3>
+                <p>Finden Sie unseren Standort im Herzen von München-Ludwigsvorstadt-Isarvorstadt direkt auf Google Maps für die Routenplanung.</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=Arte%20e%20Colore%20Schmellerstra%C3%9Fe%2015%2C%2080337%20M%C3%BCnchen-Ludwigsvorstadt-Isarvorstadt" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="justify-content: center;">
+                    Aktuelle Öffnungszeiten & Route auf Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.<br><br>&copy; Arte e Colore. Alle Rechte vorbehalten.</p>
+    </footer>
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bar">
+        <a href="tel:+4989664951" class="mob-call">Jetzt anrufen</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Arte%20e%20Colore%20Schmellerstra%C3%9Fe%2015%2C%2080337%20M%C3%BCnchen-Ludwigsvorstadt-Isarvorstadt" target="_blank" rel="noopener noreferrer" class="mob-route">Route starten</a>
+    </div>
+
+    <!-- TOAST ELEMENT -->
+    <div id="toast" class="toast">Adresse in die Zwischenablage kopiert.</div>
+
+    <!-- INTERACTIVE JAVASCRIPT -->
+    <script>
+        function switchService(index) {
+            const tabs = document.querySelectorAll('.service-tab');
+            const panels = document.querySelectorAll('.service-panel');
+
+            tabs.forEach((tab, i) => {
+                if (i === index) {
+                    tab.classList.add('active');
+                } else {
+                    tab.classList.remove('active');
+                }
+            });
+
+            panels.forEach((panel, i) => {
+                if (i === index) {
+                    panel.classList.add('active');
+                } else {
+                    panel.classList.remove('active');
+                }
+            });
+        }
+
+        function copyAddress() {
+            const addressText = document.getElementById('address-text').innerText + ", 80337 München-Ludwigsvorstadt-Isarvorstadt";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('visible');
+                setTimeout(() => {
+                    toast.classList.remove('visible');
+                }, 3000);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
