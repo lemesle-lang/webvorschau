@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Trattoria Il Cigno — Restaurant in München-Au-Haidhausen">
+  <meta property="og:description" content="Trattoria Il Cigno in München-Au-Haidhausen. Bewertet mit 4.4★ (937 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ET%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trattoria Il Cigno | Authentische Küche in München-Au-Haidhausen</title>
+    <meta name="description" content="Erleben Sie echte kulinarische Gastlichkeit in der Wörthstraße 39, München-Au-Haidhausen. Frische Gerichte und familiäre Atmosphäre bei Trattoria Il Cigno.">
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-dark: #151914;
+            --surface-dark: #20261E;
+            --bg-light: #F7F5EE;
+            --surface-light: #EBE7DA;
+            --text-dark-hero: #F5F3EE;
+            --text-light-canvas: #15181F;
+            --accent: #C6B472;
+            --accent-hover: #b3a060;
+            --border-dark: rgba(245, 243, 238, 0.15);
+            --border-light: rgba(21, 24, 31, 0.12);
+            --font-serif: "Fraunces", Georgia, serif;
+            --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-dark);
+            color: var(--text-dark-hero);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            font-family: var(--font-serif);
+            letter-spacing: -0.02em;
+            font-weight: 600;
+        }
+
+        /* Glass Navbar */
+        .nav-dock {
+            position: fixed;
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            background: rgba(21, 25, 20, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 9999px;
+            padding: 0.85rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+        }
+
+        .brand-logo {
+            font-family: var(--font-serif);
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-dark-hero);
+            text-decoration: none;
+            letter-spacing: -0.01em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-dark-hero);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            opacity: 0.8;
+            transition: opacity 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            opacity: 1;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 8rem 1.5rem 4rem;
+            background-color: var(--bg-dark);
+            overflow: hidden;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            width: 100%;
+            text-align: center;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .trust-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-dark);
+            padding: 0.5rem 1.25rem;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            color: var(--text-dark-hero);
+            margin-bottom: 2rem;
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        .hero-h1 {
+            font-size: clamp(2.75rem, 6vw, 5.5rem);
+            line-height: 1.05;
+            color: var(--text-dark-hero);
+            margin-bottom: 1.5rem;
+            animation: fadeIn 0.8s ease-out 0.12s forwards;
+            opacity: 0;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            line-height: 1.6;
+            color: var(--text-dark-hero);
+            opacity: 0.85;
+            max-width: 600px;
+            margin-bottom: 2.5rem;
+            animation: fadeIn 0.8s ease-out 0.2s forwards;
+            opacity: 0;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 4rem;
+            animation: fadeIn 0.8s ease-out 0.25s forwards;
+            opacity: 0;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.9rem 2rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-dark-hero);
+            border: 1px solid var(--border-dark);
+            padding: 0.9rem 2rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            backdrop-filter: blur(10px);
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+        }
+
+        /* 3D Dock */
+        .hero-dock-card {
+            width: 100%;
+            max-width: 1000px;
+            background: rgba(32, 38, 30, 0.8);
+            border: 1px solid var(--border-dark);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-radius: 24px;
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 2rem;
+            align-items: center;
+            transform-style: preserve-3d;
+            perspective: 1400px;
+            transform: perspective(1400px) rotateX(5deg);
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+            animation: fadeIn 0.8s ease-out 0.3s forwards;
+            opacity: 0;
+        }
+
+        .hero-dock-card:hover {
+            transform: perspective(1400px) rotateX(0deg);
+        }
+
+        .dock-col {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            text-align: left;
+            border-left: 1px solid var(--border-dark);
+            padding-left: 1.5rem;
+        }
+
+        .dock-col:first-child {
+            border-left: none;
+            padding-left: 0;
+        }
+
+        .dock-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .dock-value {
+            font-size: 0.95rem;
+            color: var(--text-dark-hero);
+            font-weight: 500;
+        }
+
+        .copy-btn {
+            background: none;
+            border: none;
+            color: var(--accent);
+            cursor: pointer;
+            font-family: var(--font-sans);
+            font-size: 0.85rem;
+            padding: 0;
+            text-align: left;
+            text-decoration: underline;
+            margin-top: 0.25rem;
+        }
+
+        /* Sculpted Light Section 2 */
+        .light-section {
+            background-color: var(--bg-light);
+            color: var(--text-light-canvas);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            padding: 7rem 1.5rem;
+        }
+
+        .section-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            margin-bottom: 4rem;
+            max-width: 700px;
+        }
+
+        .section-tag {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: #8C7B3E;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .section-title {
+            font-size: clamp(2.25rem, 4vw, 3.5rem);
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Interactive Service Switcher Tabs */
+        .switcher-wrapper {
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .switcher-tabs {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .switcher-tab {
+            background: transparent;
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            padding: 1.25rem 1.5rem;
+            text-align: left;
+            font-family: var(--font-sans);
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-light-canvas);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .switcher-tab.active {
+            background: var(--surface-light);
+            border-color: var(--text-light-canvas);
+            padding-left: 2rem;
+        }
+
+        .switcher-content-box {
+            background: var(--surface-light);
+            border-radius: 20px;
+            padding: 3rem;
+            border: 1px solid var(--border-light);
+            min-height: 350px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .switcher-panel {
+            display: none;
+        }
+
+        .switcher-panel.active {
+            display: block;
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+
+        .switcher-panel h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .switcher-panel p {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            opacity: 0.85;
+            margin-bottom: 2rem;
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background-color: var(--bg-dark);
+            color: var(--text-dark-hero);
+            padding: 5rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .kinetic-track {
+            display: inline-block;
+            animation: marquee 25s linear infinite;
+            font-family: var(--font-serif);
+            font-size: clamp(3rem, 6vw, 6rem);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            opacity: 0.9;
+        }
+
+        .kinetic-track span {
+            padding-right: 3rem;
+            color: var(--accent);
+        }
+
+        /* FAQ & Practical Info */
+        .info-section {
+            background-color: var(--bg-light);
+            color: var(--text-light-canvas);
+            padding: 7rem 1.5rem;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .info-card {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            padding: 2.5rem;
+        }
+
+        .info-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .info-card p {
+            line-height: 1.6;
+            opacity: 0.8;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Deep Dark Contact & Map Band */
+        .contact-band {
+            background-color: var(--bg-dark);
+            color: var(--text-dark-hero);
+            padding: 7rem 1.5rem;
+            position: relative;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .contact-details h2 {
+            font-size: clamp(2.5rem, 4vw, 4rem);
+            margin-bottom: 1.5rem;
+            color: var(--text-dark-hero);
+        }
+
+        .contact-details p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            opacity: 0.85;
+            margin-bottom: 2.5rem;
+            color: var(--text-dark-hero);
+        }
+
+        .contact-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .map-wrapper {
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            border-radius: 24px;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .map-wrapper h3 {
+            font-size: 1.75rem;
+            color: var(--text-dark-hero);
+        }
+
+        .map-wrapper p {
+            color: var(--text-dark-hero);
+            opacity: 0.8;
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        .site-footer {
+            background-color: #0d100d;
+            color: var(--text-dark-hero);
+            padding: 3rem 1.5rem;
+            text-align: center;
+            border-top: 1px solid var(--border-dark);
+        }
+
+        .site-footer p {
+            font-size: 0.85rem;
+            opacity: 0.6;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Mobile Bottom Bar */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(21, 25, 20, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--border-dark);
+            padding: 1rem;
+            z-index: 1000;
+            justify-content: space-around;
+            gap: 1rem;
+        }
+
+        .mobile-bottom-bar a {
+            flex: 1;
+            text-align: center;
+            padding: 0.75rem;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-decoration: none;
+        }
+
+        .mob-btn-call {
+            background: var(--accent);
+            color: var(--bg-dark);
+        }
+
+        .mob-btn-route {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--text-dark-hero);
+            border: 1px solid var(--border-dark);
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 968px) {
+            .switcher-wrapper {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            .hero-dock-card {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            .dock-col {
+                border-left: none;
+                padding-left: 0;
+                border-top: 1px solid var(--border-dark);
+                padding-top: 1.5rem;
+            }
+            .dock-col:first-child {
+                border-top: none;
+                padding-top: 0;
+            }
+            .nav-links {
+                display: none;
+            }
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 70px;
+            }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#C6B472;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#151914!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/restaurant.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#151914 68%,transparent) 0%,color-mix(in srgb,#151914 58%,transparent) 46%,color-mix(in srgb,#151914 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#C6B472;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#C6B472 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- Glass Navbar -->
+    <nav class="nav-dock">
+        <a href="#" class="brand-logo">Trattoria Il Cigno</a>
+        <ul class="nav-links">
+            <li><a href="#speisekarte">Küche & Genuss</a></li>
+            <li><a href="#philosophie">Philosophie</a></li>
+            <li><a href="#kontakt">Besuch & Kontakt</a></li>
+        </ul>
+        <a href="tel:+49894485589" class="btn-primary" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;">Jetzt anrufen</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="trust-pill">
+                <span>München-Au-Haidhausen</span>
+                <span>•</span>
+                <span>★ 4.4 / 5 (937 Bewertungen)</span>
+            </div>
+            
+            <h1 class="hero-h1">Echte italienische Gastlichkeit im Viertel.</h1>
+            <p class="hero-subtitle">Willkommen bei Trattoria Il Cigno in der Wörthstraße. Genießen Sie authentische Küche, frische Zutaten und eine herzliche Atmosphäre mitten in Haidhausen.</p>
+            
+            <div class="hero-cta-group">
+                <a href="tel:+49894485589" class="btn-primary">
+                    Jetzt anrufen
+                </a>
+                <a href="https://www.google.com/maps/place/Trattoria+Il+Cigno/@48.1297645,11.601899,14z/data=!4m8!1m2!2m1!1sTrattoria+Il+Cigno!3m4!1s0x479ddf80fddd7ed5:0x56b6381b70eecea7!8m2!3d48.1297645!4d11.601899" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                    Route starten
+                </a>
+            </div>
+
+            <!-- 3D Dock -->
+            <div class="hero-dock-card">
+                <div class="dock-col">
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Restaurant &amp; Küche">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M25 22 C24 18, 27 16, 25 12" stroke="#C6B472" stroke-width="1.7" stroke-linecap="round" class="tv10-steam-1"/><path d="M39 22 C38 18, 41 16, 39 12" stroke="#C6B472" stroke-width="1.7" stroke-linecap="round" class="tv10-steam-3"/><path d="M14 44 A18 18 0 0 1 50 44 Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="32" cy="23" r="2.8" stroke="#C6B472" stroke-width="1.9"/><line x1="10" y1="49" x2="54" y2="49" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Restaurant &amp; Küche</span>
+      <span class="tv10-sub">Frisch zubereitet · Gastfreundschaft</span>
+    </div>
+  </div>
+                    <span class="dock-label">Fachbereich</span>
+                    <span class="dock-value">Restaurant & Küche</span>
+                </div>
+                <div class="dock-col">
+                    <span class="dock-label">Standort</span>
+                    <span class="dock-value" id="address-text">Wörthstraße 39, 81667 München</span>
+                    <button class="copy-btn" onclick="copyAddress()">Adresse kopieren</button>
+                </div>
+                <div class="dock-col">
+                    <span class="dock-label">Gäste-Feedback</span>
+                    <span class="dock-value">4.4 von 5 Sternen bei 937 Google-Rezensionen</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sculpted Light Section 2 -->
+    <section class="light-section" id="speisekarte">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Kulinaria & Genuss</span>
+                <h2 class="section-title">Handwerkskunst auf dem Teller, Leidenschaft im Raum.</h2>
+                <p style="font-size: 1.1rem; line-height: 1.6; opacity: 0.85;">Entdecken Sie unsere kulinarische Ausrichtung und wie wir traditionelle Rezepte mit moderner Frische in München verbinden.</p>
+            </div>
+
+            <!-- Interactive Service Switcher Tabs -->
+            <div class="switcher-wrapper">
+                <div class="switcher-tabs">
+                    <button class="switcher-tab active" onclick="switchTab(0)">Frische Küche</button>
+                    <button class="switcher-tab" onclick="switchTab(1)">Erlesene Weine</button>
+                    <button class="switcher-tab" onclick="switchTab(2)">Atmosphäre</button>
+                </div>
+                <div class="switcher-content-box">
+                    <div class="switcher-panel active">
+                        <h3>Traditionelle Rezepte, täglich frisch</h3>
+                        <p>Unsere Küche verbindet klassische italienische Geschmackswelten mit sorgfältig ausgewählten, frischen Zutaten. Jedes Gericht wird mit Hingabe und Respekt vor den Ursprodukten zubereitet.</p>
+                        <a href="https://www.google.com/maps/place/Trattoria+Il+Cigno/@48.1297645,11.601899,14z/data=!4m8!1m2!2m1!1sTrattoria+Il+Cigno!3m4!1s0x479ddf80fddd7ed5:0x56b6381b70eecea7!8m2!3d48.1297645!4d11.601899" target="_blank" rel="noopener noreferrer" class="btn-primary" style="display: inline-flex; width: fit-content;">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                    </div>
+                    <div class="switcher-panel">
+                        <h3>Begleitung mit Charakter</h3>
+                        <p>Zu einem guten Essen gehört der passende Tropfen. Unser Angebot umfasst ausgewählte Weine, die unsere Gerichte harmonisch ergänzen und Ihren Besuch abrunden.</p>
+                        <a href="https://www.google.com/maps/place/Trattoria+Il+Cigno/@48.1297645,11.601899,14z/data=!4m8!1m2!2m1!1sTrattoria+Il+Cigno!3m4!1s0x479ddf80fddd7ed5:0x56b6381b70eecea7!8m2!3d48.1297645!4d11.601899" target="_blank" rel="noopener noreferrer" class="btn-primary" style="display: inline-flex; width: fit-content;">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                    </div>
+                    <div class="switcher-panel">
+                        <h3>Wohlfühlatmosphäre im Viertel</h3>
+                        <p>In der Wörthstraße in Haidhausen empfangen wir Sie in einem einladenden Ambiente. Ob für ein geselliges Beisammensein oder ein entspanntes Essen – bei uns fühlen Sie sich willkommen.</p>
+                        <a href="https://www.google.com/maps/place/Trattoria+Il+Cigno/@48.1297645,11.601899,14z/data=!4m8!1m2!2m1!1sTrattoria+Il+Cigno!3m4!1s0x479ddf80fddd7ed5:0x56b6381b70eecea7!8m2!3d48.1297645!4d11.601899" target="_blank" rel="noopener noreferrer" class="btn-primary" style="display: inline-flex; width: fit-content;">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Typography Band -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            <span>Trattoria Il Cigno</span> <span>•</span> <span>München-Au-Haidhausen</span> <span>•</span> <span>Wörthstraße 39</span> <span>•</span> <span>Italienische Küche</span> <span>•</span> 
+            <span>Trattoria Il Cigno</span> <span>•</span> <span>München-Au-Haidhausen</span> <span>•</span> <span>Wörthstraße 39</span> <span>•</span> <span>Italienische Küche</span> <span>•</span>
+        </div>
+    </div>
+
+    <!-- Practical Info & FAQ Section -->
+    <section class="info-section" id="philosophie">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Wissenswertes</span>
+                <h2 class="section-title">Häufig gestellte Fragen zu unserem Restaurant.</h2>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Wo finden Sie uns?</h3>
+                    <p>Unser Restaurant liegt zentral im schönen Münchner Stadtteil Au-Haidhausen in der Wörthstraße 39. Verkehrsgünstig und gut erreichbar.</p>
+                    <a href="https://www.google.com/maps/place/Trattoria+Il+Cigno/@48.1297645,11.601899,14z/data=!4m8!1m2!2m1!1sTrattoria+Il+Cigno!3m4!1s0x479ddf80fddd7ed5:0x56b6381b70eecea7!8m2!3d48.1297645!4d11.601899" target="_blank" rel="noopener noreferrer" style="color: var(--text-light-canvas); font-weight: 600; text-decoration: underline;">Auf Google Maps ansehen</a>
+                </div>
+                <div class="info-card">
+                    <h3>Wie erreichen Sie uns telefonisch?</h3>
+                    <p>Für Reservierungen, Fragen oder Auskünfte stehen wir Ihnen gerne telefonisch unter der Nummer +49 89 4485589 zur Verfügung.</p>
+                    <a href="tel:+49894485589" style="color: var(--text-light-canvas); font-weight: 600; text-decoration: underline;">Direkt anrufen</a>
+                </div>
+                <div class="info-card">
+                    <h3>Gibt es aktuelle Hinweise zu Öffnungszeiten?</h3>
+                    <p>Bitte entnehmen Sie unsere tagesaktuellen Servicezeiten und Routeninformationen direkt unserem offiziellen Eintrag auf Google Maps.</p>
+                    <a href="https://www.google.com/maps/place/Trattoria+Il+Cigno/@48.1297645,11.601899,14z/data=!4m8!1m2!2m1!1sTrattoria+Il+Cigno!3m4!1s0x479ddf80fddd7ed5:0x56b6381b70eecea7!8m2!3d48.1297645!4d11.601899" target="_blank" rel="noopener noreferrer" style="color: var(--text-light-canvas); font-weight: 600; text-decoration: underline;">Aktuelle Öffnungszeiten prüfen</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deep Dark Contact & Map Band -->
+    <section class="contact-band" id="kontakt">
+        <div class="section-container">
+            <div class="contact-grid">
+                <div class="contact-details">
+                    <span class="section-tag">Kontakt & Besuch</span>
+                    <h2>Wir freuen uns auf Ihren Besuch in Haidhausen.</h2>
+                    <p>Erleben Sie echte Gastlichkeit bei Trattoria Il Cigno. Rufen Sie uns an oder planen Sie Ihren Weg direkt zu uns in die Wörthstraße.</p>
+                    <div class="contact-actions">
+                        <a href="tel:+49894485589" class="btn-primary">Jetzt anrufen</a>
+                        <a href="https://www.google.com/maps/place/Trattoria+Il+Cigno/@48.1297645,11.601899,14z/data=!4m8!1m2!2m1!1sTrattoria+Il+Cigno!3m4!1s0x479ddf80fddd7ed5:0x56b6381b70eecea7!8m2!3d48.1297645!4d11.601899" target="_blank" rel="noopener noreferrer" class="btn-secondary">Route starten</a>
+                    </div>
+                </div>
+                <div class="map-wrapper">
+                    <h3>Standortinformationen</h3>
+                    <p><strong>Trattoria Il Cigno</strong><br>Wörthstraße 39<br>81667 München-Au-Haidhausen</p>
+                    <p>Telefon: +49 89 4485589</p>
+                    <a href="https://www.google.com/maps/place/Trattoria+Il+Cigno/@48.1297645,11.601899,14z/data=!4m8!1m2!2m1!1sTrattoria+Il+Cigno!3m4!1s0x479ddf80fddd7ed5:0x56b6381b70eecea7!8m2!3d48.1297645!4d11.601899" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="justify-content: center;">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+    </footer>
+
+    <!-- Mobile Bottom Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+49894485589" class="mob-btn-call">Jetzt anrufen</a>
+        <a href="https://www.google.com/maps/place/Trattoria+Il+Cigno/@48.1297645,11.601899,14z/data=!4m8!1m2!2m1!1sTrattoria+Il+Cigno!3m4!1s0x479ddf80fddd7ed5:0x56b6381b70eecea7!8m2!3d48.1297645!4d11.601899" target="_blank" rel="noopener noreferrer" class="mob-btn-route">Route starten</a>
+    </div>
+
+    <!-- Interactive Script -->
+    <script>
+        function copyAddress() {
+            const addressText = "Wörthstraße 39, 81667 München-Au-Haidhausen";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const btn = document.querySelector('.copy-btn');
+                const originalText = btn.textContent;
+                btn.textContent = "Adresse kopiert!";
+                setTimeout(() => {
+                    btn.textContent = originalText;
+                }, 2000);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
+            });
+        }
+
+        function switchTab(index) {
+            const tabs = document.querySelectorAll('.switcher-tab');
+            const panels = document.querySelectorAll('.switcher-panel');
+
+            tabs.forEach((tab, i) => {
+                if (i === index) {
+                    tab.classList.add('active');
+                } else {
+                    tab.classList.remove('active');
+                }
+            });
+
+            panels.forEach((panel, i) => {
+                if (i === index) {
+                    panel.classList.add('active');
+                } else {
+                    panel.classList.remove('active');
+                }
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>

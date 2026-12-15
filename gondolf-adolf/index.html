@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Gondolf Adolf — Sanitär- &amp; Klempnerbetrieb in Frankfurt am Main West">
+  <meta property="og:description" content="Gondolf Adolf in Frankfurt am Main West. Bewertet mit 4.5★ (17 Google-Bewertungen).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EG%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gondolf Adolf | Sanitär- & Klempnerbetrieb Frankfurt am Main West</title>
+    <meta name="description" content="Ihr zuverlässiger Partner für Sanitär & Heizung in Frankfurt am Main West. Präzise Installationen, Reparaturen und fachgerechte Instandhaltung.">
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-dark: #13161B;
+            --surface-dark: #1D2129;
+            --text-light: #F5F3EE;
+            --text-muted: #A3A8B4;
+            
+            --bg-light: #F7F5F1;
+            --surface-light: #ECE8E0;
+            --text-dark: #15181F;
+            --text-dark-muted: #5A606C;
+            
+            --accent: #DF7A4B;
+            --accent-hover: #C66538;
+            
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(21, 24, 31, 0.12);
+            
+            --font-heading: "Space Grotesk", system-ui, sans-serif;
+            --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            letter-spacing: -0.03em;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* --- NAVIGATION --- */
+        .navbar-container {
+            position: fixed;
+            top: 1.25rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            z-index: 100;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(19, 22, 27, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            padding: 0.85rem 1.5rem;
+            border-radius: 999px;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.05rem;
+            letter-spacing: -0.02em;
+        }
+
+        .brand-monogram {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            background: var(--accent);
+            color: #fff;
+            border-radius: 50%;
+            font-size: 0.85rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            font-size: 0.925rem;
+            color: var(--text-muted);
+        }
+
+        .nav-links a:hover {
+            color: var(--text-light);
+            transition: color 0.2s ease;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.35rem;
+            border-radius: 999px;
+            font-size: 0.925rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            border: 1px solid transparent;
+        }
+
+        .btn-accent {
+            background: var(--accent);
+            color: #fff;
+        }
+
+        .btn-accent:hover {
+            background: var(--accent-hover);
+        }
+
+        .btn-glass {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-light);
+            border-color: var(--border-dark);
+            backdrop-filter: blur(8px);
+        }
+
+        .btn-glass:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(245, 243, 238, 0.25);
+        }
+
+        /* --- HERO --- */
+        .hero {
+            position: relative;
+            min-height: auto;
+            padding: clamp(4.5rem, 7.5vw, 6.5rem) 1.5rem clamp(3rem, 5vw, 4.5rem);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: var(--bg-dark);
+        }
+
+        [data-hero-bg="true"]::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(19, 22, 27, 0.8) 0%, rgba(19, 22, 27, 0.95) 100%),
+                        radial-gradient(circle at 70% 30%, rgba(223, 122, 75, 0.12) 0%, transparent 60%);
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .hero > * {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            text-align: center;
+            margin-top: 2rem;
+            margin-bottom: 3.5rem;
+        }
+
+        .rating-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-dark);
+            padding: 0.4rem 1rem;
+            border-radius: 999px;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            animation: fadeIn 0.8s ease 0s backwards;
+        }
+
+        .rating-stars {
+            color: #E5A93B;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5.5vw, 4.75rem);
+            line-height: 1.1;
+            color: var(--text-light);
+            margin-bottom: 1.25rem;
+            animation: fadeIn 0.8s ease 0.12s backwards;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero p {
+            font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+            color: var(--text-muted);
+            max-width: 680px;
+            margin: 0 auto 2.25rem;
+            animation: fadeIn 0.8s ease 0.2s backwards;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeIn 0.8s ease 0.28s backwards;
+        }
+
+        /* --- INFO DOCK --- */
+        .info-dock {
+            width: min(10
+0%, 1100px);
+            background: rgba(29, 33, 41, 0.6);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 24px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            padding: 1.75rem;
+            animation: fadeIn 0.8s ease 0.36s backwards;
+        }
+
+        .dock-item {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 0.35rem;
+            padding: 0.5rem 1rem;
+            border-left: 1px solid var(--border-dark);
+        }
+
+        .dock-item:first-child {
+            border-left: none;
+            padding-left: 0;
+        }
+
+        .dock-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-muted);
+        }
+
+        .dock-value {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        .copy-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+        }
+
+        .copy-btn {
+            background: transparent;
+            border: 1px solid var(--border-dark);
+            color: var(--text-muted);
+            padding: 0.25rem 0.6rem;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .copy-btn:hover {
+            color: var(--text-light);
+            border-color: var(--text-light);
+        }
+
+        /* --- SECTION 2: LIGHT ARCHITECTURAL CANVAS --- */
+        .section-light {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            box-shadow: 0 -20px 52px rgba(0,0,0,0.28);
+            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+        }
+
+        .container {
+            width: min(100%, 1200px);
+            margin: 0 auto;
+        }
+
+        .section-header {
+            max-width: 650px;
+            margin-bottom: 4rem;
+        }
+
+        .section-header span {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            font-weight: 600;
+            display: block;
+            margin-bottom: 0.75rem;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 4vw, 3.25rem);
+            line-height: 1.15;
+            color: var(--text-dark);
+        }
+
+        /* --- ASYMMETRIC SERVICE SHOWCASE --- */
+        .services-showcase {
+            display: flex;
+            flex-direction: column;
+            border-top: 1px solid var(--border-light);
+        }
+
+        .service-item {
+            display: grid;
+            grid-template-columns: 80px 1.5fr 2fr 1fr;
+            gap: 2rem;
+            align-items: center;
+            padding: 2.5rem 0;
+            border-bottom: 1px solid var(--border-light);
+            transition: background 0.3s ease;
+        }
+
+        .service-item:hover {
+            background: rgba(0, 0, 0, 0.015);
+            padding-left: 1rem;
+            padding-right: 1rem;
+            border-radius: 12px;
+        }
+
+        .service-num {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            color: var(--text-dark-muted);
+            font-weight: 600;
+        }
+
+        .service-title {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .service-desc {
+            font-size: 0.95rem;
+            color: var(--text-dark-muted);
+        }
+
+        .service-action {
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .service-card-highlight {
+            background: var(--surface-light);
+            border-radius: 20px;
+            padding: 3rem;
+            margin-top: 3rem;
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 2rem;
+            align-items: center;
+            border: 1px solid var(--border-light);
+        }
+
+        .highlight-text h3 {
+            font-size: 1.75rem;
+            margin-bottom: 0.75rem;
+            color: var(--text-dark);
+        }
+
+        .highlight-text p {
+            color: var(--text-dark-muted);
+            max-width: 600px;
+        }
+
+        /* --- KINETIC TYPOGRAPHY BAND --- */
+        .kinetic-band {
+            background: var(--bg-dark);
+            color: var(--text-light);
+            padding: 3.5rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            width: 100vw;
+            margin-left: calc(-50vw + 50%);
+        }
+
+        .kinetic-track {
+            display: inline-flex;
+            gap: 3rem;
+            animation: scrollTrack 25s linear infinite;
+            font-family: var(--font-heading);
+            font-size: 2.25rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+        }
+
+        .kinetic-item {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+        }
+
+        .kinetic-item span {
+            color: var(--accent);
+        }
+
+        @keyframes scrollTrack {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* --- FAQ & PRACTICAL INFO --- */
+        .info-faq-section {
+            padding: 8rem 0;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+        }
+
+        .faq-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 14px;
+            padding: 1.25rem 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        details[open] {
+            background: #fff;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+        }
+
+        summary {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 1.05rem;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--text-dark);
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '+';
+            font-size: 1.25rem;
+            font-weight: 400;
+            color: var(--accent);
+            transition: transform 0.3s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        details p {
+            margin-top: 1rem;
+            color: var(--text-dark-muted);
+            font-size: 0.95rem;
+        }
+
+        .hours-card {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            padding: 2.5rem;
+        }
+
+        .hours-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hours-card p {
+            color: var(--text-dark-muted);
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+        }
+
+        /* --- DEEP DARK CLOSING CONTACT & MAPS BAND --- */
+        .closing-band {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            padding: 8rem 1.5rem 6rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .closing-content {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .closing-content h2 {
+            font-size: clamp(2.25rem, 4.5vw, 3.75rem);
+            margin-bottom: 1.25rem;
+            color: var(--text-light);
+        }
+
+        .closing-content p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .closing-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 4rem;
+        }
+
+        .footer-legal {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-dark);
+            padding-top: 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.5;
+        }
+
+        /* --- MOBILE BOTTOM BAR --- */
+        .mobile-bottom-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(19, 22, 27, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.75rem 1rem;
+            z-index: 999;
+            justify-content: space-around;
+            gap: 0.75rem;
+        }
+
+        .mobile-bottom-bar a {
+            flex: 1;
+            text-align: center;
+            padding: 0.65rem;
+            border-radius: 999px;
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(16px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* --- RESPONSIVE ADJUSTMENTS --- */
+        @media (max-width: 768px) {
+            .navbar .nav-links,
+            .navbar .btn {
+                display: none;
+            }
+            .navbar {
+                justify-content: center;
+            }
+            .service-item {
+                grid-template-columns: 1fr;
+                gap: 0.75rem;
+            }
+            .service-action {
+                justify-content: flex-start;
+                margin-top: 0.5rem;
+            }
+            .service-card-highlight {
+                grid-template-columns: 1fr;
+            }
+            .faq-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+            .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 70px;
+            }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#DF7A4B;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#13161B!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/plumbing-hvac.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#13161B 68%,transparent) 0%,color-mix(in srgb,#13161B 58%,transparent) 46%,color-mix(in srgb,#13161B 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#DF7A4B;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#DF7A4B 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- FLOATING NAVBAR -->
+    <div class="navbar-container">
+        <nav class="navbar">
+            <a href="#" class="nav-brand">
+                <span class="brand-monogram">GA</span>
+                <span>Gondolf Adolf</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#leistungen">Leistungen</a></li>
+                <li><a href="#kontakt">Kontakt & Anfahrt</a></li>
+            </ul>
+            <a href="tel:+49696665829" class="btn btn-accent" style="padding: 0.5rem 1.15rem; font-size: 0.875rem;">Jetzt anrufen</a>
+        </nav>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="rating-pill">
+                <span class="rating-stars">★★★★★</span>
+                <span>4.5 / 5 von 17 Google-Bewertungen</span>
+            </div>
+            <h1>Präzise Handwerkskunst für <span>Sanitär & Heizung</span> in Frankfurt West</h1>
+            <p>Ihr qualifizierter Fachbetrieb für Installation, Instandhaltung und Reparaturen. Zuverlässig, direkt vor Ort.</p>
+            <div class="hero-actions">
+                <a href="tel:+49696665829" class="btn btn-accent">Jetzt anrufen</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Gondolf%20Adolf%20Am%20Wiesenhof%2024%2C%2060529%20Frankfurt%20am%20Main%20West" target="_blank" rel="noopener noreferrer" class="btn btn-glass">Route starten</a>
+            </div>
+        </div>
+
+        <!-- INFO DOCK -->
+        <div class="info-dock">
+            <div class="dock-item">
+                <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Sanitär &amp; Heizung">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="29" r="20" stroke="currentColor" stroke-width="2"/><path d="M18 29 A14 14 0 0 1 46 29" stroke="currentColor" stroke-width="1.3" stroke-dasharray="2 3.5" stroke-opacity="0.55"/><g class="tv10-gauge-needle"><line x1="32" y1="29" x2="42" y2="20" stroke="#DF7A4B" stroke-width="2.4" stroke-linecap="round"/></g><circle cx="32" cy="29" r="3" fill="currentColor"/><path d="M32 51 C35.5 55, 35.5 58, 32 58 C28.5 58, 28.5 55, 32 51 Z" fill="#DF7A4B"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Sanitär &amp; Heizung</span>
+      <span class="tv10-sub">Installation · Wartung · Service</span>
+    </div>
+  </div>
+            </div>
+            <div class="dock-item">
+                <span class="dock-label">Standort Frankfurt West</span>
+                <div class="copy-row">
+                    <span class="dock-value" id="addressText">Am Wiesenhof 24, 60529 Frankfurt</span>
+                    <button class="copy-btn" onclick="copyAddress()">Kopieren</button>
+                </div>
+            </div>
+            <div class="dock-item">
+                <span class="dock-label">Direktkontakt</span>
+                <a href="tel:+49696665829" class="dock-value" style="color: var(--text-light); text-decoration: underline;">+49 69 6665829</a>
+                <span class="dock-value" style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.15rem;">Telefonische Absprache</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: LIGHT ARCHITECTURAL CANVAS -->
+    <section class="section-light" id="leistungen">
+        <div class="container">
+            <div class="section-header">
+                <span>Fachbereiche & Expertise</span>
+                <h2>Fachgerechte Lösungen für Ihre Haustechnik.</h2>
+            </div>
+
+            <!-- ASYMMETRIC SERVICE SHOWCASE -->
+            <div class="services-showcase">
+                <div class="service-item">
+                    <div class="service-num">01</div>
+                    <div class="service-title">Sanitärinstallation</div>
+                    <div class="service-desc">Fachgerechte Planung und Montage moderner Sanitäranlagen, Armaturen und vollständiger Badezimmerinstallationen.</div>
+                    <div class="service-action">
+                        <a href="tel:+49696665829" class="btn btn-glass" style="color: var(--text-dark); border-color: var(--border-light); font-size: 0.85rem; padding: 0.5rem 1rem;">Anfragen</a>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-num">02</div>
+                    <div class="service-title">Heizungstechnik</div>
+                    <div class="service-desc">Wartung, Reparatur und Optimierung Ihrer Heizungsanlagen für effizienten und reibungslosen Betrieb.</div>
+                    <div class="service-action">
+                        <a href="tel:+49696665829" class="btn btn-glass" style="color: var(--text-dark); border-color: var(--border-light); font-size: 0.85rem; padding: 0.5rem 1rem;">Anfragen</a>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-num">03</div>
+                    <div class="service-title">Reparatur & Instandhaltung</div>
+                    <div class="service-desc">Schnelle und präzise Behebung von Rohrbrüchen, Undichtigkeiten und technischen Störungen im gesamten Wohnbereich.</div>
+                    <div class="service-action">
+                        <a href="tel:+49696665829" class="btn btn-glass" style="color: var(--text-dark); border-color: var(--border-light); font-size: 0.85rem; padding: 0.5rem 1rem;">Anfragen</a>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-num">04</div>
+                    <div class="service-title">Fachberatung</div>
+                    <div class="service-desc">Fundierte technische Beratung zu Modernisierungsvorhaben, Wasserschadenvorbeugung und Energieeffizienz.</div>
+                    <div class="service-action">
+                        <a href="tel:+49696665829" class="btn btn-glass" style="color: var(--text-dark); border-color: var(--border-light); font-size: 0.85rem; padding: 0.5rem 1rem;">Anfragen</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- HIGHLIGHT TILE -->
+            <div class="service-card-highlight">
+                <div class="highlight-text">
+                    <h3>Persönlicher Service im Rhein-Main-Gebiet</h3>
+                    <p>Als etablierter Handwerksbetrieb in Frankfurt am Main West legen wir großen Wert auf saubere Ausführung, transparente Absprachen und termingerechte Umsetzung.</p>
+                </div>
+                <div>
+                    <a href="tel:+49696665829" class="btn btn-accent">Direkt kontaktieren</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KINETIC TYPOGRAPHY BAND -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            <div class="kinetic-item">Sanitärinstallation <span>/</span></div>
+            <div class="kinetic-item">Heizungstechnik <span>/</span></div>
+            <div class="kinetic-item">Reparatur & Service <span>/</span></div>
+            <div class="kinetic-item">Frankfurt West <span>/</span></div>
+            <div class="kinetic-item">Sanitärinstallation <span>/</span></div>
+            <div class="kinetic-item">Heizungstechnik <span>/</span></div>
+            <div class="kinetic-item">Reparatur & Service <span>/</span></div>
+            <div class="kinetic-item">Frankfurt West <span>/</span></div>
+        </div>
+    </div>
+
+    <!-- PRACTICAL INFO & FAQ -->
+    <section class="info-faq-section">
+        <div class="container">
+            <div class="faq-grid">
+                <div>
+                    <div class="section-header" style="margin-bottom: 2rem;">
+                        <span>Häufige Fragen</span>
+                        <h2>Wichtige Informationen für Kunden.</h2>
+                    </div>
+                    <p style="color: var(--text-dark-muted); font-size: 0.95rem; line-height: 1.6;">
+                        Haben Sie Fragen zu unseren Leistungen oder zur Terminabsprache? Hier finden Sie schnelle Antworten auf die wichtigsten organisatorischen Punkte.
+                    </p>
+                </div>
+
+                <div class="faq-list">
+                    <details>
+                        <summary>Wie vereinbare ich am besten einen Termin?</summary>
+                        <p>Sie erreichen uns am schnellsten telefonisch unter der Nummer +49 69 6665829. So können wir Ihr Anliegen direkt besprechen und zeitnah eine Lösung finden.</p>
+                    </details>
+
+                    <details>
+                        <summary>In welchem Gebiet sind Sie tätig?</summary>
+                        <p>Unser Einsatzschwerpunkt liegt in Frankfurt am Main West sowie im angrenzenden Rhein-Main-Gebiet.</p>
+                    </details>
+
+                    <details>
+                        <summary>Wie verhalte ich mich bei einem akuten Rohrbruch?</summary>
+                        <p>Drehen Sie nach Möglichkeit sofort den Hauptwasserhahn ab, um größere Schäden zu verhindern, und rufen Sie uns direkt über unsere Telefonnummer an.</p>
+                    </details>
+                </div>
+            </div>
+
+            <div style="margin-top: 5rem;">
+                <div class="hours-card">
+                    <h3>Standort & Erreichbarkeit</h3>
+                    <p>Besuche in unserem Betrieb oder persönliche Beratungen vor Ort erfolgen nach vorheriger telefonischer Absprache. Aktuelle Hinweise zu unserem Betrieb finden Sie direkt auf Google Maps.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Gondolf%20Adolf%20Am%20Wiesenhof%2024%2C%2060529%20Frankfurt%20am%20Main%20West" target="_blank" rel="noopener noreferrer" class="btn btn-accent" style="color: #fff;">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEEP DARK CLOSING CONTACT & MAPS BAND -->
+    <section class="closing-band" id="kontakt">
+        <div class="closing-content">
+            <h2>Bereit für Ihr Projekt?</h2>
+            <p>Kontaktieren Sie uns telefonisch für eine kompetente Beratung und professionelle Ausführung Ihrer Sanitär- und Heizungsarbeiten.</p>
+            
+            <div class="closing-actions">
+                <a href="tel:+49696665829" class="btn btn-accent">Jetzt anrufen: +49 69 6665829</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Gondolf%20Adolf%20Am%20Wiesenhof%2024%2C%2060529%20Frankfurt%20am%20Main%20West" target="_blank" rel="noopener noreferrer" class="btn btn-glass">Route starten</a>
+            </div>
+
+            <div class="footer-legal">
+                Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+            </div>
+        </div>
+    </section>
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+49696665829" class="btn-accent" style="color: #fff; display: flex; align-items: center; justify-content: center; gap: 0.4rem;">Jetzt anrufen</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Gondolf%20Adolf%20Am%20Wiesenhof%2024%2C%2060529%20Frankfurt%20am%20Main%20West" target="_blank" rel="noopener noreferrer" class="btn-glass" style="color: var(--text-light); border: 1px solid var(--border-dark); display: flex; align-items: center; justify-content: center; gap: 0.4rem;">Route starten</a>
+    </div>
+
+    <script>
+        function copyAddress() {
+            const addressText = document.getElementById("addressText").innerText;
+            navigator.clipboard.writeText(addressText).then(() => {
+                const btn = document.querySelector(".copy-btn");
+                const originalText = btn.innerText;
+                btn.innerText = "Kopiert!";
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                }, 2000);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
