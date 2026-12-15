@@ -1,35 +1,32 @@
 <!DOCTYPE html>
-<html lang="de" class="scroll-smooth">
+<html lang="de">
 <head>
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
-  <meta property="og:title" content="Reifenservice Ali — KFZ-Werkstatt &amp; Service in Nürnberg">
-  <meta property="og:description" content="Reifenservice Ali in Nürnberg. Bewertet mit 5★ (30 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta name="description" content="Reifenservice Ali in Nürnberg. Bewertet mit 5★ (30 Google-Bewertungen).">
+  <meta property="og:title" content="Reifenservice Ali — Reifen- &amp; Räderservice in Nürnberg">
+  <meta property="og:description" content="Reifenservice Ali in Nürnberg. Bewertet mit 5★ (30 Google-Bewertungen).">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ER%3C%2Ftext%3E%3C%2Fsvg%3E">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reifenservice Ali – KFZ-Werkstatt & Service in Nürnberg</title>
-    <meta name="description" content="KFZ-Werkstatt & Service in Nürnberg. Professionelle Betreuung, transparente Leistungen und direkte Terminvereinbarung bei Reifenservice Ali." />
-    
-    <!-- Lokale DSGVO-konforme Typografie -->
+    <title>Reifenservice Ali | Nürnberg | Reifen- & Räderservice</title>
     <link rel="stylesheet" href="../fonts/fonts.css">
-    
     <style>
         :root {
-            --bg-hero: #0F141E;
-            --text-hero: #F5F3EE;
-            --bg-light: #F4F6F9;
-            --text-light: #131822;
-            --surface-dark: #171F2E;
-            --surface-light: #E7ECF3;
-            --accent: #4C84D4;
-            --accent-hover: #3B6FB8;
+            --bg-hero: #12151C;
+            --surface-dark: #1B202B;
+            --surface-light: #F4F6F9;
+            --surface-card: #E8ECF2;
+            --ink-dark: #15181F;
+            --ink-light: #F5F3EE;
+            --ink-muted: #9BA3AF;
+            --accent: #4E8CD8;
+            --accent-hover: #3b72b4;
             --border-dark: rgba(245, 243, 238, 0.12);
-            --border-light: rgba(19, 24, 34, 0.12);
-            
-            --font-heading: "Space Grotesk", system-ui, sans-serif;
+            --border-light: rgba(21, 24, 31, 0.12);
+            --font-head: "Space Grotesk", system-ui, sans-serif;
             --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
         }
 
@@ -39,86 +36,78 @@
             padding: 0;
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             font-family: var(--font-body);
             background-color: var(--bg-hero);
-            color: var(--text-hero);
+            color: var(--ink-light);
             line-height: 1.6;
-            overflow-x: hidden;
             -webkit-font-smoothing: antialiased;
-            padding-bottom: env(safe-area-inset-bottom);
+            overflow-x: hidden;
         }
 
-        h1, h2, h3, h4, h5, h6 {
-            font-family: var(--font-heading);
-            letter-spacing: -0.03em;
+        h1, h2, h3, h4 {
+            font-family: var(--font-head);
             font-weight: 700;
+            letter-spacing: -0.03em;
         }
 
-        /* Lesefortschrittsleiste */
-        .progress-bar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            height: 2px;
-            background-color: var(--accent);
-            width: 0%;
-            z-index: 1000;
-            transition: width 0.1s linear;
+        a {
+            color: inherit;
+            text-decoration: none;
         }
 
-        /* Navigation */
+        /* FLOATING NAVBAR */
         .nav-container {
             position: fixed;
-            top: 1.25rem;
+            top: 1.5rem;
             left: 50%;
             transform: translateX(-50%);
             width: min(92%, 1200px);
-            background: rgba(15, 20, 30, 0.75);
+            z-index: 1000;
+            background: rgba(18, 21, 28, 0.75);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
             border: 1px solid var(--border-dark);
-            border-radius: 999px;
+            border-radius: 9999px;
             padding: 0.75rem 1.5rem;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            z-index: 100;
         }
 
-        .brand-logo {
+        .nav-brand {
             display: flex;
             align-items: center;
             gap: 0.75rem;
-            text-decoration: none;
-            color: var(--text-hero);
+            font-family: var(--font-head);
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--ink-light);
         }
 
-        .brand-monogram {
-            width: 36px;
-            height: 36px;
+        .nav-monogram {
+            width: 32px;
+            height: 32px;
             background: var(--accent);
-            color: #fff;
+            color: var(--ink-light);
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-family: var(--font-heading);
+            font-size: 0.9rem;
             font-weight: 700;
-            font-size: 0.95rem;
-        }
-
-        .brand-name {
-            font-family: var(--font-heading);
-            font-weight: 600;
-            font-size: 1.05rem;
-            letter-spacing: -0.02em;
         }
 
         .nav-links {
             display: none;
             gap: 2rem;
-            list-style: none;
+            font-size: 0.9rem;
+            color: var(--ink-muted);
+            font-weight: 500;
         }
 
         @media (min-width: 768px) {
@@ -127,250 +116,214 @@
             }
         }
 
-        .nav-links a {
-            color: var(--text-hero);
-            text-decoration: none;
-            font-size: 0.925rem;
-            font-weight: 500;
-            opacity: 0.8;
-            transition: opacity 0.2s ease;
-        }
-
         .nav-links a:hover {
-            opacity: 1;
+            color: var(--ink-light);
         }
 
-        .nav-cta {
+        .btn-accent {
             background-color: var(--accent);
-            color: #fff;
-            text-decoration: none;
-            padding: 0.5rem 1.25rem;
-            border-radius: 999px;
+            color: var(--ink-light);
+            padding: 0.6rem 1.25rem;
+            border-radius: 9999px;
+            font-weight: 600;
             font-size: 0.9rem;
-            font-weight: 600;
-            transition: background-color 0.2s ease;
-        }
-
-        .nav-cta:hover {
-            background-color: var(--accent-hover);
-        }
-
-        /* Hero Section */
-        .hero-section {
-            position: relative;
-            background-color: var(--bg-hero);
-            padding: clamp(6.5rem, 9.5vw, 9rem) 1.5rem clamp(3rem, 5vw, 4.5rem) 1.5rem;
-            min-height: auto;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-        }
-
-        [data-hero-bg="true"]::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(circle at 50% 30%, rgba(76, 132, 212, 0.15) 0%, transparent 70%);
-            pointer-events: none;
-            z-index: 1;
-        }
-
-        .hero-content {
-            position: relative;
-            z-index: 2;
-            max-width: 900px;
-            width: 100%;
-            text-align: center;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        .hero-badge-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: rgba(245, 243, 238, 0.06);
-            border: 1px solid var(--border-dark);
-            padding: 0.4rem 1rem;
-            border-radius: 999px;
-            font-size: 0.875rem;
-            font-weight: 500;
-            color: var(--text-hero);
-            margin-bottom: 1.75rem;
-            opacity: 0;
-            transform: translateY(14px);
-            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-        }
-
-        .hero-h1 {
-            font-size: clamp(2.5rem, 5.5vw, 4.5rem);
-            line-height: 1.08;
-            color: var(--text-hero);
-            margin-bottom: 1.25rem;
-            opacity: 0;
-            transform: translateY(14px);
-            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) 120ms forwards;
-        }
-
-        .hero-subtitle {
-            font-size: clamp(1.05rem, 1.8vw, 1.25rem);
-            color: rgba(245, 243, 238, 0.8);
-            max-width: 640px;
-            margin-bottom: 2.25rem;
-            opacity: 0;
-            transform: translateY(14px);
-            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) 240ms forwards;
-        }
-
-        .hero-buttons {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            justify-content: center;
-            margin-bottom: 3.5rem;
-            opacity: 0;
-            transform: translateY(14px);
-            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) 360ms forwards;
-        }
-
-        .btn-primary {
-            background-color: var(--accent);
-            color: #fff;
-            padding: 0.85rem 1.75rem;
-            border-radius: 999px;
-            font-weight: 600;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
             transition: background-color 0.2s ease, transform 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: none;
+            cursor: pointer;
         }
 
-        .btn-primary:hover {
+        .btn-accent:hover {
             background-color: var(--accent-hover);
             transform: translateY(-1px);
         }
 
         .btn-secondary-dark {
-            background: rgba(245, 243, 238, 0.08);
-            border: 1px solid rgba(245, 243, 238, 0.34);
-            color: #F5F3EE;
-            padding: 0.85rem 1.75rem;
-            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--ink-light);
+            border: 1px solid var(--border-dark);
+            padding: 0.6rem 1.25rem;
+            border-radius: 9999px;
             font-weight: 600;
-            text-decoration: none;
+            font-size: 0.9rem;
+            backdrop-filter: blur(8px);
+            transition: background 0.2s ease, transform 0.2s ease;
             display: inline-flex;
             align-items: center;
             gap: 0.5rem;
-            transition: background 0.2s ease, transform 0.2s ease;
+            cursor: pointer;
         }
 
         .btn-secondary-dark:hover {
-            background: rgba(245, 243, 238, 0.14);
+            background: rgba(255, 255, 255, 0.1);
             transform: translateY(-1px);
         }
 
-        /* Hero Dock */
-        .hero-dock {
+        /* HERO SECTION */
+        .hero {
             position: relative;
-            z-index: 2;
-            width: min(100%, 1100px);
+            padding: clamp(4.5rem, 7.5vw, 6.5rem) 1.5rem clamp(3rem, 5vw, 4.5rem);
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 900px;
             margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+            z-index: 2;
+        }
+
+        .rating-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--border-dark);
+            padding: 0.4rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            color: var(--ink-light);
+            font-weight: 500;
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .stars {
+            color: #fbbf24;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 4.8rem);
+            line-height: 1.1;
+            color: var(--ink-light);
+            animation: fadeIn 0.8s 120ms cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+
+        .hero p {
+            font-size: clamp(1rem, 2vw, 1.25rem);
+            color: var(--ink-muted);
+            max-width: 650px;
+            line-height: 1.5;
+            animation: fadeIn 0.8s 170ms cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
             gap: 1rem;
-            background: rgba(245, 243, 238, 0.04);
+            justify-content: center;
+            margin-top: 0.5rem;
+            animation: fadeIn 0.8s 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+
+        /* INFO DOCK */
+        .info-dock {
+            width: min(100%, 1100px);
+            margin: 4rem auto 0;
+            background: rgba(27, 32, 43, 0.6);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
             border: 1px solid var(--border-dark);
-            border-radius: 24px;
+            border-radius: 20px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
             padding: 1.5rem;
-            opacity: 0;
-            transform: translateY(14px);
-            animation: heroStagger 0.8s cubic-bezier(0.16, 1, 0.3, 1) 480ms forwards;
+            text-align: left;
+            z-index: 2;
+            animation: fadeIn 0.8s 270ms cubic-bezier(0.16, 1, 0.3, 1) both;
         }
 
         @media (min-width: 768px) {
-            .hero-dock {
+            .info-dock {
                 grid-template-columns: repeat(3, 1fr);
                 align-items: center;
             }
         }
 
         .dock-item {
-            padding: 0.75rem;
             display: flex;
             flex-direction: column;
             gap: 0.35rem;
-            text-align: left;
-        }
-
-        .dock-item:not(:last-child) {
-            border-bottom: 1px solid var(--border-dark);
-        }
-
-        @media (min-width: 768px) {
-            .dock-item:not(:last-child) {
-                border-bottom: none;
-                border-right: 1px solid var(--border-dark);
-            }
         }
 
         .dock-label {
             font-size: 0.75rem;
             text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: rgba(245, 243, 238, 0.6);
+            letter-spacing: 0.08em;
+            color: var(--ink-muted);
             font-weight: 600;
         }
 
         .dock-value {
             font-size: 0.95rem;
-            color: var(--text-hero);
+            color: var(--ink-light);
             font-weight: 500;
             display: flex;
             align-items: center;
-            justify-content: space-between;
+            gap: 0.5rem;
         }
 
         .copy-btn {
             background: none;
             border: 1px solid var(--border-dark);
-            color: var(--text-hero);
-            padding: 0.25rem 0.6rem;
-            border-radius: 6px;
+            color: var(--ink-light);
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
             font-size: 0.75rem;
             cursor: pointer;
             transition: background 0.2s;
         }
 
         .copy-btn:hover {
-            background: rgba(245, 243, 238, 0.1);
+            background: rgba(255, 255, 255, 0.1);
         }
 
-        @keyframes heroStagger {
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--ink-light);
+            color: var(--ink-dark);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 2000;
+            pointer-events: none;
         }
 
-        /* Sculpted Light Section 2 */
-        .light-section {
-            background-color: var(--bg-light);
-            color: var(--text-light);
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* SECTION 2: LIGHT ARCHITECTURAL CANVAS */
+        .section-light {
+            background-color: var(--surface-light);
+            color: var(--ink-dark);
             border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
             position: relative;
             z-index: 3;
             margin-top: -24px;
-            box-shadow: 0 -20px 52px rgba(0, 0, 0, 0.28);
+            box-shadow: 0 -20px 52px rgba(0,0,0,0.28);
             padding: clamp(5rem, 8vw, 8rem) 1.5rem;
         }
 
         .container {
-            max-width: 1200px;
+            max-width: 1100px;
             margin: 0 auto;
         }
 
@@ -379,32 +332,26 @@
             max-width: 700px;
         }
 
-        .section-tag {
+        .section-header span {
             font-size: 0.8rem;
             text-transform: uppercase;
-            letter-spacing: 0.08em;
+            letter-spacing: 0.1em;
             color: var(--accent);
             font-weight: 700;
-            margin-bottom: 0.75rem;
             display: block;
+            margin-bottom: 0.75rem;
         }
 
-        .section-title {
-            font-size: clamp(2rem, 4vw, 3.25rem);
+        .section-header h2 {
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            color: var(--ink-dark);
             line-height: 1.15;
-            color: var(--text-light);
-            margin-bottom: 1rem;
         }
 
-        .section-desc {
-            font-size: 1.05rem;
-            color: rgba(19, 24, 34, 0.75);
-        }
-
-        /* Asymmetric Editorial Service Showcase */
-        .services-grid {
-            display: grid;
-            grid-template-columns: 1fr;
+        /* ASYMMETRIC SERVICE SHOWCASE */
+        .service-grid {
+            display: flex;
+            flex-direction: column;
             border-top: 1px solid var(--border-light);
         }
 
@@ -419,46 +366,37 @@
 
         @media (min-width: 768px) {
             .service-row {
-                grid-template-columns: 80px 1fr 1.5fr auto;
-                align-items: center;
+                grid-template-columns: 80px 1fr 1.2fr;
+                align-items: start;
                 gap: 2rem;
             }
         }
 
-        .service-number {
-            font-family: var(--font-heading);
-            font-size: 1.1rem;
-            font-weight: 600;
+        .service-num {
+            font-family: var(--font-head);
+            font-size: 1.25rem;
+            font-weight: 700;
             color: var(--accent);
         }
 
         .service-title {
+            font-family: var(--font-head);
             font-size: 1.5rem;
-            font-weight: 600;
-            color: var(--text-light);
+            font-weight: 700;
+            color: var(--ink-dark);
         }
 
-        .service-text {
-            color: rgba(19, 24, 34, 0.7);
-            font-size: 0.95rem;
+        .service-desc {
+            font-size: 1rem;
+            color: #4b5563;
+            line-height: 1.6;
         }
 
-        .service-action {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            font-weight: 600;
-            font-size: 0.9rem;
-            color: var(--text-light);
-            text-decoration: none;
-            justify-self: start;
-        }
-
-        .service-highlight {
-            background-color: var(--surface-light);
-            padding: 3rem;
-            border-radius: 20px;
+        .service-highlight-tile {
             margin-top: 4rem;
+            background: var(--surface-card);
+            border-radius: 24px;
+            padding: 3rem;
             display: grid;
             grid-template-columns: 1fr;
             gap: 2rem;
@@ -467,111 +405,118 @@
         }
 
         @media (min-width: 768px) {
-            .service-highlight {
-                grid-template-columns: 1fr auto;
+            .service-highlight-tile {
+                grid-template-columns: 1.5fr 1fr;
             }
         }
 
-        /* Kinetic Typography Band */
+        .highlight-content h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--ink-dark);
+        }
+
+        .highlight-content p {
+            color: #4b5563;
+            margin-bottom: 1.5rem;
+        }
+
+        /* KINETIC TYPOGRAPHY BAND */
         .kinetic-band {
-            background-color: var(--bg-hero);
-            color: var(--text-hero);
-            padding: 3.5rem 0;
+            background-color: var(--surface-dark);
+            color: var(--ink-light);
+            padding: 4rem 0;
             overflow: hidden;
-            white-space: nowrap;
             position: relative;
-            border-top: 1px solid rgba(245, 243, 238, 0.08);
-            border-bottom: 1px solid rgba(245, 243, 238, 0.08);
+            margin: 6rem calc(-50vw + 50%);
+            width: 100vw;
         }
 
         .kinetic-track {
-            display: inline-block;
-            animation: marquee 25s linear infinite;
-            font-family: var(--font-heading);
-            font-size: clamp(2rem, 3.5vw, 3rem);
+            display: flex;
+            white-space: nowrap;
+            gap: 3rem;
+            animation: scrollText 25s linear infinite;
+            font-family: var(--font-head);
+            font-size: clamp(2rem, 4vw, 3.5rem);
             font-weight: 700;
             text-transform: uppercase;
+            letter-spacing: -0.02em;
         }
 
-        .kinetic-track span {
-            margin-right: 2rem;
-            color: rgba(245, 243, 238, 0.9);
+        .kinetic-item {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
         }
 
-        .kinetic-track span.outline {
-            color: transparent;
-            -webkit-text-stroke: 1px rgba(245, 243, 238, 0.4);
+        .kinetic-item span {
+            color: var(--accent);
         }
 
-        @keyframes marquee {
+        @keyframes scrollText {
             0% { transform: translateX(0); }
             100% { transform: translateX(-50%); }
         }
 
-        /* Practical Info & FAQ Section */
-        .info-faq-section {
-            background-color: var(--bg-light);
-            color: var(--text-light);
-            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
         }
 
-        .info-faq-grid {
+        /* PRACTICAL INFO & FAQ */
+        .faq-section {
+            padding: 4rem 0;
+        }
+
+        .faq-grid {
             display: grid;
             grid-template-columns: 1fr;
-            gap: 4rem;
+            gap: 2rem;
         }
 
-        @media (min-width: 992px) {
-            .info-faq-grid {
-                grid-template-columns: 1fr 1.25fr;
-                gap: 6rem;
+        @media (min-width: 768px) {
+            .faq-grid {
+                grid-template-columns: 1fr 1.5fr;
             }
         }
 
-        .info-card {
-            background: var(--surface-light);
-            border: 1px solid var(--border-light);
-            border-radius: 24px;
-            padding: 2.5rem;
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
+        .faq-intro h3 {
+            font-size: 2.2rem;
+            color: var(--ink-dark);
+            margin-bottom: 1rem;
         }
 
-        .info-card h3 {
-            font-size: 1.5rem;
-            color: var(--text-light);
+        .faq-intro p {
+            color: #4b5563;
+            margin-bottom: 1.5rem;
         }
 
-        .info-card p {
-            color: rgba(19, 24, 34, 0.75);
-            font-size: 0.95rem;
-        }
-
-        .faq-list {
+        .accordion {
             display: flex;
             flex-direction: column;
             gap: 1rem;
         }
 
         details {
-            background: var(--surface-light);
+            background: var(--surface-card);
             border: 1px solid var(--border-light);
-            border-radius: 16px;
+            border-radius: 12px;
             padding: 1.25rem 1.5rem;
-            transition: background-color 0.2s ease;
+            transition: background 0.2s;
         }
 
         details[open] {
             background: #fff;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
         }
 
         summary {
-            font-family: var(--font-heading);
+            font-family: var(--font-head);
             font-weight: 600;
-            font-size: 1.05rem;
+            font-size: 1.1rem;
+            color: var(--ink-dark);
             cursor: pointer;
-            color: var(--text-light);
             list-style: none;
             display: flex;
             justify-content: space-between;
@@ -583,8 +528,8 @@
         }
 
         summary::after {
-            content: '+';
-            font-size: 1.25rem;
+            content: "+";
+            font-size: 1.5rem;
             color: var(--accent);
             font-weight: 400;
             transition: transform 0.2s;
@@ -596,18 +541,19 @@
 
         details p {
             margin-top: 1rem;
-            color: rgba(19, 24, 34, 0.7);
+            color: #4b5563;
             font-size: 0.95rem;
-            line-height: 1.5;
+            line-height: 1.6;
         }
 
-        /* Deep Dark Closing Contact Band */
-        .closing-section {
+        /* CLOSING CONTACT BAND */
+        .closing-band {
             background-color: var(--bg-hero);
-            color: var(--text-hero);
-            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+            color: var(--ink-light);
+            padding: 6rem 1.5rem;
             text-align: center;
             position: relative;
+            z-index: 4;
         }
 
         .closing-container {
@@ -619,19 +565,19 @@
             gap: 2rem;
         }
 
-        .closing-title {
-            font-size: clamp(2.25rem, 4.5vw, 3.75rem);
-            color: var(--text-hero);
+        .closing-container h2 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            color: var(--ink-light);
             line-height: 1.15;
         }
 
-        .closing-desc {
+        .closing-container p {
+            color: var(--ink-muted);
             font-size: 1.1rem;
-            color: rgba(245, 243, 238, 0.8);
             max-width: 600px;
         }
 
-        .closing-buttons {
+        .closing-ctas {
             display: flex;
             flex-wrap: wrap;
             gap: 1rem;
@@ -639,47 +585,41 @@
             margin-top: 1rem;
         }
 
-        /* Footer */
-        .footer {
-            background-color: #0A0D14;
-            color: rgba(245, 243, 238, 0.6);
-            padding: 3rem 1.5rem;
-            border-top: 1px solid rgba(245, 243, 238, 0.08);
-            font-size: 0.875rem;
+        /* FOOTER */
+        .site-footer {
+            background-color: #0d0f14;
+            color: var(--ink-muted);
+            padding: 3rem 1.5rem 5rem;
+            border-top: 1px solid var(--border-dark);
+            font-size: 0.85rem;
+            text-align: center;
+            position: relative;
+            z-index: 4;
         }
 
-        .footer-container {
-            max-width: 1200px;
+        .footer-content {
+            max-width: 800px;
             margin: 0 auto;
             display: flex;
             flex-direction: column;
-            gap: 1.5rem;
-            align-items: center;
-            text-align: center;
+            gap: 1rem;
         }
 
-        @media (min-width: 768px) {
-            .footer-container {
-                flex-direction: row;
-                justify-content: space-between;
-                text-align: left;
-            }
-        }
-
-        /* Mobile Bottom Action Bar */
+        /* MOBILE BOTTOM BAR */
         .mobile-bottom-bar {
             position: fixed;
             bottom: 0;
             left: 0;
-            right: 0;
-            background: rgba(15, 20, 30, 0.95);
+            width: 100%;
+            background: rgba(18, 21, 28, 0.95);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
             border-top: 1px solid var(--border-dark);
             padding: 0.75rem 1rem;
             display: flex;
-            gap: 0.75rem;
-            z-index: 99;
+            justify-content: space-around;
+            align-items: center;
+            z-index: 1500;
         }
 
         @media (min-width: 768px) {
@@ -688,573 +628,299 @@
             }
         }
 
-        .mobile-bar-btn {
+        .mobile-btn {
             flex: 1;
-            min-height: 44px;
+            text-align: center;
+            padding: 0.5rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--ink-light);
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-dark);
+            border-radius: 8px;
+            margin: 0 0.25rem;
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 0.35rem;
-            border-radius: 999px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            text-decoration: none;
-            text-align: center;
+            gap: 0.4rem;
         }
 
-        .mobile-btn-call {
-            background-color: var(--accent);
-            color: #fff;
-        }
-
-        .mobile-btn-wa {
-            background: rgba(245, 243, 238, 0.1);
-            border: 1px solid rgba(245, 243, 238, 0.3);
-            color: #F5F3EE;
-        }
-
-        .mobile-btn-map {
-            background: rgba(245, 243, 238, 0.1);
-            border: 1px solid rgba(245, 243, 238, 0.3);
-            color: #F5F3EE;
-        }
-
-        /* Toast Notification */
-        .toast {
-            position: fixed;
-            bottom: 5rem;
-            left: 50%;
-            transform: translateX(-50%) translateY(100px);
-            background: #F5F3EE;
-            color: #131822;
-            padding: 0.75rem 1.5rem;
-            border-radius: 999px;
-            font-size: 0.9rem;
-            font-weight: 600;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-            z-index: 1000;
-            pointer-events: none;
-        }
-
-        .toast.show {
-            transform: translateX(-50%) translateY(0);
-        }
-
-        @media (min-width: 768px) {
-            .toast {
-                bottom: 2rem;
-            }
+        .mobile-btn.primary {
+            background: var(--accent);
+            border-color: var(--accent);
         }
     </style>
-
-  <style id="v10-crisp-polish">
-    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
-    h1, h2, h3 { text-wrap: balance; }
-    p { text-wrap: pretty; }
-    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
-    ::selection { background: #4C84D4; color: #141518; }
-    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
-    header, nav, main, section, footer { mask-image: none !important; -webkit-mask-image: none !important; }
-    .pulse-dot, .status-dot, [class*="pulse-dot"], [class*="ping-dot"] { display: none !important; }
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#4E8CD8;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
     
-    [data-hero-bg="true"] {
-      position: relative !important;
-      isolation: isolate !important;
-      background-color: #0F141E !important;
-      overflow: clip !important;
-    }
-    [data-hero-bg="true"]::before {
-      content: "" !important;
-      position: absolute !important;
-      inset: 0 !important;
-      z-index: 0 !important;
-      pointer-events: none !important;
-      background-image: url("../assets/auto-repair.jpg") !important;
-      background-size: cover !important;
-      background-position: center center !important;
-      background-repeat: no-repeat !important;
-      opacity: 0.27 !important;
-      filter: saturate(0.76) contrast(1.06) !important;
-      transform: scale(1.03);
-    }
-    [data-hero-bg="true"]::after {
-      content: "" !important;
-      position: absolute !important;
-      inset: 0 !important;
-      z-index: 1 !important;
-      pointer-events: none !important;
-      background: linear-gradient(
-        180deg,
-        color-mix(in srgb, #0F141E 68%, transparent) 0%,
-        color-mix(in srgb, #0F141E 58%, transparent) 46%,
-        color-mix(in srgb, #0F141E 94%, transparent) 100%
-      ) !important;
-    }
-    [data-hero-bg="true"] > * {
-      position: relative !important;
-      z-index: 2 !important;
-    }
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 9998;
-      opacity: 0.024;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-      background-repeat: repeat;
-    }
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#12151C!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/tire-service.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#12151C 68%,transparent) 0%,color-mix(in srgb,#12151C 58%,transparent) 46%,color-mix(in srgb,#12151C 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
     
-    .tv10-stage {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      padding: 0 0 16px 0;
-      margin: 0 0 18px 0;
-      border: 0;
-      border-bottom: 1px solid color-mix(in srgb, currentColor 15%, transparent);
-      background: transparent;
-      transition: border-color 240ms cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .tv10-stage:hover {
-      border-bottom-color: #4C84D4;
-    }
-    .tv10-svg-wrap {
-      width: 64px;
-      height: 64px;
-      flex: 0 0 64px;
-      display: grid;
-      place-items: center;
-      border-radius: 14px;
-      background: color-mix(in srgb, #4C84D4 14%, transparent);
-    }
-    .tv10-svg-wrap svg {
-      width: 52px;
-      height: 52px;
-      display: block;
-    }
-    .tv10-meta {
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-      min-width: 0;
-    }
-    .tv10-kicker {
-      font-size: 0.9rem;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-      line-height: 1.25;
-      color: currentColor;
-    }
-    .tv10-sub {
-      font-size: 0.8rem;
-      line-height: 1.35;
-      opacity: 0.78;
-      color: currentColor;
-    }
-    .tv10-wheel-spin {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: tv10Spin 10s linear infinite;
-    }
-    .tv10-stage:hover .tv10-wheel-spin {
-      animation-duration: 2.6s;
-    }
-    .tv10-sheen {
-      animation: tv10Sweep 3.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
-    }
-    .tv10-snip-top {
-      transform-box: view-box;
-      transform-origin: 34.5px 32px;
-      animation: tv10SnipTop 3.2s ease-in-out infinite;
-    }
-    .tv10-snip-bot {
-      transform-box: view-box;
-      transform-origin: 34.5px 32px;
-      animation: tv10SnipBot 3.2s ease-in-out infinite;
-    }
-    .tv10-pole-scroll {
-      animation: tv10Pole 2.6s linear infinite;
-    }
-    .tv10-pulse {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: tv10Pulse 2.4s ease-in-out infinite;
-    }
-    .tv10-pulse-delay {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: tv10Pulse 2.4s ease-in-out 1.2s infinite;
-    }
-    .tv10-ripple-1 {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: tv10Breathe 4.2s ease-in-out infinite;
-    }
-    .tv10-ripple-2 {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: tv10Breathe 4.2s ease-in-out 0.7s infinite;
-    }
-    .tv10-gauge-needle {
-      transform-box: view-box;
-      transform-origin: 32px 29px;
-      animation: tv10Swing 3.8s ease-in-out infinite;
-    }
-    .tv10-sway {
-      transform-box: view-box;
-      transform-origin: 32px 48px;
-      animation: tv10Sway 4.4s ease-in-out infinite;
-    }
-    .tv10-steam-1 { animation: tv10Steam 2.8s ease-in-out infinite; }
-    .tv10-steam-2 { animation: tv10Steam 2.8s ease-in-out 0.6s infinite; }
-    .tv10-steam-3 { animation: tv10Steam 2.8s ease-in-out 1.2s infinite; }
-    @keyframes tv10Spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-    @keyframes tv10Sweep { 0% { transform: translateX(-20px) skewX(-24deg); opacity: 0; } 35% { opacity: 1; } 70% { transform: translateX(84px) skewX(-24deg); opacity: 0; } 100% { transform: translateX(84px) skewX(-24deg); opacity: 0; } }
-    @keyframes tv10SnipTop { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-10deg); } }
-    @keyframes tv10SnipBot { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(10deg); } }
-    @keyframes tv10Pole { from { transform: translateY(0px); } to { transform: translateY(-24px); } }
-    @keyframes tv10Pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(0.76); opacity: 0.45; } }
-    @keyframes tv10Breathe { 0%, 100% { transform: scale(0.95); opacity: 0.35; } 50% { transform: scale(1.04); opacity: 0.85; } }
-    @keyframes tv10Swing { 0%, 100% { transform: rotate(-18deg); } 50% { transform: rotate(16deg); } }
-    @keyframes tv10Sway { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(5deg); } }
-    @keyframes tv10Steam { 0%, 100% { transform: translateY(2px); opacity: 0.25; } 50% { transform: translateY(-4px); opacity: 0.95; } }
-    @media (prefers-reduced-motion: reduce) {
-      .tv10-wheel-spin, .tv10-sheen, .tv10-snip-top, .tv10-snip-bot, .tv10-pole-scroll,
-      .tv10-pulse, .tv10-pulse-delay, .tv10-ripple-1, .tv10-ripple-2, .tv10-gauge-needle,
-      .tv10-sway, .tv10-steam-1, .tv10-steam-2, .tv10-steam-3 { animation: none !important; }
-    }
-    @media (max-width: 768px) {
-      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
-        padding-bottom: max(12px, env(safe-area-inset-bottom));
-      }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
-      }
-    }
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#4E8CD8;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#4E8CD8 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
   </style>
 </head>
 <body>
 
-    <div class="progress-bar" id="progressBar"></div>
-
-    <!-- Navigation -->
-    <nav class="nav-container">
-        <a href="#" class="brand-logo">
-            <div class="brand-monogram">RA</div>
-            <span class="brand-name">Reifenservice Ali</span>
-        </a>
-        <ul class="nav-links">
-            <li><a href="#leistungen">Leistungen</a></li>
-            <li><a href="#standort">Standort & Route</a></li>
-            <li><a href="#faq">Häufige Fragen</a></li>
-        </ul>
-        <a href="tel:+4915170121238" class="nav-cta">Jetzt anrufen</a>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero-section" data-hero-bg="true">
-        <div class="hero-content">
-            <div class="hero-badge-pill">
-                <span>★ 5,0 Google-Bewertung (30 Bewertungen)</span>
+    <!-- FLOATING NAVBAR -->
+    <header>
+        <nav class="nav-container">
+            <a href="#" class="nav-brand">
+                <div class="nav-monogram">RA</div>
+                Reifenservice Ali
+            </a>
+            <div class="nav-links">
+                <a href="#leistungen">Leistungen</a>
+                <a href="#info">Standort</a>
+                <a href="#faq">Fragen</a>
             </div>
-            
-            <h1 class="hero-h1">KFZ-Werkstatt & Service in Nürnberg</h1>
-            
-            <p class="hero-subtitle">
-                Präzise KFZ-Reparaturen, professioneller Reifenservice und transparente Beratung direkt vor Ort in Nürnberg.
-            </p>
-            
-            <div class="hero-buttons">
-                <a href="tel:+4915170121238" class="btn-primary">
-                    <span>Jetzt anrufen</span>
-                </a>
-                <a href="https://wa.me/4915170121238" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">
-                    <span>Per WhatsApp schreiben</span>
-                </a>
+            <a href="tel:+4915170121238" class="btn-accent">Jetzt anrufen</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="rating-pill">
+                <span class="stars">★★★★★</span>
+                <span>5.0 / 5 Bewertung (30 Kundenstimmen)</span>
+            </div>
+            <h1>Präziser Räder- und Reifenservice in Nürnberg.</h1>
+            <p>Ihr kompetenter Fachbetrieb für professionellen Reifenwechsel, präzises Auswuchten und fachgerechte Einlagerung direkt in Nürnberg.</p>
+            <div class="hero-cta-group">
+                <a href="https://wa.me/4915170121238" target="_blank" rel="noopener noreferrer" class="btn-accent">Per WhatsApp schreiben</a>
+                <a href="tel:+4915170121238" class="btn-secondary-dark">Jetzt anrufen</a>
             </div>
         </div>
 
-        <!-- Hero Dock -->
-        <div class="hero-dock">
+        <!-- INFO DOCK -->
+        <div class="info-dock">
             <div class="dock-item">
-                <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="KFZ-Werkstatt &amp; Service">
-    <div class="tv10-svg-wrap">
-      <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
-        <circle cx="32" cy="32" r="27" stroke="currentColor" stroke-width="3.6" stroke-opacity="0.9"/>
-        <circle cx="32" cy="32" r="23.5" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" stroke-opacity="0.45"/>
-        <g class="tv10-wheel-spin">
-          <circle cx="32" cy="32" r="18.5" stroke="currentColor" stroke-width="1.6" stroke-opacity="0.85"/>
-          <line x1="32" y1="14" x2="32" y2="25" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-          <line x1="49" y1="26.5" x2="38.5" y2="30" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-          <line x1="42.5" y1="46.5" x2="36" y2="37.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-          <line x1="21.5" y1="46.5" x2="28" y2="37.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-          <line x1="15" y1="26.5" x2="25.5" y2="30" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-          <circle cx="32" cy="32" r="5.5" stroke="currentColor" stroke-width="1.6"/>
-          <circle cx="32" cy="32" r="2" fill="#4C84D4"/>
-        </g>
-        <path d="M49.5 19.5 A21 21 0 0 1 49.5 44.5" stroke="#4C84D4" stroke-width="4.4" stroke-linecap="round"/>
-        <circle cx="53" cy="32" r="1.8" fill="#4C84D4" class="tv10-pulse"/>
-      </svg></div>
+                <div class="dock-label">Fachbereich</div>
+                <div class="dock-value">
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Reifen- &amp; Räderservice">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="27" stroke="currentColor" stroke-width="3.6" stroke-opacity="0.9"/><circle cx="32" cy="32" r="23.5" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" stroke-opacity="0.45"/><g class="tv10-wheel-spin"><circle cx="32" cy="32" r="18.5" stroke="currentColor" stroke-width="1.6" stroke-opacity="0.85"/><line x1="32" y1="14" x2="32" y2="25" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><line x1="49" y1="26.5" x2="38.5" y2="30" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><line x1="42.5" y1="46.5" x2="36" y2="37.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><line x1="21.5" y1="46.5" x2="28" y2="37.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><line x1="15" y1="26.5" x2="25.5" y2="30" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="32" cy="32" r="5.5" stroke="currentColor" stroke-width="1.6"/><circle cx="32" cy="32" r="2.2" fill="#4E8CD8"/></g><path d="M49.5 19.5 A21 21 0 0 1 49.5 44.5" stroke="#4E8CD8" stroke-width="4.4" stroke-linecap="round"/></svg></div>
     <div class="tv10-meta">
-      <span class="tv10-kicker">KFZ-Werkstatt &amp; Service</span>
-      <span class="tv10-sub">Diagnose · Wartung · Reparatur</span>
+      <span class="tv10-kicker">Reifen- &amp; Räderservice</span>
+      <span class="tv10-sub">Wechsel · Wuchten · Einlagerung</span>
     </div>
   </div>
-            </div>
-            <div class="dock-item">
-                <span class="dock-label">Standort Nürnberg</span>
-                <div class="dock-value">
-                    <span id="addressText">Kanzlerstraße 7, 90459 Nürnberg</span>
-                    <button class="copy-btn" onclick="copyAddress()">Adresse kopieren</button>
+                    Reifen- & Räderservice
                 </div>
             </div>
             <div class="dock-item">
-                <span class="dock-label">Navigation & Direkthilfe</span>
+                <div class="dock-label">Standort Nürnberg</div>
                 <div class="dock-value">
-                    <span>Schneller Routenstart</span>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Reifenservice%20Ali&query_place_id=ChIJt-fRAVtXn0cRRXxoOWxuuMU" target="_blank" rel="noopener noreferrer" style="color: var(--text-hero); text-decoration: underline; font-size: 0.9rem;">Route auf Google Maps</a>
+                    <span id="address-text">Kanzlerstraße 7, 90459 Nürnberg</span>
+                    <button class="copy-btn" onclick="copyAddress()">Kopieren</button>
+                </div>
+            </div>
+            <div class="dock-item">
+                <div class="dock-label">Direktkontakt & Route</div>
+                <div class="dock-value">
+                    <a href="https://www.google.com/maps/search/?api=1&query=Reifenservice%20Ali&query_place_id=ChIJt-fRAVtXn0cRRXxoOWxuuMU" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline;">Route starten →</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Sculpted Light Section 2 -->
-    <section class="light-section" id="leistungen">
+    <!-- SECTION 2: LIGHT ARCHITECTURAL CANVAS -->
+    <main class="section-light" id="leistungen">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">Unsere Fachbereiche</span>
-                <h2 class="section-title">Zuverlässige Leistungen für Ihr Fahrzeug</h2>
-                <p class="section-desc">Mit moderner Ausrüstung und handwerklicher Präzision kümmern wir uns um Ihr Auto. Klar, direkt und transparent.</p>
+                <span>Unsere Leistungen</span>
+                <h2>Sicherheit auf jeder Strecke. Maßgeschneiderte Services für Ihre Räder.</h2>
             </div>
 
-            <div class="services-grid">
+            <!-- ASYMMETRIC SERVICE SHOWCASE -->
+            <div class="service-grid">
                 <div class="service-row">
-                    <div class="service-number">01</div>
-                    <div class="service-title">Reifenservice & Montage</div>
-                    <div class="service-text">Fachgerechter Reifenwechsel, Auswuchten und professionelle Montage für alle gängigen Fahrzeugtypen.</div>
-                    <a href="tel:+4915170121238" class="service-action">Termin anfragen →</a>
+                    <div class="service-num">01</div>
+                    <div class="service-title">Reifenwechsel & Montage</div>
+                    <div class="service-desc">Schneller und fachgerechter Wechsel Ihrer Sommer- und Winterreifen auf Stahl- oder Alufelgen mit modernster Ausrüstung.</div>
                 </div>
                 <div class="service-row">
-                    <div class="service-number">02</div>
-                    <div class="service-title">KFZ-Reparaturen & Wartung</div>
-                    <div class="service-text">Umreichende Instandsetzung und Wartungsarbeiten zur Erhaltung der Betriebssicherheit Ihres Fahrzeugs.</div>
-                    <a href="tel:+4915170121238" class="service-action">Termin anfragen →</a>
+                    <div class="service-num">02</div>
+                    <div class="service-title">Präzises Auswuchten</div>
+                    <div class="service-desc">Optimale Gewichtsverteilung für ein ruhiges Fahrverhalten, gleichmäßigen Reifenverschleiß und maximalen Fahrkomfort.</div>
                 </div>
                 <div class="service-row">
-                    <div class="service-number">03</div>
-                    <div class="service-title">Bremsenservice</div>
-                    <div class="service-text">Überprüfung und Austausch von Bremsbelägen sowie Bremsscheiben für maximale Sicherheit auf der Straße.</div>
-                    <a href="tel:+4915170121238" class="service-action">Termin anfragen →</a>
+                    <div class="service-num">03</div>
+                    <div class="service-title">Räder-Check & Prüfung</div>
+                    <div class="service-desc">Gründliche Sichtprüfung von Profiltiefe, Reifenalter und allgemeinem Zustand zur Gewährleistung Ihrer Fahrsicherheit.</div>
                 </div>
                 <div class="service-row">
-                    <div class="service-number">04</div>
-                    <div class="service-title">Fahrwerks- & Ölservice</div>
-                    <div class="service-text">Regelmäßige Ölwechsel sowie präzise Kontrolle der Fahrwerkskomponenten für ein optimales Fahrverhalten.</div>
-                    <a href="tel:+4915170121238" class="service-action">Termin anfragen →</a>
+                    <div class="service-num">04</div>
+                    <div class="service-title">Fachmännische Beratung</div>
+                    <div class="service-desc">Individuelle Empfehlungen für passende Bereifungen, passend zu Ihrem Fahrzeug und Ihren individuellen Fahrgewohnheiten.</div>
                 </div>
             </div>
 
-            <div class="service-highlight">
+            <!-- HIGHLIGHT TILE -->
+            <div class="service-highlight-tile">
+                <div class="highlight-content">
+                    <h3>Schnell, unkompliziert und direkt vor Ort.</h3>
+                    <p>Profitieren Sie von unserer langjährigen Erfahrung und kurzen Wartezeiten. Kontaktieren Sie uns einfach telefonisch oder über WhatsApp für eine schnelle Terminabsprache.</p>
+                    <a href="https://wa.me/4915170121238" target="_blank" rel="noopener noreferrer" class="btn-accent" style="background-color: var(--ink-dark); color: var(--ink-light);">Termin per WhatsApp anfragen</a>
+                </div>
                 <div>
-                    <h3 style="font-size: 1.75rem; margin-bottom: 0.5rem; color: var(--text-light);">Direkter Kontakt ohne Umwege</h3>
-                    <p style="color: rgba(19, 24, 34, 0.75); font-size: 1rem;">Rufen Sie uns direkt an oder schreiben Sie uns per WhatsApp für eine schnelle Auskunft.</p>
-                </div>
-                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
-                    <a href="tel:+4915170121238" class="btn-primary">Jetzt anrufen</a>
-                    <a href="https://wa.me/4915170121238" target="_blank" rel="noopener noreferrer" style="background: transparent; border: 1px solid var(--border-light); color: var(--text-light); padding: 0.85rem 1.75rem; border-radius: 999px; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center;">WhatsApp schreiben</a>
+                    <p style="font-size: 0.95rem; color: #4b5563; line-height: 1.6;">
+                        Wir legen großen Wert auf transparente Abläufe, saubere Arbeit und die absolute Zufriedenheit unserer Kundinnen und Kunden in Nürnberg und Umgebung. Ihr Fahrzeug ist bei uns in besten Händen.
+                    </p>
                 </div>
             </div>
         </div>
-    </section>
 
-    <!-- Kinetic Typography Band -->
-    <div class="kinetic-band">
-        <div class="kinetic-track">
-            <span>Reifenservice Ali</span>
-            <span class="outline">Nürnberg</span>
-            <span>KFZ-Werkstatt</span>
-            <span class="outline">Präzision</span>
-            <span>Service</span>
-            <span class="outline">Zuverlässig</span>
-            <span>Reifenservice Ali</span>
-            <span class="outline">Nürnberg</span>
-            <span>KFZ-Werkstatt</span>
-            <span class="outline">Präzision</span>
-            <span>Service</span>
-            <span class="outline">Zuverlässig</span>
+        <!-- KINETIC TYPOGRAPHY BAND -->
+        <div class="kinetic-band">
+            <div class="kinetic-track">
+                <div class="kinetic-item">Reifenservice Ali <span>•</span> Nürnberg <span>•</span> Auswuchten <span>•</span> Montage <span>•</span></div>
+                <div class="kinetic-item">Reifenservice Ali <span>•</span> Nürnberg <span>•</span> Auswuchten <span>•</span> Montage <span>•</span></div>
+            </div>
         </div>
-    </div>
 
-    <!-- Practical Info & FAQ Section -->
-    <section class="info-faq-section" id="standort">
-        <div class="container">
-            <div class="info-faq-grid">
-                <div>
-                    <span class="section-tag">Anfahrt & Zeiten</span>
-                    <h2 class="section-title" style="margin-bottom: 1.5rem;">Standort Nürnberg</h2>
-                    <div class="info-card">
-                        <h3>Reifenservice Ali</h3>
-                        <p>Kanzlerstraße 7<br>90459 Nürnberg</p>
-                        <p>Für tagesaktuelle Öffnungszeiten und Routenplanungen nutzen Sie bitte direkt unseren Karteneintrag bei Google Maps.</p>
-                        <a href="https://www.google.com/maps/search/?api=1&query=Reifenservice%20Ali&query_place_id=ChIJt-fRAVtXn0cRRXxoOWxuuMU" target="_blank" rel="noopener noreferrer" class="btn-primary" style="justify-content: center; margin-top: 0.5rem;">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
-                    </div>
+        <!-- PRACTICAL INFO & FAQ -->
+        <div class="container faq-section" id="faq">
+            <div class="faq-grid">
+                <div class="faq-intro">
+                    <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); font-weight: 700; display: block; margin-bottom: 0.75rem;">Wichtige Hinweise</span>
+                    <h3>Häufig gestellte Fragen</h3>
+                    <p>Hier finden Sie kompakte Antworten rund um die Anfahrt, Erreichbarkeit und unsere Services in Nürnberg.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Reifenservice%20Ali&query_place_id=ChIJt-fRAVtXn0cRRXxoOWxuuMU" target="_blank" rel="noopener noreferrer" class="btn-accent">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
                 </div>
-
-                <div id="faq">
-                    <span class="section-tag">FAQ</span>
-                    <h2 class="section-title" style="margin-bottom: 1.5rem;">Häufig gestellte Fragen</h2>
-                    <div class="faq-list">
-                        <details>
-                            <summary>Wie vereinbare ich am besten einen Termin?</summary>
-                            <p>Am schnellsten erreichen Sie uns telefonisch unter +49 1517 0121238 oder unkompliziert per WhatsApp, um Ihr Anliegen zu besprechen.</p>
-                        </details>
-                        <details>
-                            <summary>Wo befindet sich die Werkstatt genau?</summary>
-                            <p>Wir befinden uns in der Kanzlerstraße 7, 90459 Nürnberg. Über den Kartenlink können Sie direkt die Navigation starten.</p>
-                        </details>
-                        <details>
-                            <summary>Welche Leistungen werden angeboten?</summary>
-                            <p>Wir bieten umfassenden KFZ-Service, Reifenservice, Bremsen- und Fahrwerksarbeiten sowie regelmäßige Wartungsarbeiten für Ihr Fahrzeug an.</p>
-                        </details>
-                    </div>
+                <div class="accordion">
+                    <details open>
+                        <summary>Wie vereinbare ich am schnellsten einen Termin?</summary>
+                        <p>Sie erreichen uns am schnellsten telefonisch unter +49 1517 0121238 oder ganz unkompliziert per WhatsApp-Nachricht. Wir finden zeitnah eine passende Möglichkeit für Ihr Anliegen.</p>
+                    </details>
+                    <details>
+                        <summary>Wo befindet sich genau die Werkstatt?</summary>
+                        <p>Unser Standort liegt zentral in der Kanzlerstraße 7, 90459 Nürnberg. Über den Routenplaner auf Google Maps können Sie Ihre Anfahrt direkt unkompliziert starten.</p>
+                    </details>
+                    <details>
+                        <summary>Welche Services werden vor Ort angeboten?</summary>
+                        <p>Wir sind Ihr Fachbetrieb für Reifenwechsel, fachgerechte Montage, präzises Auswuchten sowie allgemeine Räder- und Reifenprüfungen.</p>
+                    </details>
                 </div>
             </div>
         </div>
-    </section>
+    </main>
 
-    <!-- Deep Dark Closing Contact Band -->
-    <section class="closing-section">
+    <!-- DEEP DARK CLOSING CONTACT & MAPS BAND -->
+    <section class="closing-band" id="info">
         <div class="closing-container">
-            <span class="section-tag">Direkter Draht</span>
-            <h2 class="closing-title">Bereit für Ihren nächsten Werkstattbesuch in Nürnberg?</h2>
-            <p class="closing-desc">Kontaktieren Sie uns jetzt für schnelle Hilfe und kompetente Beratung rund um Ihr Fahrzeug.</p>
-            <div class="closing-buttons">
-                <a href="tel:+4915170121238" class="btn-primary">Jetzt anrufen</a>
+            <h2>Bereit für den nächsten Reifenwechsel?</h2>
+            <p>Besuchen Sie uns in der Kanzlerstraße 7 in Nürnberg oder kontaktieren Sie uns direkt für eine schnelle Terminabsprache.</p>
+            <div class="closing-ctas">
+                <a href="tel:+4915170121238" class="btn-accent">Jetzt anrufen: +49 1517 0121238</a>
                 <a href="https://wa.me/4915170121238" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">Per WhatsApp schreiben</a>
                 <a href="https://www.google.com/maps/search/?api=1&query=Reifenservice%20Ali&query_place_id=ChIJt-fRAVtXn0cRRXxoOWxuuMU" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">Route auf Google Maps</a>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-container">
-            <div>
-                <strong style="color: #F5F3EE; font-family: var(--font-heading);">Reifenservice Ali</strong><br>
-                KFZ-Werkstatt & Service · Kanzlerstraße 7, 90459 Nürnberg
-            </div>
-            <div>
-                Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
-            </div>
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p><strong>Reifenservice Ali</strong> — Kanzlerstraße 7, 90459 Nürnberg</p>
+            <p>Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
         </div>
     </footer>
 
-    <!-- Mobile Bottom Action Bar -->
+    <!-- MOBILE BOTTOM BAR -->
     <div class="mobile-bottom-bar">
-        <a href="tel:+4915170121238" class="mobile-bar-btn mobile-btn-call">Jetzt anrufen</a>
-        <a href="https://wa.me/4915170121238" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn mobile-btn-wa">WhatsApp</a>
-        <a href="https://www.google.com/maps/search/?api=1&query=Reifenservice%20Ali&query_place_id=ChIJt-fRAVtXn0cRRXxoOWxuuMU" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn mobile-btn-map">Route</a>
+        <a href="tel:+4915170121238" class="mobile-btn primary">Anrufen</a>
+        <a href="https://wa.me/4915170121238" target="_blank" rel="noopener noreferrer" class="mobile-btn">WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Reifenservice%20Ali&query_place_id=ChIJt-fRAVtXn0cRRXxoOWxuuMU" target="_blank" rel="noopener noreferrer" class="mobile-btn">Route</a>
     </div>
 
-    <!-- Toast Notification Element -->
-    <div class="toast" id="toast">Adresse in die Zwischenablage kopiert!</div>
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="toast">Adresse in die Zwischenablage kopiert!</div>
 
     <script>
-        // Lese-Fortschrittsleiste
-        window.addEventListener('scroll', () => {
-            const winScroll = document.documentElement.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
-            document.getElementById('progressBar').style.width = scrolled + '%';
-        });
-
-        // Adresse kopieren Funktion
         function copyAddress() {
-            const addressText = document.getElementById('addressText').innerText;
+            const addressText = document.getElementById('address-text').innerText;
             navigator.clipboard.writeText(addressText).then(() => {
-                showToast('Adresse kopiert!');
-            }).catch(() => {
-                showToast('Konnte nicht kopiert werden.');
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
             });
-        }
-
-        // Toast anzeigen
-        function showToast(message) {
-            const toast = document.getElementById('toast');
-            toast.innerText = message;
-            toast.classList.add('show');
-            setTimeout(() => {
-                toast.classList.remove('show');
-            }, 2500);
         }
     </script>
 <script id="v10-contrast-guard">
 (function(){
-  function parseRgb(str){
-    if(!str||str==='transparent') return null;
-    var m=str.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);
-    if(!m) return null;
-    var a=m[4]!==undefined?parseFloat(m[4]):1;
-    return {r:parseFloat(m[1]),g:parseFloat(m[2]),b:parseFloat(m[3]),a:a};
-  }
-  function lum(c){
-    var arr=[c.r,c.g,c.b].map(function(v){
-      v/=255;
-      return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);
-    });
-    return 0.2126*arr[0]+0.7152*arr[1]+0.0722*arr[2];
-  }
-  function ratio(c1,c2){
-    var l1=lum(c1),l2=lum(c2);
-    return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);
-  }
-  function effectiveBg(el){
-    var cur=el;
-    while(cur&&cur.nodeType===1){
-      var cs=getComputedStyle(cur);
-      var bg=parseRgb(cs.backgroundColor);
-      if(bg&&bg.a>=0.5) return bg;
-      cur=cur.parentElement;
-    }
-    return parseRgb(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};
-  }
-  function runContrastGuard(){
-    var white={r:245,g:243,b:238,a:1}, dark={r:20,g:23,b:31,a:1};
-    var sel='a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]';
-    var nodes=document.querySelectorAll(sel);
-    for(var i=0;i<nodes.length;i++){
-      var el=nodes[i];
-      if(el.closest&&el.closest('#trade-visual-v10')) continue;
-      var cs=getComputedStyle(el);
-      if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0)) continue;
-      var fg=parseRgb(cs.color);
-      if(!fg||fg.a<0.15) continue;
-      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1) continue;
-      var bg=effectiveBg(el);
-      var cr=ratio(fg,bg);
-      var isBody=(el.tagName==='P'||el.tagName==='LI');
-      var minCr=isBody?4.0:3.4;
-      if(cr<minCr){
-        var useLight=ratio(white,bg)>=ratio(dark,bg);
-        el.style.setProperty('color',useLight?'#F5F3EE':'#14171F','important');
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
         if(el.tagName==='A'||el.tagName==='BUTTON'){
-          var ownBg=parseRgb(cs.backgroundColor);
-          if(!ownBg||ownBg.a<0.5){
-            el.style.setProperty('border-color',useLight?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
-            el.style.setProperty('background-color',useLight?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
           }
         }
       }
     }
   }
-  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',runContrastGuard);}
-  else{runContrastGuard();}
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
 })();
 </script>
 </body>
