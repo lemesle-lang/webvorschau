@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Studio North Hair Design — Beauty salon in Greenville, ME">
+  <meta property="og:description" content="Studio North Hair Design in Greenville, ME. Rated 5★ (15 Google reviews).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ES%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio North Hair Design | Greenville, ME</title>
+<meta name="description" content="Precision cuts, dimensional color, and bespoke styling in Greenville, Maine. Located at 32 Moosehead Lake Rd.">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+  :root {
+    --bg-dark: #181412;
+    --surface-dark: #231D1A;
+    --ink-light: #F5F3EE;
+    --ink-muted: #B5AFA8;
+    --accent: #D8A87A;
+    --accent-hover: #C59365;
+    
+    --bg-light: #F8F5F0;
+    --surface-light: #EFE9E0;
+    --ink-dark: #15181F;
+    --ink-dark-muted: #5A5F6A;
+    
+    --font-heading: "Cormorant Garamond", Georgia, serif;
+    --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+    --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-dark);
+    color: var(--ink-light);
+    font-family: var(--font-body);
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Utility classes */
+  .container {
+    width: min(1280px, 92%);
+    margin-inline: auto;
+  }
+
+  /* Toast Notification */
+  .toast {
+    position: fixed;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: var(--ink-light);
+    color: var(--ink-dark);
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    font-size: 0.875rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    transition: transform 0.4s var(--transition-smooth), opacity 0.4s ease;
+    opacity: 0;
+    z-index: 1000;
+    pointer-events: none;
+  }
+  .toast.active {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+  }
+
+  /* Floating Navbar */
+  .nav-wrapper {
+    position: fixed;
+    top: 1.25rem;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    padding-inline: 1rem;
+  }
+
+  .glass-nav {
+    background: rgba(24, 20, 18, 0.75);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(245, 243, 238, 0.1);
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    width: min(1000px, 100%);
+    justify-content: space-between;
+  }
+
+  .nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    color: var(--ink-light);
+  }
+
+  .nav-monogram {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: var(--bg-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.1rem;
+  }
+
+  .nav-title {
+    font-family: var(--font-heading);
+    font-size: 1.125rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: var(--ink-muted);
+    text-decoration: none;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: color 0.2s ease;
+  }
+
+  .nav-links a:hover {
+    color: var(--ink-light);
+  }
+
+  .nav-cta {
+    background: var(--accent);
+    color: var(--bg-dark);
+    padding: 0.5rem 1.25rem;
+    border-radius: 9999px;
+    text-decoration: none;
+    font-size: 0.875rem;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+  }
+
+  .nav-cta:hover {
+    background: var(--accent-hover);
+    transform: translateY(-1px);
+  }
+
+  @media(max-width: 768px) {
+    .nav-links { display: none; }
+    .glass-nav { justify-content: space-between; padding: 0.6rem 1rem; }
+  }
+
+  /* Hero Section */
+  .hero-section {
+    position: relative;
+    padding-top: clamp(7rem, 11vw, 9rem);
+    padding-bottom: clamp(3rem, 5vw, 4.5rem);
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+  }
+
+  .hero-section[data-hero-bg="true"]::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(24,20,18,0.5) 0%, rgba(24,20,18,0.85) 70%, var(--bg-dark) 100%),
+                radial-gradient(circle at 70% 30%, rgba(216, 168, 122, 0.12) 0%, transparent 50%);
+    z-index: 1;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 800px;
+    margin-inline: auto;
+    margin-bottom: 4rem;
+  }
+
+  .rating-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(245, 243, 238, 0.12);
+    padding: 0.35rem 1rem;
+    border-radius: 9999px;
+    font-size: 0.8125rem;
+    color: var(--ink-light);
+    margin-bottom: 2rem;
+    opacity: 0;
+    animation: fadeIn 0.8s var(--transition-smooth) forwards;
+  }
+
+  .rating-stars {
+    color: var(--accent);
+    letter-spacing: 0.1em;
+  }
+
+  h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(3rem, 6.5vw, 5.5rem);
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: var(--ink-light);
+    margin-bottom: 1.5rem;
+    opacity: 0;
+    animation: slideUp 0.8s 0.1s var(--transition-smooth) forwards;
+  }
+
+  .hero-subtitle {
+    font-size: clamp(1rem, 1.5vw, 1.25rem);
+    color: var(--ink-muted);
+    line-height: 1.6;
+    margin-bottom: 2.5rem;
+    opacity: 0;
+    animation: slideUp 0.8s 0.2s var(--transition-smooth) forwards;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    animation: slideUp 0.8s 0.3s var(--transition-smooth) forwards;
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    color: var(--bg-dark);
+    padding: 0.875rem 2rem;
+    border-radius: 9999px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9375rem;
+    transition: all 0.2s ease;
+    border: none;
+    cursor: pointer;
+  }
+
+  .btn-primary:hover {
+    background: var(--accent-hover);
+    transform: translateY(-2px);
+  }
+
+  .btn-secondary {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--ink-light);
+    border: 1px solid rgba(245, 243, 238, 0.2);
+    padding: 0.875rem 2rem;
+    border-radius: 9999px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9375rem;
+    transition: all 0.2s ease;
+  }
+
+  .btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(245, 243, 238, 0.4);
+    transform: translateY(-2px);
+  }
+
+  /* Info Dock */
+  .hero-dock {
+    position: relative;
+    z-index: 2;
+    background: rgba(35, 29, 26, 0.65);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(245, 243, 238, 0.08);
+    border-radius: 24px;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    align-items: center;
+    opacity: 0;
+    animation: slideUp 0.8s 0.4s var(--transition-smooth) forwards;
+  }
+
+  @media(max-width: 900px) {
+    .hero-dock { grid-template-columns: 1fr; gap: 1.5rem; }
+  }
+
+  .dock-col {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .dock-col + .dock-col {
+    border-left: 1px solid rgba(245, 243, 238, 0.08);
+    padding-left: 2rem;
+  }
+
+  @media(max-width: 900px) {
+    .dock-col + .dock-col { border-left: none; padding-left: 0; border-top: 1px solid rgba(245, 243, 238, 0.08); padding-top: 1.5rem; }
+  }
+
+  .dock-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  .dock-text {
+    font-size: 0.9375rem;
+    color: var(--ink-light);
+    line-height: 1.5;
+  }
+
+  .dock-action-row {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-top: 0.25rem;
+  }
+
+  .text-link {
+    color: var(--ink-light);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.9375rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    transition: color 0.2s ease;
+  }
+
+  .text-link:hover {
+    color: var(--accent);
+  }
+
+  /* Trade Visual Slot */
+  [data-trade-visual="true"] {
+    width: 100%;
+    height: 80px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, rgba(216, 168, 122, 0.15) 0%, rgba(35, 29, 26, 0.4) 100%);
+    border: 1px solid rgba(216, 168, 122, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+  [data-trade-visual="true"]::after {
+    content: 'Studio North Visual';
+    font-family: var(--font-heading);
+    font-style: italic;
+    color: var(--accent);
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+  }
+
+  /* Sculpted Section 2 */
+  .sculpted-section {
+    background-color: var(--bg-light);
+    color: var(--ink-dark);
+    border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+    position: relative;
+    z-index: 3;
+    margin-top: -24px;
+    box-shadow: 0 -20px 52px rgba(0,0,0,0.28);
+    padding: clamp(5rem, 8vw, 8rem) 0;
+  }
+
+  .section-header {
+    max-width: 700px;
+    margin-bottom: 4rem;
+  }
+
+  .section-tag {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--ink-dark-muted);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  .section-title {
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--ink-dark);
+  }
+
+  /* Asymmetric Service Showcase */
+  .service-showcase {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid rgba(21, 24, 31, 0.12);
+  }
+
+  .service-row {
+    display: grid;
+    grid-template-columns: 0.8fr 2fr 1fr;
+    gap: 2rem;
+    padding: 2.5rem 0;
+    border-bottom: 1px solid rgba(21, 24, 31, 0.12);
+    align-items: center;
+    transition: background-color 0.3s ease;
+  }
+
+  @media(max-width: 900px) {
+    .service-row { grid-template-columns: 1fr; gap: 1rem; padding: 2rem 0; }
+  }
+
+  .service-number {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    color: var(--ink-dark-muted);
+    font-weight: 600;
+  }
+
+  .service-content h3 {
+    font-family: var(--font-heading);
+    font-size: clamp(1.75rem, 2.5vw, 2.5rem);
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    letter-spacing: -0.01em;
+  }
+
+  .service-content p {
+    font-size: 1rem;
+    color: var(--ink-dark-muted);
+    line-height: 1.6;
+    max-width: 600px;
+  }
+
+  .service-highlight-tile {
+    background: var(--surface-light);
+    padding: 2rem;
+    border-radius: 20px;
+    border: 1px solid rgba(21, 24, 31, 0.08);
+  }
+
+  .service-highlight-tile h3 {
+    font-size: 1.5rem;
+  }
+
+  /* Kinetic Typography Band */
+  .kinetic-band {
+    background: var(--bg-dark);
+    color: var(--ink-light);
+    padding: 4rem 0;
+    overflow: hidden;
+    position: relative;
+    border-top: 1px solid rgba(245, 243, 238, 0.08);
+    border-bottom: 1px solid rgba(245, 243, 238, 0.08);
+  }
+
+  .marquee-track {
+    display: flex;
+    gap: 3rem;
+    white-space: nowrap;
+    animation: marquee 25s linear infinite;
+  }
+
+  .marquee-item {
+    font-family: var(--font-heading);
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 600;
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(245, 243, 238, 0.3);
+    transition: color 0.3s ease;
+  }
+
+  .marquee-item.active {
+    color: var(--accent);
+    -webkit-text-stroke: 0px;
+  }
+
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  /* Practical Info & FAQ Section */
+  .info-faq-section {
+    padding: clamp(5rem, 8vw, 8rem) 0;
+    background-color: var(--bg-light);
+  }
+
+  .info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  @media(max-width: 900px) {
+    .info-grid { grid-template-columns: 1fr; gap: 3rem; }
+  }
+
+  .info-card {
+    background: var(--surface-light);
+    border: 1px solid rgba(21, 24, 31, 0.08);
+    border-radius: 24px;
+    padding: 3rem;
+  }
+
+  .info-card h3 {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+  }
+
+  .info-card p {
+    color: var(--ink-dark-muted);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+  }
+
+  /* FAQ Accordion */
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .faq-item {
+    background: var(--surface-light);
+    border: 1px solid rgba(21, 24, 31, 0.08);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: border-color 0.2s ease;
+  }
+
+  .faq-item[open] {
+    border-color: var(--ink-dark);
+  }
+
+  .faq-question {
+    padding: 1.5rem;
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .faq-question::-webkit-details-marker {
+    display: none;
+  }
+
+  .faq-question::after {
+    content: '+';
+    font-family: var(--font-body);
+    font-size: 1.5rem;
+    font-weight: 400;
+    transition: transform 0.2s ease;
+  }
+
+  .faq-item[open] .faq-question::after {
+    transform: rotate(45deg);
+  }
+
+  .faq-answer {
+    padding: 0 1.5rem 1.5rem 1.5rem;
+    color: var(--ink-dark-muted);
+    line-height: 1.6;
+    font-size: 0.9375rem;
+  }
+
+  /* Deep Dark Closing Contact Band */
+  .closing-band {
+    background-color: var(--bg-dark);
+    color: var(--ink-light);
+    padding: clamp(6rem, 10vw, 10rem) 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .closing-content {
+    max-width: 800px;
+    margin-inline: auto;
+    position: relative;
+    z-index: 2;
+  }
+
+  .closing-title {
+    font-family: var(--font-heading);
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.02em;
+    color: var(--ink-light);
+  }
+
+  .closing-subtitle {
+    font-size: 1.125rem;
+    color: var(--ink-muted);
+    margin-bottom: 3rem;
+    line-height: 1.6;
+  }
+
+  .closing-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  /* Footer */
+  site-footer {
+    background: var(--surface-dark);
+    border-top: 1px solid rgba(245, 243, 238, 0.08);
+    padding: 3rem 0;
+    text-align: center;
+    font-size: 0.8125rem;
+    color: var(--ink-muted);
+  }
+
+  site-footer p {
+    max-width: 600px;
+    margin-inline: auto;
+    line-height: 1.5;
+  }
+
+  /* Mobile Bottom Bar */
+  .mobile-bottom-bar {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(24, 20, 18, 0.95);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-top: 1px solid rgba(245, 243, 238, 0.1);
+    padding: 0.75rem 1rem;
+    z-index: 999;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .mobile-bottom-bar a {
+    color: var(--ink-light);
+    text-decoration: none;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+  }
+
+  .mobile-bottom-bar a span {
+    font-size: 1.1rem;
+  }
+
+  @media(max-width: 768px) {
+    .mobile-bottom-bar { display: flex; }
+    body { padding-bottom: 60px; }
+  }
+
+  /* Keyframe Animations */
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#D8A87A;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#181412!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/hair-salon.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#181412 68%,transparent) 0%,color-mix(in srgb,#181412 58%,transparent) 46%,color-mix(in srgb,#181412 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#D8A87A;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#D8A87A 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">Address copied to clipboard</div>
+
+  <!-- Floating Navigation -->
+  <div class="nav-wrapper">
+    <nav class="glass-nav">
+      <a href="#" class="nav-brand">
+        <div class="nav-monogram">S</div>
+        <span class="nav-title">Studio North</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#consultation">Consultation</a></li>
+        <li><a href="#location">Location</a></li>
+      </ul>
+      <a href="tel:+12076953739" class="nav-cta">Call Now</a>
+    </nav>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section" data-hero-bg="true">
+    <div class="container">
+      <div class="hero-content">
+        <div class="rating-pill">
+          <span class="rating-stars">★★★★★</span>
+          <span>5.0 Rating (15 Reviews)</span>
+        </div>
+        <h1>Precision Hair Design in the North Woods</h1>
+        <p class="hero-subtitle">Bespoke styling, dimensional color, and individualized hair care crafted with meticulous attention to detail on Moosehead Lake.</p>
+        <div class="hero-actions">
+          <a href="tel:+12076953739" class="btn-primary">Call Now</a>
+          <a href="sms:+12076953739" class="btn-secondary">Text Us</a>
+        </div>
+      </div>
+
+      <!-- Info Dock -->
+      <div class="hero-dock">
+        <div class="dock-col">
+          <span class="dock-label">Atmosphere</span>
+          <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Hair Salon &amp; Styling">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="26" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 4" stroke-opacity="0.35"/><g class="tv10-snip-top"><line x1="21" y1="22" x2="50" y2="39" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="17" cy="20" r="5" stroke="currentColor" stroke-width="1.9"/></g><g class="tv10-snip-bot"><line x1="21" y1="42" x2="50" y2="25" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="17" cy="44" r="5" stroke="currentColor" stroke-width="1.9"/></g><circle cx="34.5" cy="32" r="2.6" fill="#D8A87A"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Hair Salon &amp; Styling</span>
+      <span class="tv10-sub">Precision Cuts · Color · Care</span>
+    </div>
+  </div>
+        </div>
+        <div class="dock-col">
+          <span class="dock-label">Studio Location</span>
+          <div class="dock-text" id="address-text">32 Moosehead Lake Rd<br>Greenville, ME 04441</div>
+          <div class="dock-action-row">
+            <button type="button" class="text-link" onclick="copyAddress()" style="background:none; border:none; cursor:pointer; padding:0;">
+              Copy Address ↗
+            </button>
+          </div>
+        </div>
+        <div class="dock-col">
+          <span class="dock-label">Direct Contact</span>
+          <div class="dock-text">(207) 695-3739</div>
+          <div class="dock-action-row">
+            <a href="https://www.google.com/maps/search/?api=1&query=Studio%20North%20Hair%20Design&query_place_id=ChIJTSbMfhh7sEwR90uPSRoYHK4" target="_blank" rel="noopener noreferrer" class="text-link">Get Directions ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sculpted Light Section 2 -->
+  <section class="sculpted-section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Curated Offerings</span>
+        <h2 class="section-title">An intentional approach to modern hair artistry.</h2>
+      </div>
+
+      <div class="service-showcase">
+        <div class="service-row">
+          <div class="service-number">01</div>
+          <div class="service-content">
+            <h3>Precision Cutting & Shaping</h3>
+            <p>Tailored structural cuts designed to complement your natural growth patterns, facial geometry, and everyday styling routine.</p>
+          </div>
+          <div class="service-number" style="font-size: 1rem; color: var(--ink-dark);">Bespoke Form</div>
+        </div>
+
+        <div class="service-row">
+          <div class="service-number">02</div>
+          <div class="service-content">
+            <h3>Dimensional Color & Foiling</h3>
+            <p>Custom color formulations, highlights, and lowlights engineered to enhance depth, movement, and enduring vibrancy.</p>
+          </div>
+          <div class="service-number" style="font-size: 1rem; color: var(--ink-dark);">Color Harmony</div>
+        </div>
+
+        <div class="service-row">
+          <div class="service-number">03</div>
+          <div class="service-content">
+            <h3>Event Styling & Finish</h3>
+            <p>Refined blowouts, updos, and polished finishes designed for special occasions or an elevated daily presentation.</p>
+          </div>
+          <div class="service-number" style="font-size: 1rem; color: var(--ink-dark);">Refined Finish</div>
+        </div>
+
+        <div class="service-row">
+          <div class="service-number">04</div>
+          <div class="service-highlight-tile">
+            <span class="dock-label" style="margin-bottom: 0.5rem; display: block;">Individualized Care</span>
+            <h3 style="margin-bottom: 0.5rem;">Consultation First</h3>
+            <p style="font-size: 0.9375rem; color: var(--ink-dark-muted);">Every appointment begins with an in-depth dialogue regarding hair health, lifestyle considerations, and long-term styling goals.</p>
+          </div>
+          <div class="service-content" style="display:flex; align-items:center;">
+            <a href="tel:+12076953739" class="btn-primary" style="background:var(--ink-dark); color:var(--ink-light);">Book Consultation</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kinetic Typography Band -->
+  <div class="kinetic-band">
+    <div class="marquee-track">
+      <div class="marquee-item active">Studio North Hair Design</div>
+      <div class="marquee-item">Greenville Maine</div>
+      <div class="marquee-item active">Moosehead Lake</div>
+      <div class="marquee-item">Precision & Style</div>
+      <div class="marquee-item active">Studio North Hair Design</div>
+      <div class="marquee-item">Greenville Maine</div>
+      <div class="marquee-item active">Moosehead Lake</div>
+      <div class="marquee-item">Precision & Style</div>
+    </div>
+  </div>
+
+  <!-- Practical Info & FAQ Section -->
+  <section class="info-faq-section" id="consultation">
+    <div class="container">
+      <div class="info-grid">
+        <div class="info-card" id="location">
+          <h3>Visit the Studio</h3>
+          <p>Conveniently located along Moosehead Lake Road in Greenville, Maine. We provide a calm, private environment dedicated entirely to your hair care experience.</p>
+          <div style="margin-bottom: 2rem;">
+            <strong style="display:block; margin-bottom: 0.5rem; font-family:var(--font-heading); font-size:1.25rem;">Address</strong>
+            <span style="color:var(--ink-dark-muted);">32 Moosehead Lake Rd<br>Greenville, ME 04441</span>
+          </div>
+          <div style="margin-bottom: 2rem;">
+            <strong style="display:block; margin-bottom: 0.5rem; font-family:var(--font-heading); font-size:1.25rem;">Direct Reach</strong>
+            <span style="color:var(--ink-dark-muted); display:block;">Phone: (207) 695-3739</span>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Studio%20North%20Hair%20Design&query_place_id=ChIJTSbMfhh7sEwR90uPSRoYHK4" target="_blank" rel="noopener noreferrer" class="btn-primary" style="background:var(--ink-dark); color:var(--ink-light); display:inline-block; text-align:center;">View Current Hours & Directions on Google Maps</a>
+        </div>
+
+        <div>
+          <div class="section-header" style="margin-bottom: 2rem;">
+            <span class="section-tag">Common Inquiries</span>
+            <h2 class="section-title" style="font-size: 2.5rem;">Everything you need to know.</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary class="faq-question">How do I schedule an appointment?</summary>
+              <div class="faq-answer">You can easily reach us directly by calling or texting (207) 695-3739 to discuss your hair goals and find a suitable time for your visit.</div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">Where is the salon located?</summary>
+              <div class="faq-answer">We are located at 32 Moosehead Lake Rd in Greenville, ME 04441. Ample parking and easy access are available upon arrival.</div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">Are consultations included prior to styling or coloring?</summary>
+              <div class="faq-answer">Yes. Every service begins with a thorough discussion to understand your hair texture, desired color tone, and maintenance preferences.</div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Deep Dark Closing Contact Band -->
+  <section class="closing-band">
+    <div class="container">
+      <div class="closing-content">
+        <h2 class="closing-title">Ready for your next look?</h2>
+        <p class="closing-subtitle">Connect with Studio North Hair Design in Greenville, Maine to plan your next cut, color, or styling session.</p>
+        <div class="closing-actions">
+          <a href="tel:+12076953739" class="btn-primary">Call (207) 695-3739</a>
+          <a href="sms:+12076953739" class="btn-secondary">Send Text Message</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Studio%20North%20Hair%20Design&query_place_id=ChIJTSbMfhh7sEwR90uPSRoYHK4" target="_blank" rel="noopener noreferrer" class="btn-secondary">Open Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <site-footer>
+    <div class="container">
+      <p>Complimentary website preview — built from publicly available Google Maps information. Privacy Policy & Terms added upon launch.</p>
+    </div>
+  </site-footer>
+
+  <!-- Mobile Bottom Bar -->
+  <div class="mobile-bottom-bar">
+    <a href="tel:+12076953739">
+      <span>📞</span> Call
+    </a>
+    <a href="sms:+12076953739">
+      <span>💬</span> Text
+    </a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Studio%20North%20Hair%20Design&query_place_id=ChIJTSbMfhh7sEwR90uPSRoYHK4" target="_blank" rel="noopener noreferrer">
+      <span>📍</span> Map
+    </a>
+  </div>
+
+  <script>
+    function copyAddress() {
+      const addressText = "32 Moosehead Lake Rd, Greenville, ME 04441";
+      navigator.clipboard.writeText(addressText).then(() => {
+        const toast = document.getElementById('toast');
+        toast.classList.add('active');
+        setTimeout(() => {
+          toast.classList.remove('active');
+        }, 3000);
+      });
+    }
+  </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>

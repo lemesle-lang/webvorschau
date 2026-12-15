@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Golden Tail Grooming — Pet groomer in Lincoln, ME">
+  <meta property="og:description" content="Golden Tail Grooming in Lincoln, ME. Rated 5★ (16 Google reviews).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EG%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Tail Grooming | Gentle Pet Grooming in Lincoln, ME</title>
+    <meta name="description" content="Calm, one-on-one pet grooming in Lincoln, ME. Gentle care without stress for your dogs at 11 Clay St. Call or text (207) 403-9430.">
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    <style>
+        :root {
+            --bg-dark: #1E1813;
+            --surface-dark: #2A221B;
+            --text-light: #F5F3EE;
+            --text-muted: #D1C7B7;
+            --accent: #E0A36E;
+            --bg-light: #FAF7F2;
+            --surface-light: #F1EAE0;
+            --text-dark: #15181F;
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(21, 24, 31, 0.12);
+            --font-serif: "Fraunces", Georgia, serif;
+            --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--font-serif);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        /* Floating Pill Navbar */
+        .nav-container {
+            position: fixed;
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(30, 24, 19, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--text-light);
+            font-family: var(--font-serif);
+            font-size: 1.125rem;
+            font-weight: 700;
+        }
+
+        .brand-monogram {
+            width: 32px;
+            height: 32px;
+            background: var(--accent);
+            color: var(--bg-dark);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.875rem;
+            font-weight: 700;
+            font-family: var(--font-sans);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+        }
+
+        .nav-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.9375rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-light);
+        }
+
+        .btn-accent {
+            background-color: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.625rem 1.25rem;
+            border-radius: 9999px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9375rem;
+            transition: transform 0.2s ease, opacity 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-accent:hover {
+            opacity: 0.95;
+            transform: translateY(-1px);
+        }
+
+        .btn-glass {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-light);
+            border: 1px solid var(--border-dark);
+            padding: 0.625rem 1.25rem;
+            border-radius: 9999px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9375rem;
+            transition: background 0.2s ease, transform 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-glass:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-1px);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            padding: clamp(7.5rem, 11.5vw, 10.5rem) 1.5rem clamp(3rem, 5vw, 4.5rem);
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background-color: var(--bg-dark);
+        }
+
+        .hero[data-hero-bg="true"]::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(30, 24, 19, 0.55) 0%, rgba(30, 24, 19, 0.92) 100%), radial-gradient(circle at center, rgba(224, 163, 110, 0.08) 0%, transparent 70%);
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .hero > * {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .rating-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--border-dark);
+            padding: 0.375rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--text-light);
+            animation: fadeIn 0.8s ease backwards;
+        }
+
+        .stars {
+            color: #E5A93B;
+            letter-spacing: 0.1em;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.75rem, 6vw, 5.25rem);
+            line-height: 1.05;
+            color: var(--text-light);
+            animation: fadeIn 0.8s ease 0.12s backwards;
+        }
+
+        .hero p {
+            font-size: clamp(1.125rem, 1.75vw, 1.375rem);
+            color: var(--text-muted);
+            max-width: 620px;
+            line-height: 1.5;
+            animation: fadeIn 0.8s ease 0.2s backwards;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 0.5rem;
+            animation: fadeIn 0.8s ease 0.28s backwards;
+        }
+
+        /* Info Dock */
+        .info-dock {
+            max-width: 1100px;
+            margin: 4rem auto 0;
+            width: 100%;
+            background: rgba(30, 24, 19, 0.65);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 24px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            padding: 1.75rem;
+            animation: fadeIn 0.8s ease 0.35s backwards;
+        }
+
+        @media (max-width: 900px) {
+            .info-dock {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        .dock-item {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 0.5rem;
+            position: relative;
+        }
+
+        .dock-item:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            right: -0.75rem;
+            top: 10%;
+            height: 80%;
+            width: 1px;
+            background: var(--border-dark);
+        }
+
+        @media (max-width: 900px) {
+            .dock-item:not(:last-child)::after {
+                display: none;
+            }
+        }
+
+        .dock-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .dock-value {
+            font-size: 1rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        .copy-btn {
+            background: none;
+            border: none;
+            color: var(--accent);
+            cursor: pointer;
+            padding: 0;
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-align: left;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.375rem;
+            transition: opacity 0.2s;
+        }
+
+        .copy-btn:hover {
+            opacity: 0.8;
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            z-index: 1000;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Trade Visual Slot */
+        [data-trade-visual="true"] {
+            width: 100%;
+            height: 100%;
+            min-height: 120px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, rgba(224, 163, 110, 0.15) 0%, rgba(42, 34, 27, 0.6) 100%);
+            border: 1px solid var(--border-dark);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        [data-trade-visual="true"]::before {
+            content: '🐾';
+            font-size: 2.5rem;
+            opacity: 0.4;
+        }
+
+        /* Sculpted Light Section 2 */
+        .sculpted-section {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            box-shadow: 0 -20px 52px rgba(0,0,0,0.28);
+            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin-bottom: 4rem;
+        }
+
+        .section-header span {
+            color: #9E6B3F;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.1em;
+            font-weight: 700;
+            display: block;
+            margin-bottom: 0.75rem;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2.25rem, 4.5vw, 3.75rem);
+            line-height: 1.1;
+            color: var(--text-dark);
+        }
+
+        /* Asymmetric Editorial Service Showcase */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 2rem;
+        }
+
+        .service-card {
+            grid-column: span 6;
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 24px;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .service-card.highlight {
+            grid-column: span 12;
+            background: #15181F;
+            color: var(--text-light);
+            border-color: rgba(255,255,255,0.1);
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 40px rgba(0,0,0,0.06);
+        }
+
+        @media (max-width: 900px) {
+            .service-card, .service-card.highlight {
+                grid-column: span 12;
+            }
+        }
+
+        .service-number {
+            font-size: 0.875rem;
+            font-weight: 700;
+            opacity: 0.5;
+            font-family: var(--font-sans);
+            margin-bottom: 2rem;
+            display: block;
+        }
+
+        .service-card h3 {
+            font-size: clamp(1.75rem, 2.5vw, 2.5rem);
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .service-card p {
+            font-size: 1.0625rem;
+            opacity: 0.8;
+            max-width: 500px;
+        }
+
+        .service-card.highlight p {
+            color: var(--text-muted);
+        }
+
+        /* Kinetic Typography Band */
+        .kinetic-band {
+            background: var(--bg-dark);
+            color: var(--text-light);
+            padding: 4rem 0;
+            overflow: hidden;
+            position: relative;
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+        }
+
+        .kinetic-track {
+            display: flex;
+            white-space: nowrap;
+            gap: 3rem;
+            animation: scrollText 25s linear infinite;
+        }
+
+        .kinetic-item {
+            font-family: var(--font-serif);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 600;
+            font-style: italic;
+            color: rgba(245, 243, 238, 0.15);
+            display: inline-flex;
+            align-items: center;
+            gap: 3rem;
+        }
+
+        .kinetic-item span {
+            color: var(--accent);
+        }
+
+        @keyframes scrollText {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Practical Info & FAQ Section */
+        .info-section {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        @media (max-width: 900px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .info-card {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 24px;
+            padding: 3rem;
+        }
+
+        .info-card h3 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .info-card p {
+            font-size: 1.0625rem;
+            opacity: 0.85;
+            margin-bottom: 2rem;
+            line-height: 1.7;
+        }
+
+        /* FAQ Accordion */
+        .faq-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details {
+            background: var(--surface-light);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            padding: 1.5rem 2rem;
+            transition: background 0.2s ease;
+        }
+
+        details[open] {
+            background: #EAE2D5;
+        }
+
+        summary {
+            font-family: var(--font-serif);
+            font-size: 1.25rem;
+            font-weight: 600;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '+';
+            font-family: var(--font-sans);
+            font-size: 1.5rem;
+            font-weight: 300;
+            transition: transform 0.2s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        details p {
+            margin-top: 1rem;
+            font-size: 1rem;
+            opacity: 0.8;
+            line-height: 1.6;
+        }
+
+        /* Deep Dark Closing Contact Band */
+        .closing-band {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            padding: clamp(6rem, 10vw, 10rem) 1.5rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .closing-content {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .closing-content h2 {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            color: var(--text-light);
+            line-height: 1.1;
+        }
+
+        .closing-content p {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            max-width: 600px;
+        }
+
+        .closing-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #15181F;
+            color: rgba(245, 243, 238, 0.5);
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+            font-size: 0.875rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        footer p {
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Mobile Bottom Bar */
+        .mobile-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(30, 24, 19, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--border-dark);
+            padding: 0.875rem 1.5rem;
+            z-index: 1000;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 70px;
+            }
+        }
+
+        .mobile-bar a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9375rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .mobile-bar a.call-action {
+            color: var(--accent);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(16px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#E0A36E;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#1E1813!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/pet-care.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#1E1813 68%,transparent) 0%,color-mix(in srgb,#1E1813 58%,transparent) 46%,color-mix(in srgb,#1E1813 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#E0A36E;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#E0A36E 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body>
+
+    <!-- Floating Pill Navbar -->
+    <nav class="nav-container">
+        <a href="#" class="nav-brand">
+            <span class="brand-monogram">GT</span>
+            Golden Tail
+        </a>
+        <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#experience">About</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="tel:+12074039430" class="btn-accent">Call (207) 403-9430</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="rating-badge">
+                <span class="stars">★★★★★</span>
+                <span>5.0 Rating (16 Verified Reviews)</span>
+            </div>
+            <h1>Calm, One-on-One Pet Grooming in Lincoln, ME</h1>
+            <p>Providing gentle, reassuring care designed to keep your dog comfortable, relaxed, and looking their absolute best without the stress of busy commercial salons.</p>
+            <div class="hero-cta-group">
+                <a href="tel:+12074039430" class="btn-accent">Call Now</a>
+                <a href="sms:+12074039430" class="btn-glass">Text Us</a>
+            </div>
+        </div>
+
+        <!-- Info Dock -->
+        <div class="info-dock">
+            <div class="dock-item">
+                <span class="dock-label">Studio Environment</span>
+                <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Pet Grooming Studio">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="25" stroke="#E0A36E" stroke-width="1.3" stroke-opacity="0.4" class="tv10-ripple-2"/><ellipse cx="20" cy="27" rx="3.4" ry="4.8" transform="rotate(-18 20 27)" stroke="currentColor" stroke-width="1.8"/><ellipse cx="28" cy="21" rx="3.4" ry="5" transform="rotate(-6 28 21)" stroke="currentColor" stroke-width="1.8"/><ellipse cx="37" cy="21" rx="3.4" ry="5" transform="rotate(6 37 21)" stroke="currentColor" stroke-width="1.8"/><ellipse cx="45" cy="27" rx="3.4" ry="4.8" transform="rotate(18 45 27)" stroke="currentColor" stroke-width="1.8"/><path d="M23 39 C23 33, 41 33, 41 39 C41 44, 36.5 45.5, 32 44.5 C27.5 45.5, 23 44, 23 39 Z" stroke="#E0A36E" stroke-width="2.1"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Pet Grooming Studio</span>
+      <span class="tv10-sub">Gentle Care · Calm · Patience</span>
+    </div>
+  </div>
+            </div>
+            <div class="dock-item">
+                <span class="dock-label">Location</span>
+                <span class="dock-value" id="address-text">11 Clay St, Lincoln, ME 04457</span>
+                <button class="copy-btn" onclick="copyAddress()">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                    Copy Address
+                </button>
+            </div>
+            <div class="dock-item">
+                <span class="dock-label">Direct Contact</span>
+                <span class="dock-value">(207) 403-9430</span>
+                <a href="https://www.google.com/maps/search/?api=1&query=Golden%20Tail%20Grooming&query_place_id=ChIJZyrYHwD1r0wRmbjORBiLqpc" target="_blank" rel="noopener noreferrer" class="copy-btn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    Get Directions on Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sculpted Light Section 2: Services Showcase -->
+    <section class="sculpted-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span>Tailored Grooming Experience</span>
+                <h2>Dedicated attention focused entirely on your companion's comfort.</h2>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-number">01</span>
+                    <div>
+                        <h3>Bathing & De-shedding</h3>
+                        <p>Thorough cleansing using premium, gentle products suited to your dog's specific coat type, followed by professional blowout and coat conditioning.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-number">02</span>
+                    <div>
+                        <h3>Precision Haircuts</h3>
+                        <p>Custom styling tailored to breed standards or your preferred practical lifestyle cut, executed with patience and steady hands.</p>
+                    </div>
+                </div>
+
+                <div class="service-card highlight">
+                    <span class="service-number">03</span>
+                    <div>
+                        <h3>One-on-One Care</h3>
+                        <p>No crowded waiting rooms or chaotic kennel banks. Your pet receives uninterrupted, individualized attention throughout their entire visit in Lincoln, ME.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-number">04</span>
+                    <div>
+                        <h3>Maintenance Details</h3>
+                        <p>Gentle nail trimming, ear cleaning, and sanitary upkeep performed with a calm approach to ensure a stress-free experience from start to finish.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kinetic Typography Band -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            <div class="kinetic-item">Gentle Pet Grooming <span>•</span> One-on-One Care <span>•</span> Lincoln, Maine <span>•</span> 5-Star Experience <span>•</span></div>
+            <div class="kinetic-item">Gentle Pet Grooming <span>•</span> One-on-One Care <span>•</span> Lincoln, Maine <span>•</span> 5-Star Experience <span>•</span></div>
+        </div>
+    </div>
+
+    <!-- Practical Info & FAQ Section -->
+    <section class="info-section" id="faq">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card" id="experience">
+                    <h3>The Golden Tail Standard</h3>
+                    <p>At Golden Tail Grooming, we believe grooming should be a positive, comforting routine rather than a stressful ordeal. Located right here on Clay Street in Lincoln, ME, our studio provides a tranquil environment where every dog is treated with patience, kindness, and professional precision.</p>
+                    <p>Whether your companion needs a complete styling refresh or routine maintenance, we take the time necessary to ensure they feel safe and secure.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Golden%20Tail%20Grooming&query_place_id=ChIJZyrYHwD1r0wRmbjORBiLqpc" target="_blank" rel="noopener noreferrer" class="btn-accent" style="background-color: var(--text-dark); color: var(--text-light);">View Current Hours & Directions on Google Maps</a>
+                </div>
+
+                <div class="faq-container">
+                    <details>
+                        <summary>Where is the studio located?</summary>
+                        <p>We are conveniently located at 11 Clay St, Lincoln, ME 04457. Easily accessible with dedicated parking for drop-off and pick-up.</p>
+                    </details>
+                    <details>
+                        <summary>How can I schedule an appointment?</summary>
+                        <p>You can reach us directly by calling or texting (207) 403-9430 to discuss your pet's needs and find a convenient time.</p>
+                    </details>
+                    <details>
+                        <summary>What makes your grooming approach different?</summary>
+                        <p>We operate on a calm, one-on-one basis. This eliminates the noise and stress of traditional high-volume salons, ensuring a peaceful experience for your dog.</p>
+                    </details>
+                    <details>
+                        <summary>Do you accommodate all dog breeds?</summary>
+                        <p>We work with a wide variety of breeds and coat types. Feel free to call or text us with your dog's specific breed and requirements!</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deep Dark Closing Contact Band -->
+    <section class="closing-band" id="contact">
+        <div class="closing-content">
+            <h2>Ready to give your dog a calmer grooming experience?</h2>
+            <p>Get in touch with us today at Golden Tail Grooming in Lincoln, ME to schedule your appointment.</p>
+            <div class="closing-actions">
+                <a href="tel:+12074039430" class="btn-accent">Call (207) 403-9430</a>
+                <a href="sms:+12074039430" class="btn-glass">Text Us</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Golden%20Tail%20Grooming&query_place_id=ChIJZyrYHwD1r0wRmbjORBiLqpc" target="_blank" rel="noopener noreferrer" class="btn-glass">Get Directions</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Complimentary website preview — built from publicly available Google Maps information. Privacy Policy & Terms added upon launch.</p>
+    </footer>
+
+    <!-- Mobile Bottom Bar -->
+    <div class="mobile-bar">
+        <a href="tel:+12074039430" class="call-action">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Call Now
+        </a>
+        <a href="sms:+12074039430">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            Text Us
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Golden%20Tail%20Grooming&query_place_id=ChIJZyrYHwD1r0wRmbjORBiLqpc" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            Map
+        </a>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">Address copied to clipboard!</div>
+
+    <script>
+        function copyAddress() {
+            const addressText = document.getElementById('address-text').innerText;
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:title" content="Lakes Region Marine &amp; Sport — Marina in Shapleigh, ME">
+  <meta property="og:description" content="Lakes Region Marine &amp; Sport in Shapleigh, ME. Rated 5★ (13 Google reviews).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EL%3C%2Ftext%3E%3C%2Fsvg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lakes Region Marine & Sport | Tree & Landscape Care in Shapleigh, ME</title>
+    <meta name="description" content="Professional tree service and landscape care in Shapleigh, Maine. 5-star rated local property maintenance and outdoor specialists. Call (207) 636-4580.">
+    <link rel="stylesheet" href="../fonts/fonts.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#101C15',
+                        darkSurface: '#182A20',
+                        lightCanvas: '#F5F4EF',
+                        lightSurface: '#E9E7DE',
+                        accent: '#8CC49B',
+                        accentDark: '#6FA87D',
+                        inkLight: '#F5F3EE',
+                        inkDark: '#15181F',
+                        mutedDark: '#A3B1A8',
+                        mutedLight: '#5C6560'
+                    },
+                    fontFamily: {
+                        serif: ['"Fraunces"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        *, ::before, ::after { border-color: inherit; }
+        body {
+            font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+            background-color: #101C15;
+            color: #F5F3EE;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Fraunces', Georgia, serif;
+            letter-spacing: -0.02em;
+        }
+        [data-hero-bg="true"] {
+            position: relative;
+            background-color: #101C15;
+            background-image: linear-gradient(to bottom, rgba(16, 28, 21, 0.75), rgba(16, 28, 21, 0.95)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect fill="%23182A20" width="100" height="100"/><path d="M0 50h100M50 0v100" stroke="%23243D2E" stroke-width="0.5"/></svg>');
+            background-size: cover;
+            background-position: center;
+        }
+        .dock-perspective {
+            perspective: 1400px;
+        }
+        .dock-card {
+            transform: rotateX(5deg);
+            transform-origin: bottom center;
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .dock-card.scrolled {
+            transform: rotateX(0deg);
+        }
+        .sculpted-section {
+            border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+        }
+        .glass-nav {
+            background: rgba(16, 28, 21, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(140, 196, 155, 0.15);
+        }
+        .glass-card {
+            background: rgba(24, 42, 32, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(140, 196, 155, 0.2);
+        }
+        .light-card {
+            background: #E9E7DE;
+            border: 1px solid rgba(21, 24, 31, 0.08);
+        }
+        .tab-btn.active {
+            background: #15181F;
+            color: #F5F3EE;
+            border-color: #15181F;
+        }
+        /* Stagger animations */
+        @keyframes fadeInSlide {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+        .stagger-1 { animation: fadeInSlide 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0ms forwards; opacity: 0; }
+        .stagger-2 { animation: fadeInSlide 0.8s cubic-bezier(0.16, 1, 0.3, 1) 70ms forwards; opacity: 0; }
+        .stagger-3 { animation: fadeInSlide 0.8s cubic-bezier(0.16, 1, 0.3, 1) 140ms forwards; opacity: 0; }
+        
+        .ticker-wrap {
+            display: flex;
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+        .ticker-move {
+            display: flex;
+            animation: ticker 25s linear infinite;
+        }
+        @keyframes ticker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+    </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#8CC49B;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#101C15!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/outdoor-garden.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#101C15 68%,transparent) 0%,color-mix(in srgb,#101C15 58%,transparent) 46%,color-mix(in srgb,#101C15 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#8CC49B;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#8CC49B 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  </style>
+</head>
+<body class="selection:bg-accent selection:text-darkBg">
+
+    <!-- Floating Navbar -->
+    <header class="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[92%] max-w-7xl">
+        <nav class="glass-nav rounded-full px-6 py-3.5 flex items-center justify-between shadow-2xl">
+            <a href="#" class="font-serif font-bold text-lg text-inkLight tracking-tight flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-accent inline-block"></span>
+                Lakes Region Marine & Sport
+            </a>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-mutedDark">
+                <a href="#services" class="hover:text-inkLight transition-colors">Services</a>
+                <a href="#about" class="hover:text-inkLight transition-colors">Specialties</a>
+                <a href="#info" class="hover:text-inkLight transition-colors">Location</a>
+                <a href="#contact" class="hover:text-inkLight transition-colors">Contact</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <a href="tel:+12076364580" class="hidden sm:inline-flex text-xs font-semibold uppercase tracking-wider bg-darkSurface text-inkLight px-4 py-2 rounded-full border border-accent/30 hover:border-accent transition-all">
+                    (207) 636-4580
+                </a>
+                <a href="tel:+12076364580" class="bg-accent text-darkBg text-xs font-bold uppercase tracking-wider px-5 py-2.5 rounded-full hover:bg-accentDark transition-all">
+                    Call Now
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section data-hero-bg="true" class="relative min-h-[92vh] pt-32 pb-16 flex flex-col justify-between px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto w-full my-auto text-center pt-8">
+            
+            <!-- Trust Badge (No pulsing dot) -->
+            <div class="stagger-1 inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-darkSurface/90 border border-accent/30 text-xs text-mutedDark mb-6">
+                <span class="text-amber-400 font-bold">★★★★★</span>
+                <span class="text-inkLight font-medium">5.0 Rating</span>
+                <span class="w-1 h-1 rounded-full bg-mutedDark/40"></span>
+                <span>Shapleigh, Maine</span>
+            </div>
+
+            <!-- Hero Heading (Max 8 words) -->
+            <h1 class="stagger-2 font-serif font-bold text-4xl sm:text-6xl lg:text-7xl text-inkLight max-w-4xl mx-auto leading-[1.08] tracking-tight mb-6">
+                Expert Tree Care & Landscape Mastery in Shapleigh
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="stagger-3 text-base sm:text-lg text-mutedDark max-w-2xl mx-auto font-normal leading-relaxed mb-10">
+                Dependable outdoor property maintenance, precision tree removal, and careful landscape management tailored to Maine’s unique wooded terrain.
+            </p>
+
+            <!-- CTAs -->
+            <div class="stagger-3 flex flex-wrap items-center justify-center gap-4 mb-16">
+                <a href="tel:+12076364580" class="bg-accent text-darkBg font-bold text-sm uppercase tracking-wider px-8 py-4 rounded-full hover:bg-accentDark transition-all shadow-lg shadow-accent/10">
+                    Call Now
+                </a>
+                <a href="sms:+12076364580" class="glass-card text-inkLight font-semibold text-sm uppercase tracking-wider px-8 py-4 rounded-full hover:border-accent/60 transition-all">
+                    Text Us
+                </a>
+            </div>
+
+        </div>
+
+        <!-- 3D Perspective Dock -->
+        <div class="max-w-6xl mx-auto w-full dock-perspective mt-auto">
+            <div id="dockCard" class="dock-card glass-card rounded-3xl p-6 sm:p-8 shadow-2xl grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+                
+                <!-- Trade Visual Slot -->
+                <div class="flex items-center gap-4">
+                    <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Tree &amp; Landscape Care">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M12 52 Q32 45 52 52" stroke="currentColor" stroke-width="1.4" stroke-opacity="0.45" stroke-linecap="round"/><g class="tv10-sway"><path d="M32 48 C32 34, 32 24, 34 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M32 34 C22 33, 17 26, 18 19 C26 19, 31 24, 32 34 Z" stroke="#8CC49B" stroke-width="1.8" stroke-linejoin="round"/><path d="M33 28 C43 26, 48 19, 46 12 C38 13, 34 19, 33 28 Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></g></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Tree &amp; Landscape Care</span>
+      <span class="tv10-sub">Pruning · Grounds · Maintenance</span>
+    </div>
+  </div>
+                    </div>
+                    <div>
+                        <h3 class="font-serif font-bold text-inkLight text-base">Lakes Region Marine & Sport</h3>
+                        <p class="text-xs text-mutedDark">Professional Tree & Land Care</p>
+                    </div>
+                </div>
+
+                <!-- Address & Copy Block -->
+                <div class="border-t md:border-t-0 md:border-x border-accent/15 pt-4 md:pt-0 md:px-6">
+                    <p class="text-xs text-mutedDark uppercase tracking-wider mb-1 font-semibold">Location</p>
+                    <p id="addressText" class="text-sm text-inkLight font-medium">739 Shapleigh Cor Rd, Shapleigh, ME 04076</p>
+                    <button onclick="copyAddress()" class="mt-2 text-xs text-accent hover:underline inline-flex items-center gap-1 font-semibold">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                        <span id="copyFeedback">Copy Address</span>
+                    </button>
+                </div>
+
+                <!-- Rating & Quick Action -->
+                <div class="flex flex-col sm:flex-row md:flex-col lg:flex-row items-start sm:items-center justify-between gap-4 pt-4 md:pt-0 border-t md:border-t-0 border-accent/15">
+                    <div>
+                        <div class="text-amber-400 text-sm font-bold">★★★★★</div>
+                        <p class="text-xs text-mutedDark mt-0.5">13 Verified Local Reviews</p>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Lakes%20Region%20Marine%20%26%20Sport&query_place_id=ChIJDRwQOwnFskwR3UKmgnvi2oA" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto text-center bg-darkSurface text-inkLight text-xs font-semibold uppercase tracking-wider px-4 py-2.5 rounded-xl border border-accent/30 hover:border-accent transition-all">
+                        Google Maps Directions
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sculpted Light Section 2 -->
+    <section id="services" class="sculpted-section bg-lightCanvas text-inkDark py-24 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-mutedLight block mb-3">Core Expertise</span>
+                    <h2 class="font-serif font-bold text-3xl sm:text-5xl text-inkDark max-w-2xl leading-tight">
+                        Precision Property & Arborist Solutions
+                    </h2>
+                </div>
+                <p class="text-mutedLight max-w-md text-sm sm:text-base leading-relaxed">
+                    Designed around safety, property preservation, and clean outdoor aesthetics. Explore our specialized services below.
+                </p>
+            </div>
+
+            <!-- Interactive Service Switcher Tabs -->
+            <div class="mb-12 flex flex-wrap gap-3">
+                <button onclick="switchTab('tree')" id="tab-tree" class="tab-btn active text-xs font-bold uppercase tracking-wider px-6 py-3 rounded-full border border-inkDark/20 transition-all">Tree Care & Removal</button>
+                <button onclick="switchTab('landscape')" id="tab-landscape" class="tab-btn text-xs font-bold uppercase tracking-wider px-6 py-3 rounded-full border border-inkDark/20 transition-all">Landscape Maintenance</button>
+                <button onclick="switchTab('property')" id="tab-property" class="tab-btn text-xs font-bold uppercase tracking-wider px-6 py-3 rounded-full border border-inkDark/20 transition-all">Seasonal Property Care</button>
+            </div>
+
+            <!-- Tab Content Panels -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <!-- Panel 1 -->
+                <div id="panel-tree" class="service-panel light-card rounded-3xl p-8 flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-inkDark text-inkLight flex items-center justify-center font-serif font-bold text-lg mb-6">01</div>
+                        <h3 class="font-serif font-bold text-2xl text-inkDark mb-4">Tree Service & Hazard Removal</h3>
+                        <p class="text-mutedLight text-sm leading-relaxed mb-6">
+                            Expert evaluation and safe removal of hazardous trees, deadwood management, and storm damage clearing to protect your structures and family.
+                        </p>
+                    </div>
+                    <ul class="space-y-3 text-xs font-semibold text-inkDark border-t border-inkDark/10 pt-6">
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accentDark"></span> Hazard Tree Assessment</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accentDark"></span> Controlled Tree Felling & Trimming</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accentDark"></span> Thorough Debris Cleanup</li>
+                    </ul>
+                </div>
+
+                <!-- Panel 2 -->
+                <div id="panel-landscape" class="service-panel light-card rounded-3xl p-8 flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-inkDark text-inkLight flex items-center justify-center font-serif font-bold text-lg mb-6">02</div>
+                        <h3 class="font-serif font-bold text-2xl text-inkDark mb-4">Landscape Care & Management</h3>
+                        <p class="text-mutedLight text-sm leading-relaxed mb-6">
+                            Comprehensive grounds upkeep tailored to the natural environment of Shapleigh. Keeping your outdoor spaces pristine, healthy, and inviting year-round.
+                        </p>
+                    </div>
+                    <ul class="space-y-3 text-xs font-semibold text-inkDark border-t border-inkDark/10 pt-6">
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accentDark"></span> Grounds Maintenance</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accentDark"></span> Brush & Undergrowth Clearing</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accentDark"></span> Terrain & Property Edging</li>
+                    </ul>
+                </div>
+
+                <!-- Panel 3 -->
+                <div id="panel-property" class="service-panel light-card rounded-3xl p-8 flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-inkDark text-inkLight flex items-center justify-center font-serif font-bold text-lg mb-6">03</div>
+                        <h3 class="font-serif font-bold text-2xl text-inkDark mb-4">Outdoor Property Upkeep</h3>
+                        <p class="text-mutedLight text-sm leading-relaxed mb-6">
+                            Dependable local support for all your seasonal and routine property needs. We treat your land with the utmost respect and craftsmanship.
+                        </p>
+                    </div>
+                    <ul class="space-y-3 text-xs font-semibold text-inkDark border-t border-inkDark/10 pt-6">
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accentDark"></span> Seasonal Property Cleanup</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accentDark"></span> Storm Preparation & Recovery</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accentDark"></span> Dedicated Local Service</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Full-Width Dark Scroll-Linked Kinetic Typography Band -->
+    <section class="bg-darkBg py-16 overflow-hidden border-y border-accent/15">
+        <div class="ticker-wrap">
+            <div class="ticker-move">
+                <div class="flex items-center gap-12 text-2xl sm:text-4xl font-serif font-bold text-inkLight uppercase tracking-wider mx-6">
+                    <span>Lakes Region Marine & Sport</span>
+                    <span class="text-accent">•</span>
+                    <span>Shapleigh, Maine</span>
+                    <span class="text-accent">•</span>
+                    <span>Tree & Landscape Care</span>
+                    <span class="text-accent">•</span>
+                    <span>5-Star Rated Specialists</span>
+                    <span class="text-accent">•</span>
+                </div>
+                <div class="flex items-center gap-12 text-2xl sm:text-4xl font-serif font-bold text-inkLight uppercase tracking-wider mx-6" aria-hidden="true">
+                    <span>Lakes Region Marine & Sport</span>
+                    <span class="text-accent">•</span>
+                    <span>Shapleigh, Maine</span>
+                    <span class="text-accent">•</span>
+                    <span>Tree & Landscape Care</span>
+                    <span class="text-accent">•</span>
+                    <span>5-Star Rated Specialists</span>
+                    <span class="text-accent">•</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Light Practical Info & FAQ Section -->
+    <section id="info" class="bg-lightCanvas text-inkDark py-24 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+            
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-mutedLight block mb-3">Local Standards</span>
+                <h2 class="font-serif font-bold text-3xl sm:text-4xl text-inkDark mb-6 leading-tight">
+                    Committed to Shapleigh & Surrounding Areas
+                </h2>
+                <p class="text-mutedLight text-sm sm:text-base leading-relaxed mb-8">
+                    Located right at 739 Shapleigh Cor Rd, we take pride in serving our local community with dependable communication, honest property evaluations, and immaculate cleanup after every job.
+                </p>
+                <div class="p-6 light-card rounded-2xl border border-inkDark/10">
+                    <h3 class="font-serif font-bold text-inkDark text-lg mb-2">Need immediate assistance?</h3>
+                    <p class="text-xs text-mutedLight mb-4">Call or text our local team directly for prompt scheduling and project inquiries.</p>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="tel:+12076364580" class="bg-inkDark text-inkLight text-xs font-bold uppercase tracking-wider px-5 py-3 rounded-full hover:bg-black transition-all">
+                            Call (207) 636-4580
+                        </a>
+                        <a href="sms:+12076364580" class="bg-lightSurface text-inkDark text-xs font-bold uppercase tracking-wider px-5 py-3 rounded-full border border-inkDark/20 hover:border-inkDark transition-all">
+                            Send Text Message
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <span class="text-xs font-bold uppercase tracking-widest text-mutedLight block">Frequently Asked Questions</span>
+                
+                <!-- FAQ Item 1 -->
+                <div class="light-card rounded-2xl p-6">
+                    <h3 class="font-serif font-bold text-inkDark text-lg mb-2">What areas do you service?</h3>
+                    <p class="text-mutedLight text-sm leading-relaxed">
+                        We are locally based in Shapleigh, ME (04076) and proudly serve residential and property owners throughout the surrounding region.
+                    </p>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="light-card rounded-2xl p-6">
+                    <h3 class="font-serif font-bold text-inkDark text-lg mb-2">How can I schedule a tree or landscape consultation?</h3>
+                    <p class="text-mutedLight text-sm leading-relaxed">
+                        The fastest way to reach us is by calling or texting <a href="tel:+12076364580" class="font-semibold underline text-inkDark">(207) 636-4580</a>. We will discuss your project details and arrange a convenient time.
+                    </p>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="light-card rounded-2xl p-6">
+                    <h3 class="font-serif font-bold text-inkDark text-lg mb-2">Where are you physically located?</h3>
+                    <p class="text-mutedLight text-sm leading-relaxed">
+                        Our facility is located at 739 Shapleigh Cor Rd, Shapleigh, ME 04076. You can easily find directions on Google Maps.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Deep Dark Direct Contact & Google Maps Band -->
+    <section id="contact" class="bg-darkBg text-inkLight py-24 px-4 sm:px-6 lg:px-8 border-t border-accent/15">
+        <div class="max-w-7xl mx-auto text-center max-w-3xl">
+            
+            <span class="text-xs font-bold uppercase tracking-widest text-accent block mb-3">Get in Touch</span>
+            <h2 class="font-serif font-bold text-4xl sm:text-6xl text-inkLight mb-6 leading-tight">
+                Ready to Care for Your Property?
+            </h2>
+            <p class="text-mutedDark text-base sm:text-lg mb-10 max-w-xl mx-auto">
+                Reach out today for trusted local tree service and landscape management in Shapleigh, Maine.
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-4 mb-16">
+                <a href="tel:+12076364580" class="bg-accent text-darkBg font-bold text-sm uppercase tracking-wider px-8 py-4 rounded-full hover:bg-accentDark transition-all shadow-lg shadow-accent/10">
+                    Call (207) 636-4580
+                </a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Lakes%20Region%20Marine%20%26%20Sport&query_place_id=ChIJDRwQOwnFskwR3UKmgnvi2oA" target="_blank" rel="noopener noreferrer" class="glass-card text-inkLight font-semibold text-sm uppercase tracking-wider px-8 py-4 rounded-full hover:border-accent/60 transition-all">
+                    View Current Hours & Directions on Google Maps
+                </a>
+            </div>
+
+            <!-- Address and Details Card -->
+            <div class="glass-card rounded-3xl p-8 text-left grid grid-cols-1 sm:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h3 class="font-serif font-bold text-inkLight text-xl mb-2">Lakes Region Marine & Sport</h3>
+                    <p class="text-xs text-mutedDark mb-4">739 Shapleigh Cor Rd, Shapleigh, ME 04076</p>
+                    <div class="flex items-center gap-2 text-amber-400 text-sm font-bold">
+                        <span>★★★★★</span>
+                        <span class="text-inkLight text-xs font-normal">5/5 from 13 Google Reviews</span>
+                    </div>
+                </div>
+                <div class="flex flex-col sm:items-end gap-3">
+                    <a href="tel:+12076364580" class="w-full sm:w-auto text-center bg-accent text-darkBg text-xs font-bold uppercase tracking-wider px-6 py-3 rounded-xl hover:bg-accentDark transition-all">
+                        Call Now
+                    </a>
+                    <a href="sms:+12076364580" class="w-full sm:w-auto text-center bg-darkSurface text-inkLight text-xs font-semibold uppercase tracking-wider px-6 py-3 rounded-xl border border-accent/30 hover:border-accent transition-all">
+                        Text Us
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-darkSurface text-mutedDark py-12 px-4 sm:px-6 lg:px-8 border-t border-accent/10 text-center text-xs">
+        <div class="max-w-7xl mx-auto space-y-4">
+            <p class="font-semibold text-inkLight">Lakes Region Marine & Sport • 739 Shapleigh Cor Rd, Shapleigh, ME 04076</p>
+            <p class="max-w-2xl mx-auto text-mutedDark/80">Complimentary website preview — built from publicly available Google Maps information. Privacy Policy & Terms added upon launch.</p>
+            <p class="text-mutedDark/50 pt-4">&copy; <span id="currentYear"></span> Lakes Region Marine & Sport. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="fixed bottom-0 left-0 right-0 z-40 bg-darkSurface/95 backdrop-blur-md border-t border-accent/20 p-3 sm:hidden flex items-center justify-between gap-3">
+        <a href="tel:+12076364580" class="flex-1 text-center bg-accent text-darkBg text-xs font-bold uppercase tracking-wider py-3 rounded-xl shadow-md">
+            Call Now
+        </a>
+        <a href="sms:+12076364580" class="flex-1 text-center bg-darkBg text-inkLight text-xs font-semibold uppercase tracking-wider py-3 rounded-xl border border-accent/30">
+            Text Us
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Lakes%20Region%20Marine%20%26%20Sport&query_place_id=ChIJDRwQOwnFskwR3UKmgnvi2oA" target="_blank" rel="noopener noreferrer" class="px-4 text-center bg-darkBg text-inkLight text-xs font-semibold uppercase tracking-wider py-3 rounded-xl border border-accent/30">
+            Map
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Set copyright year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Scroll listener for 3D dock perspective flatten effect
+        window.addEventListener('scroll', () => {
+            const scrollY = window.scrollY;
+            const dockCard = document.getElementById('dockCard');
+            if (scrollY > 100) {
+                dockCard.classList.add('scrolled');
+            } else {
+                dockCard.classList.remove('scrolled');
+            }
+        });
+
+        // Copy Address Function
+        function copyAddress() {
+            const addressText = document.getElementById('addressText').textContent;
+            navigator.clipboard.writeText(addressText).then(() => {
+                const feedback = document.getElementById('copyFeedback');
+                feedback.textContent = 'Copied!';
+                setTimeout(() => {
+                    feedback.textContent = 'Copy Address';
+                }, 2000);
+            });
+        }
+
+        // Interactive Service Switcher Tabs
+        function switchTab(category) {
+            // Reset buttons
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.getElementById('tab-' + category).classList.add('active');
+
+            // Reset panels
+            document.querySelectorAll('.service-panel').forEach(panel => panel.style.display = 'none');
+            document.getElementById('panel-' + category).style.display = 'flex';
+        }
+
+        // Initialize default tab state on load
+        window.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.service-panel').forEach((panel, index) => {
+                if (index > 0) panel.style.display = 'none';
+            });
+        });
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+</body>
+</html>
