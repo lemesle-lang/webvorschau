@@ -1,1151 +1,1327 @@
 <!DOCTYPE html>
-<html lang="de" class="scroll-smooth">
+<html lang="de">
 <head>
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
-  <meta property="og:title" content="Moritz Wallat Gartenpflege — Gardener in Frankfurt-Mitte-Nord">
-  <meta property="og:description" content="Moritz Wallat Gartenpflege in Frankfurt-Mitte-Nord. Bewertet mit 5★ (26 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="Moritz Wallat Gartenpflege — Garten- &amp; Landschaftspflege in Frankfurt-Mitte-Nord">
+  <meta property="og:description" content="Moritz Wallat Gartenpflege in Frankfurt-Mitte-Nord. Bewertet mit 5★ (26 Google-Bewertungen).">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Moritz Wallat Gartenpflege — Frankfurt-Mitte-Nord</title>
-    <meta name="description" content="Professionelle Gartenpflege, Baumpflege und Landschaftsgestaltung in Frankfurt-Mitte-Nord. Zuverlässig, fachkundig und lokal verwurzelt.">
-    <link rel="stylesheet" href="../fonts/fonts.css">
-    <style>
-        :root {
-            --bg-canvas: #F7F5F0;
-            --bg-surface: #ECE8DF;
-            --bg-showcase: #171D18;
-            --ink-primary: #1F1D18;
-            --ink-muted: #5C574C;
-            --hairline: rgba(31, 29, 24, 0.11);
-            --hairline-dark: rgba(244, 242, 237, 0.14);
-            --accent: #B35628;
-            --accent-hover: #964720;
-            --specular: rgba(179, 86, 40, 0.24);
-            --light-ink: #F4F2ED;
-            --light-muted: #B5B0A4;
-            --radius-lg: 16px;
-            --radius-sm: 8px;
-            --shadow-subtle: 0 12px 32px -8px rgba(31, 29, 24, 0.08);
-            --shadow-elevated: 0 24px 64px -12px rgba(31, 29, 24, 0.16);
-            --shadow-3d: 0 35px 70px -15px rgba(23, 29, 24, 0.45);
-        }
-
-        *, *::before, *::after {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-            background-color: var(--bg-canvas);
-            color: var(--ink-primary);
-            line-height: 1.5;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-            overflow-x: hidden;
-            padding-bottom: 90px;
-        }
-
-        @media (min-width: 769px) {
-            body {
-                padding-bottom: 0;
-            }
-        }
-
-        h1, h2, h3, h4, .font-serif {
-            font-family: 'Fraunces', Georgia, serif;
-            font-weight: 600;
-            letter-spacing: -0.02em;
-        }
-
-        /* Reading Progress Bar */
-        #progress-bar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            height: 2px;
-            background-color: var(--accent);
-            width: 0%;
-            z-index: 1000;
-            transition: width 0.1s linear;
-        }
-
-        /* Navigation */
-        nav {
-            position: fixed;
-            top: 2px;
-            left: 0;
-            width: 100%;
-            z-index: 999;
-            background: rgba(247, 245, 240, 0.85);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--hairline);
-            transition: background 0.3s ease;
-        }
-
-        .nav-container {
-            max-width: 1280px;
-            margin: 0 auto;
-            padding: 0.9rem 1.5rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .brand-logo {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            text-decoration: none;
-            color: var(--ink-primary);
-        }
-
-        .brand-icon {
-            width: 36px;
-            height: 36px;
-            background: var(--ink-primary);
-            color: var(--light-ink);
-            border-radius: var(--radius-sm);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-family: 'Fraunces', serif;
-            font-weight: 700;
-            font-size: 1.1rem;
-        }
-
-        .brand-title {
-            font-size: 0.95rem;
-            font-weight: 600;
-            letter-spacing: -0.01em;
-        }
-
-        .nav-links {
-            display: none;
-            gap: 2rem;
-            list-style: none;
-        }
-
-        @media (min-width: 900px) {
-            .nav-links {
-                display: flex;
-            }
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--ink-muted);
-            font-size: 0.9rem;
-            font-weight: 500;
-            transition: color 0.2s ease;
-        }
-
-        .nav-links a:hover {
-            color: var(--ink-primary);
-        }
-
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.5rem;
-            padding: 0.7rem 1.4rem;
-            font-size: 0.9rem;
-            font-weight: 600;
-            border-radius: var(--radius-sm);
-            text-decoration: none;
-            cursor: pointer;
-            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-            border: 1px solid transparent;
-            width: fit-content;
-            max-width: 100%;
-        }
-
-        .btn:active {
-            transform: scale(0.98);
-        }
-
-        .btn-primary {
-            background-color: var(--accent);
-            color: #ffffff;
-            box-shadow: 0 4px 14px rgba(179, 86, 40, 0.3);
-        }
-
-        .btn-primary:hover {
-            background-color: var(--accent-hover);
-            box-shadow: 0 6px 20px rgba(179, 86, 40, 0.4);
-        }
-
-        .btn-secondary {
-            background-color: transparent;
-            color: var(--ink-primary);
-            border-color: var(--hairline);
-        }
-
-        .btn-secondary:hover {
-            background-color: var(--bg-surface);
-            border-color: var(--ink-muted);
-        }
-
-        /* Hero Section */
-        header.hero {
-            position: relative;
-            padding: 8rem 1.5rem 5rem 1.5rem;
-            max-width: 1280px;
-            margin: 0 auto;
-            background-image: radial-gradient(ellipse at center, rgba(31,29,24,0.04) 0%, transparent 70%);
-        }
-
-        .location-pill {
-            display: inline-flex;
-            width: fit-content;
-            max-width: 100%;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 0.4rem 0.9rem;
-            background: var(--bg-surface);
-            border: 1px solid var(--hairline);
-            border-radius: 50px;
-            font-size: 0.85rem;
-            font-weight: 500;
-            color: var(--ink-muted);
-            margin-bottom: 1.75rem;
-        }
-
-        .hero-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 3rem;
-            align-items: center;
-        }
-
-        @media (min-width: 992px) {
-            .hero-grid {
-                grid-template-columns: 1.1fr 0.9fr;
-                gap: 4rem;
-            }
-        }
-
-        h1.hero-title {
-            font-size: clamp(2.6rem, 5.2vw, 4.4rem);
-            line-height: 1.05;
-            color: var(--ink-primary);
-            margin-bottom: 1.5rem;
-        }
-
-        .hero-desc {
-            font-size: clamp(1.05rem, 1.8vw, 1.2rem);
-            color: var(--ink-muted);
-            max-width: 62ch;
-            margin-bottom: 2.5rem;
-        }
-
-        .hero-actions {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-        }
-
-        /* 3D Monolith Stack */
-        .scene-container {
-            perspective: 1200px;
-            width: 100%;
-            display: flex;
-            justify-content: center;
-            padding: 2rem 0;
-            overflow: visible;
-        }
-
-        .monolith-card {
-            position: relative;
-            width: 100%;
-            max-width: 440px;
-            background: var(--bg-surface);
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-lg);
-            padding: 2.2rem;
-            transform-style: preserve-3d;
-            transform: rotateY(-10deg) rotateX(5deg);
-            box-shadow: var(--shadow-3d);
-            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
-            overflow: visible;
-        }
-
-        @media (max-width: 768px) {
-            .monolith-card {
-                transform: rotateY(0deg) rotateX(0deg) !important;
-            }
-        }
-
-        /* Back wireframe layer */
-        .monolith-card::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: rgba(31, 29, 24, 0.03);
-            border: 1px dashed var(--hairline);
-            border-radius: var(--radius-lg);
-            transform: translateZ(-24px) scale(0.96);
-            pointer-events: none;
-        }
-
-        /* Floating Corner Badge */
-        .floating-badge {
-            position: absolute;
-            top: -20px;
-            right: -15px;
-            background: var(--ink-primary);
-            color: var(--light-ink);
-            padding: 0.6rem 1.1rem;
-            border-radius: 50px;
-            font-size: 0.8rem;
-            font-weight: 600;
-            letter-spacing: 0.03em;
-            transform: translateZ(48px);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
-            display: inline-flex;
-            width: fit-content;
-            max-width: 100%;
-            align-items: center;
-            gap: 0.4rem;
-            border: 1px solid rgba(255,255,255,0.15);
-        }
-
-        .card-content-layer {
-            transform: translateZ(0);
-        }
-
-        .rating-block {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            margin-bottom: 1.5rem;
-            padding-bottom: 1.5rem;
-            border-bottom: 1px solid var(--hairline);
-        }
-
-        .stars {
-            color: #D97706;
-            display: flex;
-            gap: 3px;
-        }
-
-        .rating-meta {
-            font-size: 0.9rem;
-            color: var(--ink-muted);
-            font-weight: 500;
-        }
-
-        .rating-meta strong {
-            color: var(--ink-primary);
-        }
-
-        .address-box {
-            background: var(--bg-canvas);
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-sm);
-            padding: 1.25rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .address-box h4 {
-            font-size: 1rem;
-            margin-bottom: 0.35rem;
-            color: var(--ink-primary);
-        }
-
-        .address-box p {
-            font-size: 0.9rem;
-            color: var(--ink-muted);
-            margin-bottom: 1rem;
-        }
-
-        .address-actions {
-            display: flex;
-            gap: 0.75rem;
-            flex-wrap: wrap;
-        }
-
-        /* Toast Notification */
-        .toast {
-            position: fixed;
-            bottom: 2rem;
-            left: 50%;
-            transform: translateX(-50%) translateY(100px);
-            background: var(--ink-primary);
-            color: var(--light-ink);
-            padding: 0.75rem 1.5rem;
-            border-radius: 50px;
-            font-size: 0.9rem;
-            font-weight: 500;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-            z-index: 2000;
-            pointer-events: none;
-        }
-
-        .toast.show {
-            transform: translateX(-50%) translateY(0);
-        }
-
-        /* Kinetic Typography Band */
-        .kinetic-strip {
-            background: var(--ink-primary);
-            color: var(--light-ink);
-            padding: 1.25rem 0;
-            overflow: hidden;
-            white-space: nowrap;
-            position: relative;
-            border-top: 1px solid rgba(255,255,255,0.1);
-            border-bottom: 1px solid rgba(255,255,255,0.1);
-        }
-
-        .kinetic-track {
-            display: inline-block;
-            will-change: transform;
-        }
-
-        .kinetic-item {
-            font-family: 'Fraunces', Georgia, serif;
-            font-size: clamp(2.2rem, 4.8vw, 4rem);
-            font-weight: 700;
-            display: inline-block;
-            margin-right: 2rem;
-            text-transform: uppercase;
-            letter-spacing: -0.02em;
-        }
-
-        .kinetic-item.outline {
-            color: transparent;
-            -webkit-text-stroke: 1px rgba(244, 242, 237, 0.6);
-        }
-
-        /* Contrast Block 1: Showcase (Dark Theme) */
-        section.showcase-band {
-            background-color: var(--bg-showcase);
-            color: var(--light-ink);
-            padding: 6rem 1.5rem;
-            position: relative;
-            overflow: hidden;
-        }
-
-        section.showcase-band h2,
-        section.showcase-band h3,
-        section.showcase-band h1 {
-            color: var(--light-ink) !important;
-        }
-
-        .showcase-container {
-            max-width: 1280px;
-            margin: 0 auto;
-        }
-
-        .section-header {
-            max-width: 700px;
-            margin-bottom: 4rem;
-        }
-
-        .eyebrow {
-            display: inline-flex;
-            width: fit-content;
-            max-width: 100%;
-            font-size: 0.8rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: var(--accent);
-            margin-bottom: 1rem;
-        }
-
-        .showcase-band .eyebrow {
-            color: #D97706;
-        }
-
-        .section-title {
-            font-size: clamp(2rem, 3.8vw, 3.2rem);
-            line-height: 1.1;
-            margin-bottom: 1rem;
-        }
-
-        .section-desc {
-            font-size: 1.05rem;
-            color: var(--light-muted);
-        }
-
-        .services-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 1.5rem;
-        }
-
-        @media (min-width: 768px) {
-            .services-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (min-width: 1024px) {
-            .services-grid {
-                grid-template-columns: repeat(4, 1fr);
-            }
-        }
-
-        .service-card {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid var(--hairline-dark);
-            border-radius: var(--radius-lg);
-            padding: 2rem;
-            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), background 0.3s ease;
-            position: relative;
-        }
-
-        .service-card:hover {
-            transform: translateY(-6px);
-            background: rgba(255, 255, 255, 0.06);
-            border-color: rgba(244, 242, 237, 0.25);
-        }
-
-        .service-number {
-            font-family: 'Fraunces', serif;
-            font-size: 1.5rem;
-            font-weight: 600;
-            color: var(--light-muted);
-            margin-bottom: 1.5rem;
-            display: block;
-        }
-
-        .service-card h3 {
-            font-size: 1.25rem;
-            margin-bottom: 0.75rem;
-        }
-
-        .service-card p {
-            font-size: 0.92rem;
-            color: var(--light-muted);
-            line-height: 1.6;
-        }
-
-        /* Contrast Block 2: Why Locals Recommend Us (Light Theme) */
-        section.features-band {
-            background-color: var(--bg-canvas);
-            color: var(--ink-primary);
-            padding: 6rem 1.5rem;
-            border-top: 1px solid var(--hairline);
-            position: relative;
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 3rem;
-            align-items: center;
-        }
-
-        @media (min-width: 992px) {
-            .features-grid {
-                grid-template-columns: 1fr 1fr;
-                gap: 5rem;
-            }
-        }
-
-        .feature-list {
-            display: flex;
-            flex-direction: column;
-            gap: 2rem;
-            margin-top: 2rem;
-        }
-
-        .feature-item {
-            display: flex;
-            gap: 1.25rem;
-            align-items: flex-start;
-        }
-
-        .feature-icon-wrapper {
-            width: 44px;
-            height: 44px;
-            background: var(--bg-surface);
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-sm);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-            color: var(--accent);
-        }
-
-        .feature-content h4 {
-            font-size: 1.1rem;
-            margin-bottom: 0.35rem;
-        }
-
-        .feature-content p {
-            font-size: 0.95rem;
-            color: var(--ink-muted);
-        }
-
-        .architectural-panel {
-            background: var(--bg-surface);
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-lg);
-            padding: 3rem;
-            position: relative;
-            box-shadow: var(--shadow-subtle);
-        }
-
-        .architectural-panel svg.line-art {
-            width: 100%;
-            height: auto;
-            opacity: 0.25;
-            margin-top: 2rem;
-        }
-
-        /* Contrast Block 3: Contact & Hours (Dark Theme) */
-        section.contact-band {
-            background-color: var(--bg-showcase);
-            color: var(--light-ink);
-            padding: 6rem 1.5rem;
-            position: relative;
-        }
-
-        section.contact-band h1,
-        section.contact-band h2,
-        section.contact-band h3 {
-            color: var(--light-ink) !important;
-        }
-
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 3rem;
-            max-width: 1280px;
-            margin: 0 auto;
-        }
-
-        @media (min-width: 992px) {
-            .contact-grid {
-                grid-template-columns: 1.1fr 0.9fr;
-                gap: 4rem;
-            }
-        }
-
-        .contact-info-card {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid var(--hairline-dark);
-            border-radius: var(--radius-lg);
-            padding: 2.5rem;
-        }
-
-        .contact-methods {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-            margin-top: 2rem;
-        }
-
-        .contact-row {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            padding-bottom: 1.5rem;
-            border-bottom: 1px solid var(--hairline-dark);
-        }
-
-        .contact-row:last-child {
-            border-bottom: none;
-            padding-bottom: 0;
-        }
-
-        .contact-row-icon {
-            width: 44px;
-            height: 44px;
-            background: rgba(255, 255, 255, 0.06);
-            border-radius: var(--radius-sm);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #D97706;
-            flex-shrink: 0;
-        }
-
-        .contact-row-details span {
-            display: block;
-            font-size: 0.8rem;
-            color: var(--light-muted);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            margin-bottom: 0.2rem;
-        }
-
-        .contact-row-details a,
-        .contact-row-details p {
-            font-size: 1.05rem;
-            color: var(--light-ink);
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        .contact-row-details a:hover {
-            color: #D97706;
-        }
-
-        .hours-notice-card {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid var(--hairline-dark);
-            border-radius: var(--radius-lg);
-            padding: 2.5rem;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-
-        .hours-notice-card p {
-            font-size: 1.1rem;
-            color: var(--light-muted);
-            line-height: 1.6;
-            margin-bottom: 2rem;
-        }
-
-        /* Footer */
-        footer {
-            background-color: #111512;
-            color: var(--light-muted);
-            padding: 3rem 1.5rem;
-            border-top: 1px solid rgba(255,255,255,0.08);
-            text-align: center;
-            font-size: 0.85rem;
-        }
-
-        footer .footer-container {
-            max-width: 1280px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-            align-items: center;
-        }
-
-        /* Mobile Bottom Action Bar */
-        .mobile-action-bar {
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            background: rgba(23, 29, 24, 0.95);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border-top: 1px solid rgba(255,255,255,0.12);
-            padding: 0.75rem 1rem;
-            display: flex;
-            gap: 0.75rem;
-            z-index: 1000;
-        }
-
-        @media (min-width: 769px) {
-            .mobile-action-bar {
-                display: none;
-            }
-        }
-
-        .mobile-action-bar a {
-            flex: 1;
-            min-height: 44px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.4rem;
-            font-size: 0.85rem;
-            font-weight: 600;
-            border-radius: var(--radius-sm);
-            text-decoration: none;
-        }
-
-        .mob-btn-call {
-            background-color: var(--accent);
-            color: #ffffff;
-        }
-
-        .mob-btn-wa {
-            background-color: #25D366;
-            color: #ffffff;
-        }
-
-        .mob-btn-map {
-            background-color: rgba(255,255,255,0.1);
-            color: var(--light-ink);
-            border: 1px solid rgba(255,255,255,0.15);
-        }
-    </style>
-
-  <style id="v9-pixel-polish">
-    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
-    h1, h2, h3 { text-wrap: balance; }
-    p { text-wrap: pretty; }
-    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
-    ::selection { background: #B35628; color: #FAF9F6; }
-    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 9998;
-      opacity: 0.028;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-      background-repeat: repeat;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moritz Wallat Gartenpflege | Frankfurt-Mitte-Nord</title>
+  <meta name="description" content="Fachgerechte Garten- & Baumpflege in Frankfurt-Mitte-Nord. Zuverlässige Instandhaltung, Werterhalt und saubere Ausführung durch Moritz Wallat Gartenpflege.">
+  
+  <!-- DSGVO-konforme lokale Schriftarten -->
+  <link rel="stylesheet" href="../fonts/fonts.css">
+
+  <style>
+    :root {
+      /* Dark Atmospheric Palette (Hero & Dark Sections) */
+      --bg-dark: #151B16;
+      --surface-dark: #1F2821;
+      --surface-dark-glass: rgba(31, 40, 33, 0.78);
+      --ink-dark: #F5F3EE;
+      --ink-dark-muted: #A6B0A8;
+      --border-dark: rgba(245, 243, 238, 0.12);
+      
+      /* Crisp Light Palette (Section 2 Sculpted Canvas) */
+      --bg-light: #F7F5F0;
+      --surface-light: #ECE8DF;
+      --ink-light: #15181F;
+      --ink-light-muted: #525866;
+      --border-light: rgba(21, 24, 31, 0.12);
+      
+      /* Brand Accent */
+      --accent: #D88D5B;
+      --accent-hover: #c47b4a;
+      
+      /* Typography */
+      --font-heading: "Fraunces", Georgia, serif;
+      --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      
+      /* Shadows & Transitions */
+      --shadow-3d: 0 24px 48px -12px rgba(0, 0, 0, 0.45);
+      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
     }
-    @media (max-width: 768px) {
-      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
-        padding-bottom: max(12px, env(safe-area-inset-bottom));
+
+    /* Reset & Base Styling */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: var(--font-body);
+      background-color: var(--bg-dark);
+      color: var(--ink-dark);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Floating Pill Navigation */
+    .floating-nav {
+      position: fixed;
+      top: 1.25rem;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1000;
+      width: min(92%, 1100px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.75rem 1.5rem;
+      background: rgba(21, 27, 22, 0.85);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border-dark);
+      border-radius: 9999px;
+    }
+
+    .nav-brand {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+      color: var(--ink-dark);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .nav-brand-dot {
+      width: 8px;
+      height: 8px;
+      background-color: var(--accent);
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--ink-dark-muted);
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--ink-dark);
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      position: relative;
+      background-color: var(--bg-dark);
+      color: var(--ink-dark);
+      padding-top: clamp(6.5rem, 10vw, 8.5rem);
+      padding-bottom: clamp(4.5rem, 7vw, 6.5rem);
+      padding-left: clamp(1.25rem, 5vw, 4rem);
+      padding-right: clamp(1.25rem, 5vw, 4rem);
+      overflow: hidden;
+      min-height: 85vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+
+    .hero-left {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    /* Hero Stagger Animations */
+    .hero-tag {
+      opacity: 0;
+      animation: heroFadeUp 0.6s var(--ease-out-expo) 0ms forwards;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.85rem;
+      background: var(--surface-dark);
+      border: 1px solid var(--border-dark);
+      border-radius: 9999px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-h1 {
+      opacity: 0;
+      animation: heroFadeUp 0.7s var(--ease-out-expo) 120ms forwards;
+      font-family: var(--font-heading);
+      font-size: clamp(2.25rem, 4vw, 3.6rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      margin-bottom: 1.25rem;
+      color: var(--ink-dark);
+    }
+
+    .hero-copy {
+      opacity: 0;
+      animation: heroFadeUp 0.7s var(--ease-out-expo) 70ms forwards;
+      font-size: clamp(1rem, 1.2vw, 1.125rem);
+      color: var(--ink-dark-muted);
+      margin-bottom: 2rem;
+      max-width: 520px;
+    }
+
+    .hero-actions {
+      opacity: 0;
+      animation: heroFadeUp 0.7s var(--ease-out-expo) 70ms forwards;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    /* Buttons */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.85rem 1.6rem;
+      background-color: var(--accent);
+      color: #FFFFFF;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      border-radius: 9999px;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.85rem 1.6rem;
+      background-color: var(--surface-dark-glass);
+      color: var(--ink-dark);
+      font-weight: 600;
+      font-size: 0.9375rem;
+      border-radius: 9999px;
+      border: 1px solid var(--border-dark);
+      transition: background-color 0.2s ease, transform 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      background-color: rgba(245, 243, 238, 0.1);
+      transform: translateY(-2px);
+    }
+
+    /* Hero Right 3D Stage */
+    .hero-3d-stage {
+      perspective: 1200px;
+      display: flex;
+      justify-content: center;
+      position: relative;
+    }
+
+    .hero-3d-card {
+      position: relative;
+      width: 100%;
+      max-width: 460px;
+      background: var(--surface-dark-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border-dark);
+      border-radius: 24px;
+      padding: 2rem;
+      transform: rotateY(-9deg) rotateX(4deg);
+      transform-style: preserve-3d;
+      transition: transform 0.6s var(--ease-out-expo), box-shadow 0.6s ease;
+      box-shadow: var(--shadow-3d);
+      overflow: visible;
+    }
+
+    .hero-3d-card:hover {
+      transform: rotateY(-3deg) rotateX(1deg) translateY(-6px);
+    }
+
+    .floating-badge {
+      position: absolute;
+      top: -16px;
+      right: -16px;
+      transform: translateZ(48px);
+      background: var(--accent);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 0.75rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.4rem 0.9rem;
+      border-radius: 9999px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    }
+
+    .card-rating-block {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border-dark);
+      margin-top: 1rem;
+    }
+
+    .rating-score {
+      font-family: var(--font-heading);
+      font-size: 2.25rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--ink-dark);
+    }
+
+    .rating-details {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .stars-row {
+      display: flex;
+      gap: 3px;
+      color: #FFB800;
+    }
+
+    .rating-count {
+      font-size: 0.8125rem;
+      color: var(--ink-dark-muted);
+    }
+
+    .card-address-block {
+      padding-top: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .address-title {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .address-text {
+      font-size: 0.9375rem;
+      line-height: 1.4;
+      color: var(--ink-dark);
+      font-weight: 500;
+    }
+
+    .card-btn-row {
+      display: flex;
+      gap: 0.75rem;
+      margin-top: 0.5rem;
+    }
+
+    .btn-copy {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1rem;
+      background: var(--surface-dark);
+      border: 1px solid var(--border-dark);
+      border-radius: 12px;
+      color: var(--ink-dark);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .btn-copy:hover {
+      background: rgba(245, 243, 238, 0.08);
+    }
+
+    .btn-maps {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1rem;
+      background: rgba(216, 141, 91, 0.15);
+      border: 1px solid rgba(216, 141, 91, 0.3);
+      border-radius: 12px;
+      color: var(--accent);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      transition: background 0.2s ease;
+    }
+
+    .btn-maps:hover {
+      background: rgba(216, 141, 91, 0.25);
+    }
+
+    /* Kinetic Ticker Band */
+    .ticker-band {
+      background: var(--bg-dark);
+      border-top: 1px solid var(--border-dark);
+      border-bottom: 1px solid var(--border-dark);
+      padding: 1.1rem 0;
+      overflow: hidden;
+      white-space: nowrap;
+      position: relative;
+      z-index: 2;
+    }
+
+    .ticker-track {
+      display: inline-flex;
+      gap: 2rem;
+      animation: marquee 35s linear infinite;
+    }
+
+    .ticker-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.5rem;
+      font-family: var(--font-heading);
+      font-size: 1.125rem;
+      font-weight: 600;
+      color: var(--ink-dark-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .ticker-item span.accent-symbol {
+      color: var(--accent);
+    }
+
+    /* Sculpted Light Section 2 */
+    .sculpted-section {
+      position: relative;
+      z-index: 3;
+      margin-top: -24px;
+      border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
+      background-color: var(--bg-light);
+      color: var(--ink-light);
+      padding-top: clamp(4rem, 7vw, 6rem);
+      padding-bottom: clamp(4rem, 7vw, 6rem);
+      padding-left: clamp(1.25rem, 5vw, 4rem);
+      padding-right: clamp(1.25rem, 5vw, 4rem);
+      box-shadow: 0 -12px 32px rgba(0,0,0,0.25);
+    }
+
+    .section-container {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      margin-bottom: 3.5rem;
+      max-width: 640px;
+    }
+
+    .section-label {
+      font-size: 0.8125rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .section-title {
+      font-family: var(--font-heading);
+      font-size: clamp(2rem, 3.2vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--ink-light);
+    }
+
+    /* Bento Grid Layout */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 2rem;
+    }
+
+    .bento-featured {
+      background-color: var(--bg-dark);
+      color: var(--ink-dark);
+      border-radius: 20px;
+      padding: clamp(2rem, 4vw, 3rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid var(--border-dark);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .featured-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 1.5rem;
+    }
+
+    .featured-title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.5rem, 2.2vw, 2rem);
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 1rem;
+    }
+
+    .featured-desc {
+      color: var(--ink-dark-muted);
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+
+    .featured-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .featured-list li {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.9375rem;
+      color: var(--ink-dark);
+      font-weight: 500;
+    }
+
+    .featured-list li svg {
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .bento-services-stack {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-hairline-card {
+      padding: 1.75rem 0;
+      border-bottom: 1px solid var(--border-light);
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      transition: transform 0.2s ease;
+    }
+
+    .service-hairline-card:first-child {
+      padding-top: 0;
+    }
+
+    .service-hairline-card:last-child {
+      border-bottom: none;
+    }
+
+    .service-num {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.06em;
+    }
+
+    .service-name {
+      font-family: var(--font-heading);
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--ink-light);
+    }
+
+    .service-text {
+      font-size: 0.9375rem;
+      color: var(--ink-light-muted);
+      line-height: 1.5;
+    }
+
+    /* Dark Why-Us & FAQ Section */
+    .dark-faq-section {
+      background-color: var(--bg-dark);
+      color: var(--ink-dark);
+      padding-top: clamp(4.5rem, 7vw, 6.5rem);
+      padding-bottom: clamp(4.5rem, 7vw, 6.5rem);
+      padding-left: clamp(1.25rem, 5vw, 4rem);
+      padding-right: clamp(1.25rem, 5vw, 4rem);
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .faq-intro-title {
+      font-family: var(--font-heading);
+      font-size: clamp(2rem, 3vw, 2.5rem);
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 1.25rem;
+      color: var(--ink-dark);
+    }
+
+    .faq-intro-copy {
+      color: var(--ink-dark-muted);
+      font-size: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .faq-accordion {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    details {
+      background: var(--surface-dark-glass);
+      border: 1px solid var(--border-dark);
+      border-radius: 16px;
+      padding: 1.25rem 1.5rem;
+      transition: border-color 0.2s ease;
+    }
+
+    details[open] {
+      border-color: rgba(216, 141, 91, 0.4);
+    }
+
+    summary {
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--ink-dark);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      user-select: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-family: var(--font-body);
+      font-size: 1.4rem;
+      font-weight: 400;
+      color: var(--accent);
+      transition: transform 0.2s ease;
+    }
+
+    details[open] summary::after {
+      transform: rotate(45deg);
+    }
+
+    .faq-content {
+      margin-top: 0.85rem;
+      color: var(--ink-dark-muted);
+      font-size: 0.9375rem;
+      line-height: 1.6;
+    }
+
+    /* Contact & Maps Footer Band */
+    .contact-footer-band {
+      background: var(--surface-dark);
+      border-top: 1px solid var(--border-dark);
+      padding-top: clamp(3.5rem, 6vw, 5rem);
+      padding-bottom: clamp(3.5rem, 6vw, 5rem);
+      padding-left: clamp(1.25rem, 5vw, 4rem);
+      padding-right: clamp(1.25rem, 5vw, 4rem);
+    }
+
+    .contact-card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-bottom: 3.5rem;
+    }
+
+    .contact-box {
+      background: rgba(21, 27, 22, 0.6);
+      border: 1px solid var(--border-dark);
+      border-radius: 18px;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(216, 141, 91, 0.12);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .contact-box-title {
+      font-size: 0.8125rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-dark-muted);
+    }
+
+    .contact-box-value {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--ink-dark);
+    }
+
+    .hours-notice-bar {
+      background: rgba(245, 243, 238, 0.04);
+      border: 1px dashed var(--border-dark);
+      border-radius: 16px;
+      padding: 1.5rem 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .hours-text {
+      font-size: 0.9375rem;
+      color: var(--ink-dark-muted);
+    }
+
+    /* Footer Legal Hygiene */
+    .site-footer {
+      background-color: var(--bg-dark);
+      border-top: 1px solid var(--border-dark);
+      padding: 2.5rem 1.25rem 6rem;
+      text-align: center;
+      font-size: 0.8125rem;
+      color: var(--ink-dark-muted);
+    }
+
+    .footer-disclaimer {
+      max-width: 768px;
+      margin: 0 auto 1.25rem;
+      line-height: 1.5;
+    }
+
+    .footer-copy {
+      opacity: 0.7;
+    }
+
+    /* Mobile Bottom Navigation Dock */
+    .mobile-bottom-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 999;
+      background: rgba(21, 27, 22, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border-dark);
+      padding: 0.75rem 1rem;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 0.5rem;
+    }
+
+    .mobile-bar-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.25rem;
+      padding: 0.5rem;
+      border-radius: 10px;
+      font-size: 0.6875rem;
+      font-weight: 600;
+      color: var(--ink-dark);
+      background: var(--surface-dark);
+      border: 1px solid var(--border-dark);
+      text-align: center;
+    }
+
+    .mobile-bar-btn.accent-btn {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    /* Toast Notification */
+    .toast-container {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      z-index: 2000;
+      pointer-events: none;
+    }
+
+    .toast {
+      background: var(--accent);
+      color: #FFFFFF;
+      padding: 0.85rem 1.4rem;
+      border-radius: 12px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Keyframes */
+    @keyframes heroFadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
       }
     }
+
+    @keyframes marquee {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Responsive Queries */
+    @media (max-width: 992px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+
+      .hero-3d-stage {
+        perspective: none;
+      }
+
+      .hero-3d-card {
+        transform: none !important;
+        max-width: 100%;
+      }
+
+      .bento-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .faq-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .floating-nav .nav-links {
+        display: none;
+      }
+
+      .hero-section {
+        padding-top: 5.5rem;
+      }
+
+      .mobile-bottom-bar {
+        display: grid;
+      }
+
+      .site-footer {
+        padding-bottom: 7rem;
+      }
+    }
+  </style>
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#D88D5B;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#151B16!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/outdoor-garden.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#151B16 68%,transparent) 0%,color-mix(in srgb,#151B16 58%,transparent) 46%,color-mix(in srgb,#151B16 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#D88D5B;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#D88D5B 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
   </style>
 </head>
 <body>
 
-    <!-- Reading Progress Bar -->
-    <div id="progress-bar"></div>
+  <!-- Floating Dark Glass Navbar -->
+  <nav class="floating-nav" aria-label="Hauptnavigation">
+    <a href="#" class="nav-brand">
+      <span class="nav-brand-dot"></span>
+      Moritz Wallat
+    </a>
+    <ul class="nav-links">
+      <li><a href="#leistungen">Leistungen</a></li>
+      <li><a href="#vorteile">Qualität</a></li>
+      <li><a href="#faq">Fragen</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="https://wa.me/4917661741105" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="padding: 0.5rem 1.1rem; font-size: 0.8125rem;">
+        WhatsApp
+      </a>
+      <a href="tel:+4917661741105" class="btn-primary" style="padding: 0.5rem 1.1rem; font-size: 0.8125rem;">
+        Anrufen
+      </a>
+    </div>
+  </nav>
 
-    <!-- Toast Notification -->
-    <div id="toast" class="toast">Adresse kopiert ✓</div>
+  <!-- Hero Section -->
+  <section class="hero-section" data-hero-bg="true">
+    <div class="hero-container">
+      
+      <!-- Hero Content Left -->
+      <div class="hero-left">
+        <div class="hero-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+          Frankfurt-Mitte-Nord & Region
+        </div>
+        
+        <h1 class="hero-h1">
+          Fachgerechte Garten- & Baumpflege mit System
+        </h1>
+        
+        <p class="hero-copy">
+          Moritz Wallat Gartenpflege steht für gepflegte Außenanlagen, saubere Baum- und Heckenschnitte sowie einen nachhaltigen Werterhalt Ihres Grüns. Zuverlässig, ordentlich und kompetent vor Ort.
+        </p>
 
-    <!-- Navigation -->
-    <nav>
-        <div class="nav-container">
-            <a href="#" class="brand-logo">
-                <div class="brand-icon">M</div>
-                <span class="brand-title">Moritz Wallat Gartenpflege</span>
-            </a>
-            <ul class="nav-links">
-                <li><a href="#leistungen">Leistungen</a></li>
-                <li><a href="#warum-wir">Über uns</a></li>
-                <li><a href="#kontakt">Kontakt & Anfahrt</a></li>
+        <div class="hero-actions">
+          <a href="tel:+4917661741105" class="btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Jetzt anrufen
+          </a>
+          <a href="https://wa.me/4917661741105" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            Per WhatsApp schreiben
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero 3D Card Right -->
+      <div class="hero-3d-stage">
+        <div class="hero-3d-card">
+          <div class="floating-badge">Gartenpflege</div>
+          
+          <!-- Animated Trade Visual Placeholder -->
+          <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Garten- &amp; Baumpflege">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M12 52 Q32 45 52 52" stroke="currentColor" stroke-width="1.4" stroke-opacity="0.45" stroke-linecap="round"/><g class="tv10-sway"><path d="M32 48 C32 34, 32 24, 34 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M32 34 C22 33, 17 26, 18 19 C26 19, 31 24, 32 34 Z" stroke="#D88D5B" stroke-width="1.8" stroke-linejoin="round"/><path d="M33 28 C43 26, 48 19, 46 12 C38 13, 34 19, 33 28 Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></g></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Garten- &amp; Baumpflege</span>
+      <span class="tv10-sub">Pflege · Schnitt · Außenanlagen</span>
+    </div>
+  </div>
+
+          <div class="card-rating-block">
+            <div class="rating-score">5,0</div>
+            <div class="rating-details">
+              <div class="stars-row">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              </div>
+              <div class="rating-count">26 Kundenerfahrungen bei Google</div>
+            </div>
+          </div>
+
+          <div class="card-address-block">
+            <span class="address-title">Standort Frankfurt</span>
+            <p class="address-text" id="business-address">
+              Moritz Wallat Gartenpflege<br>
+              Jacob-Schiff-Straße 19<br>
+              60433 Frankfurt-Mitte-Nord
+            </p>
+            <div class="card-btn-row">
+              <button class="btn-copy" onclick="copyAddress()">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                Adresse kopieren
+              </button>
+              <a href="https://www.google.com/maps/search/?api=1&query=Moritz%20Wallat%20Gartenpflege%20Jacob-Schiff-Stra%C3%9Fe%2019%2C%2060433%20Frankfurt-Mitte-Nord" target="_blank" rel="noopener noreferrer" class="btn-maps">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
+                Google Maps
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Continuous Kinetic Typography Ticker -->
+  <div class="ticker-band" aria-hidden="true">
+    <div class="ticker-track">
+      <div class="ticker-item">Gartenpflege <span class="accent-symbol">•</span></div>
+      <div class="ticker-item">Baumpflege <span class="accent-symbol">•</span></div>
+      <div class="ticker-item">Heckenschnitt <span class="accent-symbol">•</span></div>
+      <div class="ticker-item">Rasenpflege <span class="accent-symbol">•</span></div>
+      <div class="ticker-item">Frankfurt-Mitte-Nord <span class="accent-symbol">•</span></div>
+      <div class="ticker-item">Grüngutentsorgung <span class="accent-symbol">•</span></div>
+      <div class="ticker-item">Gartenpflege <span class="accent-symbol">•</span></div>
+      <div class="ticker-item">Baumpflege <span class="accent-symbol">•</span></div>
+      <div class="ticker-item">Heckenschnitt <span class="accent-symbol">•</span></div>
+      <div class="ticker-item">Rasenpflege <span class="accent-symbol">•</span></div>
+      <div class="ticker-item">Frankfurt-Mitte-Nord <span class="accent-symbol">•</span></div>
+      <div class="ticker-item">Grüngutentsorgung <span class="accent-symbol">•</span></div>
+    </div>
+  </div>
+
+  <!-- Sculpted Light Section 2 (Bento & Service Cards) -->
+  <section class="sculpted-section" id="leistungen">
+    <div class="section-container">
+      
+      <div class="section-header">
+        <span class="section-label">Leistungsspektrum</span>
+        <h2 class="section-title">Professionelle Pflege für ein dauerhaft schönes Grün</h2>
+      </div>
+
+      <div class="bento-grid">
+        
+        <!-- Featured Bento Card (Dark Background) -->
+        <div class="bento-featured">
+          <div>
+            <span class="featured-tag">Hauptfokus</span>
+            <h3 class="featured-title">Nachhaltige Garten- & Baumpflege</h3>
+            <p class="featured-desc">
+              Wir übernehmen die vollumfängliche Betreuung von privaten und gewerblichen Freiflächen in Frankfurt-Mitte-Nord. Von der strukturierten Pflege bis hin zum gezielten Baumschnitt.
+            </p>
+            <ul class="featured-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                Sauberes Auslichten & Totholzbeseitigung
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                Form- & Erhaltungsschnitt von Hecken
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                Zuverlässiger Abtransport des Schnittguts
+              </li>
             </ul>
-            <a href="tel:+4917661741105" class="btn btn-primary">Jetzt anrufen</a>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <header class="hero">
-        <div class="location-pill">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-            Frankfurt-Mitte-Nord & Umgebung
+          </div>
+          <a href="tel:+4917661741105" class="btn-primary" style="align-self: flex-start;">
+            Jetzt Termin anfragen
+          </a>
         </div>
 
-        <div class="hero-grid">
-            <div>
-                <h1 class="hero-title">Gepflegte Gärten für Frankfurt-Mitte-Nord.</h1>
-                <p class="hero-desc">Professionelle Gartenpflege, fachgerechte Baumpflege und werterhaltende Grundstückspflege direkt aus Ihrem Viertel. Zuverlässig, sauber und mit echtem Blick für Details.</p>
-                <div class="hero-actions">
-                    <a href="tel:+4917661741105" class="btn btn-primary">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                        Direkt anrufen
-                    </a>
-                    <a href="https://wa.me/4917661741105" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                        WhatsApp schreiben
-                    </a>
-                </div>
-            </div>
+        <!-- Hairline Service List -->
+        <div class="bento-services-stack">
+          
+          <div class="service-hairline-card">
+            <span class="service-num">01 / FACHGEWÄCHS</span>
+            <h3 class="service-name">Baumpflege & Erhaltung</h3>
+            <p class="service-text">
+              Fachgerechte Pflege von Bäumen zur Sicherung von Gesundheit, Stabilität und Ästhetik. Sauberes Schneiden nach biologischen Standards.
+            </p>
+          </div>
 
-            <!-- 3D Monolith Stack Right Hero -->
-            <div class="scene-container">
-                <div class="monolith-card" id="hero-card">
-                    <!-- Floating Corner Badge -->
-                    <div class="floating-badge">
-                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-                        Top Frankfurt-Mitte-Nord
-                    </div>
+          <div class="service-hairline-card">
+            <span class="service-num">02 / FORMSCHNITT</span>
+            <h3 class="service-name">Hecken- & Strauchschnitt</h3>
+            <p class="service-text">
+              Präzise Form- und Rückschnitte für dichten Wuchs und gepflegte Grundstücksgrenzen zu jeder Jahreszeit.
+            </p>
+          </div>
 
-                    <div class="card-content-layer">
-                        <div class="rating-block">
-                            <div class="stars">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
-                            </div>
-                            <div class="rating-meta">
-                                <strong>5.0 / 5.0</strong> &bull; 26 Google-Bewertungen
-                            </div>
-                        </div>
+          <div class="service-hairline-card">
+            <span class="service-num">03 / AREALPFLEGE</span>
+            <h3 class="service-name">Rasen- & Beetpflege</h3>
+            <p class="service-text">
+              Regelmäßiges Mähen, Vertikutieren und Säubern von Beeten für ein rundum stimmiges Erscheinungsbild Ihres Gartens.
+            </p>
+          </div>
 
-                        <div class="address-box">
-                            <h4 class="font-serif">Moritz Wallat Gartenpflege</h4>
-                            <p>Jacob-Schiff-Straße 19<br>60433 Frankfurt-Mitte-Nord</p>
-                            <div class="address-actions">
-                                <button class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.4rem 0.8rem;" onclick="copyAddress()">
-                                    Adresse kopieren
-                                </button>
-                                <a href="https://www.google.com/maps/search/?api=1&query=Moritz%20Wallat%20Gartenpflege%20Jacob-Schiff-Stra%C3%9Fe%2019%2C%2060433%20Frankfurt-Mitte-Nord" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="font-size: 0.8rem; padding: 0.4rem 0.8rem;">
-                                    Google Maps
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+          <div class="service-hairline-card">
+            <span class="service-num">04 / SAUBERKEIT</span>
+            <h3 class="service-name">Grüngutentsorgung</h3>
+            <p class="service-text">
+              Vollständiger Abtransport von Ästen, Laub und Grünschnitt. Wir hinterlassen Ihr Grundstück stets besenrein.
+            </p>
+          </div>
+
         </div>
-    </header>
 
-    <!-- Kinetic Typography Band -->
-    <div class="kinetic-strip">
-        <div class="kinetic-track" id="kinetic-track">
-            <span class="kinetic-item">Gartenpflege</span>
-            <span class="kinetic-item outline">Frankfurt-Mitte-Nord</span>
-            <span class="kinetic-item">Baumpflege</span>
-            <span class="kinetic-item outline">Grundstücksservice</span>
-            <span class="kinetic-item">Gartenpflege</span>
-            <span class="kinetic-item outline">Frankfurt-Mitte-Nord</span>
-            <span class="kinetic-item">Baumpflege</span>
-            <span class="kinetic-item outline">Grundstücksservice</span>
-        </div>
+      </div>
+
     </div>
+  </section>
 
-    <!-- Contrast Block 1: Services (Dark Theme) -->
-    <section class="showcase-band" id="leistungen">
-        <div class="showcase-container">
-            <div class="section-header">
-                <span class="eyebrow">Fachkompetenz vor Ort</span>
-                <h2 class="section-title">Unsere Kernleistungen für Ihren Außenbereich</h2>
-                <p class="section-desc">Wir erhalten und pflegen Grünanlagen mit handwerklicher Präzision und zuverlässigem Service im Raum Frankfurt.</p>
-            </div>
-
-            <div class="services-grid">
-                <div class="service-card">
-                    <span class="service-number">01</span>
-                    <h3 class="font-serif">Garten- & Rasenpflege</h3>
-                    <p>Regelmäßiger Schnitt, Vertikutieren, fachgerechte Düngung und Rasenpflege für einen sattgrünen, gesunden Garten das ganze Jahr über.</p>
-                </div>
-                <div class="service-card">
-                    <span class="service-number">02</span>
-                    <h3 class="font-serif">Baum- & Heckenschnitt</h3>
-                    <p>Sicherer Formschnitt, Rückschnitt von Hecken, Sträuchern und Bäumen unter Berücksichtigung des natürlichen Pflanzenwachstums.</p>
-                </div>
-                <div class="service-card">
-                    <span class="service-number">03</span>
-                    <h3 class="font-serif">Pflanz- & Beetpflege</h3>
-                    <p>Neuanpflanzungen, fachgerechtes Unkrautmanagement, Bodenbearbeitung und saisonale Beetpflege für ein gepflegtes Gesamtbild.</p>
-                </div>
-                <div class="service-card">
-                    <span class="service-number">04</span>
-                    <h3 class="font-serif">Grundstücksservice</h3>
-                    <p>Umfassende Pflege von Wohnanlagen, Gewerbeflächen und Privatgrundstücken in Frankfurt-Mitte-Nord mit absoluter Zuverlässigkeit.</p>
-                </div>
-            </div>
+  <!-- Dark Why-Us & FAQ Section -->
+  <section class="dark-faq-section" id="faq">
+    <div class="section-container">
+      <div class="faq-grid">
+        
+        <div>
+          <span class="section-label">Häufige Fragen</span>
+          <h2 class="faq-intro-title">Klarheit & Transparenz vor Arbeitsbeginn</h2>
+          <p class="faq-intro-copy">
+            Sie haben Fragen zur Abwicklung, den Einsatzgebieten oder unseren Leistungen? Hier finden Sie direkte Antworten. Für individuelle Wünsche stehen wir Ihnen persönlich zur Verfügung.
+          </p>
+          <a href="https://wa.me/4917661741105" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            Frage per WhatsApp stellen
+          </a>
         </div>
-    </section>
 
-    <!-- Contrast Block 2: Why Locals Recommend Us (Light Theme) -->
-    <section class="features-band" id="warum-wir">
-        <div style="max-width: 1280px; margin: 0 auto;">
-            <div class="features-grid">
-                <div>
-                    <span class="eyebrow">Verlässlicher Partner</span>
-                    <h2 class="section-title" style="font-size: clamp(2rem, 3.5vw, 3rem);">Warum Hausbesitzer in Frankfurt auf uns vertrauen</h2>
-                    <p class="section-desc">Als lokal verankertes Unternehmen stehen wir für transparente Absprachen, saubere Ausführung und erstklassige Ergebnisse.</p>
-                    
-                    <div class="feature-list">
-                        <div class="feature-item">
-                            <div class="feature-icon-wrapper">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
-                            </div>
-                            <div class="feature-content">
-                                <h4>Ortsansässig in Frankfurt</h4>
-                                <p>Kurze Wege, schnelle Erreichbarkeit und genaue Kenntnis der regionalen Gegebenheiten in Frankfurt-Mitte-Nord.</p>
-                            </div>
-                        </div>
-
-                        <div class="feature-item">
-                            <div class="feature-icon-wrapper">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-                            </div>
-                            <div class="feature-content">
-                                <h4>Höchste Kundenzufriedenheit</h4>
-                                <p>Volle 5,0 Sterne bei 26 authentischen Google-Bewertungen sprechen für unsere kompromisslose Arbeitsweise.</p>
-                            </div>
-                        </div>
-
-                        <div class="feature-item">
-                            <div class="feature-icon-wrapper">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                            </div>
-                            <div class="feature-content">
-                                <h4>Termintreue & Sauberkeit</h4>
-                                <p>Wir arbeiten termingerecht und verlassen jedes Grundstück sauber und aufgeräumt hinterlassen.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div>
-                    <div class="architectural-panel">
-                        <h3 class="font-serif" style="font-size: 1.75rem; margin-bottom: 1rem;">Qualität ohne Kompromisse</h3>
-                        <p style="color: var(--ink-muted); margin-bottom: 1.5rem;">Jeder Garten hat seinen eigenen Charakter. Wir bringen Fachwissen und Leidenschaft zusammen, um Ihren Außenbereich optimal zur Geltung zu bringen.</p>
-                        <div style="display: flex; gap: 2rem; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--hairline);">
-                            <div>
-                                <span style="display: block; font-family: 'Fraunces', serif; font-size: 2.5rem; font-weight: 700; color: var(--accent);">5.0</span>
-                                <span style="font-size: 0.85rem; color: var(--ink-muted); text-transform: uppercase; letter-spacing: 0.05em;">Google Rating</span>
-                            </div>
-                            <div>
-                                <span style="display: block; font-family: 'Fraunces', serif; font-size: 2.5rem; font-weight: 700; color: var(--ink-primary);">26</span>
-                                <span style="font-size: 0.85rem; color: var(--ink-muted); text-transform: uppercase; letter-spacing: 0.05em;">Bewertungen</span>
-                            </div>
-                        </div>
-                        <svg class="line-art" viewBox="0 0 400 120" fill="none" stroke="currentColor" stroke-width="1">
-                            <path d="M0 60 Q 100 20, 200 60 T 400 60" />
-                            <path d="M0 90 Q 100 50, 200 90 T 400 90" />
-                            <path d="M0 30 Q 100 0, 200 30 T 400 30" />
-                        </svg>
-                    </div>
-                </div>
+        <div class="faq-accordion">
+          
+          <details open>
+            <summary>In welchen Gebieten ist Moritz Wallat Gartenpflege tätig?</summary>
+            <div class="faq-content">
+              Unser Schwerpunkt liegt in Frankfurt-Mitte-Nord sowie in den umliegenden Frankfurter Stadtteilen. Gerne nehmen wir auch Anfragen aus der näheren Region entgegen.
             </div>
-        </div>
-    </section>
+          </details>
 
-    <!-- Contrast Block 3: Direct Contact & Google Maps Band (Dark Theme) -->
-    <section class="contact-band" id="kontakt">
-        <div class="contact-grid">
-            <div class="contact-info-card">
-                <span class="eyebrow" style="color: #D97706;">Direkter Draht</span>
-                <h2 class="section-title" style="margin-bottom: 1rem;">Sprechen Sie mit uns über Ihr Gartenprojekt</h2>
-                <p class="section-desc" style="margin-bottom: 2rem;">Wir beraten Sie gerne direkt vor Ort in Frankfurt-Mitte-Nord oder erstellen Ihnen ein passendes Angebot.</p>
-
-                <div class="contact-methods">
-                    <div class="contact-row">
-                        <div class="contact-row-icon">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                        </div>
-                        <div class="contact-row-details">
-                            <span>Telefonisch erreichbar</span>
-                            <a href="tel:+4917661741105">+49 176 61741105</a>
-                        </div>
-                    </div>
-
-                    <div class="contact-row">
-                        <div class="contact-row-icon">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-                        </div>
-                        <div class="contact-row-details">
-                            <span>WhatsApp Direktanfrage</span>
-                            <a href="https://wa.me/4917661741105" target="_blank" rel="noopener noreferrer">Nachricht senden</a>
-                        </div>
-                    </div>
-                </div>
+          <details>
+            <summary>Wie verläuft die Kontaktaufnahme und Terminvereinbarung?</summary>
+            <div class="faq-content">
+              Sie können uns direkt telefonisch oder per WhatsApp kontaktieren. Nach Erfassung Ihres Anliegens vereinbaren wir einen passenden Termin zur Besichtigung oder Durchführung der Arbeiten.
             </div>
+          </details>
 
-            <div class="hours-notice-card">
-                <div>
-                    <span class="eyebrow" style="color: #D97706;">Standort & Zeiten</span>
-                    <h3 class="font-serif" style="font-size: 1.75rem; margin-bottom: 1rem;">Öffnungszeiten & Anfahrt</h3>
-                    <p>Für tagesaktuelle Öffnungszeiten sowie direkte Routenplanungen zu unserem Standort in der Jacob-Schiff-Straße 19 in Frankfurt-Mitte-Nord nutzen Sie bitte Google Maps.</p>
-                </div>
-                <div style="margin-top: 2rem;">
-                    <a href="https://www.google.com/maps/search/?api=1&query=Moritz%20Wallat%20Gartenpflege%20Jacob-Schiff-Stra%C3%9Fe%2019%2C%2060433%20Frankfurt-Mitte-Nord" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%; justify-content: center;">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                        Aktuelle Öffnungszeiten & Route auf Google Maps
-                    </a>
-                </div>
+          <details>
+            <summary>Wird der entstandene Grünschnitt komplett entsorgt?</summary>
+            <div class="faq-content">
+              Ja, selbstverständlich. Alle beim Schnitt entstehenden Reste wie Äste, Zweige oder Laub werden auf Wunsch fachgerecht aufgeladen und sauber abtransportiert.
             </div>
-        </div>
-    </section>
+          </details>
 
-    <!-- Footer -->
-    <footer>
-        <div class="footer-container">
-            <p>&copy; Moritz Wallat Gartenpflege &bull; Jacob-Schiff-Straße 19, 60433 Frankfurt-Mitte-Nord</p>
-            <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
-        </div>
-    </footer>
+          <details>
+            <summary>Bieten Sie auch regelmäßige Dauerpflege-Termine an?</summary>
+            <div class="faq-content">
+              Ja, neben einmaligen Pflegearbeiten übernehmen wir auch die fortlaufende Pflege von Gärten und Grünanlagen in festen Intervallen.
+            </div>
+          </details>
 
-    <!-- Mobile Bottom Action Bar -->
-    <div class="mobile-action-bar">
-        <a href="tel:+4917661741105" class="mob-btn-call">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-            Anrufen
-        </a>
-        <a href="https://wa.me/4917661741105" target="_blank" rel="noopener noreferrer" class="mob-btn-wa">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-            WhatsApp
-        </a>
-        <a href="https://www.google.com/maps/search/?api=1&query=Moritz%20Wallat%20Gartenpflege%20Jacob-Schiff-Stra%C3%9Fe%2019%2C%2060433%20Frankfurt-Mitte-Nord" target="_blank" rel="noopener noreferrer" class="mob-btn-map">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-            Route
-        </a>
+        </div>
+
+      </div>
     </div>
+  </section>
 
-    <!-- Scripts: Scroll Progress, Kinetic Ticker, 3D Tilt, Copy Address -->
-    <script>
-        // Reading Progress Bar
-        window.addEventListener('scroll', () => {
-            const winScroll = document.documentElement.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
-            document.getElementById('progress-bar').style.width = scrolled + '%';
-        });
+  <!-- Contact & Google Maps Footer Band -->
+  <section class="contact-footer-band" id="kontakt">
+    <div class="section-container">
+      
+      <div class="contact-card-grid">
+        
+        <div class="contact-box">
+          <div class="contact-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <span class="contact-box-title">Telefonisch erreichbar</span>
+          <a href="tel:+4917661741105" class="contact-box-value">+49 176 61741105</a>
+        </div>
 
-        // Kinetic Typography Scroll Sync
-        const kineticTrack = document.getElementById('kinetic-track');
-        let lastScrollY = window.scrollY;
-        let kineticOffset = 0;
+        <div class="contact-box">
+          <div class="contact-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </div>
+          <span class="contact-box-title">Schnellnachricht</span>
+          <a href="https://wa.me/4917661741105" target="_blank" rel="noopener noreferrer" class="contact-box-value">WhatsApp Chat starten</a>
+        </div>
 
-        window.addEventListener('scroll', () => {
-            const currentScrollY = window.scrollY;
-            const delta = currentScrollY - lastScrollY;
-            kineticOffset -= delta * 0.15;
-            lastScrollY = currentScrollY;
-        }, { passive: true });
+        <div class="contact-box">
+          <div class="contact-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <span class="contact-box-title">Adresse</span>
+          <span class="contact-box-value" style="font-size: 0.95rem;">Jacob-Schiff-Straße 19, 60433 Frankfurt</span>
+        </div>
 
-        function updateKinetic() {
-            kineticOffset += 0.4; // Ambient drift
-            if (kineticOffset < -1000) kineticOffset = 0;
-            if (kineticTrack) {
-                kineticTrack.style.transform = `translateX(${kineticOffset}px)`;
-            }
-            requestAnimationFrame(updateKinetic);
+      </div>
+
+      <div class="hours-notice-bar">
+        <p class="hours-text">
+          Hinweis zu den Öffnungszeiten: Aktuelle Einsatzzeiten & Routenführung finden Sie direkt bei Google Maps.
+        </p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Moritz%20Wallat%20Gartenpflege%20Jacob-Schiff-Stra%C3%9Fe%2019%2C%2060433%20Frankfurt-Mitte-Nord" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="font-size: 0.875rem;">
+          Route auf Google Maps öffnen
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Legal Footer -->
+  <footer class="site-footer">
+    <div class="section-container">
+      <p class="footer-disclaimer">
+        Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+      </p>
+      <p class="footer-copy">
+        &copy; Moritz Wallat Gartenpflege • Frankfurt-Mitte-Nord
+      </p>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom CTA Dock -->
+  <div class="mobile-bottom-bar" aria-label="Quick Actions">
+    <a href="tel:+4917661741105" class="mobile-bar-btn accent-btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Anrufen
+    </a>
+    <a href="https://wa.me/4917661741105" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      WhatsApp
+    </a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Moritz%20Wallat%20Gartenpflege%20Jacob-Schiff-Stra%C3%9Fe%2019%2C%2060433%20Frankfurt-Mitte-Nord" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
+      Route
+    </a>
+  </div>
+
+  <!-- Toast Notification System -->
+  <div class="toast-container">
+    <div id="toast" class="toast">Adresse in die Zwischenablage kopiert!</div>
+  </div>
+
+  <script>
+    function copyAddress() {
+      const addressText = "Moritz Wallat Gartenpflege, Jacob-Schiff-Straße 19, 60433 Frankfurt-Mitte-Nord";
+      navigator.clipboard.writeText(addressText).then(() => {
+        const toast = document.getElementById('toast');
+        toast.classList.add('show');
+        setTimeout(() => {
+          toast.classList.remove('show');
+        }, 3000);
+      }).catch(err => {
+        console.error('Kopieren fehlgeschlagen: ', err);
+      });
+    }
+  </script>
+
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
         }
-        requestAnimationFrame(updateKinetic);
-
-        // 3D Tilt Effect on Desktop Hero Card
-        const heroCard = document.getElementById('hero-card');
-        const sceneContainer = document.querySelector('.scene-container');
-
-        if (window.matchMedia('(min-width: 769px)').matches && heroCard && sceneContainer) {
-            sceneContainer.addEventListener('mousemove', (e) => {
-                const rect = sceneContainer.getBoundingClientRect();
-                const x = e.clientX - rect.left;
-                const y = e.clientY - rect.top;
-                const centerX = rect.width / 2;
-                const centerY = rect.height / 2;
-                const rotateX = ((y - centerY) / centerY) * -7 + 5;
-                const rotateY = ((x - centerX) / centerX) * 7 - 10;
-                heroCard.style.transform = `rotateY(${rotateY}deg) rotateX(${rotateX}deg)`;
-            });
-
-            sceneContainer.addEventListener('mouseleave', () => {
-                heroCard.style.transform = `rotateY(-10deg) rotateX(5deg)`;
-            });
-        }
-
-        // Copy Address Toast Function
-        function copyAddress() {
-            const addressText = "Jacob-Schiff-Straße 19, 60433 Frankfurt-Mitte-Nord";
-            navigator.clipboard.writeText(addressText).then(() => {
-                const toast = document.getElementById('toast');
-                toast.classList.add('show');
-                setTimeout(() => {
-                    toast.classList.remove('show');
-                }, 2500);
-            }).catch(err => {
-                console.error('Konnte Adresse nicht kopieren', err);
-            });
-        }
-    </script>
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
 </body>
 </html>
