@@ -1,48 +1,52 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" class="scroll-smooth">
 <head>
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="description" content="Bia Barbosa Wellness in Stuttgart. Bewertet mit 5★ (10 Google-Bewertungen). Direkt anrufen oder Route starten.">
-  <meta property="og:title" content="Bia Barbosa Wellness — Massage spa in Stuttgart">
-  <meta property="og:description" content="Bia Barbosa Wellness in Stuttgart. Bewertet mit 5★ (10 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta property="og:title" content="Bia Barbosa Wellness — Massagestudio in Stuttgart">
+  <meta property="og:description" content="Bia Barbosa Wellness in Stuttgart. Bewertet mit 5★ (10 Google-Bewertungen).">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bia Barbosa Wellness – Stuttgart</title>
+    <title>Bia Barbosa Wellness — Massage & Entspannung in Stuttgart</title>
+    <meta name="description" content="Professionelle Massage und tiefe Entspannung im Herzen von Stuttgart. Eingang durch Cryopoin, Olgastraße 43. Buchen Sie jetzt Ihre Auszeit.">
     <link rel="stylesheet" href="../fonts/fonts.css">
     <style>
         :root {
-            --bg-primary: #f9f6f0;
-            --bg-secondary: #f0ebe1;
-            --bg-card: #ffffff;
-            --text-main: #2c2925;
-            --text-muted: #6e675f;
-            --accent: #8c6d53;
-            --accent-hover: #735741;
-            --accent-light: #f5efe8;
-            --border-color: #e3dcd0;
-            --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            --color-bg-dark: #151714;
+            --color-surface-dark: #20241E;
+            --color-bg-light: #F6F5F0;
+            --color-surface-light: #ECEADF;
+            --color-ink-dark: #15181F;
+            --color-ink-bright: #F5F3EE;
+            --color-accent: #CBB187;
+            --color-accent-hover: #b89c72;
+            --color-border-dark: rgba(245, 243, 238, 0.15);
+            --color-border-light: rgba(21, 24, 31, 0.12);
+            --font-serif: "Cormorant Garamond", Georgia, serif;
+            --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+            --radius-sculpted: clamp(24px, 3vw, 40px);
         }
 
-        * {
+        *, *::before, *::after {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
         }
 
         body {
-            font-family: "Plus Jakarta Sans", system-ui, sans-serif;
-            background-color: var(--bg-primary);
-            color: var(--text-main);
+            font-family: var(--font-sans);
+            background-color: var(--color-bg-dark);
+            color: var(--color-ink-bright);
             line-height: 1.6;
             overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
         }
 
         h1, h2, h3, h4 {
-            font-family: "Cormorant Garamond", Georgia, serif;
+            font-family: var(--font-serif);
             font-weight: 600;
             letter-spacing: -0.02em;
         }
@@ -52,545 +56,874 @@
             text-decoration: none;
         }
 
-        /* Layout & Navigation */
-        header {
-            position: sticky;
-            top: 0;
-            background-color: rgba(249, 246, 240, 0.95);
-            backdrop-filter: blur(8px);
-            border-bottom: 1px solid var(--border-color);
-            z-index: 100;
-            padding: 1rem 1.5rem;
-        }
-
+        /* --- FLOATING NAVBAR --- */
         .nav-container {
+            position: fixed;
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 92%;
             max-width: 1200px;
-            margin: 0 auto;
+            z-index: 100;
+            background: rgba(21, 23, 20, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--color-border-dark);
+            border-radius: 9999px;
+            padding: 0.75rem 1.5rem;
             display: flex;
+            align-items: center;
             justify-content: space-between;
-            align-items: center;
         }
 
-        .brand-name {
-            font-family: "Cormorant Garamond", Georgia, serif;
-            font-size: 1.25rem;
-            font-weight: 700;
-            letter-spacing: -0.01em;
-        }
-
-        .nav-actions {
+        .nav-brand {
             display: flex;
-            gap: 1rem;
             align-items: center;
+            gap: 0.75rem;
         }
 
-        /* Buttons & CTAs */
-        .btn {
-            display: inline-flex;
+        .nav-monogram {
+            width: 32px;
+            height: 32px;
+            background: var(--color-accent);
+            color: var(--color-bg-dark);
+            border-radius: 50%;
+            display: flex;
             align-items: center;
             justify-content: center;
-            gap: 0.5rem;
-            padding: 0.75rem 1.5rem;
-            border-radius: 50px;
-            font-size: 0.95rem;
+            font-family: var(--font-serif);
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        .nav-title {
+            font-family: var(--font-serif);
+            font-size: 1.1rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            color: var(--color-ink-bright);
+        }
+
+        .nav-links {
+            display: none;
+            gap: 2rem;
+            font-size: 0.9rem;
             font-weight: 500;
-            cursor: pointer;
-            transition: var(--transition);
-            border: 1px solid transparent;
-            min-height: 44px;
-            min-width: 44px;
+            color: rgba(245, 243, 238, 0.8);
         }
 
-        .btn-primary {
-            background-color: var(--accent);
-            color: #ffffff;
-        }
-
-        .btn-primary:hover {
-            background-color: var(--accent-hover);
-        }
-
-        .btn-outline {
-            background-color: transparent;
-            border-color: var(--accent);
-            color: var(--accent);
-        }
-
-        .btn-outline:hover {
-            background-color: var(--accent-light);
-        }
-
-        /* Hero Section */
-        .hero {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 4rem 1.5rem 3rem;
-            display: grid;
-            grid-template-columns: 1.2fr 0.8fr;
-            gap: 3rem;
-            align-items: center;
-        }
-
-        @media (max-width: 900px) {
-            .hero {
-                grid-template-columns: 1fr;
-                padding: 2.5rem 1.5rem 2rem;
-                gap: 2rem;
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
             }
         }
 
-        .location-pill {
+        .nav-links a:hover {
+            color: var(--color-accent);
+            transition: color 0.2s ease;
+        }
+
+        .btn-accent {
+            background-color: var(--color-accent);
+            color: var(--color-bg-dark);
+            padding: 0.6rem 1.25rem;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-accent:hover {
+            background-color: var(--color-accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-dark-glass {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--color-border-dark);
+            color: var(--color-ink-bright);
+            padding: 0.6rem 1.25rem;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: background 0.2s ease, border-color 0.2s ease;
+        }
+
+        .btn-dark-glass:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--color-accent);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            position: relative;
+            padding-top: clamp(6.5rem, 10vw, 8.5rem);
+            padding-bottom: clamp(3rem, 5vw, 4.5rem);
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+            text-align: center;
+            opacity: 0;
+            animation: heroFadeIn 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .hero-rating-pill {
             display: inline-flex;
-            width: fit-content;
             align-items: center;
             gap: 0.5rem;
-            background-color: var(--bg-secondary);
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--color-border-dark);
             padding: 0.4rem 1rem;
-            border-radius: 50px;
+            border-radius: 9999px;
             font-size: 0.85rem;
-            color: var(--text-muted);
             margin-bottom: 1.5rem;
-            border: 1px solid var(--border-color);
+            color: rgba(245, 243, 238, 0.9);
+        }
+
+        .hero-rating-pill span {
+            color: var(--color-accent);
         }
 
         .hero h1 {
-            font-size: clamp(2.75rem, 5vw, 4.5rem);
+            font-size: clamp(2.75rem, 6vw, 5rem);
             line-height: 1.1;
             margin-bottom: 1.5rem;
-            color: var(--text-main);
+            color: var(--color-ink-bright);
+            animation: heroSlideUp 1s cubic-bezier(0.16, 1, 0.3, 1) 0.12s forwards;
+            opacity: 0;
         }
 
         .hero p {
-            font-size: 1.125rem;
-            color: var(--text-muted);
-            margin-bottom: 2rem;
-            max-width: 38rem;
+            font-size: clamp(1rem, 1.5vw, 1.25rem);
+            color: rgba(245, 243, 238, 0.75);
+            max-width: 600px;
+            margin: 0 auto 2.5rem auto;
+            animation: heroSlideUp 1s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards;
+            opacity: 0;
         }
 
         .hero-cta-group {
             display: flex;
             flex-wrap: wrap;
+            justify-content: center;
             gap: 1rem;
+            margin-bottom: 4rem;
+            animation: heroSlideUp 1s cubic-bezier(0.16, 1, 0.3, 1) 0.28s forwards;
+            opacity: 0;
         }
 
-        /* Hero Graphic Element (Spa & Wellness motif via CSS/SVG) */
-        .hero-graphic {
-            background-color: var(--bg-secondary);
-            border-radius: 24px;
-            padding: 3rem 2rem;
+        /* --- HERO INFO DOCK --- */
+        .hero-dock {
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 92%;
+            background: rgba(21, 23, 20, 0.8);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--color-border-dark);
+            border-radius: 20px;
+            padding: 1.5rem;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            animation: heroSlideUp 1s cubic-bezier(0.16, 1, 0.3, 1) 0.35s forwards;
+            opacity: 0;
+        }
+
+        @media (min-width: 900px) {
+            .hero-dock {
+                grid-template-columns: 1fr 1.2fr 1fr;
+                align-items: center;
+                padding: 1.75rem 2rem;
+            }
+        }
+
+        .dock-item {
             display: flex;
             flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            position: relative;
-            border: 1px solid var(--border-color);
-            min-height: 360px;
-            overflow: hidden;
-        }
-
-        .wellness-badge {
-            background-color: var(--bg-card);
-            padding: 1.5rem;
-            border-radius: 16px;
-            box-shadow: 0 10px 30px rgba(44, 41, 37, 0.05);
-            text-align: center;
-            width: 100%;
-            max-width: 300px;
-            z-index: 2;
-            border: 1px solid var(--border-color);
-        }
-
-        .rating-stars {
-            color: #d4a373;
-            font-size: 1.25rem;
-            margin-bottom: 0.5rem;
-            letter-spacing: 2px;
-        }
-
-        .rating-text {
+            gap: 0.35rem;
             font-size: 0.9rem;
-            color: var(--text-muted);
+        }
+
+        .dock-item .label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--color-accent);
+            font-weight: 600;
+        }
+
+        .dock-item .value {
+            color: var(--color-ink-bright);
             font-weight: 500;
         }
 
-        .organic-shape {
-            position: absolute;
-            width: 240px;
-            height: 240px;
-            background: linear-gradient(135deg, #e3dcd0, #f0ebe1);
-            border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
-            z-index: 1;
-            opacity: 0.7;
+        .copy-address-btn {
+            background: none;
+            border: none;
+            color: var(--color-accent);
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 0;
+            text-align: left;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            margin-top: 0.25rem;
+            transition: opacity 0.2s;
         }
 
-        /* Sections General */
-        section {
-            padding: 5rem 1.5rem;
+        .copy-address-btn:hover {
+            opacity: 0.8;
+        }
+
+        /* --- SECTION 2: SCULPTED LIGHT --- */
+        .light-section {
+            background-color: var(--color-bg-light);
+            color: var(--color-ink-dark);
+            border-radius: var(--radius-sculpted) var(--radius-sculpted) 0 0;
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            box-shadow: 0 -20px 52px rgba(0, 0, 0, 0.28);
+            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+        }
+
+        .section-max {
             max-width: 1200px;
             margin: 0 auto;
-        
-}
+        }
 
         .section-header {
-            text-align: center;
-            max-width: 38rem;
-            margin: 0 auto 3.5rem;
+            margin-bottom: 4rem;
+            max-width: 700px;
+        }
+
+        .section-tag {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #8c734b;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: block;
         }
 
         .section-header h2 {
-            font-size: clamp(2rem, 3vw, 2.75rem);
-            margin-bottom: 1rem;
+            font-size: clamp(2.25rem, 4.5vw, 3.75rem);
+            line-height: 1.15;
+            color: var(--color-ink-dark);
         }
 
-        .section-header p {
-            color: var(--text-muted);
-            font-size: 1.05rem;
+        /* --- ASYMMETRIC SERVICE SHOWCASE --- */
+        .service-showcase {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+            border-top: 1px solid var(--color-border-light);
+            border-bottom: 1px solid var(--color-border-light);
         }
 
-        /* Services Grid */
-        .services-grid {
+        .service-row {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            grid-template-columns: 1fr;
+            padding: 2.5rem 0;
+            border-bottom: 1px solid var(--color-border-light);
+            gap: 1.5rem;
+            transition: background-color 0.3s ease;
+        }
+
+        .service-row:last-child {
+            border-bottom: none;
+        }
+
+        @media (min-width: 768px) {
+            .service-row {
+                grid-template-columns: 80px 1fr 1.5fr auto;
+                align-items: center;
+                gap: 2rem;
+                padding: 3rem 1rem;
+            }
+        }
+
+        .service-num {
+            font-family: var(--font-serif);
+            font-size: 1.25rem;
+            color: #8c734b;
+            font-weight: 600;
+        }
+
+        .service-title {
+            font-size: clamp(1.5rem, 2vw, 2rem);
+            font-family: var(--font-serif);
+            font-weight: 600;
+            color: var(--color-ink-dark);
+        }
+
+        .service-desc {
+            font-size: 0.95rem;
+            color: rgba(21, 24, 31, 0.75);
+            max-width: 450px;
+        }
+
+        .service-highlight-tile {
+            background: var(--color-surface-light);
+            padding: 2.5rem;
+            border-radius: 16px;
+            margin-top: 3rem;
+            border: 1px solid var(--color-border-light);
+            display: grid;
+            grid-template-columns: 1fr;
             gap: 2rem;
         }
 
-        .service-card {
-            background-color: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            padding: 2.5rem 2rem;
-            transition: var(--transition);
-        }
-
-        .service-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 30px rgba(44, 41, 37, 0.04);
-        }
-
-        .service-card h3 {
-            font-size: 1.5rem;
-            margin-bottom: 0.75rem;
-        }
-
-        .service-card p {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-        }
-
-        /* Atmosphere / Material Showcase */
-        .showcase {
-            background-color: var(--bg-secondary);
-            border-top: 1px solid var(--border-color);
-            border-bottom: 1px solid var(--border-color);
-            padding: 6rem 1.5rem;
-        }
-
-        .showcase-inner {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-            align-items: center;
-        }
-
-        @media (max-width: 768px) {
-            .showcase-inner {
-                grid-template-columns: 1fr;
-                gap: 2.5rem;
+        @media (min-width: 768px) {
+            .service-highlight-tile {
+                grid-template-columns: 1.5fr 1fr;
+                align-items: center;
             }
         }
 
-        .showcase-content h2 {
-            font-size: clamp(2rem, 3vw, 2.75rem);
-            margin-bottom: 1.5rem;
+        /* --- KINETIC TYPOGRAPHY BAND --- */
+        .kinetic-band {
+            background: var(--color-surface-dark);
+            color: var(--color-ink-bright);
+            padding: 4rem 0;
+            overflow: hidden;
+            position: relative;
+            width: 100%;
         }
 
-        .showcase-content p {
-            color: var(--text-muted);
-            margin-bottom: 1.5rem;
-            font-size: 1.05rem;
+        .kinetic-track {
+            display: flex;
+            white-space: nowrap;
+            gap: 3rem;
+            animation: scrollTicker 25s linear infinite;
+            font-family: var(--font-serif);
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            font-weight: 600;
+            color: rgba(245, 243, 238, 0.85);
         }
 
-        .swatches-grid {
+        .kinetic-track span {
+            display: inline-flex;
+            align-items: center;
+            gap: 3rem;
+        }
+
+        .kinetic-track span::after {
+            content: "—";
+            color: var(--color-accent);
+            font-weight: 400;
+            font-size: 2rem;
+        }
+
+        /* --- PRACTICAL INFO & FAQ SECTION --- */
+        .info-faq-section {
+            background-color: var(--color-bg-light);
+            color: var(--color-ink-dark);
+            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+        }
+
+        .info-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+
+        @media (min-width: 900px) {
+            .info-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 5rem;
+            }
+        }
+
+        .info-card {
+            background: var(--color-surface-light);
+            border: 1px solid var(--color-border-light);
+            border-radius: 20px;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100%;
+        }
+
+        .faq-list {
+            display: flex;
+            flex-direction: column;
             gap: 1rem;
         }
 
-        .swatch {
-            aspect-ratio: 1;
+        details {
+            background: var(--color-surface-light);
+            border: 1px solid var(--color-border-light);
             border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-            border: 1px solid rgba(0,0,0,0.05);
+            padding: 1.25rem 1.5rem;
+            transition: background 0.2s ease;
         }
 
-        .swatch-1 { background-color: #d4a373; }
-        .swatch-2 { background-color: #8c6d53; }
-        .swatch-3 { background-color: #f0ebe1; }
+        details[open] {
+            background: #ffffff;
+            border-color: rgba(21, 24, 31, 0.2);
+        }
 
-        /* Location & Hours Section */
-        .location-section {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
+        summary {
+            font-family: var(--font-serif);
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
             align-items: center;
+            color: var(--color-ink-dark);
         }
 
-        @media (max-width: 768px) {
-            .location-section {
-                grid-template-columns: 1fr;
-                gap: 2.5rem;
-            }
+        summary::-webkit-details-marker {
+            display: none;
         }
 
-        .location-card {
-            background-color: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 20px;
-            padding: 3rem 2.5rem;
+        summary::after {
+            content: "+";
+            font-size: 1.5rem;
+            font-family: var(--font-sans);
+            font-weight: 300;
+            color: #8c734b;
+            transition: transform 0.2s ease;
         }
 
-        .location-card h3 {
-            font-size: 2rem;
-            margin-bottom: 1.5rem;
+        details[open] summary::after {
+            transform: rotate(45deg);
         }
 
-        .address-block {
-            margin-bottom: 2rem;
-            font-style: normal;
-        }
-
-        .address-block p {
-            color: var(--text-muted);
-            font-size: 1.05rem;
-            line-height: 1.7;
-        }
-
-        .hours-notice {
-            background-color: var(--accent-light);
-            border-left: 3px solid var(--accent);
-            padding: 1.25rem;
-            border-radius: 0 12px 12px 0;
-            margin-bottom: 2rem;
+        details p {
+            margin-top: 1rem;
             font-size: 0.95rem;
-            color: var(--text-main);
-        }
-
-        /* Footer */
-        footer {
-            border-top: 1px solid var(--border-color);
-            background-color: var(--bg-secondary);
-            padding: 3rem 1.5rem;
-            text-align: center;
-        }
-
-        .footer-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            color: var(--text-muted);
-            font-size: 0.85rem;
+            color: rgba(21, 24, 31, 0.75);
             line-height: 1.6;
         }
 
-        .footer-content p + p {
-            margin-top: 0.5rem;
+        /* --- DEEP DARK CLOSING CONTACT & MAPS BAND --- */
+        .closing-band {
+            background-color: var(--color-bg-dark);
+            color: var(--color-ink-bright);
+            padding: clamp(5rem, 8vw, 8rem) 1.5rem;
+            border-top: 1px solid var(--color-border-dark);
+            text-align: center;
         }
 
-        /* Mobile Action Bar */
-        .mobile-bar {
-            display: none;
+        .closing-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .closing-content h2 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            margin-bottom: 1.5rem;
+            color: var(--color-ink-bright);
+        }
+
+        .closing-content p {
+            font-size: 1.1rem;
+            color: rgba(245, 243, 238, 0.75);
+            margin-bottom: 2.5rem;
+        }
+
+        .closing-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 4rem;
+        }
+
+        .footer-note {
+            font-size: 0.8rem;
+            color: rgba(245, 243, 238, 0.5);
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.5;
+            border-top: 1px solid var(--color-border-dark);
+            padding-top: 2rem;
+        }
+
+        /* --- MOBILE BOTTOM BAR --- */
+        .mobile-bottom-bar {
             position: fixed;
             bottom: 0;
             left: 0;
-            right: 0;
-            background-color: var(--bg-card);
-            border-top: 1px solid var(--border-color);
+            width: 100%;
+            background: rgba(21, 23, 20, 0.95);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid var(--color-border-dark);
             padding: 0.75rem 1rem;
-            z-index: 99;
-            box-shadow: 0 -4px 20px rgba(44, 41, 37, 0.05);
-        }
-
-        @media (max-width: 768px) {
-            .mobile-bar {
-                display: flex;
-                gap: 0.75rem;
-            }
-            body {
-                padding-bottom: 70px;
-            }
-        }
-
-        .mobile-btn {
-            flex: 1;
-            padding: 0.75rem;
-            border-radius: 10px;
-            text-align: center;
-            font-weight: 500;
-            font-size: 0.9rem;
-            display: inline-flex;
+            display: flex;
+            justify-content: space-around;
             align-items: center;
-            justify-content: center;
-            min-height: 44px;
+            z-index: 1000;
         }
 
-        .mobile-btn-call {
-            background-color: var(--accent-light);
-            color: var(--accent);
+        @media (min-width: 769px) {
+            .mobile-bottom-bar {
+                display: none;
+            }
         }
 
-        .mobile-btn-wa {
-            background-color: var(--accent);
-            color: #ffffff;
+        .mobile-bottom-bar a {
+            flex: 1;
+            text-align: center;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 0.5rem;
+            color: var(--color-ink-bright);
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.05);
+            margin: 0 0.25rem;
+        }
+
+        .mobile-bottom-bar a.primary {
+            background: var(--color-accent);
+            color: var(--color-bg-dark);
+        }
+
+        /* --- TOAST NOTIFICATION --- */
+        .toast {
+            position: fixed;
+            bottom: 5rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--color-accent);
+            color: var(--color-bg-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+            opacity: 0;
+            z-index: 2000;
+            pointer-events: none;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        /* --- ANIMATIONS --- */
+        @keyframes heroFadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes heroSlideUp {
+            from {
+                opacity: 0;
+                transform: translateY(24px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes scrollTicker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
         }
     </style>
-
-  <style id="v9-pixel-polish">
-    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
-    h1, h2, h3 { text-wrap: balance; }
-    p { text-wrap: pretty; }
-    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
-    ::selection { background: #B35C48; color: #FAF9F6; }
-    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 9998;
-      opacity: 0.028;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-      background-repeat: repeat;
-    }
-    @media (max-width: 768px) {
-      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
-        padding-bottom: max(12px, env(safe-area-inset-bottom));
-      }
-    }
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#CBB187;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#151714!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/massage.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#151714 68%,transparent) 0%,color-mix(in srgb,#151714 58%,transparent) 46%,color-mix(in srgb,#151714 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#CBB187;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#CBB187 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
   </style>
 </head>
 <body>
 
-    <header>
-        <div class="nav-container">
-            <span class="brand-name">Bia Barbosa Wellness</span>
-            <div class="nav-actions">
-                <a href="tel:+4917621963826" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Anrufen</a>
-            </div>
-        </div>
+    <!-- FLOATING NAVBAR -->
+    <header class="nav-container">
+        <a href="#" class="nav-brand">
+            <div class="nav-monogram">B</div>
+            <span class="nav-title">Bia Barbosa Wellness</span>
+        </a>
+        <nav class="nav-links">
+            <a href="#leistungen">Leistungen</a>
+            <a href="#studio">Standort</a>
+            <a href="#faq">Fragen</a>
+        </nav>
+        <a href="tel:+4917621963826" class="btn-accent">Jetzt anrufen</a>
     </header>
 
-    <main>
-        <!-- Hero Section -->
-        <section class="hero" style="padding-top: 2rem; padding-bottom: 3rem;">
-            <div>
-                <div class="location-pill">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                    Stuttgart
-                </div>
-                <h1>Ruhe und Entspannung in Stuttgart</h1>
-                <p>Erleben Sie professionelle Wellness-Behandlungen in einer ruhigen, geschützten Atmosphäre im Herzen von Stuttgart.</p>
-                <div class="hero-cta-group">
-                    <a href="tel:+4917621963826" class="btn btn-primary">Jetzt anrufen</a>
-                    <a href="https://wa.me/4917621963826" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Per WhatsApp schreiben</a>
-                </div>
+    <!-- HERO SECTION -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-content">
+            <div class="hero-rating-pill">
+                <span>★ 5.0 / 5.0</span> basierend auf 10 Google-Bewertungen
             </div>
-            <div class="hero-graphic">
-                <div class="organic-shape"></div>
-                <div class="wellness-badge">
-                    <div class="rating-stars">★★★★★</div>
-                    <div class="rating-text">5.0 von 5 Sternen</div>
-                    <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Basierend auf 10 Google-Bewertungen</div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Services Section (Strictly adhering to supplied facts: Massage spa) -->
-        <section style="background-color: var(--bg-secondary); max-width: 100%;">
-            <div style="max-width: 1200px; margin: 0 auto;">
-                <div class="section-header">
-                    <h2>Ganzheitliche Behandlungen</h2>
-                    <p>Sorgfältig abgestimmte Wellness- und Massageanwendungen für Ihr Wohlbefinden.</p>
-                </div>
-                <div class="services-grid">
-                    <div class="service-card">
-                        <h3>Wellness-Massagen</h3>
-                        <p>Individuell angepasste Massageanwendungen zur Lösung von Verspannungen und zur tiefen Entspannung von Körper und Geist.</p>
-                    </div>
-                    <div class="service-card">
-                        <h3>Entspannungsrituale</h3>
-                        <p>Achtsame Behandlungen in ruhiger Umgebung, die Ihnen helfen, dem Alltagsstress in Stuttgart zu entfliehen.</p>
-                    </div>
-                    <div class="service-card">
-                        <h3>Individuelle Betreuung</h3>
-                        <p>Persönliche und professionelle Begleitung in entspannter Atmosphäre – ganz auf Ihre individuellen Bedürfnisse abgestimmt.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Atmosphere / Color & Material Showcase -->
-        <div class="showcase">
-            <div class="showcase-inner">
-                <div class="showcase-content">
-                    <h2>Eine Oase der Ruhe</h2>
-                    <p>Bei Bia Barbosa Wellness erwartet Sie eine sorgfältig gestaltete Umgebung, die auf sanfte Erholung und absolute Entspannung ausgelegt ist.</p>
-                    <p>Besuchen Sie uns in Stuttgart und erleben Sie eine Auszeit, die alle Sinne anspricht.</p>
-                </div>
-                <div class="swatches-grid">
-                    <div class="swatch swatch-1"></div>
-                    <div class="swatch swatch-2"></div>
-                    <div class="swatch swatch-3"></div>
-                </div>
+            <h1>Massage & Entspannung in Stuttgart</h1>
+            <p>Erleben Sie ganzheitliche Regeneration, gezielte Lösung von Verspannungen und tiefe Ruhe in einer geschützten Wohlfühlatmosphäre.</p>
+            <div class="hero-cta-group">
+                <a href="https://wa.me/4917621963826" target="_blank" rel="noopener noreferrer" class="btn-accent">Per WhatsApp schreiben</a>
+                <a href="tel:+4917621963826" class="btn-dark-glass">Jetzt anrufen</a>
             </div>
         </div>
 
-        <!-- Location & Contact Section -->
-        <section>
-            <div class="location-section">
-                <div>
-                    <div class="section-header" style="text-align: left; margin: 0 0 2rem 0;">
-                        <h2>Ihr Weg zu uns</h2>
-                        <p>Wir freuen uns darauf, Sie persönlich in Stuttgart begrüßen zu dürfen.</p>
-                    </div>
-                    <div class="hours-notice">
-                        Bitte beachten Sie die tagesaktuellen Öffnungszeiten auf Google Maps, bevor Sie uns besuchen.
-                    </div>
-                    <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
-                        <a href="https://www.google.com/maps/search/?api=1&query=Bia%20Barbosa%20Wellness&query_place_id=ChIJOYDJafLFmUcRRC6v_BSndic" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
-                    </div>
+        <!-- HERO INFO DOCK -->
+        <div class="hero-dock">
+            <div class="dock-item">
+                <span class="label">Atmosphäre</span>
+                <span class="value">Fachbereich: Massage & Entspannung</span>
+                <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Massage &amp; Entspannung">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="34" r="22" stroke="#CBB187" stroke-width="1.2" stroke-opacity="0.35" class="tv10-ripple-1"/><ellipse cx="32" cy="45" rx="16" ry="5.5" stroke="currentColor" stroke-width="1.9"/><ellipse cx="32" cy="35.5" rx="12" ry="4.5" stroke="currentColor" stroke-width="1.9"/><ellipse cx="32" cy="27" rx="8" ry="3.5" stroke="#CBB187" stroke-width="2"/><path d="M32 14 C35 17, 35 20, 32 22 C29 20, 29 17, 32 14 Z" fill="#CBB187" class="tv10-pulse"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Massage &amp; Entspannung</span>
+      <span class="tv10-sub">Wohlbefinden · Lockerung · Ruhe</span>
+    </div>
+  </div>
+            </div>
+            <div class="dock-item">
+                <span class="label">Anschrift</span>
+                <span class="value">Eingang durch Cryopoin<br>Olgastraße 43, 70182 Stuttgart</span>
+                <button class="copy-address-btn" onclick="copyAddress()">
+                    <span>Adresse kopieren</span>
+                </button>
+            </div>
+            <div class="dock-item">
+                <span class="label">Direktkontakt & Route</span>
+                <span class="value">+49 176 21963826</span>
+                <a href="https://www.google.com/maps/search/?api=1&query=Bia%20Barbosa%20Wellness&query_place_id=ChIJOYDJafLFmUcRRC6v_BSndic" target="_blank" rel="noopener noreferrer" class="copy-address-btn">
+                    <span>Route auf Google Maps öffnen →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCULPTED LIGHT SECTION 2 -->
+    <section class="light-section" id="leistungen">
+        <div class="section-max">
+            <div class="section-header">
+                <span class="section-tag">Individuelle Behandlungen</span>
+                <h2>Sorgsam abgestimmt auf Ihre körperliche Erholung.</h2>
+            </div>
+
+            <!-- ASYMMETRIC SERVICE SHOWCASE -->
+            <div class="service-showcase">
+                <div class="service-row">
+                    <div class="service-num">01</div>
+                    <div class="service-title">Klassische Massage</div>
+                    <div class="service-desc">Löst gezielt muskuläre Verhärtungen, fördert die Durchblutung und stellt das körperliche Gleichgewicht wieder her.</div>
+                    <div><a href="https://wa.me/4917621963826" target="_blank" rel="noopener noreferrer" class="btn-dark-glass" style="border-color: var(--color-border-light); color: var(--color-ink-dark);">Termin anfragen</a></div>
                 </div>
-                <div>
-                    <div class="location-card">
-                        <h3>Standort</h3>
-                        <address class="address-block">
-                            <p><strong>Bia Barbosa Wellness</strong></p>
-                            <p>Eingang durch Cryopoin</p>
-                            <p>Olgastraße 43</p>
-                            <p>70182 Stuttgart</p>
-                        </address>
-                        <div style="display: flex; flex-direction: column; gap: 1rem;">
-                            <a href="tel:+4917621963826" class="btn btn-outline" style="justify-content: center;">+49 176 21963826 anrufen</a>
-                            <a href="https://wa.me/4917621963826" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="justify-content: center;">Via WhatsApp kontaktieren</a>
-                        </div>
-                    </div>
+                <div class="service-row">
+                    <div class="service-num">02</div>
+                    <div class="service-title">Entspannungsmassage</div>
+                    <div class="service-desc">Sanfte, harmonisierende Griffe beruhigen das Nervensystem und lassen den Alltagsstress vollständig abfallen.</div>
+                    <div><a href="https://wa.me/4917621963826" target="_blank" rel="noopener noreferrer" class="btn-dark-glass" style="border-color: var(--color-border-light); color: var(--color-ink-dark);">Termin anfragen</a></div>
+                </div>
+                <div class="service-row">
+                    <div class="service-num">03</div>
+                    <div class="service-title">Regenerative Tiefenpflege</div>
+                    <div class="service-desc">Intensive Behandlung zur Entlastung beanspruchter Körperregionen und zur Unterstützung der natürlichen Regeneration.</div>
+                    <div><a href="https://wa.me/4917621963826" target="_blank" rel="noopener noreferrer" class="btn-dark-glass" style="border-color: var(--color-border-light); color: var(--color-ink-dark);">Termin anfragen</a></div>
+                </div>
+                <div class="service-row">
+                    <div class="service-num">04</div>
+                    <div class="service-title">Achtsame Auszeit</div>
+                    <div class="service-desc">Kombinierte Techniken für tiefenwirksame Erholung, maßgeschneidert auf Ihre persönlichen Bedürfnisse.</div>
+                    <div><a href="https://wa.me/4917621963826" target="_blank" rel="noopener noreferrer" class="btn-dark-glass" style="border-color: var(--color-border-light); color: var(--color-ink-dark);">Termin anfragen</a></div>
                 </div>
             </div>
-        </section>
-    </main>
 
-    <footer>
-        <div class="footer-content">
-            <p><strong>Bia Barbosa Wellness</strong> &bull; Eingang durch Cryopoin, Olgastraße 43, 70182 Stuttgart</p>
-            <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+            <div class="service-highlight-tile">
+                <div>
+                    <span class="section-tag">Persönlicher Hinweis</span>
+                    <h3 style="font-family: var(--font-serif); font-size: 1.75rem; color: var(--color-ink-dark); margin-top: 0.5rem;">Ihre Wohlfühloase in Stuttgart</h3>
+                    <p style="margin-top: 1rem; color: rgba(21, 24, 31, 0.75);">Jede Anwendung bei Bia Barbosa Wellness ist darauf ausgerichtet, Ihnen einen Moment ungestörter Ruhe zu schenken. Genießen Sie professionelle Betreuung in privatem Ambiente.</p>
+                </div>
+                <div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Bia%20Barbosa%20Wellness&query_place_id=ChIJOYDJafLFmUcRRC6v_BSndic" target="_blank" rel="noopener noreferrer" class="btn-accent" style="display: inline-block; text-align: center;">Standort auf Google Maps</a>
+                </div>
+            </div>
         </div>
-    </footer>
+    </section>
 
-    <!-- Mobile Sticky Action Bar -->
-    <div class="mobile-bar">
-        <a href="tel:+4917621963826" class="mobile-btn mobile-btn-call">Anrufen</a>
-        <a href="https://wa.me/4917621963826" target="_blank" rel="noopener noreferrer" class="mobile-btn mobile-btn-wa">WhatsApp</a>
+    <!-- KINETIC TYPOGRAPHY BAND -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            <span>Tiefe Entspannung</span>
+            <span>Fachbereich Massage</span>
+            <span>Stuttgart Olgastraße</span>
+            <span>Bia Barbosa Wellness</span>
+            <span>Tiefe Entspannung</span>
+            <span>Fachbereich Massage</span>
+            <span>Stuttgart Olgastraße</span>
+            <span>Bia Barbosa Wellness</span>
+        </div>
     </div>
 
+    <!-- PRACTICAL INFO & FAQ SECTION -->
+    <section class="info-faq-section" id="studio">
+        <div class="section-max">
+            <div class="section-header">
+                <span class="section-tag">Wichtige Hinweise & FAQ</span>
+                <h2>Antworten auf häufige Fragen zu Ihrem Besuch.</h2>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <div>
+                        <span class="section-tag">Standortinformation</span>
+                        <h3 style="font-family: var(--font-serif); font-size: 1.5rem; color: var(--color-ink-dark); margin: 0.5rem 0 1rem 0;">So finden Sie uns</h3>
+                        <p style="color: rgba(21, 24, 31, 0.75); line-height: 1.6; margin-bottom: 1.5rem;">Das Studio befindet sich zentral in Stuttgart. Der Eingang erfolgt bequem direkt durch Cryopoin in der Olgastraße 43. Parkmöglichkeiten und Anbindungen an den öffentlichen Nahverkehr befinden sich in unmittelbarer Umgebung.</p>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Bia%20Barbosa%20Wellness&query_place_id=ChIJOYDJafLFmUcRRC6v_BSndic" target="_blank" rel="noopener noreferrer" class="btn-dark-glass" style="border-color: var(--color-border-light); color: var(--color-ink-dark); display: inline-block; text-align: center;">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
+                </div>
+
+                <div class="faq-list" id="faq">
+                    <details>
+                        <summary>Wie vereinbare ich einen Termin?</summary>
+                        <p>Termine können ganz unkompliziert telefonisch oder über unseren WhatsApp-Direktkontakt vereinbart werden. Wir stimmen Ihre Auszeit individuell mit Ihnen ab.</p>
+                    </details>
+                    <details>
+                        <summary>Wo befindet sich der Eingang?</summary>
+                        <p>Sie finden uns in der Olgastraße 43 in 70182 Stuttgart. Der Zugang erfolgt direkt durch die Räumlichkeiten von Cryopoin.</p>
+                    </details>
+                    <details>
+                        <summary>Was sollte ich zum Termin mitbringen?</summary>
+                        <p>Sie müssen nichts Spezielles mitbringen. Handtücher und eine ruhige, entspannte Umgebung stehen selbstverständlich für Sie bereit.</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEEP DARK CLOSING CONTACT & MAPS BAND -->
+    <section class="closing-band">
+        <div class="closing-content">
+            <span class="section-tag">Bereit für Ihre Auszeit?</span>
+            <h2>Gönnen Sie Ihrem Körper die Entspannung, die er verdient.</h2>
+            <p>Kontaktieren Sie uns jetzt für eine persönliche Terminabsprache in Stuttgart.</p>
+            <div class="closing-actions">
+                <a href="https://wa.me/4917621963826" target="_blank" rel="noopener noreferrer" class="btn-accent">Per WhatsApp schreiben</a>
+                <a href="tel:+4917621963826" class="btn-dark-glass">Jetzt anrufen</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Bia%20Barbosa%20Wellness&query_place_id=ChIJOYDJafLFmUcRRC6v_BSndic" target="_blank" rel="noopener noreferrer" class="btn-dark-glass">Route starten</a>
+            </div>
+            <div class="footer-note">
+                Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+            </div>
+        </div>
+    </section>
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+4917621963826">Anrufen</a>
+        <a href="https://wa.me/4917621963826" target="_blank" rel="noopener noreferrer" class="primary">WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Bia%20Barbosa%20Wellness&query_place_id=ChIJOYDJafLFmUcRRC6v_BSndic" target="_blank" rel="noopener noreferrer">Route</a>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="toast">Adresse in Zwischenablage kopiert</div>
+
+    <script>
+        function copyAddress() {
+            const addressText = "Eingang durch Cryopoin, Olgastraße 43, 70182 Stuttgart";
+            navigator.clipboard.writeText(addressText).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 2500);
+            }).catch(err => {
+                console.error('Fehler beim Kopieren: ', err);
+            });
+        }
+    </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
 </body>
 </html>
