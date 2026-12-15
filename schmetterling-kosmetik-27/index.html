@@ -1,1320 +1,354 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
-  <meta property="og:title" content="Schmetterling Kosmetik — Facial spa in Berlin-Berlin-Pankow">
-  <meta property="og:description" content="Schmetterling Kosmetik in Berlin-Berlin-Pankow. Bewertet mit 5★ (44 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <title>Schmetterling Kosmetik — Kosmetik- &amp; Gesichtsbehandlungsstudio (Berlin-Berlin-Pankow)</title>
+  <meta name="description" content="Schmetterling Kosmetik in Berlin-Berlin-Pankow. 5 von 5 Sternen (44 Google-Bewertungen).">
+  <meta property="og:title" content="Schmetterling Kosmetik — Kosmetik- &amp; Gesichtsbehandlungsstudio (Berlin-Berlin-Pankow)">
+  <meta property="og:description" content="Schmetterling Kosmetik in Berlin-Berlin-Pankow. 5 von 5 Sternen (44 Google-Bewertungen).">
   <meta property="og:type" content="website">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ES%3C%2Ftext%3E%3C%2Fsvg%3E">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Schmetterling Kosmetik | Facial Spa Berlin-Berlin-Pankow</title>
-    <meta name="description" content="Exklusive Gesichtsbehandlungen und professionelle Kosmetik in Berlin-Berlin-Pankow. Entspannen Sie bei Schmetterling Kosmetik.">
-    <link rel="stylesheet" href="../fonts/fonts.css">
-    <style>
-        :root {
-            --canvas: #F5F7F4;
-            --surface: #EAEFE8;
-            --surface-deep: #DCE5D9;
-            --pine-showcase: #121C17;
-            --pine-card: #1A2822;
-            --ink: #18231D;
-            --ink-light: #F4F2ED;
-            --muted: #526259;
-            --muted-dark: #A4B5AC;
-            --hairline: rgba(24, 35, 29, 0.10);
-            --hairline-dark: rgba(244, 242, 237, 0.12);
-            --accent: #366D55;
-            --accent-hover: #2B5743;
-            --accent-light: #E2ECE7;
-            --specular: rgba(54, 109, 85, 0.22);
-            --shadow-soft: 0 20px 40px -15px rgba(24, 35, 29, 0.08);
-            --shadow-3d: 0 30px 60px -12px rgba(18, 28, 23, 0.35), 0 18px 36px -18px rgba(54, 109, 85, 0.25);
-            --font-serif: "Fraunces", Georgia, serif;
-            --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
-            --radius-outer: 24px;
-            --radius-inner: 16px;
-        }
-
-        *, *::before, *::after {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        html {
-            scroll-behavior: smooth;
-            font-size: 16px;
-        }
-
-        body {
-            font-family: var(--font-sans);
-            background-color: var(--canvas);
-            color: var(--ink);
-            line-height: 1.6;
-            overflow-x: hidden;
-            -webkit-font-smoothing: antialiased;
-            padding-bottom: env(safe-area-inset-bottom);
-        }
-
-        /* 2px Reading Progress Bar */
-        .progress-bar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            height: 2px;
-            background-color: var(--accent);
-            width: 0%;
-            z-index: 1000;
-            transition: width 0.1s linear;
-        }
-
-        /* Sticky Navigation */
-        .site-header {
-            position: fixed;
-            top: 2px;
-            left: 0;
-            right: 0;
-            z-index: 900;
-            background: rgba(245, 247, 244, 0.85);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--hairline);
-            transition: background 0.3s ease, border-color 0.3s ease;
-        }
-
-        .header-container {
-            max-width: 1320px;
-            margin: 0 auto;
-            padding: 0.85rem 2rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .brand-logo {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.75rem;
-            text-decoration: none;
-            color: var(--ink);
-        }
-
-        .brand-icon {
-            width: 36px;
-            height: 36px;
-            background: var(--accent);
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #fff;
-            box-shadow: 0 4px 12px rgba(54, 109, 85, 0.3);
-        }
-
-        .brand-text {
-            font-family: var(--font-serif);
-            font-weight: 700;
-            font-size: 1.15rem;
-            letter-spacing: -0.02em;
-        }
-
-        .nav-actions {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .btn-primary {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.5rem;
-            background-color: var(--accent);
-            color: #fff;
-            padding: 0.7rem 1.4rem;
-            border-radius: 50px;
-            font-weight: 600;
-            font-size: 0.925rem;
-            text-decoration: none;
-            transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease, box-shadow 0.2s ease;
-            box-shadow: 0 4px 14px rgba(54, 109, 85, 0.25);
-            border: none;
-            cursor: pointer;
-            min-height: 44px;
-            min-width: 44px;
-        }
-
-        .btn-primary:hover {
-            background-color: var(--accent-hover);
-            transform: translateY(-1px);
-            box-shadow: 0 6px 20px rgba(54, 109, 85, 0.35);
-        }
-
-        .btn-primary:active {
-            transform: scale(0.98);
-        }
-
-        .btn-ghost {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.5rem;
-            background-color: transparent;
-            color: var(--ink);
-            padding: 0.7rem 1.4rem;
-            border-radius: 50px;
-            font-weight: 600;
-            font-size: 0.925rem;
-            text-decoration: none;
-            border: 1px solid var(--hairline);
-            transition: all 0.2s ease;
-            min-height: 44px;
-        }
-
-        .btn-ghost:hover {
-            border-color: var(--accent);
-            background-color: var(--accent-light);
-            color: var(--accent-hover);
-        }
-
-        /* Hero Section */
-        .hero {
-            padding: clamp(6rem, 9vw, 8rem) 2rem clamp(3rem, 5.5vw, 4.75rem);
-            max-width: 1320px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1.1fr 0.9fr;
-            align-items: center;
-            gap: 4rem;
-            position: relative;
-        }
-
-        .hero-content {
-            display: flex;
-            flex-direction: column;
-            gap: 1.75rem;
-            z-index: 2;
-        }
-
-        .trust-pill {
-            display: inline-flex;
-            width: fit-content;
-            max-width: 100%;
-            align-items: center;
-            gap: 0.6rem;
-            background-color: var(--surface);
-            border: 1px solid var(--hairline);
-            padding: 0.4rem 1rem;
-            border-radius: 50px;
-            font-size: 0.85rem;
-            font-weight: 500;
-            color: var(--muted);
-        }
-
-        .pulse-dot {
-            width: 8px;
-            height: 8px;
-            background-color: var(--accent);
-            border-radius: 50%;
-            position: relative;
-        }
-
-        .pulse-dot::after {
-            content: '';
-            position: absolute;
-            top: -4px;
-            left: -4px;
-            right: -4px;
-            bottom: -4px;
-            border: 1px solid var(--accent);
-            border-radius: 50%;
-            animation: pulseRing 2s infinite cubic-bezier(0.16, 1, 0.3, 1);
-        }
-
-        @keyframes pulseRing {
-            0% { transform: scale(0.8); opacity: 1; }
-            100% { transform: scale(2.2); opacity: 0; }
-        }
-
-        h1 {
-            font-family: var(--font-serif);
-            font-size: clamp(2.7rem, 5.2vw, 4.2rem);
-            font-weight: 700;
-            line-height: 1.05;
-            letter-spacing: -0.03em;
-            color: var(--ink);
-        }
-
-        .hero-promise {
-            font-size: clamp(1.05rem, 1.4vw, 1.2rem);
-            color: var(--muted);
-            max-width: 60ch;
-            line-height: 1.6;
-        }
-
-        .hero-actions {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            flex-wrap: wrap;
-            margin-top: 0.5rem;
-        }
-
-        /* Hero 3D Monolith Stage */
-        .hero-stage {
-            perspective: 1200px;
-            position: relative;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 2rem 0;
-        }
-
-        .monolith-card {
-            width: 100%;
-            max-width: 440px;
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-outer);
-            padding: 2.25rem;
-            position: relative;
-            transform-style: preserve-3d;
-            transform: rotateY(-10deg) rotateX(5deg);
-            transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.5s ease;
-            box-shadow: var(--shadow-3d);
-            overflow: visible;
-        }
-
-        /* Recessed architectural back-plate at translateZ(-24px) */
-        .monolith-card::before {
-            content: '';
-            position: absolute;
-            inset: -12px;
-            background: var(--surface-deep);
-            border-radius: calc(var(--radius-outer) + 6px);
-            transform: translateZ(-24px);
-            z-index: -1;
-            border: 1px solid var(--hairline);
-            opacity: 0.7;
-        }
-
-        /* Inner overflow-hidden container for sheen layer */
-        .monolith-inner {
-            position: relative;
-            overflow: hidden;
-            border-radius: var(--radius-inner);
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-            transform: translateZ(0);
-        }
-
-        .specular-sheen {
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), var(--specular) 0%, transparent 70%);
-            pointer-events: none;
-            opacity: 0;
-            transition: opacity 0.3s ease;
-            mix-blend-mode: overlay;
-        }
-
-        .monolith-card:hover .specular-sheen {
-            opacity: 1;
-        }
-
-        /* Floating corner badge at translateZ(48px) */
-        .floating-badge {
-            position: absolute;
-            top: -24px;
-            right: -16px;
-            background: var(--accent);
-            color: #fff;
-            padding: 0.6rem 1.1rem;
-            border-radius: 50px;
-            font-size: 0.8rem;
-            font-weight: 700;
-            letter-spacing: 0.02em;
-            transform: translateZ(48px);
-            box-shadow: 0 12px 30px rgba(54, 109, 85, 0.4);
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-            z-index: 10;
-        }
-
-        .proof-rating-row {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-        }
-
-        .stars {
-            display: flex;
-            gap: 3px;
-            color: #F59E0B;
-        }
-
-        .rating-number {
-            font-family: var(--font-serif);
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--ink);
-        }
-
-        .rating-count {
-            font-size: 0.85rem;
-            color: var(--muted);
-        }
-
-        .proof-divider {
-            height: 1px;
-            background: var(--hairline);
-            width: 100%;
-        }
-
-        .proof-address-box {
-            display: flex;
-            flex-direction: column;
-            gap: 0.5rem;
-        }
-
-        .company-exact-name {
-            font-family: var(--font-serif);
-            font-weight: 700;
-            font-size: 1.1rem;
-            color: var(--ink);
-        }
-
-        .street-address-row {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 1rem;
-            background: rgba(255, 255, 255, 0.6);
-            padding: 0.75rem 1rem;
-            border-radius: 12px;
-            border: 1px solid var(--hairline);
-        }
-
-        .address-text {
-            font-size: 0.9rem;
-            color: var(--muted);
-            line-height: 1.4;
-        }
-
-        .copy-btn {
-            background: var(--canvas);
-            border: 1px solid var(--hairline);
-            color: var(--ink);
-            padding: 0.4rem 0.8rem;
-            border-radius: 8px;
-            font-size: 0.8rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.2s ease;
-            white-space: nowrap;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.3rem;
-            min-height: 36px;
-        }
-
-        .copy-btn:hover {
-            background: var(--accent);
-            color: #fff;
-            border-color: var(--accent);
-        }
-
-        /* Toast confirmation */
-        .toast {
-            position: fixed;
-            bottom: 2rem;
-            left: 50%;
-            transform: translateX(-50%) translateY(100px);
-            background: var(--pine-showcase);
-            color: var(--ink-light);
-            padding: 0.75rem 1.5rem;
-            border-radius: 50px;
-            font-size: 0.9rem;
-            font-weight: 500;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-            z-index: 2000;
-            pointer-events: none;
-        }
-
-        .toast.show {
-            transform: translateX(-50%) translateY(0);
-        }
-
-        /* Kinetic Typography Band */
-        .kinetic-band {
-            background: var(--pine-showcase);
-            color: var(--ink-light);
-            padding: 1.75rem 0;
-            overflow: hidden;
-            white-space: nowrap;
-            position: relative;
-            border-top: 1px solid rgba(255,255,255,0.05);
-            border-bottom: 1px solid rgba(255,255,255,0.05);
-        }
-
-        .kinetic-track {
-            display: inline-flex;
-            gap: 2.5rem;
-            will-change: transform;
-        }
-
-        .kinetic-item {
-            font-family: var(--font-serif);
-            font-size: clamp(2.2rem, 4.8vw, 4rem);
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: -0.02em;
-            display: inline-flex;
-            align-items: center;
-            gap: 2.5rem;
-        }
-
-        .kinetic-item span.solid {
-            color: var(--ink-light);
-        }
-
-        .kinetic-item span.outline {
-            color: transparent;
-            -webkit-text-stroke: 1px rgba(244, 242, 237, 0.4);
-        }
-
-        /* Mandatory Contrast Flip Section: Deep Obsidian/Pine Architectural Band */
-        .showcase-section {
-            background-color: var(--pine-showcase);
-            color: var(--ink-light);
-            padding: clamp(5rem, 8vw, 7rem) 2rem;
-            position: relative;
-            background-image: radial-gradient(ellipse at center, rgba(54, 109, 85, 0.15) 0%, transparent 70%);
-        }
-
-        .section-header-wrap {
-            max-width: 1320px;
-            margin: 0 auto 4rem;
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-        }
-
-        .section-eyebrow {
-            font-size: 0.85rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: var(--muted-dark);
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        .section-eyebrow::before {
-            content: '';
-            width: 24px;
-            height: 1px;
-            background: var(--muted-dark);
-        }
-
-        h2 {
-            font-family: var(--font-serif);
-            font-size: clamp(2.2rem, 4vw, 3.4rem);
-            font-weight: 700;
-            letter-spacing: -0.02em;
-            color: var(--ink-light);
-            line-height: 1.1;
-        }
-
-        .section-desc {
-            font-size: 1.1rem;
-            color: var(--muted-dark);
-            max-width: 60ch;
-        }
-
-        /* Asymmetric Bento Grid */
-        .bento-grid {
-            max-width: 1320px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(12, 1fr);
-            gap: 1.5rem;
-        }
-
-        .bento-card {
-            background: var(--pine-card);
-            border: 1px solid var(--hairline-dark);
-            border-radius: var(--radius-outer);
-            padding: 2.5rem;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            gap: 2rem;
-            position: relative;
-            overflow: hidden;
-            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
-        }
-
-        .bento-card:hover {
-            border-color: rgba(54, 109, 85, 0.5);
-            transform: translateY(-4px);
-        }
-
-        .bento-card.featured {
-            grid-column: span 7;
-            background: linear-gradient(135deg, rgba(54, 109, 85, 0.25) 0%, var(--pine-card) 100%);
-            border-color: rgba(54, 109, 85, 0.4);
-        }
-
-        .bento-card.standard {
-            grid-column: span 5;
-        }
-
-        .bento-card.metric {
-            grid-column: span 4;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            background: rgba(255, 255, 255, 0.02);
-        }
-
-        .bento-card.spotlight {
-            grid-column: span 8;
-        }
-
-        .bento-icon-box {
-            width: 48px;
-            height: 48px;
-            border-radius: 12px;
-            background: rgba(54, 109, 85, 0.2);
-            border: 1px solid rgba(54, 109, 85, 0.4);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #83B8A1;
-        }
-
-        .bento-title {
-            font-family: var(--font-serif);
-            font-size: 1.6rem;
-            font-weight: 600;
-            color: var(--ink-light);
-            margin-bottom: 0.75rem;
-        }
-
-        .bento-text {
-            color: var(--muted-dark);
-            font-size: 0.95rem;
-            line-height: 1.6;
-        }
-
-        .metric-big {
-            font-family: var(--font-serif);
-            font-size: 3.5rem;
-            font-weight: 700;
-            color: var(--ink-light);
-            line-height: 1;
-            margin-bottom: 0.5rem;
-        }
-
-        /* Opposite-Contrast Section: Editorial Process & FAQ */
-        .editorial-section {
-            background-color: var(--canvas);
-            color: var(--ink);
-            padding: clamp(5rem, 8vw, 7rem) 2rem;
-            position: relative;
-        }
-
-        .editorial-container {
-            max-width: 1320px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 5rem;
-            align-items: start;
-        }
-
-        .editorial-section h2 {
-            color: var(--ink);
-        }
-
-        .editorial-section .section-eyebrow {
-            color: var(--muted);
-        }
-        .editorial-section .section-eyebrow::before {
-            background: var(--muted);
-        }
-
-        .process-list {
-            display: flex;
-            flex-direction: column;
-            gap: 2rem;
-            margin-top: 3rem;
-        }
-
-        .process-item {
-            display: flex;
-            gap: 1.5rem;
-            align-items: flex-start;
-        }
-
-        .process-number {
-            font-family: var(--font-serif);
-            font-size: 1.25rem;
-            font-weight: 700;
-            color: var(--accent);
-            background: var(--accent-light);
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-            border: 1px solid rgba(54, 109, 85, 0.2);
-        }
-
-        .process-content h3 {
-            font-family: var(--font-serif);
-            font-size: 1.2rem;
-            font-weight: 600;
-            color: var(--ink);
-            margin-bottom: 0.35rem;
-        }
-
-        .process-content p {
-            font-size: 0.95rem;
-            color: var(--muted);
-        }
-
-        /* FAQ Accordion */
-        .faq-wrap {
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-            margin-top: 3rem;
-        }
-
-        details {
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-inner);
-            padding: 1.25rem 1.5rem;
-            transition: background 0.2s ease, border-color 0.2s ease;
-        }
-
-        details[open] {
-            background: #fff;
-            border-color: var(--accent);
-            box-shadow: var(--shadow-soft);
-        }
-
-        summary {
-            font-family: var(--font-serif);
-            font-size: 1.1rem;
-            font-weight: 600;
-            color: var(--ink);
-            cursor: pointer;
-            list-style: none;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 1rem;
-        }
-
-        summary::-webkit-details-marker {
-            display: none;
-        }
-
-        summary::after {
-            content: '+';
-            font-size: 1.5rem;
-            font-weight: 400;
-            color: var(--accent);
-            transition: transform 0.2s ease;
-        }
-
-        details[open] summary::after {
-            transform: rotate(45deg);
-        }
-
-        .faq-answer {
-            margin-top: 1rem;
-            font-size: 0.95rem;
-            color: var(--muted);
-            line-height: 1.6;
-            border-top: 1px solid var(--hairline);
-            padding-top: 1rem;
-        }
-
-        /* Hours & Directions Section (Light contrast canvas) */
-        .hours-section {
-            background-color: var(--surface);
-            color: var(--ink);
-            padding: clamp(5rem, 8vw, 7rem) 2rem;
-            border-top: 1px solid var(--hairline);
-            border-bottom: 1px solid var(--hairline);
-        }
-
-        .hours-container {
-            max-width: 900px;
-            margin: 0 auto;
-            background: #fff;
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-outer);
-            padding: clamp(2.5rem, 5vw, 4rem);
-            box-shadow: var(--shadow-soft);
-            text-align: center;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 2rem;
-        }
-
-        .hours-note {
-            font-size: 1.1rem;
-            color: var(--muted);
-            max-width: 55ch;
-            line-height: 1.6;
-        }
-
-        /* High-Contrast Closing Contact Band */
-        .contact-band {
-            background-color: var(--pine-showcase);
-            color: var(--ink-light);
-            padding: clamp(6rem, 10vw, 8rem) 2rem;
-            text-align: center;
-            position: relative;
-        }
-
-        .contact-inner {
-            max-width: 800px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 2rem;
-        }
-
-        .contact-inner h2 {
-            color: var(--ink-light);
-        }
-
-        .contact-inner p {
-            color: var(--muted-dark);
-            font-size: 1.15rem;
-            max-width: 55ch;
-        }
-
-        .contact-cta-group {
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-            justify-content: center;
-            margin-top: 1rem;
-        }
-
-        .btn-whatsapp {
-            background-color: #25D366;
-            color: #fff;
-            box-shadow: 0 4px 14px rgba(37, 211, 102, 0.3);
-        }
-        .btn-whatsapp:hover {
-            background-color: #1EBE5D;
-        }
-
-        /* Footer */
-        .site-footer {
-            background-color: #0B120F;
-            color: var(--muted-dark);
-            padding: 3rem 2rem;
-            font-size: 0.85rem;
-            border-top: 1px solid rgba(255,255,255,0.05);
-            text-align: center;
-        }
-
-        .footer-content {
-            max-width: 1320px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-            align-items: center;
-        }
-
-        /* Mobile Bottom Action Bar */
-        .mobile-bottom-bar {
-            display: none;
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            background: rgba(24, 35, 29, 0.95);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            padding: 0.75rem 1rem;
-            z-index: 950;
-            border-top: 1px solid rgba(255,255,255,0.1);
-            gap: 0.75rem;
-            justify-content: space-around;
-        }
-
-        .mobile-action-btn {
-            flex: 1;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.4rem;
-            padding: 0.75rem;
-            border-radius: 12px;
-            font-weight: 600;
-            font-size: 0.85rem;
-            text-decoration: none;
-            min-height: 44px;
-            color: #fff;
-            background: var(--accent);
-        }
-
-        .mobile-action-btn.wa {
-            background: #25D366;
-        }
-
-        .mobile-action-btn.map {
-            background: #334155;
-        }
-
-        /* Responsive Breakpoints */
-        @keyframes ambientFloat {
-            0%, 100% { transform: translateY(0) rotateY(-10deg) rotateX(5deg); }
-            50% { transform: translateY(-8px) rotateY(-8deg) rotateX(7deg); }
-        }
-
-        @media (max-width: 968px) {
-            .hero {
-                grid-template-columns: 1fr;
-                gap: 3rem;
-                padding-top: 5rem;
-            }
-            .hero-stage {
-                padding: 1rem 0;
-            }
-            .monolith-card {
-                max-width: 100%;
-                animation: ambientFloat 6s ease-in-out infinite;
-                transform: rotateY(0) rotateX(0);
-            }
-            .editorial-container {
-                grid-template-columns: 1fr;
-                gap: 3rem;
-            }
-            .bento-card.featured,
-            .bento-card.standard,
-            .bento-card.metric,
-            .bento-card.spotlight {
-                grid-column: span 12;
-            }
-            .nav-actions .btn-ghost {
-                display: none;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .mobile-bottom-bar {
-                display: flex;
-            }
-            body {
-                padding-bottom: 76px;
-            }
-            .header-container {
-                padding: 0.75rem 1rem;
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-            .monolith-card, .pulse-dot::after { animation: none !important; }
-            .monolith-card { transform: none !important; }
-        }
-    </style>
-
-  <style id="v9-pixel-polish">
-    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
-    h1, h2, h3 { text-wrap: balance; }
-    p { text-wrap: pretty; }
-    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
-    ::selection { background: #366D55; color: #FAF9F6; }
-    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 9998;
-      opacity: 0.028;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-      background-repeat: repeat;
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%23181412%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23D7A484%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3ES%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <link rel="stylesheet" href="../fonts/fonts.css">
+  <style>
+    /* v11.0-locked-mobile-first */
+    :root{
+      --hero-bg:#181412;
+      --dark-surf:#241E1B;
+      --light-bg:#FAF6F2;
+      --light-surf:#F1E9E1;
+      --accent:#D7A484;
+      --accent-ink:#121418;
+      --ink-light:#F5F3EE;
+      --ink-light-muted:rgba(245,243,238,.76);
+      --ink-dark:#151820;
+      --ink-dark-muted:#4F5563;
+      --line-dark:rgba(245,243,238,.14);
+      --line-light:rgba(21,24,32,.11);
+      --font-display:"Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --font-body:"Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --ease:cubic-bezier(0.16,1,0.3,1);
     }
-    @media (max-width: 768px) {
-      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
-        padding-bottom: max(12px, env(safe-area-inset-bottom));
-      }
+    *,*::before,*::after{box-sizing:border-box;}
+    html{scroll-behavior:smooth;overflow-x:clip;max-width:100%;}
+    body{margin:0;padding:0;overflow-x:clip;max-width:100%;background:var(--hero-bg);color:var(--ink-dark);font-family:var(--font-body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    img,svg{display:block;max-width:100%;}
+    a{color:inherit;text-decoration:none;}
+    button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;}
+    :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px;}
+    ::selection{background:var(--accent);color:var(--accent-ink);}
+    .num{font-variant-numeric:tabular-nums;}
+    .wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px;}
+
+    /* HERO PLEIN ÉCRAN (IMG OBJECT-FIT: ZERO BANDE NOIRE, ZERO OVERFLOW) */
+    .hero{position:relative;width:100%;overflow:hidden;background:var(--hero-bg);color:var(--ink-light);padding:16px 0 56px;}
+    .hero-bg-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0;opacity:.34;filter:saturate(.82) contrast(1.05);pointer-events:none;}
+    .hero-scrim{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,color-mix(in srgb,var(--hero-bg) 76%,transparent) 0%,color-mix(in srgb,var(--hero-bg) 68%,transparent) 45%,color-mix(in srgb,var(--hero-bg) 96%,transparent) 100%);}
+    .hero-inner{position:relative;z-index:2;}
+
+    /* NAVBAR STATIQUE PROPRE (NE FLOTTE JAMAIS SUR LES TITRES SUR IPHONE) */
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-radius:18px;background:rgba(16,18,22,.62);border:1px solid var(--line-dark);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);margin-bottom:32px;}
+    .brand{display:flex;align-items:center;gap:10px;min-width:0;flex:1 1 auto;}
+    .brand-mark{width:34px;height:34px;flex:0 0 34px;border-radius:10px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-family:var(--font-display);font-weight:700;font-size:1rem;}
+    .brand-name{font-weight:600;font-size:.94rem;line-height:1.25;color:var(--ink-light);overflow-wrap:break-word;min-width:0;}
+    .nav-links{display:none;align-items:center;gap:22px;font-size:.9rem;color:var(--ink-light-muted);}
+    .nav-links a:hover{color:var(--ink-light);}
+    .nav-cta{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:40px;padding:8px 14px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:600;font-size:.84rem;white-space:nowrap;transition:transform 160ms var(--ease);}
+    .nav-cta:active{transform:scale(.97);}
+
+    /* HERO CONTENU MOBILE-FIRST */
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:center;}
+    .hero-copy{min-width:0;}
+    .rating-pill{display:inline-flex;align-items:center;flex-wrap:wrap;gap:8px;max-width:100%;padding:7px 13px;border-radius:999px;background:rgba(245,243,238,.08);border:1px solid var(--line-dark);font-size:.82rem;font-weight:500;color:var(--ink-light);margin-bottom:18px;}
+    .stars{display:inline-flex;gap:2px;color:var(--accent);}
+    .stars svg{width:14px;height:14px;fill:currentColor;}
+    h1{margin:0 0 14px;font-family:var(--font-display);font-weight:700;font-size:clamp(1.9rem,7.2vw,3.45rem);line-height:1.08;letter-spacing:-.025em;color:var(--ink-light);overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto;text-wrap:balance;}
+    .hero-lead{margin:0 0 24px;font-size:clamp(.98rem,3.6vw,1.12rem);line-height:1.58;color:var(--ink-light-muted);max-width:60ch;overflow-wrap:break-word;}
+    .cta-row{display:flex;flex-wrap:wrap;gap:10px;width:100%;}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:999px;font-weight:600;font-size:.94rem;line-height:1.2;text-align:center;max-width:100%;transition:transform 180ms var(--ease),background-color 180ms var(--ease),border-color 180ms var(--ease);}
+    .btn svg{width:17px;height:17px;flex:0 0 17px;}
+    .btn:active{transform:scale(.98);}
+    .btn-primary{background:var(--accent);color:var(--accent-ink);}
+    .btn-ghost{background:rgba(245,243,238,.08);color:var(--ink-light);border:1px solid rgba(245,243,238,.28);}
+    .btn-ghost:hover{background:rgba(245,243,238,.15);}
+    .btn-dark{background:var(--hero-bg);color:var(--ink-light);}
+    .hero .cta-row .btn{flex:1 1 160px;}
+
+    /* DOCK / CARTE MÉTIER + INFOS (ZERO 3D QUI DÉBORDE) */
+    .info-dock{background:rgba(18,20,25,.78);border:1px solid var(--line-dark);border-radius:20px;padding:18px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:grid;grid-template-columns:minmax(0,1fr);gap:16px;min-width:0;}
+    .trade-box{display:flex;align-items:center;gap:14px;min-width:0;}
+    .tv-wrap{width:56px;height:56px;flex:0 0 56px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--ink-light);}
+    .tv-wrap svg{width:46px;height:46px;}
+    .tv-meta{min-width:0;display:flex;flex-direction:column;gap:2px;}
+    .tv-title{font-weight:700;font-size:.92rem;color:var(--ink-light);line-height:1.25;overflow-wrap:break-word;}
+    .tv-sub{font-size:.8rem;color:var(--ink-light-muted);line-height:1.35;overflow-wrap:break-word;}
+    .dock-cell{border-top:1px solid var(--line-dark);padding-top:14px;min-width:0;}
+    .dock-label{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:4px;}
+    .dock-val{font-size:.92rem;color:var(--ink-light);line-height:1.4;overflow-wrap:break-word;margin-bottom:8px;}
+    .dock-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
+    .text-link{display:inline-flex;align-items:center;gap:6px;min-height:36px;font-size:.86rem;font-weight:600;color:var(--accent);padding:4px 0;}
+    .text-link:hover{text-decoration:underline;text-underline-offset:4px;}
+    .copy-inline{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 12px;border-radius:999px;border:1px solid var(--line-dark);background:rgba(245,243,238,.06);color:var(--ink-light);font-size:.82rem;font-weight:600;transition:background-color 160ms var(--ease),color 160ms var(--ease);}
+    .copy-inline.copied{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);}
+
+    /* SECTION 2 CLAIRE SCULPTÉE (ARRONDIS HAUT, MARGES SYMÉTRIQUES) */
+    .band-light{position:relative;z-index:3;background:var(--light-bg);color:var(--ink-dark);padding:52px 0;border-radius:26px 26px 0 0;margin-top:-24px;}
+    .band-light-flat{background:var(--light-bg);color:var(--ink-dark);padding:52px 0;}
+    .sec-head{margin-bottom:28px;max-width:64ch;}
+    .sec-kicker{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-dark-muted);margin-bottom:8px;}
+    h2{margin:0 0 10px;font-family:var(--font-display);font-weight:700;font-size:clamp(1.5rem,6vw,2.45rem);line-height:1.14;letter-spacing:-.02em;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto;text-wrap:balance;}
+    .sec-lead{margin:0;color:var(--ink-dark-muted);font-size:.98rem;max-width:62ch;overflow-wrap:break-word;}
+
+    /* VARIANTE 0 : LISTE ÉDITORIALE À FILETS (ZERO BOÎTES LOURDES) */
+    .ed-list{border-top:1px solid var(--line-light);}
+    .ed-item{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:22px 0;border-bottom:1px solid var(--line-light);min-width:0;}
+    .ed-item.is-featured{background:var(--hero-bg);color:var(--ink-light);border-radius:18px;padding:22px 20px;margin:16px 0;border-bottom:0;}
+    .ed-item.is-featured .ed-num{color:var(--accent);}
+    .ed-item.is-featured .ed-desc{color:var(--ink-light-muted);}
+    .ed-num{font-size:.82rem;font-weight:700;letter-spacing:.06em;color:var(--ink-dark-muted);}
+    .ed-title{margin:0 0 6px;font-family:var(--font-display);font-weight:700;font-size:clamp(1.18rem,4.6vw,1.5rem);line-height:1.22;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto;}
+    .ed-desc{margin:0;color:var(--ink-dark-muted);font-size:.95rem;max-width:62ch;overflow-wrap:break-word;}
+
+    /* VARIANTE 1 : BENTO ASYMÉTRIQUE */
+    .bento-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;}
+    .bento-card{background:var(--light-surf);border:1px solid var(--line-light);border-radius:18px;padding:22px 20px;min-width:0;}
+    .bento-card.is-featured{background:var(--hero-bg);color:var(--ink-light);border-color:transparent;}
+    .bento-card.is-featured .ed-num{color:var(--accent);}
+    .bento-card.is-featured .ed-desc{color:var(--ink-light-muted);}
+
+    /* VARIANTE 2 : ONGLETS INTERACTIFS PROPRES (100 % CENTRÉS SUR IPHONE) */
+    .tabs-bar{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:18px;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
+    .tabs-bar::-webkit-scrollbar{display:none;}
+    .tab-btn{flex:0 0 auto;min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid var(--line-light);background:var(--light-surf);color:var(--ink-dark);font-size:.88rem;font-weight:600;white-space:nowrap;transition:background-color 180ms var(--ease),color 180ms var(--ease);}
+    .tab-btn[aria-selected="true"]{background:var(--hero-bg);color:var(--ink-light);border-color:var(--hero-bg);}
+    .tab-panel{background:var(--light-surf);border:1px solid var(--line-light);border-radius:20px;padding:22px 20px;min-width:0;width:100%;}
+    .tab-panel[hidden]{display:none;}
+    .tab-points{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px;}
+    .tab-points li{display:flex;align-items:flex-start;gap:10px;font-size:.94rem;color:var(--ink-dark);overflow-wrap:break-word;min-width:0;}
+    .tab-points svg{width:18px;height:18px;flex:0 0 18px;margin-top:3px;color:var(--hero-bg);}
+
+    /* BANDEAU DÉFILANT 100 % SAFE IOS SAFARI (ZERO OVERFLOW, ZERO VOILE BLANC) */
+    .marquee{width:100%;overflow:hidden;background:var(--hero-bg);color:var(--ink-light);padding:20px 0;border-top:1px solid var(--line-dark);border-bottom:1px solid var(--line-dark);}
+    .marquee-track{display:flex;width:max-content;align-items:center;gap:28px;animation:v11Marquee 26s linear infinite;will-change:transform;}
+    .marquee-item{flex:0 0 auto;white-space:nowrap;font-family:var(--font-display);font-weight:700;font-size:clamp(1.05rem,4vw,1.35rem);letter-spacing:.04em;text-transform:uppercase;display:inline-flex;align-items:center;gap:28px;}
+    .marquee-dot{width:6px;height:6px;border-radius:50%;background:var(--accent);display:inline-block;}
+    @keyframes v11Marquee{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+
+    /* BLOC 3 ÉTAPES (ABLAUF) */
+    .steps-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;}
+    .step-card{background:var(--light-surf);border:1px solid var(--line-light);border-radius:18px;padding:20px;min-width:0;}
+    .step-num{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:10px;background:var(--hero-bg);color:var(--ink-light);font-weight:700;font-size:.82rem;margin-bottom:12px;}
+    .step-title{margin:0 0 6px;font-family:var(--font-display);font-weight:700;font-size:1.12rem;line-height:1.25;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto;}
+    .step-desc{margin:0;color:var(--ink-dark-muted);font-size:.93rem;overflow-wrap:break-word;}
+
+    /* FAQ COMPACTE */
+    .faq-list{border-top:1px solid var(--line-light);margin-top:20px;}
+    .faq-item{border-bottom:1px solid var(--line-light);}
+    .faq-item summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:54px;padding:16px 0;font-weight:600;font-size:.98rem;cursor:pointer;overflow-wrap:break-word;}
+    .faq-item summary::-webkit-details-marker{display:none;}
+    .faq-plus{width:20px;height:20px;flex:0 0 20px;transition:transform 220ms var(--ease);}
+    .faq-item[open] .faq-plus{transform:rotate(45deg);}
+    .faq-body{padding:0 0 18px;color:var(--ink-dark-muted);font-size:.94rem;max-width:65ch;overflow-wrap:break-word;}
+
+    /* BANDE CONTACT FINALE SOMBRE + FOOTER */
+    .band-dark{background:var(--hero-bg);color:var(--ink-light);padding:56px 0 36px;}
+    .band-dark h2{color:var(--ink-light);}
+    .band-dark .sec-lead{color:var(--ink-light-muted);}
+    .contact-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;margin-top:24px;}
+    .contact-card{background:var(--dark-surf);border:1px solid var(--line-dark);border-radius:20px;padding:22px 20px;min-width:0;}
+    .hours-note{margin:14px 0 0;padding-top:14px;border-top:1px solid var(--line-dark);font-size:.88rem;color:var(--ink-light-muted);overflow-wrap:break-word;}
+    .footer{margin-top:40px;padding-top:22px;border-top:1px solid var(--line-dark);font-size:.8rem;color:var(--ink-light-muted);line-height:1.55;overflow-wrap:break-word;}
+
+    /* MICRO-ANIMATIONS SVG MÉTIER */
+    .tv-spin{transform-box:fill-box;transform-origin:center;animation:tvSpin 11s linear infinite;}
+    .tv-sway{transform-box:fill-box;transform-origin:center;animation:tvSway 4.2s ease-in-out infinite;}
+    .tv-pulse{transform-box:fill-box;transform-origin:center;animation:tvPulse 2.4s ease-in-out infinite;}
+    .tv-breathe{transform-box:fill-box;transform-origin:center;animation:tvBreathe 4s ease-in-out infinite;}
+    .tv-swing{transform-box:view-box;transform-origin:32px 29px;animation:tvSwing 3.8s ease-in-out infinite;}
+    .tv-snip-t{transform-box:view-box;transform-origin:34.5px 32px;animation:tvSnipT 3.2s ease-in-out infinite;}
+    .tv-snip-b{transform-box:view-box;transform-origin:34.5px 32px;animation:tvSnipB 3.2s ease-in-out infinite;}
+    .tv-pole{animation:tvPole 2.6s linear infinite;}
+    @keyframes tvSpin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+    @keyframes tvSway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tvPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tvBreathe{0%,100%{transform:scale(.95);opacity:.38}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tvSwing{0%,100%{transform:rotate(-16deg)}50%{transform:rotate(14deg)}}
+    @keyframes tvSnipT{0%,100%{transform:rotate(0)}50%{transform:rotate(-10deg)}}
+    @keyframes tvSnipB{0%,100%{transform:rotate(0)}50%{transform:rotate(10deg)}}
+    @keyframes tvPole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+
+    /* ENHANCEMENT DESKTOP (>= 820px) — MOBILE NE SUBIT JAMAIS CES RÈGLES */
+    @media(min-width:820px){
+      .wrap{padding:0 32px;}
+      .hero{padding:24px 0 76px;}
+      .nav{padding:10px 18px;border-radius:999px;margin-bottom:54px;}
+      .nav-links{display:flex;}
+      .hero .cta-row .btn{flex:0 0 auto;}
+      .layout-0 .hero-copy{text-align:center;max-width:780px;margin:0 auto;}
+      .layout-0 .hero-lead{margin-left:auto;margin-right:auto;}
+      .layout-0 .cta-row{justify-content:center;}
+      .layout-0 .info-dock,.layout-2 .info-dock{grid-template-columns:1.25fr 1fr 1fr;gap:24px;padding:22px 26px;align-items:center;}
+      .layout-0 .dock-cell,.layout-2 .dock-cell{border-top:0;border-left:1px solid var(--line-dark);padding-top:0;padding-left:22px;}
+      .layout-1 .hero-grid{grid-template-columns:1.2fr .85fr;gap:48px;}
+      .band-light,.band-light-flat{padding:76px 0;}
+      .band-light{border-radius:36px 36px 0 0;margin-top:-32px;}
+      .ed-item{grid-template-columns:72px 1fr 1.35fr;gap:24px;align-items:baseline;padding:26px 0;}
+      .ed-item.is-featured{padding:28px 28px;}
+      .bento-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
+      .bento-card.is-featured{grid-column:span 3;display:grid;grid-template-columns:1fr 1.3fr;gap:28px;align-items:center;padding:32px;}
+      .tab-panel{padding:32px 34px;}
+      .steps-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
+      .contact-grid{grid-template-columns:1.15fr .85fr;gap:28px;align-items:stretch;}
+      .btn:hover{transform:translateY(-2px);}
+    }
+    @media(prefers-reduced-motion:reduce){
+      *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}
     }
   </style>
 </head>
-<body>
+<body class="layout-0">
+  <section class="hero">
+    <img class="hero-bg-img" src="../assets/beauty-spa.jpg" alt="" aria-hidden="true" fetchpriority="high">
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <header class="nav">
+        <a class="brand" href="#top" id="top">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span class="brand-name">Schmetterling Kosmetik</span>
+        </a>
+        <nav class="nav-links" aria-label="Navigation">
+          <a href="#services">Leistungen</a>
+          <a href="#process">Ablauf</a>
+          <a href="#contact">Kontakt</a>
+        </nav>
+        <a class="nav-cta" href="https://wa.me/491794658524" target="_blank" rel="noopener noreferrer">Termin anfragen</a>
+      </header>
 
-    <!-- 2px Reading Progress Bar -->
-    <div class="progress-bar" id="progressBar"></div>
-
-    <!-- Sticky Navigation -->
-    <header class="site-header">
-        <div class="header-container">
-            <a href="#" class="brand-logo">
-                <div class="brand-icon">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                </div>
-                <span class="brand-text">Schmetterling Kosmetik</span>
-            </a>
-            <div class="nav-actions">
-                <a href="https://wa.me/491794658524" target="_blank" rel="noopener noreferrer" class="btn-ghost">WhatsApp</a>
-                <a href="tel:+491794658524" class="btn-primary">Jetzt anrufen</a>
-            </div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="rating-pill num">
+            <span class="stars" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8 4.8 17.5l1-5.8-4.2-4.1 5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8 4.8 17.5l1-5.8-4.2-4.1 5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8 4.8 17.5l1-5.8-4.2-4.1 5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8 4.8 17.5l1-5.8-4.2-4.1 5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.8 4.8 17.5l1-5.8-4.2-4.1 5.8-.8z"/></svg></span>
+            <span>5 von 5 Sternen (44 Google-Bewertungen)</span>
+          </div>
+          <h1>Kosmetik- &amp; Gesichtsbehandlungsstudio in Berlin-Berlin-Pankow</h1>
+          <p class="hero-lead">Genießen Sie entspannende Hautpflege in ruhiger Atmosphäre. Bei Schmetterling Kosmetik steht Ihre natürliche Ausstrahlung im Mittelpunkt.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://wa.me/491794658524" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>Termin anfragen</span></a>
+            <a class="btn btn-ghost" href="tel:+491794658524"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Jetzt anrufen</span></a>
+          </div>
         </div>
-    </header>
-
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-content">
-            <div class="trust-pill">
-                <span class="pulse-dot"></span>
-                <span>Berlin-Berlin-Pankow &bull; Heinersdorfer Str. 25</span>
-            </div>
-            <h1>Ästhetische Gesichtsbehandlungen für natürliche Ausstrahlung</h1>
-            <p class="hero-promise">Willkommen bei Schmetterling Kosmetik in Berlin-Berlin-Pankow. Wir widmen uns Ihrer Hautgesundheit mit fundierter Expertise, hochwertigen Wirkstoffen und absolutem Feingefühl.</p>
-            <div class="hero-actions">
-                <a href="tel:+491794658524" class="btn-primary">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                    Termin vereinbaren
-                </a>
-                <a href="https://www.google.com/maps/search/?api=1&query=Schmetterling%20Kosmetik&query_place_id=ChIJFx78XUVNqEcRVXdR4EaoZ8M" target="_blank" rel="noopener noreferrer" class="btn-ghost">Route auf Google Maps</a>
-            </div>
+        
+    <div class="info-dock">
+      <div class="trade-box">
+        <div class="tv-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.28" class="tv-breathe"/><circle cx="32" cy="32" r="17" stroke="#D7A484" stroke-width="1.4" stroke-opacity="0.55" class="tv-breathe"/><path d="M32 18 C39 24, 41 34, 32 45 C23 34, 25 24, 32 18 Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><line x1="32" y1="23" x2="32" y2="45" stroke="#D7A484" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+        <div class="tv-meta">
+          <span class="tv-title">Kosmetik &amp; Hautpflege</span>
+          <span class="tv-sub">Gesichtspflege · Ruhe · Regeneration</span>
         </div>
-
-        <!-- Hero 3D Monolith Stage -->
-        <div class="hero-stage">
-            <div class="monolith-card" id="monolithCard">
-                <div class="floating-badge">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                    Top Bewertung
-                </div>
-                <div class="monolith-inner">
-                    <div class="specular-sheen" id="specularSheen"></div>
-                    
-                    <div class="proof-rating-row">
-                        <div class="stars">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                        </div>
-                        <div>
-                            <div class="rating-number">5.0 / 5.0</div>
-                            <div class="rating-count">Basierend auf 44 Google-Bewertungen</div>
-                        </div>
-                    </div>
-
-                    <div class="proof-divider"></div>
-
-                    <div class="proof-address-box">
-                        <div class="company-exact-name">Schmetterling Kosmetik</div>
-                        <div class="street-address-row">
-                            <span class="address-text">Heinersdorfer Str. 25<br>13086 Berlin-Berlin-Pankow</span>
-                            <button class="copy-btn" id="copyAddressBtn" onclick="copyAddress()">
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-                                Kopieren
-                            </button>
-                        </div>
-                    </div>
-
-                    <a href="https://www.google.com/maps/search/?api=1&query=Schmetterling%20Kosmetik&query_place_id=ChIJFx78XUVNqEcRVXdR4EaoZ8M" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width: 100%; text-align: center;">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
-                        Google Maps Wegbeschreibung
-                    </a>
-                </div>
-            </div>
+      </div>
+      <div class="dock-cell">
+        <div class="dock-label">Standort Berlin-Berlin-Pankow</div>
+        <div class="dock-val">Heinersdorfer Str. 25, 13086 Berlin-Berlin-Pankow</div>
+        <div class="dock-actions">
+          <button type="button" class="copy-inline" data-copy="Heinersdorfer Str. 25, 13086 Berlin-Berlin-Pankow" data-label="Adresse kopieren" data-done="Kopiert ✓">Adresse kopieren</button>
+          <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Schmetterling%20Kosmetik&amp;query_place_id=ChIJFx78XUVNqEcRVXdR4EaoZ8M" target="_blank" rel="noopener noreferrer">Route starten →</a>
         </div>
+      </div>
+      <div class="dock-cell">
+        <div class="dock-label">Direktkontakt</div>
+        <div class="dock-val num">+49 179 4658524</div>
+        <div class="dock-actions">
+          <a class="text-link" href="tel:+491794658524">Jetzt anrufen →</a>
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="band-light" id="services">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="sec-kicker">Leistungen &amp; Schwerpunkte</div>
+          <h2>Unsere Behandlungen für Sie</h2>
+          <p class="sec-lead">Wir bieten Ihnen gezielte Pflege und Aufmerksamkeit für ein gesundes Hautbild.</p>
+        </div>
+        <div class="ed-list"><article class="ed-item is-featured"><div class="ed-num num">01</div><h3 class="ed-title">Klassische Gesichtsbehandlung</h3><p class="ed-desc">Individuelle Pflege für Ihren Hauttyp mit sanften und wirksamen Produkten.</p></article><article class="ed-item"><div class="ed-num num">02</div><h3 class="ed-title">Intensive Hautpflege</h3><p class="ed-desc">Gezielte Anwendungen zur Stärkung der Hautbarriere und Beruhigung.</p></article><article class="ed-item"><div class="ed-num num">03</div><h3 class="ed-title">Wellness-Behandlung</h3><p class="ed-desc">Eine Auszeit vom Alltag mit wohltuenden Massagen für Gesicht und Dekolleté.</p></article><article class="ed-item"><div class="ed-num num">04</div><h3 class="ed-title">Ergänzende Pflege</h3><p class="ed-desc">Kleine Behandlungen für einen frischen und gepflegten Blick.</p></article></div>
+      </div>
     </section>
 
-    <!-- Oversized Scroll-Linked Kinetic Typography Band -->
-    <div class="kinetic-band" id="kineticBand">
-        <div class="kinetic-track" id="kineticTrack">
-            <div class="kinetic-item">
-                <span class="solid">Schmetterling Kosmetik</span>
-                <span class="outline">&bull; Berlin-Berlin-Pankow</span>
-                <span class="solid">Facial Spa</span>
-                <span class="outline">&bull; Gesichtsbehandlung</span>
-                <span class="solid">Hautpflege</span>
-                <span class="outline">&bull; Wohlbefinden</span>
-            </div>
-            <div class="kinetic-item">
-                <span class="solid">Schmetterling Kosmetik</span>
-                <span class="outline">&bull; Berlin-Berlin-Pankow</span>
-                <span class="solid">Facial Spa</span>
-                <span class="outline">&bull; Gesichtsbehandlung</span>
-                <span class="solid">Hautpflege</span>
-                <span class="outline">&bull; Wohlbefinden</span>
-            </div>
-        </div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track"><span class="marquee-item"><span>Hautgesundheit</span><span class="marquee-dot"></span></span><span class="marquee-item"><span>Entspannung</span><span class="marquee-dot"></span></span><span class="marquee-item"><span>Pankow</span><span class="marquee-dot"></span></span><span class="marquee-item"><span>Pflege</span><span class="marquee-dot"></span></span><span class="marquee-item"><span>Berlin-Berlin-Pankow</span><span class="marquee-dot"></span></span><span class="marquee-item"><span>Hautgesundheit</span><span class="marquee-dot"></span></span><span class="marquee-item"><span>Entspannung</span><span class="marquee-dot"></span></span><span class="marquee-item"><span>Pankow</span><span class="marquee-dot"></span></span><span class="marquee-item"><span>Pflege</span><span class="marquee-dot"></span></span><span class="marquee-item"><span>Berlin-Berlin-Pankow</span><span class="marquee-dot"></span></span></div>
     </div>
 
-    <!-- Mandatory Contrast Flip Section: Deep Pine Showcase Band -->
-    <section class="showcase-section">
-        <div class="section-header-wrap">
-            <span class="section-eyebrow">Fachkompetenz & Leistungen</span>
-            <h2>Spezialisiert auf Ihre Hautgesundheit</h2>
-            <p class="section-desc">Jedes Gesicht ist einzigartig. Unsere Behandlungen in Berlin-Berlin-Pankow werden präzise auf Ihre individuellen Hautbedürfnisse abgestimmt.</p>
+    <section class="band-light-flat" id="process">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="sec-kicker">So einfach läuft es ab</div>
+          <h2>Ihr Weg zu uns</h2>
         </div>
+        <div class="steps-grid"><article class="step-card"><div class="step-num num">01</div><h3 class="step-title">Termin anfragen</h3><p class="step-desc">Nehmen Sie telefonisch oder per Nachricht Kontakt mit uns auf.</p></article><article class="step-card"><div class="step-num num">02</div><h3 class="step-title">Beratung</h3><p class="step-desc">Wir besprechen Ihre Wünsche und den aktuellen Zustand Ihrer Haut.</p></article><article class="step-card"><div class="step-num num">03</div><h3 class="step-title">Behandlung</h3><p class="step-desc">Genießen Sie die ruhige Pflege in entspannter Umgebung.</p></article></div>
 
-        <div class="bento-grid">
-            <div class="bento-card featured">
-                <div>
-                    <div class="bento-icon-box">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-                    </div>
-                    <h3 class="bento-title" style="margin-top: 1.5rem;">Individuelle Gesichtsbehandlungen (Facials)</h3>
-                    <p class="bento-text">Tiefenreinigung, schonendes Peeling und intensive Wirkstoffversorgung für ein klares, strahlendes Hautbild in entspannter Atmosphäre.</p>
-                </div>
-                <a href="tel:+491794658524" class="btn-primary" style="width: fit-content;">Termin anfragen</a>
-            </div>
-
-            <div class="bento-card standard">
-                <div>
-                    <div class="bento-icon-box">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-                    </div>
-                    <h3 class="bento-title" style="margin-top: 1.5rem;">Hautanalyse & Beratung</h3>
-                    <p class="bento-text">Wir bestimmen exakt Ihren Hauttyp und erstellen einen zielgerichteten Pflegeplan für zu Hause und im Studio.</p>
-                </div>
-            </div>
-
-            <div class="bento-card metric">
-                <div>
-                    <div class="metric-big">5.0★</div>
-                    <div class="bento-text">Von 44 zufriedenen Kundinnen & Kunden auf Google empfohlen.</div>
-                </div>
-            </div>
-
-            <div class="bento-card spotlight">
-                <div style="display: flex; flex-direction: column; gap: 1rem;">
-                    <div class="bento-icon-box">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-                    </div>
-                    <h3 class="bento-title">Regenerierende Kosmetik</h3>
-                    <p class="bento-text">Entspannen Sie bei unseren wohltuenden Anwendungen in der Heinersdorfer Straße. Genießen Sie eine Auszeit vom Berliner Alltag mit hochwertiger Pflege, die spürbar wirkt und Ihre natürliche Schönheit unterstreicht.</p>
-                </div>
-            </div>
+        <div class="sec-head" style="margin-top:52px;">
+          <div class="sec-kicker">Häufige Fragen</div>
         </div>
+        <div class="faq-list"><details class="faq-item" open><summary><span>Wie vereinbare ich einen Termin im Studio?</span><svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></summary><div class="faq-body">Sie erreichen uns am besten telefonisch oder über unsere direkten Kontaktwege für eine Terminabstimmung.</div></details><details class="faq-item"><summary><span>Welche Vorbereitungen sind für die Gesichtsbehandlung nötig?</span><svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></summary><div class="faq-body">Sie müssen nichts vorbereiten. Kommen Sie einfach so, wie Sie sind – wir kümmern uns um den Rest.</div></details><details class="faq-item"><summary><span>Wo finde ich aktuelle Öffnungszeiten und Anfahrt?</span><svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></summary><div class="faq-body">Verweis auf die tagesaktuellen Angaben auf Google Maps.</div></details></div>
+      </div>
     </section>
 
-    <!-- Opposite-Contrast Section: Editorial Process & FAQ -->
-    <section class="editorial-section">
-        <div class="editorial-container">
-            <div>
-                <span class="section-eyebrow">Unser Ablauf</span>
-                <h2>Ihr Weg zu entspannter, gepflegter Haut</h2>
-                
-                <div class="process-list">
-                    <div class="process-item">
-                        <div class="process-number">01</div>
-                        <div class="process-content">
-                            <h3>Persönliche Kontaktaufnahme</h3>
-                            <p>Rufen Sie uns an oder schreiben Sie uns per WhatsApp, um Ihr Anliegen und Ihren Wunschtermin zu besprechen.</p>
-                        </div>
-                    </div>
-                    <div class="process-item">
-                        <div class="process-number">02</div>
-                        <div class="process-content">
-                            <h3>Hautzustands-Check</h3>
-                            <p>Vor jeder Behandlung analysieren wir den aktuellen Zustand Ihrer Haut, um die optimalen Produkte auszuwählen.</p>
-                        </div>
-                    </div>
-                    <div class="process-item">
-                        <div class="process-number">03</div>
-                        <div class="process-content">
-                            <h3>Entspannung & Pflege</h3>
-                            <p>Genießen Sie Ihre professionelle Gesichtsbehandlung in ruhiger, exklusiver Wohlfühlatmosphäre.</p>
-                        </div>
-                    </div>
-                </div>
+    <section class="band-dark" id="contact">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Vereinbaren Sie Ihren Termin in Berlin-Berlin-Pankow</h2>
+          <p class="sec-lead">Wir freuen uns darauf, Sie bald persönlich im Schmetterling Kosmetik Studio zu begrüßen.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="dock-label">Schmetterling Kosmetik</div>
+            <div class="dock-val" style="font-size:1.05rem;">Heinersdorfer Str. 25, 13086 Berlin-Berlin-Pankow</div>
+            <div class="dock-val num" style="font-weight:700;font-size:1.1rem;">+49 179 4658524</div>
+            <div class="dock-actions" style="margin-top:12px;">
+              <button type="button" class="copy-inline" data-copy="Heinersdorfer Str. 25, 13086 Berlin-Berlin-Pankow" data-label="Adresse kopieren" data-done="Kopiert ✓">Adresse kopieren</button>
             </div>
-
-            <div>
-                <span class="section-eyebrow">Häufige Fragen</span>
-                <h2>Wissenswertes</h2>
-
-                <div class="faq-wrap">
-                    <details>
-                        <summary>Wie vereinbare ich am besten einen Termin?</summary>
-                        <div class="faq-answer">
-                            Am schnellsten erreichen Sie uns telefonisch unter +49 179 4658524 oder ganz unkompliziert per WhatsApp-Nachricht. Wir finden zeitnah einen passenden Termin für Sie.
-                        </div>
-                    </details>
-
-                    <details>
-                        <summary>Wo befindet sich das Studio in Berlin-Berlin-Pankow?</summary>
-                        <div class="faq-answer">
-                            Schmetterling Kosmetik befindet sich in der Heinersdorfer Str. 25, 13086 Berlin-Berlin-Pankow. Die genaue Routenführung finden Sie direkt über Google Maps.
-                        </div>
-                    </details>
-
-                    <details>
-                        <summary>Welche Behandlungen werden angeboten?</summary>
-                        <div class="faq-answer">
-                            Unser Fokus liegt auf hochwertigen Facial-Gesichtsbehandlungen und professioneller Hautpflege, die individuell auf Ihren Hauttyp abgestimmt sind.
-                        </div>
-                    </details>
-                </div>
-            </div>
+            <p class="hours-note">Aktuelle Öffnungszeiten und die direkte Anfahrt finden Sie jederzeit tagesaktuell auf Google Maps.</p>
+          </div>
+          <div class="contact-card" style="display:flex;flex-direction:column;justify-content:center;gap:12px;">
+            <a class="btn btn-primary" href="https://wa.me/491794658524" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>Termin anfragen</span></a>
+            <a class="btn btn-ghost" href="tel:+491794658524"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Jetzt anrufen</span></a>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Schmetterling%20Kosmetik&amp;query_place_id=ChIJFx78XUVNqEcRVXdR4EaoZ8M" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Aktuelle Öffnungszeiten &amp; Route auf Google Maps</span></a>
+          </div>
         </div>
+        <footer class="footer">Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum &amp; Datenschutz werden bei Live-Schaltung ergänzt.</footer>
+      </div>
     </section>
+  </main>
 
-    <!-- Hours & Directions Section -->
-    <section class="hours-section">
-        <div class="hours-container">
-            <span class="section-eyebrow">Standort & Öffnungszeiten</span>
-            <h2 style="font-size: clamp(2rem, 3.5vw, 2.8rem);">Besuchen Sie uns in Berlin-Berlin-Pankow</h2>
-            <p class="hours-note">
-                Für tagesaktuelle Öffnungszeiten sowie direkte Wegbeschreibungen von Ihrem Standort aus nutzen Sie bitte unseren offiziellen Eintrag auf Google Maps.
-            </p>
-            <a href="https://www.google.com/maps/search/?api=1&query=Schmetterling%20Kosmetik&query_place_id=ChIJFx78XUVNqEcRVXdR4EaoZ8M" target="_blank" rel="noopener noreferrer" class="btn-primary">
-                Aktuelle Öffnungszeiten & Route auf Google Maps
-            </a>
-        </div>
-    </section>
-
-    <!-- High-Contrast Closing Contact Band -->
-    <section class="contact-band">
-        <div class="contact-inner">
-            <span class="section-eyebrow" style="color: var(--muted-dark);">Bereit für Ihre Auszeit?</span>
-            <h2>Gönnen Sie Ihrer Haut die Pflege, die sie verdient.</h2>
-            <p>Wir freuen uns darauf, Sie persönlich bei Schmetterling Kosmetik in Berlin-Berlin-Pankow begrüßen zu dürfen.</p>
-            
-            <div class="contact-cta-group">
-                <a href="tel:+491794658524" class="btn-primary">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                    Jetzt anrufen: +49 179 4658524
-                </a>
-                <a href="https://wa.me/491794658524" target="_blank" rel="noopener noreferrer" class="btn-primary btn-whatsapp">
-                    Per WhatsApp schreiben
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-        <div class="footer-content">
-            <p>&copy; <span id="currentYear">2025</span> Schmetterling Kosmetik. Alle Rechte vorbehalten.</p>
-            <p>Heinersdorfer Str. 25, 13086 Berlin-Berlin-Pankow</p>
-            <p style="opacity: 0.6; max-width: 60ch; margin-top: 0.5rem;">Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
-        </div>
-    </footer>
-
-    <!-- Mobile Bottom Action Bar -->
-    <div class="mobile-bottom-bar">
-        <a href="tel:+491794658524" class="mobile-action-btn">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Anrufen
-        </a>
-        <a href="https://wa.me/491794658524" target="_blank" rel="noopener noreferrer" class="mobile-action-btn wa">
-            WhatsApp
-        </a>
-        <a href="https://www.google.com/maps/search/?api=1&query=Schmetterling%20Kosmetik&query_place_id=ChIJFx78XUVNqEcRVXdR4EaoZ8M" target="_blank" rel="noopener noreferrer" class="mobile-action-btn map">
-            Route
-        </a>
-    </div>
-
-    <!-- Toast Element -->
-    <div class="toast" id="toastNotification">Adresse in die Zwischenablage kopiert ✓</div>
-
-    <script>
-        // Reading Progress Bar
-        window.addEventListener('scroll', () => {
-            const winScroll = document.documentElement.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
-            document.getElementById('progressBar').style.width = scrolled + '%';
+  <script>
+    (function(){
+      document.querySelectorAll('[data-copy]').forEach(function(btn){
+        btn.addEventListener('click',function(){
+          var txt=btn.getAttribute('data-copy')||'';
+          var done=btn.getAttribute('data-done')||'OK';
+          var orig=btn.getAttribute('data-label')||btn.textContent;
+          var ok=function(){btn.textContent=done;btn.classList.add('copied');setTimeout(function(){btn.textContent=orig;btn.classList.remove('copied');},2200);};
+          if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(ok).catch(ok);}else{ok();}
         });
-
-        // Copy Address Function with Toast
-        function copyAddress() {
-            const addressText = "Heinersdorfer Str. 25, 13086 Berlin-Berlin-Pankow";
-            navigator.clipboard.writeText(addressText).then(() => {
-                const toast = document.getElementById('toastNotification');
-                toast.classList.add('show');
-                setTimeout(() => {
-                    toast.classList.remove('show');
-                }, 2500);
-            });
-        }
-
-        // 3D Monolith Specular Mouse Tracking & Tilt
-        const monolithCard = document.getElementById('monolithCard');
-        const specularSheen = document.getElementById('specularSheen');
-
-        if (monolithCard && window.innerWidth > 968) {
-            monolithCard.addEventListener('mousemove', (e) => {
-                const rect = monolithCard.getBoundingClientRect();
-                const x = e.clientX - rect.left;
-                const y = e.clientY - rect.top;
-                
-                const xc = rect.width / 2;
-                const yc = rect.height / 2;
-                
-                const dx = (x - xc) / xc;
-                const dy = (y - yc) / yc;
-
-                monolithCard.style.transform = `rotateY(${ -10 + dx * 7 }deg) rotateX(${ 5 + -dy * 7 }deg)`;
-                
-                specularSheen.style.setProperty('--mx', `${(x / rect.width) * 100}%`);
-                specularSheen.style.setProperty('--my', `${(y / rect.height) * 100}%`);
-            });
-
-            monolithCard.addEventListener('mouseleave', () => {
-                monolithCard.style.transform = 'rotateY(-10deg) rotateX(5deg)';
-            });
-        }
-
-        // Scroll-Linked Kinetic Typography
-        const kineticTrack = document.getElementById('kineticTrack');
-        if (kineticTrack) {
-            let lastScrollY = window.scrollY;
-            let currentOffset = 0;
-
-            window.addEventListener('scroll', () => {
-                const scrollDelta = window.scrollY - lastScrollY;
-                lastScrollY = window.scrollY;
-                currentOffset -= scrollDelta * 0.15;
-                
-                if (currentOffset < -500) currentOffset = 0;
-                if (currentOffset > 0) currentOffset = -500;
-
-                window.requestAnimationFrame(() => {
-                    kineticTrack.style.transform = `translateX(${currentOffset}px)`;
-                });
-            }, { passive: true });
-        }
-
-        // Set Dynamic Year
-        document.getElementById('currentYear').textContent = new Date().getFullYear();
-    </script>
+      });
+      var tabs=document.querySelectorAll('.tab-btn');
+      if(tabs.length){
+        tabs.forEach(function(b){
+          b.addEventListener('click',function(){
+            var id=b.getAttribute('data-tab');
+            tabs.forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false');});
+            document.querySelectorAll('.tab-panel').forEach(function(p){p.hidden=p.getAttribute('data-panel')!==id;});
+          });
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
