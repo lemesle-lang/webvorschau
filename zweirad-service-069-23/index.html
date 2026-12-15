@@ -4,37 +4,33 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="description" content="Zweirad Service 069 in Frankfurt am Main-Innenstadt II. Bewertet mit 5★ (51 Google-Bewertungen). Direkt anrufen oder Route starten.">
-  <meta property="og:title" content="Zweirad Service 069 — Motorcycle repair shop in Frankfurt am Main-Innenstadt II">
-  <meta property="og:description" content="Zweirad Service 069 in Frankfurt am Main-Innenstadt II. Bewertet mit 5★ (51 Google-Bewertungen). Direkt anrufen oder Route starten.">
+  <meta name="description" content="Zweirad Service 069 in Frankfurt am Main-Innenstadt II. Bewertet mit 5★ (51 Google-Bewertungen).">
+  <meta property="og:title" content="Zweirad Service 069 — Motorradwerkstatt in Frankfurt am Main-Innenstadt II">
+  <meta property="og:description" content="Zweirad Service 069 in Frankfurt am Main-Innenstadt II. Bewertet mit 5★ (51 Google-Bewertungen).">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%2314161B%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23F5F3EE%22%20font-family%3D%22system-ui%2Csans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22700%22%3EZ%3C%2Ftext%3E%3C%2Fsvg%3E">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zweirad Service 069 — Motorradwerkstatt Frankfurt am Main-Innenstadt II</title>
+    <title>Zweirad Service 069 | Motorradwerkstatt & Zweiradservice in Frankfurt</title>
     <link rel="stylesheet" href="../fonts/fonts.css">
     <style>
         :root {
-            --canvas: #F4F6F9;
-            --surface: #E8ECF2;
-            --surface-card: #FFFFFF;
-            --carbon: #10141D;
-            --carbon-surface: #181F2E;
-            --carbon-card: #222B3E;
-            --ink: #121722;
-            --ink-light: #F4F2ED;
-            --muted: #4F596B;
-            --muted-dark: #9AA4B5;
-            --hairline: rgba(18, 23, 34, 0.10);
-            --hairline-dark: rgba(244, 242, 237, 0.12);
-            --accent: #1F51B0;
-            --accent-hover: #184192;
-            --accent-glow: rgba(31, 81, 176, 0.24);
+            --bg-dark: #101718;
+            --surface-dark: #192426;
+            --surface-dark-glass: rgba(25, 36, 38, 0.78);
+            --ink-bright: #F5F3EE;
+            --ink-muted: #A3B1B3;
+            --bg-light: #F3F6F6;
+            --surface-light: #E5ECEC;
+            --ink-dark: #15181F;
+            --ink-dark-muted: #525B66;
+            --accent: #4A9E8E;
+            --accent-hover: #3d8375;
+            --border-dark: rgba(245, 243, 238, 0.12);
+            --border-light: rgba(21, 24, 31, 0.12);
             --font-heading: "Space Grotesk", system-ui, sans-serif;
             --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
-            --radius-outer: 24px;
-            --radius-inner: 16px;
-            --transition: cubic-bezier(0.16, 1, 0.3, 1);
+            --radius-card: clamp(24px, 3vw, 40px);
         }
 
         *, *::before, *::after {
@@ -45,309 +41,214 @@
 
         html {
             scroll-behavior: smooth;
-            font-size: 16px;
-            background-color: var(--canvas);
-            color: var(--ink);
+            background-color: var(--bg-dark);
+            color: var(--ink-bright);
             font-family: var(--font-body);
             -webkit-font-smoothing: antialiased;
         }
 
         body {
-            position: relative;
             overflow-x: hidden;
-            padding-bottom: 80px; /* space for mobile bottom bar */
+            position: relative;
         }
 
-        @media (min-width: 769px) {
-            body {
-                padding-bottom: 0;
-            }
-        }
-
-        /* Reading progress bar */
-        #read-progress {
-            position: fixed;
-            top: 0;
-            left: 0;
-            height: 2px;
-            background-color: var(--accent);
-            width: 0%;
-            z-index: 1000;
-            transition: width 0.1s linear;
-        }
-
-        /* Navbar */
-        .site-nav {
-            position: sticky;
-            top: 0;
-            z-index: 900;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 1rem 2rem;
-            background: rgba(244, 246, 249, 0.85);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--hairline);
-        }
-
-        .nav-brand {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.75rem;
-            text-decoration: none;
-            color: var(--ink);
+        /* TYPOGRAPHY */
+        h1, h2, h3, h4 {
             font-family: var(--font-heading);
             font-weight: 700;
-            font-size: 1.05rem;
             letter-spacing: -0.03em;
         }
 
-        .brand-monogram {
-            width: 36px;
-            height: 36px;
-            border-radius: 10px;
-            background: var(--carbon);
-            color: var(--ink-light);
-            display: inline-flex;
+        /* FLOATING NAVBAR */
+        .nav-container {
+            position: fixed;
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(92%, 1200px);
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
             align-items: center;
-            justify-content: center;
+            padding: 0.85rem 1.75rem;
+            background: rgba(16, 23, 24, 0.75);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid var(--border-dark);
+            border-radius: 999px;
+        }
+
+        .brand-logo {
             font-family: var(--font-heading);
             font-weight: 700;
-            font-size: 0.9rem;
-            box-shadow: 0 4px 12px rgba(16, 20, 29, 0.2);
+            font-size: 1.1rem;
+            color: var(--ink-bright);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .brand-logo span {
+            color: var(--accent);
         }
 
         .nav-actions {
-            display: inline-flex;
+            display: flex;
             align-items: center;
             gap: 1rem;
         }
 
-        .btn-primary {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: fit-content;
-            max-width: 100%;
-            padding: 0.75rem 1.5rem;
-            background: var(--accent);
-            color: #FFFFFF;
-            font-family: var(--font-heading);
-            font-weight: 600;
-            font-size: 0.95rem;
-            letter-spacing: -0.02em;
-            border-radius: 999px;
+        .nav-link {
+            color: var(--ink-bright);
             text-decoration: none;
-            box-shadow: 0 6px 20px var(--accent-glow);
-            transition: transform 0.2s var(--transition), background-color 0.2s var(--transition), box-shadow 0.2s var(--transition);
-        }
-
-        .btn-primary:hover {
-            background: var(--accent-hover);
-            transform: translateY(-2px);
-            box-shadow: 0 10px 24px var(--accent-glow);
-        }
-
-        .btn-primary:active {
-            transform: scale(0.98);
-        }
-
-        .btn-secondary {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: fit-content;
-            max-width: 100%;
-            padding: 0.75rem 1.5rem;
-            background: transparent;
-            color: var(--ink);
-            font-family: var(--font-heading);
-            font-weight: 600;
-            font-size: 0.95rem;
-            letter-spacing: -0.02em;
-            border-radius: 999px;
-            text-decoration: none;
-            border: 1px solid var(--hairline);
-            transition: transform 0.2s var(--transition), background-color 0.2s var(--transition), border-color 0.2s var(--transition);
-        }
-
-        .btn-secondary:hover {
-            background: var(--surface);
-            border-color: rgba(18, 23, 34, 0.2);
-            transform: translateY(-2px);
-        }
-
-        .btn-secondary:active {
-            transform: scale(0.98);
-        }
-
-        /* Hero Section */
-        .hero-section {
-            position: relative;
-            padding: 4rem 2rem 5rem;
-            background-color: var(--canvas);
-            background-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
-            /* Vignette grid simulated via subtle background pattern */
-            overflow: hidden;
-        }
-
-        .hero-grid-bg {
-            position: absolute;
-            inset: 0;
-            background-image: linear-gradient(to right, var(--hairline) 1px, transparent 1px),
-                              linear-gradient(to bottom, var(--hairline) 1px, transparent 1px);
-            background-size: 40px 40px;
-            mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
-            -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
-            pointer-events: none;
-        }
-
-        .hero-container {
-            position: relative;
-            max-width: 1280px;
-            margin: 0 auto;
-            z-index: 2;
-        }
-
-        .location-pill {
-            display: inline-flex;
-            width: fit-content;
-            max-width: 100%;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 0.4rem 1rem;
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            border-radius: 999px;
-            font-size: 0.85rem;
+            font-size: 0.9rem;
             font-weight: 500;
-            color: var(--muted);
-            margin-bottom: 1.5rem;
+            transition: color 0.2s ease;
         }
 
-        .location-pill svg {
-            width: 14px;
-            height: 14px;
+        .nav-link:hover {
             color: var(--accent);
         }
 
-        .hero-title {
-            font-family: var(--font-heading);
-            font-size: clamp(2.8rem, 6.2vw, 5.5rem);
-            font-weight: 700;
-            line-height: 1.05;
-            letter-spacing: -0.04em;
-            color: var(--ink);
-            max-width: 22ch;
-            margin-bottom: 2.5rem;
+        .btn-sm {
+            padding: 0.6rem 1.2rem;
+            font-size: 0.875rem;
+            font-weight: 600;
+            border-radius: 999px;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
         }
 
-        .hero-split-row {
+        .btn-primary {
+            background-color: var(--accent);
+            color: #FFF;
+            border: 1px solid var(--accent);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .btn-glass {
+            background: rgba(245, 243, 238, 0.05);
+            color: var(--ink-bright);
+            border: 1px solid var(--border-dark);
+        }
+
+        .btn-glass:hover {
+            background: rgba(245, 243, 238, 0.1);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            position: relative;
+            min-height: auto;
+            padding: clamp(4rem, 6.5vw, 5.5rem) 0 clamp(3rem, 5vw, 4.5rem) 0;
+            display: flex;
+            align-items: center;
+            background-color: var(--bg-dark);
+        }
+
+        .hero-inner {
+            width: min(92%, 1200px);
+            margin: 0 auto;
             display: grid;
-            grid-template-columns: 1fr;
-            gap: 3rem;
-            align-items: center
-;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 2;
         }
 
-        @media (min-width: 992px) {
-            .hero-split-row {
-                grid-template-columns: 1.1fr 0.9fr;
-                gap: 4rem;
+        @media (max-width: 968px) {
+            .hero-inner {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+                padding-top: 4rem;
             }
         }
 
-        .hero-copy-col {
+        .hero-left {
             display: flex;
             flex-direction: column;
-            gap: 1.75rem;
+            gap: 1.5rem;
         }
 
-        .hero-desc {
+        .hero-city-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 4.5vw, 4.2rem);
+            line-height: 1.05;
+            color: var(--ink-bright);
+        }
+
+        .hero-lead {
             font-size: clamp(1.05rem, 1.5vw, 1.2rem);
-            line-height: 1.5;
-            color: var(--muted);
-            max-width: 58ch;
+            line-height: 1.6;
+            color: var(--ink-muted);
+            max-width: 520px;
         }
 
         .hero-cta-group {
             display: flex;
-            flex-wrap: wrap;
             gap: 1rem;
-            align-items: center;
+            flex-wrap: wrap;
             margin-top: 0.5rem;
         }
 
-        /* 3D Monolith Card Stack */
-        .hero-3d-wrapper {
-            position: relative;
+        /* 3D MONOLITH CARD */
+        .hero-right {
             perspective: 1200px;
-            width: 100%;
             display: flex;
             justify-content: center;
-            padding: 2rem 0;
         }
 
         .monolith-card {
-            position: relative;
             width: 100%;
-            max-width: 480px;
-            background: var(--surface-card);
-            border-radius: var(--radius-outer);
+            max-width: 440px;
+            background: var(--surface-dark-glass);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--border-dark);
+            border-radius: var(--radius-card);
             padding: 2.5rem;
-            box-shadow: 0 30px 60px rgba(18, 23, 34, 0.12), 0 10px 20px rgba(18, 23, 34, 0.08);
+            transform: rotateY(-9deg) rotateX(4deg);
             transform-style: preserve-3d;
-            transform: rotateY(-10deg) rotateX(5deg);
-            transition: transform 0.1s ease-out;
-            border: 1px solid var(--hairline);
-            overflow: visible; /* CRITICAL ANTI-CLIPPING */
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+            position: relative;
         }
 
-        /* Back wireframe plane */
-        .monolith-card::before {
-            content: '';
-            position: absolute;
-            inset: -12px;
-            border-radius: calc(var(--radius-outer) + 6px);
-            background: linear-gradient(135deg, var(--surface) 0%, transparent 100%);
-            border: 1px dashed rgba(31, 81, 176, 0.2);
-            transform: translateZ(-24px);
-            z-index: -1;
-            pointer-events: none;
-        }
-
-        /* Floating Corner Badge */
         .floating-badge {
             position: absolute;
-            top: -20px;
-            right: -20px;
-            background: var(--carbon);
-            color: var(--ink-light);
-            padding: 0.75rem 1.25rem;
+            top: -1.25rem;
+            right: 2rem;
+            background: var(--accent);
+            color: #FFF;
+            padding: 0.5rem 1rem;
             border-radius: 999px;
-            font-family: var(--font-heading);
+            font-size: 0.75rem;
             font-weight: 700;
-            font-size: 0.85rem;
-            letter-spacing: -0.02em;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            box-shadow: 0 12px 30px rgba(16, 20, 29, 0.3);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
             transform: translateZ(48px);
-            z-index: 10;
-            white-space: nowrap;
-            border: 1px solid rgba(244, 242, 237, 0.15);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
         }
 
-        .floating-badge svg {
-            width: 14px;
-            height: 14px;
-            color: #F59E0B;
-        }
-
-        .proof-content {
-            transform: translateZ(0);
+        .card-content {
+            transform: translateZ(24px);
             display: flex;
             flex-direction: column;
             gap: 1.75rem;
@@ -357,1084 +258,753 @@
             display: flex;
             align-items: center;
             gap: 1rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-dark);
         }
 
         .rating-score {
             font-family: var(--font-heading);
             font-size: 2.5rem;
             font-weight: 700;
+            color: var(--ink-bright);
             line-height: 1;
-            letter-spacing: -0.03em;
-            color: var(--ink);
         }
 
-        .rating-stars-reviews {
+        .rating-details {
             display: flex;
             flex-direction: column;
-            gap: 0.25rem;
+            gap: 0.3rem;
         }
 
-        .stars-row {
+        .stars {
             display: flex;
-            gap: 3px;
+            gap: 0.25rem;
+            color: #F39C12;
         }
 
-        .stars-row svg {
-            width: 16px;
-            height: 16px;
-            fill: #F59E0B;
-        }
-
-        .reviews-count {
+        .review-count {
             font-size: 0.85rem;
-            color: var(--muted);
-            font-weight: 500;
+            color: var(--ink-muted);
         }
 
-        .card-divider {
-            height: 1px;
-            background: var(--hairline);
-            width: 100%;
-        }
-
-        .address-block {
+        .address-box {
             display: flex;
             flex-direction: column;
             gap: 0.5rem;
         }
 
         .address-title {
-            font-size: 0.8rem;
+            font-size: 0.75rem;
             text-transform: uppercase;
             letter-spacing: 0.08em;
-            color: var(--muted);
+            color: var(--ink-muted);
             font-weight: 600;
-            font-family: var(--font-heading);
         }
 
-        .address-details-row {
+        .address-content {
             display: flex;
-            align-items: flex-start;
             justify-content: space-between;
-            gap: 1rem;
+            align-items: center;
+            background: rgba(0,0,0,0.2);
+            padding: 0.85rem 1rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-dark);
         }
 
         .address-text {
-            font-size: 1.05rem;
-            font-weight: 600;
-            color: var(--ink);
-            line-height: 1.4;
+            font-size: 0.95rem;
+            color: var(--ink-bright);
+            font-weight: 500;
         }
 
         .copy-btn {
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            color: var(--ink);
-            padding: 0.4rem 0.75rem;
-            border-radius: 8px;
-            font-size: 0.75rem;
-            font-weight: 600;
-            font-family: var(--font-heading);
+            background: transparent;
+            border: none;
+            color: var(--accent);
             cursor: pointer;
-            transition: background-color 0.2s, transform 0.1s;
-            position: relative;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.35rem;
-            white-space: nowrap;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 0.25rem 0.5rem;
+            border-radius: 6px;
+            transition: background 0.2s;
         }
 
         .copy-btn:hover {
-            background: #dde3ed;
+            background: rgba(74, 158, 142, 0.1);
         }
 
-        .copy-btn:active {
-            transform: scale(0.95);
-        }
-
-        /* Toast notification */
-        .copy-toast {
-            position: absolute;
-            bottom: 110%;
-            right: 0;
-            background: var(--carbon);
-            color: var(--ink-light);
-            padding: 0.25rem 0.6rem;
-            border-radius: 6px;
-            font-size: 0.7rem;
-            font-weight: 500;
-            opacity: 0;
-            pointer-events: none;
-            transition: opacity 0.2s ease, transform 0.2s ease;
-            transform: translateY(4px);
-            white-space: nowrap;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-        }
-
-        .copy-toast.show {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        .card-directions-btn {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.5rem;
-            width: 100%;
-            padding: 0.85rem;
-            background: var(--surface);
-            color: var(--ink);
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-inner);
-            font-family: var(--font-heading);
-            font-weight: 600;
-            font-size: 0.95rem;
-            text-decoration: none;
-            transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
-        }
-
-        .card-directions-btn:hover {
-            background: var(--accent);
-            color: #FFFFFF;
-            border-color: var(--accent);
-            transform: translateY(-2px);
-        }
-
-        .card-directions-btn svg {
-            width: 16px;
-            height: 16px;
-        }
-
-        /* Kinetic Typography Band */
+        /* KINETIC TYPOGRAPHY BAND */
         .kinetic-band {
-            background: var(--carbon);
-            color: var(--ink-light);
-            padding: 1.5rem 0;
+            background: var(--surface-dark);
+            border-top: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+            padding: 2rem 0;
             overflow: hidden;
             white-space: nowrap;
-            border-top: 1px solid var(--hairline-dark);
-            border-bottom: 1px solid var(--hairline-dark);
         }
 
         .kinetic-track {
             display: inline-block;
-            white-space: nowrap;
-            will-change: transform;
-        }
-
-        .kinetic-text {
+            animation: marquee 30s linear infinite;
             font-family: var(--font-heading);
-            font-size: clamp(2.2rem, 4.8vw, 4rem);
-            font-weight: 700;
-            letter-spacing: -0.03em;
-            display: inline-flex;
-            gap: 2rem;
-            align-items: center;
-        }
-
-        .kinetic-item-solid {
-            color: var(--ink-light);
-        }
-
-        .kinetic-item-outline {
-            color: transparent;
-            -webkit-text-stroke: 1px rgba(244, 242, 237, 0.4);
-        }
-
-        .kinetic-separator {
-            color: var(--accent);
             font-size: 1.5rem;
-        }
-
-        /* CHAPTER 2: DARK ASYMMETRIC EDITORIAL SHOWCASE (CONTRAST FLIP) */
-        .showcase-section {
-            background-color: var(--carbon);
-            color: var(--ink-light);
-            padding: 6rem 2rem;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .showcase-grid-bg {
-            position: absolute;
-            inset: 0;
-            background-image: linear-gradient(to right, var(--hairline-dark) 1px, transparent 1px),
-                              linear-gradient(to bottom, var(--hairline-dark) 1px, transparent 1px);
-            background-size: 60px 60px;
-            mask-image: radial-gradient(ellipse at center, black 40%, transparent 85%);
-            -webkit-mask-image: radial-gradient(ellipse at center, black 40%, transparent 85%);
-            pointer-events: none;
-        }
-
-        .section-container {
-            position: relative;
-            max-width: 1280px;
-            margin: 0 auto;
-            z-index: 2;
-        }
-
-        .section-header-wrap {
-            margin-bottom: 4rem;
-            max-width: 700px;
-        }
-
-        /* CONTRAST LOCK ON DARK BANDS */
-        .showcase-section h2, 
-        .showcase-section h3, 
-        .showcase-section h1 {
-            color: var(--ink-light) !important;
-        }
-
-        .section-eyebrow {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            font-family: var(--font-heading);
-            font-size: 0.85rem;
-            font-weight: 600;
-            letter-spacing: 0.08em;
+            font-weight: 700;
+            color: var(--ink-bright);
             text-transform: uppercase;
-            color: var(--muted-dark);
-            margin-bottom: 1rem;
+            letter-spacing: 0.05em;
         }
 
-        .section-title {
-            font-family: var(--font-heading);
-            font-size: clamp(2.2rem, 4.5vw, 3.8rem);
-            font-weight: 700;
-            line-height: 1.1;
-            letter-spacing: -0.03em;
-        }
-
-        .services-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 1.5rem;
-        }
-
-        @media (min-width: 768px) {
-            .services-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (min-width: 1024px) {
-            .services-grid {
-                grid-template-columns: repeat(4, 1fr);
-            }
-        }
-
-        .service-card {
-            background: var(--carbon-card);
-            border: 1px solid var(--hairline-dark);
-            border-radius: var(--radius-outer);
-            padding: 2.5rem 2rem;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            position: relative;
-            transition: transform 0.3s var(--transition), border-color 0.3s var(--transition);
-        }
-
-        .service-card:hover {
-            transform: translateY(-6px);
-            border-color: rgba(31, 81, 176, 0.5);
-        }
-
-        .service-number {
-            font-family: var(--font-heading);
-            font-size: 1.1rem;
-            font-weight: 700;
+        .kinetic-track span {
             color: var(--accent);
-            margin-bottom: 3rem;
+            margin: 0 1.5rem;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* SECTION 2: LIGHT ARCHITECTURAL CANVAS */
+        .section-light {
+            background-color: var(--bg-light);
+            color: var(--ink-dark);
+            position: relative;
+            z-index: 3;
+            margin-top: -24px;
+            border-radius: var(--radius-card) var(--radius-card) 0 0;
+            padding: clamp(5rem, 8vw, 8rem) 0;
+            border-top: 1px solid var(--border-light);
+        }
+
+        .section-inner {
+            width: min(92%, 1200px);
+            margin: 0 auto;
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin-bottom: 4rem;
+        }
+
+        .section-tag {
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            margin-bottom: 1rem;
             display: block;
         }
 
-        .service-body {
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
+        .section-header h2 {
+            font-size: clamp(2.2rem, 3.8vw, 3.2rem);
+            line-height: 1.15;
+            color: var(--ink-dark);
         }
 
-        .service-title {
-            font-family: var(--font-heading);
-            font-size: 1.35rem;
-            font-weight: 700;
-            letter-spacing: -0.02em;
-            line-height: 1.2;
-        }
-
-        .service-desc {
-            font-size: 0.95rem;
-            line-height: 1.5;
-            color: var(--muted-dark);
-        }
-
-        .service-card-accent {
-            background: linear-gradient(135deg, var(--carbon-card) 0%, rgba(31, 81, 176, 0.15) 100%);
-            border: 1px solid rgba(31, 81, 176, 0.3);
-        }
-
-        /* CHAPTER 3: LIGHT BAND - "WHY LOCALS RECOMMEND US" */
-        .why-section {
-            background-color: var(--canvas);
-            color: var(--ink);
-            padding: 6rem 2rem;
-            position: relative;
-        }
-
-        .why-grid {
+        /* BENTO SERVICES GRID */
+        .bento-grid {
             display: grid;
-            grid-template-columns: 1fr;
-            gap: 4rem;
-            align-items: center;
+            grid-template-columns: 1.2fr 1fr 1fr;
+            gap: 1.5rem;
         }
 
-        @media (min-width: 992px) {
-            .why-grid {
-                grid-template-columns: 1fr 1fr;
-                gap: 6rem;
+        @media (max-width: 968px) {
+            .bento-grid {
+                grid-template-columns: 1fr;
             }
         }
 
-        .why-content {
+        .bento-card {
+            background: #FFF;
+            border: 1px solid var(--border-light);
+            border-radius: 24px;
+            padding: 2.5rem;
             display: flex;
             flex-direction: column;
-            gap: 2rem;
+            justify-content: space-between;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
 
-        .why-list {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
+        .bento-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.06);
         }
 
-        .why-item {
-            display: flex;
-            gap: 1.25rem;
-            align-items: flex-start;
+        .bento-card.featured {
+            background: var(--ink-dark);
+            color: var(--ink-bright);
+            border-color: var(--ink-dark);
         }
 
-        .why-icon-box {
-            width: 44px;
-            height: 44px;
-            min-width: 44px;
-            border-radius: 12px;
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--accent);
+        .bento-card.featured h3,
+        .bento-card.featured p {
+            color: var(--ink-bright);
         }
 
-        .why-item-content h3 {
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            font-weight: 700;
-            letter-spacing: -0.02em;
-            margin-bottom: 0.35rem;
-        }
-
-        .why-item-content p {
-            font-size: 0.95rem;
-            color: var(--muted);
-            line-height: 1.5;
-        }
-
-        /* Architectural line art visual container */
-        .architectural-visual-box {
-            position: relative;
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-outer);
-            padding: 3rem 2rem;
-            display: flex;
-            flex-direction: column;
-            gap: 2rem;
-            overflow: hidden;
-            box-shadow: 0 20px 40px rgba(18, 23, 34, 0.05);
-        }
-
-        .architectural-visual-box svg {
-            width: 100%;
-            height: auto;
-            max-height: 220px;
-            opacity: 0.85;
-        }
-
-        .blueprint-stats {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 1.5rem;
-            padding-top: 1.5rem;
-            border-top: 1px solid var(--hairline);
-        }
-
-        .blueprint-stat-num {
-            font-family: var(--font-heading);
-            font-size: 2rem;
-            font-weight: 700;
-            letter-spacing: -0.03em;
-            color: var(--ink);
-            line-height: 1;
-            margin-bottom: 0.25rem;
-        }
-
-        .blueprint-stat-label {
-            font-size: 0.85rem;
-            color: var(--muted);
-            font-weight: 500;
-        }
-
-        /* CHAPTER 4: HIGH-CONTRAST DARK DIRECT CONTACT & HOURS BAND */
-        .contact-section {
-            background-color: var(--carbon);
-            color: var(--ink-light);
-            padding: 6rem 2rem;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .contact-section h2, 
-        .contact-section h3, 
-        .contact-section h1 {
-            color: var(--ink-light) !important;
-        }
-
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 3rem;
-        }
-
-        @media (min-width: 992px) {
-            .contact-grid {
-                grid-template-columns: 1.1fr 0.9fr;
-                gap: 4rem;
-            }
-        }
-
-        .contact-card-main {
-            background: var(--carbon-card);
-            border: 1px solid var(--hairline-dark);
-            border-radius: var(--radius-outer);
-            padding: 3rem;
-            display: flex;
-            flex-direction: column;
-            gap: 2.5rem;
-        }
-
-        .contact-info-list {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-        }
-
-        .contact-info-row {
-            display: flex;
-            align-items: center;
-            gap: 1.25rem;
-        }
-
-        .contact-icon-wrap {
+        .bento-icon {
             width: 48px;
             height: 48px;
             border-radius: 12px;
-            background: rgba(31, 81, 176, 0.15);
-            border: 1px solid rgba(31, 81, 176, 0.3);
+            background: var(--bg-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 2rem;
+            color: var(--accent);
+            font-size: 1.25rem;
+        }
+
+        .bento-card.featured .bento-icon {
+            background: rgba(255,255,255,0.1);
+            color: var(--accent);
+        }
+
+        .bento-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .bento-card h3 {
+            font-size: 1.5rem;
+            line-height: 1.2;
+            color: var(--ink-dark);
+        }
+
+        .bento-card p {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: var(--ink-dark-muted);
+        }
+
+        .bento-card.featured p {
+            color: rgba(245, 243, 238, 0.7);
+        }
+
+        /* DARK SECTION: WHY US & FAQ */
+        .section-dark-extended {
+            background-color: var(--bg-dark);
+            color: var(--ink-bright);
+            padding: clamp(5rem, 8vw, 8rem) 0;
+            position: relative;
+            z-index: 2;
+        }
+
+        .grid-2col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        @media (max-width: 968px) {
+            .grid-2col {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .accordion {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        details {
+            background: var(--surface-dark);
+            border: 1px solid var(--border-dark);
+            border-radius: 16px;
+            padding: 1.5rem;
+            transition: background 0.2s;
+        }
+
+        details[open] {
+            background: rgba(25, 36, 38, 0.8);
+        }
+
+        summary {
+            font-family: var(--font-heading);
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--ink-bright);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: "+";
+            font-size: 1.5rem;
+            color: var(--accent);
+            font-weight: 400;
+        }
+
+        details[open] summary::after {
+            content: "−";
+        }
+
+        details p {
+            margin-top: 1rem;
+            color: var(--ink-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* CONTACT & MAPS FOOTER BAND */
+        .footer-band {
+            background-color: var(--surface-dark);
+            border-top: 1px solid var(--border-dark);
+            padding: 5rem 0 3rem 0;
+            position: relative;
+            z-index: 2;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 4rem;
+            margin-bottom: 4rem;
+        }
+
+        @media (max-width: 968px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        .footer-info h3 {
+            font-size: clamp(2rem, 3vw, 2.8rem);
+            margin-bottom: 1.5rem;
+            color: var(--ink-bright);
+        }
+
+        .footer-info p {
+            color: var(--ink-muted);
+            line-height: 1.6;
+            margin-bottom: 2rem;
+            font-size: 1.05rem;
+        }
+
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            color: var(--ink-bright);
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .contact-item:hover {
+            color: var(--accent);
+        }
+
+        .contact-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: rgba(245, 243, 238, 0.05);
+            border: 1px solid var(--border-dark);
             display: flex;
             align-items: center;
             justify-content: center;
             color: var(--accent);
         }
 
-        .contact-info-text label {
-            display: block;
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: var(--muted-dark);
-            font-family: var(--font-heading);
-            margin-bottom: 0.2rem;
-        }
-
-        .contact-info-text a, .contact-info-text span {
-            font-size: 1.1rem;
-            font-weight: 600;
-            color: var(--ink-light);
-            text-decoration: none;
-            transition: color 0.2s;
-        }
-
-        .contact-info-text a:hover {
-            color: #60a5fa;
-        }
-
-        .contact-actions-row {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-        }
-
-        /* Hours & Directions Card */
-        .hours-directions-card {
-            background: var(--carbon-surface);
-            border: 1px solid var(--hairline-dark);
-            border-radius: var(--radius-outer);
-            padding: 3rem;
+        .hours-box {
+            background: rgba(0,0,0,0.2);
+            border: 1px solid var(--border-dark);
+            border-radius: 20px;
+            padding: 2.5rem;
             display: flex;
             flex-direction: column;
-            justify-content: space-between;
-            gap: 2.5rem;
+            gap: 1.5rem;
         }
 
-        .hours-note {
-            font-size: 1.05rem;
+        .hours-box h4 {
+            font-size: 1.25rem;
+            color: var(--ink-bright);
+        }
+
+        .hours-box p {
+            color: var(--ink-muted);
+            font-size: 0.95rem;
             line-height: 1.6;
-            color: var(--muted-dark);
         }
 
-        .hours-note strong {
-            color: var(--ink-light);
-        }
-
-        /* Footer */
-        .site-footer {
-            background-color: #0b0e14;
-            color: var(--muted-dark);
-            padding: 3rem 2rem;
-            border-top: 1px solid var(--hairline-dark);
+        .legal-notice {
+            border-top: 1px solid var(--border-dark);
+            padding-top: 2rem;
             text-align: center;
+            color: var(--ink-muted);
             font-size: 0.85rem;
-            line-height: 1.6;
+            line-height: 1.5;
         }
 
-        .footer-container {
-            max-width: 1280px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-            align-items: center;
-        }
-
-        /* Mobile Bottom Action Bar */
+        /* MOBILE BOTTOM BAR */
         .mobile-bottom-bar {
+            display: none;
             position: fixed;
             bottom: 0;
             left: 0;
-            right: 0;
-            z-index: 950;
-            background: rgba(16, 20, 29, 0.95);
+            width: 100%;
+            background: rgba(16, 23, 24, 0.95);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
-            border-top: 1px solid var(--hairline-dark);
+            border-top: 1px solid var(--border-dark);
             padding: 0.75rem 1rem;
-            display: flex;
-            gap: 0.75rem;
-            align-items: center;
+            z-index: 1000;
             justify-content: space-around;
+            gap: 0.75rem;
         }
 
-        @media (min-width: 769px) {
+        @media (max-width: 768px) {
             .mobile-bottom-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 70px;
+            }
+            .nav-container {
                 display: none;
             }
         }
 
-        .mob-action-btn {
+        .mobile-btn {
             flex: 1;
-            display: inline-flex;
+            padding: 0.75rem;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-align: center;
+            text-decoration: none;
+            display: flex;
             align-items: center;
             justify-content: center;
-            gap: 0.5rem;
-            padding: 0.75rem 0.5rem;
-            background: var(--carbon-card);
-            color: var(--ink-light);
-            border: 1px solid var(--hairline-dark);
-            border-radius: 12px;
-            font-family: var(--font-heading);
-            font-weight: 600;
-            font-size: 0.85rem;
-            text-decoration: none;
-            min-height: 44px;
+            gap: 0.4rem;
         }
 
-        .mob-action-btn.primary {
+        .mobile-btn.call {
+            background: var(--surface-dark);
+            color: var(--ink-bright);
+            border: 1px solid var(--border-dark);
+        }
+
+        .mobile-btn.whatsapp {
             background: var(--accent);
-            border-color: var(--accent);
-            color: #FFFFFF;
-        }
-
-        .mob-action-btn svg {
-            width: 16px;
-            height: 16px;
-        }
-
-        /* Reduced Motion */
-        @media (prefers-reduced-motion: reduce) {
-            html {
-                scroll-behavior: auto;
-            }
-            .monolith-card {
-                transform: none !important;
-                transition: none !important;
-            }
-            .kinetic-track {
-                transform: none !important;
-                animation: none !important;
-            }
+            color: #FFF;
         }
     </style>
-
-  <style id="v9-pixel-polish">
-    html, body { overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
-    h1, h2, h3 { text-wrap: balance; }
-    p { text-wrap: pretty; }
-    [data-ticker], [data-count], .rating, .score, .stat-value, a[href^="tel:"] { font-variant-numeric: tabular-nums; }
-    ::selection { background: #1F51B0; color: #FAF9F6; }
-    .pill, .badge, .trust-pill, .status-pill, .eyebrow-pill, [class*="pill"] { width: fit-content; max-width: 100%; }
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 9998;
-      opacity: 0.028;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-      background-repeat: repeat;
-    }
-    @media (max-width: 768px) {
-      .mobile-bar, .bottom-bar, .mobile-action-bar, [class*="bottom-bar"], [class*="mobile-bar"] {
-        padding-bottom: max(12px, env(safe-area-inset-bottom));
-      }
-    }
+<style id="v10-crisp-polish">
+    html,body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+    h1,h2,h3{text-wrap:balance;}p{text-wrap:pretty;}
+    [data-ticker],[data-count],.rating,.score,.stat-value,a[href^="tel:"]{font-variant-numeric:tabular-nums;}
+    ::selection{background:#4A9E8E;color:#141518;}
+    .pill,.badge,.trust-pill,.status-pill,.eyebrow-pill,[class*="pill"]{width:fit-content;max-width:100%;}
+    header,nav,main,section,footer{mask-image:none!important;-webkit-mask-image:none!important;}
+    .pulse-dot,.status-dot,[class*="pulse-dot"],[class*="ping-dot"]{display:none!important;}
+    
+    [data-hero-bg="true"]{position:relative!important;isolation:isolate!important;background-color:#101718!important;overflow:clip!important;}
+    [data-hero-bg="true"]::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;background-image:url("../assets/moto-bike.jpg")!important;background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;opacity:0.27!important;filter:saturate(0.76) contrast(1.06)!important;transform:scale(1.03);}
+    [data-hero-bg="true"]::after{content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,color-mix(in srgb,#101718 68%,transparent) 0%,color-mix(in srgb,#101718 58%,transparent) 46%,color-mix(in srgb,#101718 94%,transparent) 100%)!important;}
+    [data-hero-bg="true"]>*{position:relative!important;z-index:2!important;}
+    body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.024;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-repeat:repeat;}
+    
+    .tv10-stage{display:flex;align-items:center;gap:14px;padding:0 0 16px 0;margin:0 0 18px 0;border:0;border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);background:transparent;transition:border-color 240ms cubic-bezier(0.16,1,0.3,1);}
+    .tv10-stage:hover{border-bottom-color:#4A9E8E;}
+    .tv10-svg-wrap{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,#4A9E8E 14%,transparent);}
+    .tv10-svg-wrap svg{width:52px;height:52px;display:block;}
+    .tv10-meta{display:flex;flex-direction:column;gap:3px;min-width:0;}
+    .tv10-kicker{font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:currentColor;}
+    .tv10-sub{font-size:.8rem;line-height:1.35;opacity:.78;color:currentColor;}
+    .tv10-wheel-spin{transform-box:fill-box;transform-origin:center;animation:tv10Spin 10s linear infinite;}
+    .tv10-stage:hover .tv10-wheel-spin{animation-duration:2.6s;}
+    .tv10-sheen{animation:tv10Sweep 3.4s cubic-bezier(0.16,1,0.3,1) infinite;}
+    .tv10-snip-top{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipTop 3.2s ease-in-out infinite;}
+    .tv10-snip-bot{transform-box:view-box;transform-origin:34.5px 32px;animation:tv10SnipBot 3.2s ease-in-out infinite;}
+    .tv10-pole-scroll{animation:tv10Pole 2.6s linear infinite;}
+    .tv10-pulse{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out infinite;}
+    .tv10-pulse-delay{transform-box:fill-box;transform-origin:center;animation:tv10Pulse 2.4s ease-in-out 1.2s infinite;}
+    .tv10-ripple-1{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out infinite;}
+    .tv10-ripple-2{transform-box:fill-box;transform-origin:center;animation:tv10Breathe 4.2s ease-in-out .7s infinite;}
+    .tv10-gauge-needle{transform-box:view-box;transform-origin:32px 29px;animation:tv10Swing 3.8s ease-in-out infinite;}
+    .tv10-sway{transform-box:fill-box;transform-origin:center;animation:tv10Sway 4.2s ease-in-out infinite;}
+    .tv10-steam-1{animation:tv10Steam 2.8s ease-in-out infinite;}
+    .tv10-steam-2{animation:tv10Steam 2.8s ease-in-out .6s infinite;}
+    .tv10-steam-3{animation:tv10Steam 2.8s ease-in-out 1.2s infinite;}
+    @keyframes tv10Spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes tv10Sweep{0%{transform:translateX(-20px) skewX(-24deg);opacity:0}35%{opacity:1}70%,100%{transform:translateX(84px) skewX(-24deg);opacity:0}}
+    @keyframes tv10SnipTop{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-10deg)}}
+    @keyframes tv10SnipBot{0%,100%{transform:rotate(0deg)}50%{transform:rotate(10deg)}}
+    @keyframes tv10Pole{from{transform:translateY(0)}to{transform:translateY(-24px)}}
+    @keyframes tv10Pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.76);opacity:.45}}
+    @keyframes tv10Breathe{0%,100%{transform:scale(.95);opacity:.35}50%{transform:scale(1.04);opacity:.85}}
+    @keyframes tv10Swing{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(16deg)}}
+    @keyframes tv10Sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+    @keyframes tv10Steam{0%,100%{transform:translateY(2px);opacity:.25}50%{transform:translateY(-4px);opacity:.95}}
+    @media(max-width:768px){.mobile-bar,.bottom-bar,.mobile-action-bar,[class*="bottom-bar"],[class*="mobile-bar"]{padding-bottom:max(12px,env(safe-area-inset-bottom));}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
   </style>
 </head>
 <body>
 
-    <!-- Reading Progress Bar -->
-    <div id="read-progress" aria-hidden="true"></div>
-
-    <!-- Sticky Navigation -->
-    <header class="site-nav">
-        <a href="#" class="nav-brand">
-            <span class="brand-monogram">069</span>
-            <span>Zweirad Service 069</span>
-        </a>
-        <div class="nav-actions">
-            <a href="tel:+4915154232556" class="btn-primary">Jetzt anrufen</a>
-        </div>
+    <!-- FLOATING TOP NAVBAR -->
+    <header class="nav-container">
+        <a href="#" class="brand-logo">Zweirad Service <span>069</span></a>
+        <nav class="nav-actions">
+            <a href="#leistungen" class="nav-link">Leistungen</a>
+            <a href="#ueber-uns" class="nav-link">Fachbereich</a>
+            <a href="#kontakt" class="nav-link">Kontakt</a>
+            <a href="tel:+4915154232556" class="btn-sm btn-primary">Jetzt anrufen</a>
+        </nav>
     </header>
 
-    <!-- CHAPTER 1: HERO SECTION -->
-    <section class="hero-section" id="top">
-        <div class="hero-grid-bg" aria-hidden="true"></div>
-        <div class="hero-container">
-            
-            <div class="location-pill">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                <span>Ginnheimer Str. 28, 60487 Frankfurt am Main-Innenstadt II</span>
+    <!-- HERO SECTION -->
+    <section class="hero" data-hero-bg="true">
+        <div class="hero-inner">
+            <div class="hero-left">
+                <div class="hero-city-tag">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    Frankfurt am Main-Innenstadt II
+                </div>
+                <h1>Präziser Zweirad- & Fahrradservice in Frankfurt.</h1>
+                <p class="hero-lead">Willkommen bei Zweirad Service 069. Wir kümmern uns mit handwerklichem Feingefühl und technischem Know-how um die Instandhaltung, Wartung und Reparatur Ihres Motorrads oder Fahrrads.</p>
+                <div class="hero-cta-group">
+                    <a href="tel:+4915154232556" class="btn-sm btn-primary" style="padding: 0.85rem 1.75rem; font-size: 1rem;">Jetzt anrufen</a>
+                    <a href="https://wa.me/4915154232556" target="_blank" rel="noopener noreferrer" class="btn-sm btn-glass" style="padding: 0.85rem 1.75rem; font-size: 1rem;">Per WhatsApp schreiben</a>
+                </div>
             </div>
 
-            <h1 class="hero-title">Präzisions-Motorradservice im Herzen von Frankfurt</h1>
+            <div class="hero-right">
+                <div class="monolith-card">
+                    <div class="floating-badge">Top Bewertung</div>
+                    <div class="card-content">
+                        <!-- TRADE VISUAL SLOT REQUIRED -->
+                        <div class="tv10-stage" id="trade-visual-v10" role="img" aria-label="Zweirad- &amp; Fahrradservice">
+    <div class="tv10-svg-wrap"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><g class="tv10-wheel-spin"><circle cx="17" cy="42" r="10" stroke="currentColor" stroke-width="2"/><line x1="17" y1="32" x2="17" y2="52" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.45"/><line x1="7" y1="42" x2="27" y2="42" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.45"/></g><g class="tv10-wheel-spin"><circle cx="47" cy="42" r="10" stroke="currentColor" stroke-width="2"/><line x1="47" y1="32" x2="47" y2="52" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.45"/><line x1="37" y1="42" x2="57" y2="42" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.45"/></g><path d="M17 42 L29 24 H41 L47 42 M29 24 L34 42 H17 M41 24 L45 18 H50" stroke="#4A9E8E" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="tv10-meta">
+      <span class="tv10-kicker">Zweirad- &amp; Fahrradservice</span>
+      <span class="tv10-sub">Inspektion · Reparatur · Technik</span>
+    </div>
+  </div>
 
-            <div class="hero-split-row">
-                
-                <!-- Left Column: Value Prop & CTAs -->
-                <div class="hero-copy-col">
-                    <p class="hero-desc">
-                        Meisterhafter Zweirad-Service für höchste Ansprüche. Von der professionellen Fehlersuche bis zur fachgerechten Instandsetzung – wir halten Ihre Maschine mit kompromissloser technischer Präzision auf Kurs.
-                    </p>
-                    <div class="hero-cta-group">
-                        <a href="tel:+4915154232556" class="btn-primary">Jetzt anrufen</a>
-                        <a href="https://wa.me/4915154232556" target="_blank" rel="noopener noreferrer" class="btn-secondary">Per WhatsApp schreiben</a>
-                    </div>
-                </div>
-
-                <!-- Right Column: Resting 3D Monolith Card -->
-                <div class="hero-3d-wrapper" id="hero-3d-box">
-                    <div class="monolith-card" id="monolith-card">
-                        
-                        <!-- Floating Corner Badge -->
-                        <div class="floating-badge">
-                            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                            <span>5.0 Google Bewertung</span>
+                        <div class="rating-block">
+                            <div class="rating-score">5.0</div>
+                            <div class="rating-details">
+                                <div class="stars">
+                                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                </div>
+                                <span class="review-count">Basierend auf 51 Kundenbewertungen</span>
+                            </div>
                         </div>
 
-                        <div class="proof-content">
-                            
-                            <!-- Rating Block -->
-                            <div class="rating-block">
-                                <div class="rating-score">5.0</div>
-                                <div class="rating-stars-reviews">
-                                    <div class="stars-row" aria-label="5 von 5 Sternen">
-                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                                    </div>
-                                    <span class="reviews-count">Verifiziert durch 51 Google-Rezensionen</span>
-                                </div>
+                        <div class="address-box">
+                            <span class="address-title">Werkstattstandort</span>
+                            <div class="address-content">
+                                <span class="address-text" id="addr-text">Ginnheimer Str. 28, 60487 Frankfurt</span>
+                                <button class="copy-btn" onclick="copyAddress()">Kopieren</button>
                             </div>
-
-                            <div class="card-divider" aria-hidden="true"></div>
-
-                            <!-- Address Block with Copy Button -->
-                            <div class="address-block">
-                                <span class="address-title">Standort Frankfurt am Main-Innenstadt II</span>
-                                <div class="address-details-row">
-                                    <div class="address-text" id="address-string">Zweirad Service 069<br>Ginnheimer Str. 28<br>60487 Frankfurt am Main-Innenstadt II</div>
-                                    <div style="position: relative;">
-                                        <button class="copy-btn" id="copy-addr-btn" onclick="copyAddress()">
-                                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-                                            Kopieren
-                                        </button>
-                                        <div class="copy-toast" id="copy-toast">Kopiert ✓</div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Maps Directions Button -->
-                            <a href="https://www.google.com/maps/search/?api=1&query=Zweirad%20Service%20069%20Ginnheimer%20Str.%2028%2C%2060487%20Frankfurt%20am%20Main-Innenstadt%20II" target="_blank" rel="noopener noreferrer" class="card-directions-btn">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
-                                Route auf Google Maps starten
-                            </a>
-
                         </div>
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=Zweirad%20Service%20069%20Ginnheimer%20Str.%2028%2C%2060487%20Frankfurt%20am%20Main-Innenstadt%20II" target="_blank" rel="noopener noreferrer" class="btn-sm btn-glass" style="justify-content: center; width: 100%;">
+                            Route auf Google Maps öffnen
+                        </a>
                     </div>
                 </div>
-
             </div>
         </div>
     </section>
 
-    <!-- Kinetic Typography Statement Strip -->
-    <div class="kinetic-band" aria-hidden="true">
-        <div class="kinetic-track" id="kinetic-track">
-            <span class="kinetic-text">
-                <span class="kinetic-item-solid">Meisterbetrieb</span>
-                <span class="kinetic-separator">•</span>
-                <span class="kinetic-item-outline">Motorradreparatur</span>
-                <span class="kinetic-separator">•</span>
-                <span class="kinetic-item-solid">Frankfurt Innenstadt II</span>
-                <span class="kinetic-separator">•</span>
-                <span class="kinetic-item-outline">Kompromisslose Qualität</span>
-                <span class="kinetic-separator">•</span>
-                <span class="kinetic-item-solid">Meisterbetrieb</span>
-                <span class="kinetic-separator">•</span>
-                <span class="kinetic-item-outline">Motorradreparatur</span>
-                <span class="kinetic-separator">•</span>
-                <span class="kinetic-item-solid">Frankfurt Innenstadt II</span>
-                <span class="kinetic-separator">•</span>
-                <span class="kinetic-item-outline">Kompromisslose Qualität</span>
-                <span class="kinetic-separator">•</span>
-            </span>
+    <!-- KINETIC TYPOGRAPHY BAND -->
+    <div class="kinetic-band">
+        <div class="kinetic-track">
+            Zweirad Service 069 <span>/</span> Motorradwerkstatt <span>/</span> Fachgerechte Instandhaltung <span>/</span> Frankfurt Innenstadt II <span>/</span> Zweirad Service 069 <span>/</span> Motorradwerkstatt <span>/</span> Fachgerechte Instandhaltung <span>/</span> Frankfurt Innenstadt II <span>/</span>
         </div>
     </div>
 
-    <!-- CHAPTER 2: DARK ASYMMETRIC EDITORIAL SHOWCASE (CONTRAST FLIP) -->
-    <section class="showcase-section" id="leistungen">
-        <div class="showcase-grid-bg" aria-hidden="true"></div>
-        <div class="section-container">
-            
-            <div class="section-header-wrap">
-                <span class="section-eyebrow">Kernkompetenzen</span>
-                <h2 class="section-title">Fachmännische Instandsetzung & technischer Service</h2>
+    <!-- SECTION 2: LIGHT ARCHITECTURAL CANVAS -->
+    <section class="section-light" id="leistungen">
+        <div class="section-inner">
+            <div class="section-header">
+                <span class="section-tag">Unser Fachbereich</span>
+                <h2>Verlässlicher Service für Ihr Motorrad und Fahrrad in Frankfurt.</h2>
             </div>
 
-            <div class="services-grid">
-                
-                <!-- Service 01 -->
-                <div class="service-card">
-                    <span class="service-number">01</span>
-                    <div class="service-body">
-                        <h3 class="service-title">Motorinstandsetzung & Diagnose</h3>
-                        <p class="service-desc">Präzise Fehleranalyse modernster Motorelektronik sowie mechanische Revisionen mit erstklassigem Werkzeug.</p>
+            <div class="bento-grid">
+                <div class="bento-card featured">
+                    <div class="bento-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                    </div>
+                    <div class="bento-content">
+                        <h3>Motorrad & Zweirad Fachservice</h3>
+                        <p>Von der regulären Inspektion bis hin zu gezielten Reparaturen an Motor und Fahrwerk: Wir analysieren Ihr Gefährt mit höchster Präzision und bringen Sie sicher zurück auf die Straße.</p>
                     </div>
                 </div>
 
-                <!-- Service 02 -->
-                <div class="service-card">
-                    <span class="service-number">02</span>
-                    <div class="service-body">
-                        <h3 class="service-title">Fahrwerk & Bremsen-Service</h3>
-                        <p class="service-desc">Optimierung von Federung, Gabelservice und kompromisslose Bremsenprüfung für maximale Sicherheit im Straßenverkehr.</p>
+                <div class="bento-card">
+                    <div class="bento-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <div class="bento-content">
+                        <h3>Fahrradinstandhaltung</h3>
+                        <p>Schaltung, Bremsen, Reifenwechsel oder kompletter Check-up für Ihr Fahrrad. Wir sorgen für Leichtlauf und maximale Verkehrssicherheit im Stadtverkehr.</p>
                     </div>
                 </div>
 
-                <!-- Service 03 -->
-                <div class="service-card">
-                    <span class="service-number">03</span>
-                    <div class="service-body">
-                        <h3 class="service-title">Inspektion & Wartung</h3>
-                        <p class="service-desc">Herstellerkonforme Serviceintervalle, Ölwechsel, Filtertausch und Kettenkit-Wechsel nach strengen Vorgaben.</p>
+                <div class="bento-card">
+                    <div class="bento-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    </div>
+                    <div class="bento-content">
+                        <h3>Individuelle Beratung</h3>
+                        <p>Transparente Absprachen und ehrliche Handwerksarbeit stehen bei uns im Mittelpunkt. Sprechen Sie uns persönlich an Ihrem Fahrzeug an.</p>
                     </div>
                 </div>
-
-                <!-- Service 04 (Accent Callout Panel) -->
-                <div class="service-card service-card-accent">
-                    <span class="service-number">04</span>
-                    <div class="service-body">
-                        <h3 class="service-title">Direktannahme & Beratung</h3>
-                        <p class="service-desc">Transparente Besprechung direkt am Fahrzeug vor Ort in Frankfurt am Main-Innenstadt II – ehrlich, fair und kompetent.</p>
-                    </div>
-                </div>
-
-            </div>
-
-        </div>
-    </section>
-
-    <!-- CHAPTER 3: OPPOSITE-CONTRAST LIGHT BAND ("WHY LOCALS RECOMMEND US") -->
-    <section class="why-section" id="warum-wir">
-        <div class="section-container">
-            <div class="why-grid">
-                
-                <div class="why-content">
-                    <div>
-                        <span class="section-eyebrow" style="color: var(--accent);">Lokales Vertrauen</span>
-                        <h2 class="section-title" style="font-size: clamp(2rem, 3.5vw, 3rem);">Warum Motorradfahrer in Frankfurt auf uns zählen</h2>
-                    </div>
-
-                    <div class="why-list">
-                        
-                        <div class="why-item">
-                            <div class="why-icon-box">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                            </div>
-                            <div class="why-item-content">
-                                <h3>Meisterliche Handwerkskunst</h3>
-                            <p>Langjährige Erfahrung und tiefgehendes Fachwissen für verschiedenste Motorradmarken und -modelle.</p>
-                            </div>
-                        </div>
-
-                        <div class="why-item">
-                            <div class="why-icon-box">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
-                            </div>
-                            <div class="why-item-content">
-                                <h3>Absolute Transparenz</h3>
-                                <p>Keine verdeckten Kosten. Vor jeder Reparatur besprechen wir die notwendigen Schritte klar und verständlich.</p>
-                            </div>
-                        </div>
-
-                        <div class="why-item">
-                            <div class="why-icon-box">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                            </div>
-                            <div class="why-item-content">
-                                <h3>Zentraler Standort Innenstadt II</h3>
-                                <p>Optimal erreichbar in Frankfurt am Main-Innenstadt II mit direkter Anbindung und schnellem Service.</p>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-
-                <!-- Architectural Line Art Graphic Box -->
-                <div class="architectural-visual-box" aria-hidden="true">
-                    <svg viewBox="0 0 500 240" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.4">
-                        <line x1="0" y1="60" x2="500" y2="60" stroke-dasharray="4 4" />
-                        <line x1="0" y1="120" x2="500" y2="120" stroke-dasharray="4 4" />
-                        <line x1="0" y1="180" x2="500" y2="180" stroke-dasharray="4 4" />
-                        <line x1="125" y1="0" x2="125" y2="240" stroke-dasharray="4 4" />
-                        <line x1="250" y1="0" x2="250" y2="240" stroke-dasharray="4 4" />
-                        <line x1="375" y1="0" x2="375" y2="240" stroke-dasharray="4 4" />
-                        <!-- Technical Monogram Outline Graphic -->
-                        <circle cx="250" cy="120" r="70" stroke="var(--accent)" stroke-width="1.5" stroke-opacity="0.6" />
-                        <circle cx="250" cy="120" r="45" stroke="currentColor" stroke-width="1" />
-                        <path d="M250 50 L250 190 M180 120 L320 120" stroke="var(--accent)" stroke-width="1" />
-                    </svg>
-
-                    <div class="blueprint-stats">
-                        <div>
-                            <div class="blueprint-stat-num">51+</div>
-                            <div class="blueprint-stat-label">Fünf-Sterne-Bewertungen</div>
-                        </div>
-                        <div>
-                            <div class="blueprint-stat-num">100%</div>
-                            <div class="blueprint-stat-label">Zuverlässigkeit</div>
-                        </div>
-                    </div>
-                </div>
-
             </div>
         </div>
     </section>
 
-    <!-- CHAPTER 4: HIGH-CONTRAST DARK DIRECT CONTACT & HOURS BAND -->
-    <section class="contact-section" id="kontakt">
-        <div class="section-container">
-            
-            <div class="section-header-wrap">
-                <span class="section-eyebrow">Direkter Kontakt</span>
-                <h2 class="section-title">Sprechen Sie mit Ihrer Werkstatt in Frankfurt</h2>
-            </div>
-
-            <div class="contact-grid">
-                
-                <!-- Contact Methods Card -->
-                <div class="contact-card-main">
-                    
-                    <div class="contact-info-list">
-                        
-                        <div class="contact-info-row">
-                            <div class="contact-icon-wrap">
-                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                            </div>
-                            <div class="contact-info-text">
-                                <label>Telefon</label>
-                                <a href="tel:+4915154232556">+49 1515 4232556</a>
-                            </div>
-                        </div>
-
-                        <div class="contact-info-row">
-                            <div class="contact-icon-wrap">
-                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-                            </div>
-                            <div class="contact-info-text">
-                                <label>WhatsApp / Mobil</label>
-                                <a href="https://wa.me/4915154232556" target="_blank" rel="noopener noreferrer">+49 1515 4232556</a>
-                            </div>
-                        </div>
-
-                        <div class="contact-info-row">
-                            <div class="contact-icon-wrap">
-                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                            </div>
-                            <div class="contact-info-text">
-                                <label>Standort</label>
-                                <span>Ginnheimer Str. 28, 60487 Frankfurt am Main-Innenstadt II</span>
-                            </div>
-                        </div>
-
-                    </div>
-
-                    <div class="contact-actions-row">
-                        <a href="tel:+4915154232556" class="btn-primary">Jetzt anrufen</a>
-                        <a href="https://wa.me/4915154232556" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="border-color: var(--hairline-dark); color: var(--ink-light);">WhatsApp schreiben</a>
-                    </div>
-
+    <!-- DARK WHY US & FAQ SECTION -->
+    <section class="section-dark-extended" id="ueber-uns">
+        <div class="section-inner">
+            <div class="grid-2col">
+                <div>
+                    <span class="section-tag" style="color: var(--accent);">Häufige Fragen</span>
+                    <h2 style="font-size: clamp(2rem, 3vw, 2.8rem); margin-bottom: 1.5rem; color: var(--ink-bright);">Wichtige Informationen für Ihren Besuch in Frankfurt.</h2>
+                    <p style="color: var(--ink-muted); line-height: 1.6; margin-bottom: 2rem;">Besuchen Sie unsere Werkstatt direkt in der Ginnheimer Straße. Wir stehen Ihnen für alle Fragen rund um Ihr Zweirad kompetent zur Seite.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Zweirad%20Service%20069%20Ginnheimer%20Str.%2028%2C%2060487%20Frankfurt%20am%20Main-Innenstadt%20II" target="_blank" rel="noopener noreferrer" class="btn-sm btn-primary">Aktuelle Öffnungszeiten & Route auf Google Maps</a>
                 </div>
 
-                <!-- Hours & Directions Card -->
-                <div class="hours-directions-card">
-                    <div>
-                        <span class="section-eyebrow">Öffnungszeiten & Anfahrt</span>
-                        <h3 style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 700; margin-bottom: 1.25rem;">Live-Zeiten bei Google</h3>
-                        <p class="hours-note">
-                            Aktuelle Öffnungszeiten sowie tagesaktuelle Hinweise zu unseren Werkstattterminen finden Sie direkt auf Google Maps. Planen Sie Ihre Route unkompliziert und besuchen Sie uns in der <strong>Ginnheimer Str. 28, 60487 Frankfurt am Main-Innenstadt II</strong>.
-                        </p>
-                    </div>
+                <div class="accordion">
+                    <details>
+                        <summary>Wie kann ich am besten Kontakt aufnehmen?</summary>
+                        <p>Sie erreichen uns telefonisch unter der Nummer +49 1515 4232556 oder ganz unkompliziert per WhatsApp-Nachricht für eine schnelle Abstimmung.</p>
+                    </details>
+                    <details>
+                        <summary>Wo befindet sich die Werkstatt genau?</summary>
+                        <p>Unsere Adresse lautet Ginnheimer Str. 28, 60487 Frankfurt am Main-Innenstadt II. Nutzen Sie gerne den Kartenlink, um direkt zu uns zu navigieren.</p>
+                    </details>
+                    <details>
+                        <summary>Welche Fahrzeuge werden betreut?</summary>
+                        <p>Wir sind spezialisiert auf den professionellen Service und die Instandsetzung von Zweirädern, Motorrädern und Fahrrädern.</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
 
-                    <a href="https://www.google.com/maps/search/?api=1&query=Zweirad%20Service%20069%20Ginnheimer%20Str.%2028%2C%2060487%20Frankfurt%20am%20Main-Innenstadt%20II" target="_blank" rel="noopener noreferrer" class="card-directions-btn" style="background: var(--carbon); color: var(--ink-light); border-color: var(--hairline-dark);">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+    <!-- CONTACT & MAPS FOOTER BAND -->
+    <footer class="footer-band" id="kontakt">
+        <div class="section-inner">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <h3>Zweirad Service 069</h3>
+                    <p>Ihr verlässlicher Partner für Motorrad- und Fahrradservice im Herzen von Frankfurt am Main. Wir freuen uns auf Sie und Ihr Fahrzeug.</p>
+                    <div class="contact-methods">
+                        <a href="tel:+4915154232556" class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            +49 1515 4232556
+                        </a>
+                        <a href="https://wa.me/4915154232556" target="_blank" rel="noopener noreferrer" class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            </div>
+                            Nachricht per WhatsApp schreiben
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hours-box">
+                    <h4>Öffnungszeiten & Anfahrt</h4>
+                    <p>Aktuelle tagesgenaue Öffnungszeiten, Stoßzeiten und den direkten Anfahrtsweg entnehmen Sie bitte unserem offiziellen Eintrag auf Google Maps.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Zweirad%20Service%20069%20Ginnheimer%20Str.%2028%2C%2060487%20Frankfurt%20am%20Main-Innenstadt%20II" target="_blank" rel="noopener noreferrer" class="btn-sm btn-primary" style="justify-content: center;">
                         Aktuelle Öffnungszeiten & Route auf Google Maps
                     </a>
                 </div>
-
             </div>
 
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-        <div class="footer-container">
-            <p><strong>Zweirad Service 069</strong> — Ginnheimer Str. 28, 60487 Frankfurt am Main-Innenstadt II</p>
-            <p>Unverbindlicher Website-Entwurf – basierend auf öffentlich sichtbaren Google-Maps-Informationen. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.</p>
+            <div class="legal-notice">
+                Unverbindlicher Design-Entwurf – erstellt auf Basis öffentlich sichtbarer Google-Maps-Angaben. Impressum & Datenschutz werden bei Live-Schaltung ergänzt.
+            </div>
         </div>
     </footer>
 
-    <!-- Mobile Bottom Action Bar -->
-    <div class="mobile-bottom-bar" aria-hidden="true">
-        <a href="tel:+4915154232556" class="mob-action-btn primary">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+4915154232556" class="mobile-btn call">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
             Anrufen
         </a>
-        <a href="https://wa.me/4915154232556" target="_blank" rel="noopener noreferrer" class="mob-action-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+        <a href="https://wa.me/4915154232556" target="_blank" rel="noopener noreferrer" class="mobile-btn whatsapp">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
             WhatsApp
-        </a>
-        <a href="https://www.google.com/maps/search/?api=1&query=Zweirad%20Service%20069%20Ginnheimer%20Str.%2028%2C%2060487%20Frankfurt%20am%20Main-Innenstadt%20II" target="_blank" rel="noopener noreferrer" class="mob-action-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
-            Route
         </a>
     </div>
 
-    <!-- Scripts for 3D tilt, kinetic ticker, scroll progress & copy toast -->
     <script>
-        // 1. Reading Progress Bar
-        window.addEventListener('scroll', () => {
-            const winScroll = document.documentElement.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
-            document.getElementById('read-progress').style.width = scrolled + '%';
-        });
-
-        // 2. 3D Card Tilt on Desktop pointermove
-        const hero3dBox = document.getElementById('hero-3d-box');
-        const monolithCard = document.getElementById('monolith-card');
-
-        if (window.matchMedia('(min-width: 769px)').matches && hero3dBox && monolithCard) {
-            hero3dBox.addEventListener('mousemove', (e) => {
-                const rect = hero3dBox.getBoundingClientRect();
-                const x = e.clientX - rect.left;
-                const y = e.clientY - rect.top;
-                const centerX = rect.width / 2;
-                const centerY = rect.height / 2;
-                
-                // Calculate rotation around resting angle (-10deg Y, 5deg X)
-                const rotateY = -10 + ((x - centerX) / centerX) * 7;
-                const rotateX = 5 - ((y - centerY) / centerY) * 7;
-
-                monolithCard.style.transform = `rotateY(${rotateY}deg) rotateX(${rotateX}deg)`;
-            });
-
-            hero3dBox.addEventListener('mouseleave', () => {
-                monolithCard.style.transform = 'rotateY(-10deg) rotateX(5deg)';
-            });
-        }
-
-        // 3. Kinetic Typography Scroll Link
-        let lastScrollY = window.scrollY;
-        let kineticOffset = 0;
-        const kineticTrack = document.getElementById('kinetic-track');
-
-        function updateKineticScroll() {
-            const currentScrollY = window.scrollY;
-            const delta = currentScrollY - lastScrollY;
-            lastScrollY = currentScrollY;
-
-            kineticOffset -= delta * 0.15;
-            // Loop offset
-            if (kineticOffset < -1000) kineticOffset = 0;
-            if (kineticOffset > 0) kineticOffset = -1000;
-
-            if (kineticTrack) {
-                kineticTrack.style.transform = `translateX(${kineticOffset}px)`;
-            }
-            requestAnimationFrame(updateKineticScroll);
-        }
-        requestAnimationFrame(updateKineticScroll);
-
-        // 4. Copy Address Function with Toast Notification
         function copyAddress() {
-            const addressText = "Zweirad Service 069, Ginnheimer Str. 28, 60487 Frankfurt am Main-Innenstadt II";
+            const addressText = "Ginnheimer Str. 28, 60487 Frankfurt";
             navigator.clipboard.writeText(addressText).then(() => {
-                const toast = document.getElementById('copy-toast');
-                toast.classList.add('show');
+                const btn = document.querySelector('.copy-btn');
+                const originalText = btn.textContent;
+                btn.textContent = "Kopiert!";
                 setTimeout(() => {
-                    toast.classList.remove('show');
+                    btn.textContent = originalText;
                 }, 2000);
-            }).catch(err => {
-                console.error('Konnte Adresse nicht kopieren', err);
             });
         }
     </script>
+<script id="v10-contrast-guard">
+(function(){
+  function p(s){if(!s||s==='transparent')return null;var m=s.match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)/i);return m?{r:+m[1],g:+m[2],b:+m[3],a:m[4]!==undefined?+m[4]:1}:null;}
+  function lum(c){var a=[c.r,c.g,c.b].map(function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}
+  function cr(c1,c2){var l1=lum(c1),l2=lum(c2);return (Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);}
+  function bgOf(el){var c=el;while(c&&c.nodeType===1){var b=p(getComputedStyle(c).backgroundColor);if(b&&b.a>=0.5)return b;c=c.parentElement;}return p(getComputedStyle(document.body).backgroundColor)||{r:20,g:22,b:26,a:1};}
+  function run(){
+    var w={r:245,g:243,b:238,a:1},d={r:20,g:23,b:31,a:1};
+    var ns=document.querySelectorAll('a,button,h1,h2,h3,h4,p,summary,li,[class*="num"],[class*="step"],[class*="badge"],[class*="pill"],[class*="eyebrow"],[class*="kicker"],[class*="label"]');
+    for(var i=0;i<ns.length;i++){
+      var el=ns[i];if(el.closest&&el.closest('#trade-visual-v10'))continue;
+      var cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||(el.offsetWidth===0&&el.offsetHeight===0))continue;
+      var fg=p(cs.color);if(!fg||fg.a<0.15)continue;
+      if(cs.backgroundImage&&cs.backgroundImage!=='none'&&cs.backgroundImage.indexOf('gradient')!==-1)continue;
+      var bg=bgOf(el),min=(el.tagName==='P'||el.tagName==='LI')?4.0:3.4;
+      if(cr(fg,bg)<min){
+        var light=cr(w,bg)>=cr(d,bg);
+        el.style.setProperty('color',light?'#F5F3EE':'#14171F','important');
+        if(el.tagName==='A'||el.tagName==='BUTTON'){
+          var ob=p(cs.backgroundColor);
+          if(!ob||ob.a<0.5){
+            el.style.setProperty('border-color',light?'rgba(245,243,238,0.42)':'rgba(20,23,31,0.32)','important');
+            el.style.setProperty('background-color',light?'rgba(245,243,238,0.08)':'rgba(20,23,31,0.04)','important');
+          }
+        }
+      }
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
 </body>
 </html>
